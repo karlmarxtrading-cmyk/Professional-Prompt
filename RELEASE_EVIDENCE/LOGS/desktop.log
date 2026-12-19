@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\desktop.py", line 40, in <module>
+    if len(sys.argv)>2:perf(sys.argv[2].split(','),'desktop',5)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\desktop.py", line 22, in perf
+    assert data['lcp']>0,data
+           ^^^^^^^^^^^^^
+AssertionError: {'lcp': 0, 'cls': 0, 'requests': 24, 'transfer': 0, 'payload': 746380, 'resources': [['/en/studio/image/index.html', 0, 322669], ['/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2', 0, 11896], ['/js/theme.js', 0, 904], ['/css/styles.css', 0, 38921], ['/css/education.css', 0, 13387], ['/css/academy.css', 0, 21457], ['/css/demos.css', 0, 1960], ['/js/app.js', 0, 12326], ['/js/portfolio.js', 0, 8501], ['/js/academy.js', 0, 4930], ['/assets/brand/logo-jago-prompt-96.png', 0, 10987], ['/assets/media/images/IMG001-480.webp', 0, 6484], ['/assets/media/images/IMG002-480.webp', 0, 27290], ['/assets/media/images/IMG003-480.webp', 0, 11246], ['/assets/media/images/IMG133-480.webp', 0, 6774], ['/assets/media/images/IMG134-480.webp', 0, 7152], ['/portfolio/IMG011.webp', 0, 50856], ['/portfolio/IMG014.webp', 0, 93006], ['/portfolio/IMG015.webp', 0, 44964], ['/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2', 0, 11816], ['/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2', 0, 12312], ['/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2', 0, 12188], ['/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2', 0, 12244], ['/assets/brand/favicon-32.png', 0, 2110]], 'overflow': False}

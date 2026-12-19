@@ -1,0 +1,518 @@
+{
+ "b-e7d6f047": [
+  [
+   "<th scope=\"col\">That means...</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ]
+ ],
+ "b-7ae8c193": [
+  [
+   "<th scope=\"col\">Kata</th>",
+   "<th scope=\"col\">Term</th>"
+  ],
+  [
+   "<th scope=\"col\">That means in plain language</th>",
+   "<th scope=\"col\">In plain language</th>"
+  ]
+ ],
+ "b-3d9663eb": [
+  [
+   "<th scope=\"col\">Bab</th>",
+   "<th scope=\"col\">Chapter</th>"
+  ]
+ ],
+ "b-77ac5ae1": [
+  [
+   "<th scope=\"col\">Meetings</th>",
+   "<th scope=\"col\">Session</th>"
+  ],
+  [
+   "<th scope=\"col\">Matter</th>",
+   "<th scope=\"col\">Topic</th>"
+  ],
+  [
+   "<th scope=\"col\">The result you made</th>",
+   "<th scope=\"col\">What you will create</th>"
+  ]
+ ],
+ "b-42920113": [
+  [
+   "<th scope=\"col\">Example: fractional diagnosis</th>",
+   "<th scope=\"col\">Example of diagnosing errors with fractions</th>"
+  ]
+ ],
+ "b-48690795": [
+  [
+   "<th scope=\"col\">That means...</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ]
+ ],
+ "b-25302b07": [
+  [
+   "<th scope=\"col\">A mistake.</th>",
+   "<th scope=\"col\">Misconception</th>"
+  ],
+  [
+   "<th scope=\"col\">That's right</th>",
+   "<th scope=\"col\">Correction</th>"
+  ]
+ ],
+ "b-3e07abbb": [
+  [
+   "<th scope=\"col\">You decide.</th>",
+   "<th scope=\"col\">What you decide</th>"
+  ],
+  [
+   "<th scope=\"col\">Proof of work.</th>",
+   "<th scope=\"col\">Evidence of your work</th>"
+  ]
+ ],
+ "b-ad70fe71": [
+  [
+   "<th scope=\"col\">That means...</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ]
+ ],
+ "b-8cec2815": [
+  [
+   "<th scope=\"col\">❌ Fuzzy conditions</th>",
+   "<th scope=\"col\">❌ Vague criteria</th>"
+  ],
+  [
+   "<th scope=\"col\">✅ Measuring conditions</th>",
+   "<th scope=\"col\">✅ Measurable criteria</th>"
+  ]
+ ],
+ "b-bbbd0297": [
+  [
+   "<th scope=\"col\">Fetur</th>",
+   "<th scope=\"col\">Feature</th>"
+  ]
+ ],
+ "b-adf5e083": [
+  [
+   "<th scope=\"col\">Batu bata</th>",
+   "<th scope=\"col\">Building block</th>"
+  ],
+  [
+   ">Recurrence<",
+   ">Loop<"
+  ],
+  [
+   ">Saving values<",
+   ">Store a value<"
+  ]
+ ],
+ "b-a17a6adb": [
+  [
+   "<th scope=\"col\">Analogi</th>",
+   "<th scope=\"col\">Analogy</th>"
+  ]
+ ],
+ "b-332de63b": [
+  [
+   "<th scope=\"col\">Gaya</th>",
+   "<th scope=\"col\">Approach</th>"
+  ]
+ ],
+ "b-69c8d9af": [
+  [
+   "<th scope=\"col\">Your guess.</th>",
+   "<th scope=\"col\">Your prediction</th>"
+  ]
+ ],
+ "b-3da1035f": [
+  [
+   "<th scope=\"col\">Surplus</th>",
+   "<th scope=\"col\">Strengths</th>"
+  ],
+  [
+   "<th scope=\"col\">Deficiencies</th>",
+   "<th scope=\"col\">Limitations</th>"
+  ]
+ ],
+ "b-251348a9": [
+  [
+   "<th scope=\"col\">That means...</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ]
+ ],
+ "b-ebf4d34b": [
+  [
+   "<th scope=\"col\">That means...</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ]
+ ],
+ "b-cdc666df": [
+  [
+   "<th scope=\"col\">That means...</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ],
+  [
+   "<th scope=\"col\">Analogs of jajan</th>",
+   "<th scope=\"col\">Choosing a snack</th>"
+  ],
+  [
+   ">Operations<",
+   ">Exploitation<"
+  ],
+  [
+   ">Go back to your favorite bar<",
+   ">Return to your favorite snack stall.<"
+  ]
+ ],
+ "h-rumus-q-learning": [
+  [
+   ">Rumus Q-learning<",
+   ">Q-learning update rule<"
+  ]
+ ],
+ "b-d924a207": [
+  [
+   "<th scope=\"col\">Arti</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ]
+ ],
+ "b-aaface1f": [
+  [
+   "<th scope=\"col\">Size</th>",
+   "<th scope=\"col\">Measure</th>"
+  ],
+  [
+   "<th scope=\"col\">Cara</th>",
+   "<th scope=\"col\">Method</th>"
+  ],
+  [
+   ">Total ÷ many data<",
+   ">Sum ÷ number of values<"
+  ],
+  [
+   ">Sorted mean value<",
+   ">Middle value after sorting. Average the middle two for an even count.<"
+  ],
+  [
+   ">Most frequently appearing<",
+   ">Most frequent value<"
+  ]
+ ],
+ "b-5532c633": [
+  [
+   "<th scope=\"col\">Loading \"free\"</th>",
+   "<th scope=\"col\">Contains “free”</th>"
+  ],
+  [
+   "<th scope=\"col\">Not loading \"free\"</th>",
+   "<th scope=\"col\">Does not contain “free”</th>"
+  ],
+  [
+   ">1.000<",
+   ">1,000<"
+  ]
+ ],
+ "b-9be6e199": [
+  [
+   "<th scope=\"col\">How to learn</th>",
+   "<th scope=\"col\">How it learns</th>"
+  ]
+ ],
+ "b-c0f6d083": [
+  [
+   "<th scope=\"col\">Value <code>y</code></th>",
+   "<th scope=\"col\">Score <code>y</code></th>"
+  ]
+ ],
+ "b-99a3df03": [
+  [
+   "<th scope=\"col\">Analogi</th>",
+   "<th scope=\"col\">Analogy</th>"
+  ]
+ ],
+ "b-942d7d1b": [
+  [
+   "<th scope=\"col\">Exercise</th>",
+   "<th scope=\"col\">Training data</th>"
+  ],
+  [
+   "<th scope=\"col\">New Data</th>",
+   "<th scope=\"col\">New data</th>"
+  ],
+  [
+   ">Pas<",
+   ">Good fit<"
+  ],
+  [
+   ">Bad<",
+   ">Poor<"
+  ],
+  [
+   ">Good.<",
+   ">Good<"
+  ],
+  [
+   ">Very good.<",
+   ">Very good<"
+  ],
+  [
+   ">Bad (like memorizing keys without understanding)<",
+   ">Poor (like memorizing answers without understanding them)<"
+  ]
+ ],
+ "b-af133947": [
+  [
+   "<th scope=\"col\">Rumus</th>",
+   "<th scope=\"col\">Formula</th>"
+  ]
+ ],
+ "b-8b3da811": [
+  [
+   "<th scope=\"col\">x _ 1</th>",
+   "<th scope=\"col\">x₁</th>"
+  ],
+  [
+   "<th scope=\"col\">x _ 2</th>",
+   "<th scope=\"col\">x₂</th>"
+  ],
+  [
+   ">−1,5<",
+   ">−1.5<"
+  ],
+  [
+   ">−0,5<",
+   ">−0.5<"
+  ],
+  [
+   ">0,5<",
+   ">0.5<"
+  ]
+ ],
+ "b-7af9656f": [
+  [
+   "<th scope=\"col\">Cara</th>",
+   "<th scope=\"col\">Method</th>"
+  ]
+ ],
+ "b-5a6776e3": [
+  [
+   "<th scope=\"col\">No, no.</th>",
+   "<th scope=\"col\">No.</th>"
+  ],
+  [
+   "<th scope=\"col\">Is it fit?</th>",
+   "<th scope=\"col\">Does it match?</th>"
+  ]
+ ],
+ "b-c77b93d3": [
+  [
+   "<th scope=\"col\">Cara</th>",
+   "<th scope=\"col\">Method</th>"
+  ]
+ ],
+ "b-bd5a30f9": [
+  [
+   "<th scope=\"col\">Weight changed?</th>",
+   "<th scope=\"col\">Do the weights change?</th>"
+  ]
+ ],
+ "b-0d35461d": [
+  [
+   "<th scope=\"col\">Answering questions</th>",
+   "<th scope=\"col\">Question it answers</th>"
+  ]
+ ],
+ "b-1b301d17": [
+  [
+   "<th scope=\"col\">Cara</th>",
+   "<th scope=\"col\">Method</th>"
+  ],
+  [
+   "<th scope=\"col\">Need internet while answering?</th>",
+   "<th scope=\"col\">Internet required at runtime?</th>"
+  ],
+  [
+   "<th scope=\"col\">Main load</th>",
+   "<th scope=\"col\">Main resource requirement</th>"
+  ]
+ ],
+ "b-19036f73": [
+  [
+   "<th scope=\"col\">In progress</th>",
+   "<th scope=\"col\">Medium</th>"
+  ]
+ ],
+ "b-7edd377d": [
+  [
+   "<th scope=\"col\">Can it be commercial?</th>",
+   "<th scope=\"col\">Commercial use allowed?</th>"
+  ]
+ ],
+ "b-fa92cfcf": [
+  [
+   "<th scope=\"col\">Minimum Line</th>",
+   "<th scope=\"col\">Minimum workflow</th>"
+  ]
+ ],
+ "b-61ccc321": [
+  [
+   "<th scope=\"col\">That means...</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ]
+ ],
+ "b-f47e5349": [
+  [
+   "<th scope=\"col\">That means...</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ]
+ ],
+ "b-16b29527": [
+  [
+   "<th scope=\"col\">That means...</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ]
+ ],
+ "b-e99139e9": [
+  [
+   "<th scope=\"col\">That means...</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ]
+ ],
+ "b-a595964f": [
+  [
+   "<th scope=\"col\">That means...</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ]
+ ],
+ "b-0e7b7027": [
+  [
+   "<th scope=\"col\">That means...</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ]
+ ],
+ "b-aae3023f": [
+  [
+   "<th scope=\"col\">His main job</th>",
+   "<th scope=\"col\">Main responsibility</th>"
+  ]
+ ],
+ "b-3ac9bc0d": [
+  [
+   "<th scope=\"col\">That means...</th>",
+   "<th scope=\"col\">Meaning</th>"
+  ]
+ ],
+ "b-63946a65": [
+  [
+   "<th scope=\"col\">Kata</th>",
+   "<th scope=\"col\">Term</th>"
+  ],
+  [
+   "<th scope=\"col\">Definite meaning in this loop</th>",
+   "<th scope=\"col\">Meaning in this workflow</th>"
+  ]
+ ],
+ "b-7ffb08f3": [
+  [
+   "<th scope=\"col\">Sound candidates</th>",
+   "<th scope=\"col\">Candidate voices</th>"
+  ]
+ ],
+ "b-6d80b745": [
+  [
+   "<th scope=\"col\">Narrative/example text</th>",
+   "<th scope=\"col\">Sample narration or text</th>"
+  ]
+ ],
+ "b-15dc6afd": [
+  [
+   "<th scope=\"col\">Pola</th>",
+   "<th scope=\"col\">Pattern</th>"
+  ],
+  [
+   "<th scope=\"col\">The essence of the story.</th>",
+   "<th scope=\"col\">Story premise</th>"
+  ]
+ ],
+ "b-dc94ebad": [
+  [
+   "<th scope=\"col\">Counting</th>",
+   "<th scope=\"col\">Calculation</th>"
+  ]
+ ],
+ "b-66e0adf7": [
+  [
+   "<th scope=\"col\">Video affiliate</th>",
+   "<th scope=\"col\">Affiliate video</th>"
+  ]
+ ],
+ "b-aa159b11": [
+  [
+   "<th scope=\"col\">Creator/User</th>",
+   "<th scope=\"col\">Creator or account</th>"
+  ],
+  [
+   "<th scope=\"col\">Historical figure recorded by source</th>",
+   "<th scope=\"col\">Historical metric in the source</th>"
+  ]
+ ],
+ "b-723c110f": [
+  [
+   "<th scope=\"col\">Links in canon</th>",
+   "<th scope=\"col\">Links in the source</th>"
+  ]
+ ],
+ "b-29fa7c0f": [
+  [
+   "<th scope=\"col\">Secure entry</th>",
+   "<th scope=\"col\">Safe input</th>"
+  ],
+  [
+   "<th scope=\"col\">Failure to be dealt with</th>",
+   "<th scope=\"col\">Failure to handle</th>"
+  ]
+ ],
+ "b-56d5c787": [
+  [
+   "<th scope=\"col\">Bobot</th>",
+   "<th scope=\"col\">Weight</th>"
+  ],
+  [
+   "<th scope=\"col\">Highest criteria</th>",
+   "<th scope=\"col\">Full-credit criteria</th>"
+  ]
+ ],
+ "b-af5ef737": [
+  [
+   "<th scope=\"col\">Rumus</th>",
+   "<th scope=\"col\">Formula</th>"
+  ],
+  [
+   ">Fuzzy triangle<",
+   ">Triangular membership function<"
+  ],
+  [
+   ">Fitness schedule<",
+   ">Schedule fitness<"
+  ]
+ ],
+ "b-541cecd5": [
+  [
+   "<th scope=\"col\">Abbreviations</th>",
+   "<th scope=\"col\">Short definition</th>"
+  ]
+ ],
+ "b-25047795": [
+  [
+   "<th scope=\"col\">Sunday</th>",
+   "<th scope=\"col\">Week</th>"
+  ]
+ ],
+ "b-7ec21c4b": [
+  [
+   "<th scope=\"col\">Read source/device</th>",
+   "<th scope=\"col\">Reading or tool</th>"
+  ],
+  [
+   "<th scope=\"col\">What can you do</th>",
+   "<th scope=\"col\">What you can try</th>"
+  ]
+ ]
+}

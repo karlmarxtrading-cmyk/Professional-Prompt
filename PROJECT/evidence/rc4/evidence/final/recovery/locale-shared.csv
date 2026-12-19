@@ -1,0 +1,223 @@
+role,value,pairs
+a.caption,Prompt Academy,865
+a.aria-label,EN · English,865
+a.aria-label,ID · Bahasa Indonesia,865
+img.alt,Jago Prompt,865
+option.caption,English,444
+option.caption,Bahasa Indonesia,444
+figcaption.caption,Stable Diffusion · 512 × 512,129
+figcaption.caption,A · Stable Diffusion · 512 × 512,29
+figcaption.caption,B · Stable Diffusion · 512 × 512,29
+option.caption,GenMedia,19
+a.caption,Prompt Builder,10
+h2.caption,Prompt Academy,7
+figcaption.caption,Stable Diffusion · 1024 × 512,7
+figcaption.caption,Sora · 1024 × 1024,5
+figcaption.caption,Stable Diffusion · 768 × 512,4
+figcaption.caption,A · Stable Diffusion · 768 × 512,3
+figcaption.caption,B · Stable Diffusion · 768 × 512,3
+dt.caption,FAIL,2
+dt.caption,HASIL.zip,2
+dt.caption,API,2
+dt.caption,But full production,2
+dt.caption,NOT TESTED,2
+dt.caption,Deploy,2
+dt.caption,RAG,2
+dt.caption,Baseline,2
+dt.caption,Source code,2
+dt.caption,Rollback,2
+dt.caption,brainstorming.md,2
+dt.caption,Codex,2
+dt.caption,Lazy interaction,2
+dt.caption,GO / HOLD,2
+dt.caption,BLOCKED,2
+dt.caption,TTS / ASR,2
+dt.caption,Bilingual ID/EN,2
+dt.caption,SRT,2
+dt.caption,Regression test,2
+dt.caption,Build / dist,2
+dt.caption,PASS,2
+dt.caption,Scope,2
+dt.caption,Prompt,2
+dt.caption,AI Agent Work,2
+dt.caption,Commit,2
+dt.caption,Lazy loading,2
+dt.caption,Benchmark,2
+dt.caption,Brainstorming,2
+dt.caption,Audit,2
+dt.caption,Acceptance criteria,2
+dt.caption,PRD.md,2
+dt.caption,Quality Control / QA,2
+dt.caption,SHA-256,2
+th.caption,Status,2
+h2.caption,Video,2
+a.caption,Apache-2.0,2
+a.caption,Jakarta-wikipedia.ogg,2
+a.caption,WebVTT · ID,2
+a.caption,WebVTT · EN,2
+figcaption.caption,IMG001,2
+figcaption.caption,Stable Diffusion · 768 × 768,2
+figcaption.caption,Sora · 933 × 1400,2
+a.caption,Cymber Coffee,1
+h3.caption,Cymber Coffee,1
+dt.caption,Brief,1
+dt.caption,CTR / CVR,1
+dt.caption,Fine-tuning,1
+dt.caption,BFS / DFS / A*,1
+dt.caption,LUFS,1
+dt.caption,Softmax,1
+dt.caption,Inference,1
+dt.caption,Attention,1
+dt.caption,Epsilon-greedy,1
+dt.caption,GMV,1
+dt.caption,Open-weight,1
+dt.caption,Bias (neuron),1
+dt.caption,Confusion matrix,1
+dt.caption,Gradient descent,1
+dt.caption,Bias (data),1
+dt.caption,Reward,1
+dt.caption,Recall / Precision,1
+dt.caption,Temperature,1
+dt.caption,Agent,1
+dt.caption,Crossover,1
+dt.caption,Learning rate,1
+dt.caption,NLP,1
+dt.caption,Fitness,1
+dt.caption,CTA,1
+dt.caption,WER,1
+dt.caption,Prompt injection,1
+dt.caption,Token,1
+dt.caption,Supervised learning,1
+dt.caption,TTS,1
+dt.caption,Chunk,1
+dt.caption,Parameter,1
+dt.caption,Training,1
+dt.caption,Backpropagation,1
+dt.caption,Loss,1
+dt.caption,Transformer,1
+dt.caption,Overfitting,1
+dt.caption,Seed,1
+dt.caption,ASR,1
+dt.caption,Vibe coding,1
+dt.caption,LLM,1
+dt.caption,A/B testing,1
+dt.caption,Embedding,1
+a.caption,Apache License 2.0 · GenMedia,1
+a.caption,SIL Open Font License · Plus Jakarta Sans,1
+th.caption,Python,1
+th.caption,JavaScript,1
+th.caption,Input,1
+th.caption,Fuzzy,1
+a.caption,Exploration vs Exploitation,1
+a.caption,🔍 Reward hacking,1
+h4.caption,🔍 Reward hacking,1
+h4.caption,Exploration vs Exploitation,1
+a.caption,Overfitting vs underfitting,1
+h4.caption,Overfitting vs underfitting,1
+a.caption,Confusion matrix,1
+h4.caption,Confusion matrix,1
+th.caption,output,1
+th.caption,LLM?,1
+a.caption,@akuiviii,1
+a.caption,@budisetia952,1
+a.caption,@mikysetiawan99,1
+a.caption,@arifsetiawansss,1
+a.caption,Video,1
+a.caption,Video MOSSÈRU,1
+a.caption,Video ADVAN,1
+a.caption,Video Scarlett,1
+a.caption,@dealswithty,1
+a.caption,TikTok,1
+a.caption,@iqissyy___,1
+a.caption,Animation vs. Math,1
+th.caption,Followers,1
+th.caption,Views,1
+th.caption,Lab,1
+a.caption,Cornell Optimization Wiki,1
+a.caption,CLIPS,1
+a.caption,Google Machine Learning Crash Course,1
+option.caption,हिन्दी · Hindi,1
+option.caption,BFS,1
+option.caption,DFS,1
+label.caption,Bias,1
+a.caption,PRD.md ↓,1
+a.caption,brainstorming.md ↓,1
+title.caption,Prompt Builder · Jago Prompt,1
+option.caption,Video,1
+option.caption,Audit,1
+h1.caption,Prompt Builder,1
+h2.caption,Audit,1
+button.caption,TXT ↓,1
+button.caption,JSON ↓,1
+title.caption,Prompt Academy · Jago Prompt,1
+h1.caption,Prompt Academy,1
+h2.caption,Audio,1
+h2.caption,Vibe coding,1
+label.caption,Model,1
+label.caption,Studio,1
+option.caption,OpenAI ImageGen,1
+h2.caption,Agent Skills,1
+h3.caption,ReAct · ART,1
+h3.caption,Multimodal,1
+h3.caption,RAG,1
+h3.caption,Anthropic 1P · Bedrock,1
+h3.caption,APE · Reflexion,1
+summary.caption,docx,1
+summary.caption,pptx,1
+summary.caption,xlsx,1
+summary.caption,webapp-testing,1
+summary.caption,web-artifacts-builder,1
+summary.caption,frontend-design,1
+summary.caption,template,1
+summary.caption,slack-gif-creator,1
+summary.caption,internal-comms,1
+summary.caption,canvas-design,1
+summary.caption,mcp-builder,1
+summary.caption,brand-guidelines,1
+summary.caption,academy-guide,1
+summary.caption,claude-api,1
+summary.caption,doc-coauthoring,1
+summary.caption,skill-creator,1
+summary.caption,discernment-nudge,1
+summary.caption,algorithmic-art,1
+summary.caption,theme-factory,1
+summary.caption,pdf,1
+figcaption.caption,A · DiffusionDB · Wang et al. · Stable Diffusion Discord · CC0 1.0,1
+a.caption,MIT,1
+figcaption.caption,Illustrious-XL-v0.1.safetensors (ComfyUI txt2img workflow) · StillDrawn dataset · Aaron Smiles (2026) · CC BY 4.0,1
+figcaption.caption,gemini_2.5_flash · StillDrawn dataset · Aaron Smiles (2026) · CC BY 4.0,1
+label.caption,Visual 25%,1
+a.caption,"J. S. Bach · Aria, BWV 988",1
+figcaption.caption,IMG002-before,1
+figcaption.caption,IMG002,1
+figcaption.caption,IMG134,1
+figcaption.caption,IMG133,1
+figcaption.caption,Stable Diffusion · 1400 × 487,1
+figcaption.caption,Stable Diffusion · 576 × 768,1
+figcaption.caption,Stable Diffusion · 896 × 512,1
+figcaption.caption,Stable Diffusion · 960 × 640,1
+figcaption.caption,Stable Diffusion · 1280 × 512,1
+figcaption.caption,Stable Diffusion · 768 × 1344,1
+figcaption.caption,Stable Diffusion · 1088 × 640,1
+figcaption.caption,Stable Diffusion · 1024 × 768,1
+figcaption.caption,Stable Diffusion · 1400 × 350,1
+figcaption.caption,Stable Diffusion · 704 × 704,1
+figcaption.caption,Stable Diffusion · 512 × 1024,1
+figcaption.caption,Stable Diffusion · 512 × 832,1
+figcaption.caption,Stable Diffusion · 1024 × 576,1
+figcaption.caption,Stable Diffusion · 512 × 704,1
+figcaption.caption,Stable Diffusion · 1024 × 1024,1
+figcaption.caption,Stable Diffusion · 1088 × 512,1
+figcaption.caption,A · Stable Diffusion · 512 × 704,1
+figcaption.caption,B · Stable Diffusion · 512 × 704,1
+figcaption.caption,A · Stable Diffusion · 960 × 512,1
+figcaption.caption,B · Stable Diffusion · 960 × 512,1
+figcaption.caption,A · Stable Diffusion · 1024 × 640,1
+figcaption.caption,B · Stable Diffusion · 1024 × 640,1
+figcaption.caption,B · Stable Diffusion · 896 × 512,1
+figcaption.caption,A · Stable Diffusion · 896 × 512,1
+figcaption.caption,A · Stable Diffusion · 640 × 768,1
+figcaption.caption,B · Stable Diffusion · 640 × 768,1
+figcaption.caption,Sora · 1400 × 933,1
+figcaption.caption,GPT-4o · 1024 × 1024,1
+figcaption.caption,GPT-4o · 933 × 1400,1

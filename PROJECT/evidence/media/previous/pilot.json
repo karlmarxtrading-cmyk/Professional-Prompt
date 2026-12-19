@@ -1,0 +1,138 @@
+[
+  {
+    "key": "IMG001",
+    "args": {
+      "prompt": "An unbranded burgundy enamel pour-over kettle with a maple handle. Landscape product photo, warm ivory backdrop. Eye-level three-quarter catalog packshot. Entire gooseneck, lid and handle inside the frame, generous breathing room. Softbox reflection along the curved body, crisp contact shadow on a continuous ivory sweep. No other objects, no writing.",
+      "transparent_background": false
+    },
+    "start": "2026-12-13 06:40:08 UTC",
+    "end": "2026-12-13 06:40:47 UTC",
+    "receipt": "exec-5ab43ebe-1863-48cc-8b08-1d9f3081f99b.png",
+    "sha256": "9dffa933e5dee2008743127d121e0a9d2cc054e0bff75e4c39328ca21f674946",
+    "width": 1536,
+    "height": 1024,
+    "provider": "OpenAI image_gen built-in",
+    "model_version_seed": "not exposed",
+    "role": "generated_output",
+    "input": null
+  },
+  {
+    "key": "IMG002",
+    "args": {
+      "prompt": "An unbranded burgundy enamel pour-over kettle with a maple handle in a breakfast scene. Wide lifestyle editorial photo. Place the whole kettle on the right third of a pale oak table in an Indonesian courtyard at dawn. One small ivory cup and a few coffee beans. Long low sunlight through leaves and quiet shadow on the left for a headline. Leave that area blank. No text or people.",
+      "transparent_background": false
+    },
+    "start": "2026-12-13 06:40:08 UTC",
+    "end": "2026-12-13 06:40:28 UTC",
+    "receipt": "exec-4aecaf94-02dc-483a-8f71-c31c2c8f5533.png",
+    "sha256": "cb92272fbfef49ac3995f62f4a1782143ad3aea914caea2d6280a7715266fd45",
+    "width": 1752,
+    "height": 897,
+    "provider": "OpenAI image_gen built-in",
+    "model_version_seed": "not exposed",
+    "role": "generated_output",
+    "input": null
+  },
+  {
+    "key": "IMG003",
+    "args": {
+      "prompt": "An unbranded burgundy enamel pour-over kettle with a maple handle. Landscape close-up product photo. True macro study of the junction between the fine-grained maple handle and its burgundy enamel mounting bracket. Crop tightly to the brass rivet. One raking strip light grazes pores and creates a long narrow reflection in the glossy enamel. Shallow depth of field. No letters.",
+      "transparent_background": false
+    },
+    "start": "2026-12-13 06:40:08 UTC",
+    "end": "2026-12-13 06:41:04 UTC",
+    "receipt": "exec-6e40ccfa-f0f2-4811-9d1c-afeb4dde67cc.png",
+    "sha256": "8d4158a04811b1a68a86ffe8a36abfe1278aa238ff6ebc54ac9d5b0cea439896",
+    "width": 1672,
+    "height": 941,
+    "provider": "OpenAI image_gen built-in",
+    "model_version_seed": "not exposed",
+    "role": "generated_output",
+    "input": null
+  },
+  {
+    "key": "IMG001-before",
+    "args": {
+      "prompt": "An unbranded burgundy enamel pour-over kettle with a maple handle. Landscape product photo, warm ivory backdrop.",
+      "transparent_background": false
+    },
+    "start": "2026-12-13 06:48:16 UTC",
+    "end": "2026-12-13 06:48:48 UTC",
+    "receipt": "exec-3b7c668b-2508-417b-9b74-e4f6b0a3e44f.png",
+    "sha256": "f406153781bc3f1258af9c41f5e36633123e39908800324ae87ea30d384d927d",
+    "width": 1536,
+    "height": 1024,
+    "provider": "OpenAI image_gen built-in",
+    "model_version_seed": "not exposed",
+    "role": "generated_output",
+    "input": null
+  },
+  {
+    "key": "IMG002-before",
+    "args": {
+      "prompt": "An unbranded burgundy enamel pour-over kettle with a maple handle in a breakfast scene. Wide lifestyle editorial photo.",
+      "transparent_background": false
+    },
+    "start": "2026-12-13 06:48:16 UTC",
+    "end": "2026-12-13 06:48:33 UTC",
+    "receipt": "exec-24638fcb-3333-4e99-a335-94c93d0e5987.png",
+    "sha256": "f366f434aa7172db41513afc096e27f0c323bdb448d3036dffde381bfffdb6b9",
+    "width": 1536,
+    "height": 1024,
+    "provider": "OpenAI image_gen built-in",
+    "model_version_seed": "not exposed",
+    "role": "generated_output",
+    "input": null
+  },
+  {
+    "key": "IMG003-before",
+    "args": {
+      "prompt": "An unbranded burgundy enamel pour-over kettle with a maple handle. Landscape close-up product photo.",
+      "transparent_background": false
+    },
+    "start": "2026-12-13 06:48:16 UTC",
+    "end": "2026-12-13 06:49:03 UTC",
+    "receipt": "exec-4bdbabed-62c6-400c-8d4b-9305f2391e54.png",
+    "sha256": "5f62b0600fefeb55e871e1ed638608261352f64f0cfddf95d99d060e46a6a34d",
+    "width": 1536,
+    "height": 1024,
+    "provider": "OpenAI image_gen built-in",
+    "model_version_seed": "not exposed",
+    "role": "generated_output",
+    "input": null
+  },
+  {
+    "key": "IMG133",
+    "args": {
+      "prompt": "Use this generated photo of a fictional kettle as the edit target. Keep the original 3:2 framing, outline, spout, two silver rivets, wooden knob and handle and plain ivory background exactly. Change only the burgundy enamel to deep teal enamel including spout, bracket and lid. Preserve all shadows and reflections. Add nothing.",
+      "transparent_background": false
+    },
+    "start": "2026-12-13 06:49:49 UTC",
+    "end": "2026-12-13 06:50:27 UTC",
+    "receipt": "exec-b876965e-bd77-4f29-b500-5dfcf67a5d51.png",
+    "sha256": "8855b78516a5feb40453ccdc87319ccc15e8b2d395848558cd7b43c14911b4cc",
+    "width": 1536,
+    "height": 1024,
+    "provider": "OpenAI image_gen built-in",
+    "model_version_seed": "not exposed",
+    "role": "generated_output",
+    "input": "IMG001"
+  },
+  {
+    "key": "IMG134",
+    "args": {
+      "prompt": "Use this generated photo of a fictional kettle as the edit target. Keep the original 3:2 framing, outline, spout, two silver rivets, wooden knob and handle and plain ivory background exactly. Change only the illumination from broad frontal softbox to hard directional light from the upper left. Give the kettle a long defined shadow on the right and a narrow bright reflection. Do not change the material, color or design. No new objects.",
+      "transparent_background": false
+    },
+    "start": "2026-12-13 06:49:49 UTC",
+    "end": "2026-12-13 06:50:27 UTC",
+    "receipt": "exec-f0b90db3-2a44-44ec-8ed5-c932f3f6e98e.png",
+    "sha256": "523c5a855211b88b4034c9c356201107befc6587545e7dfde1f7f62247839af0",
+    "width": 1536,
+    "height": 1024,
+    "provider": "OpenAI image_gen built-in",
+    "model_version_seed": "not exposed",
+    "role": "generated_output",
+    "input": "IMG001"
+  }
+]

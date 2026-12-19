@@ -1,0 +1,216 @@
+[
+ {
+  "id": "CMP21",
+  "primary": "IMG021",
+  "baseline": {
+   "key": "CMP21A",
+   "path": "archive/D14A.webp",
+   "width": 512,
+   "height": 512,
+   "original": "3778cf9347328fb89148924b38903786539ab7143f2332df6a24fb634f5ccc33",
+   "license": "CC0 1.0",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "file": "part-001763.zip / 11b11fa0-9bd0-4b60-be43-7c6e53af55cf.png",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "koala with glasses reading the newspaper ",
+   "settings": {
+    "seed": 3080813232,
+    "step": 50,
+    "cfg": 7.0,
+    "sampler": 8
+   },
+   "prompt_hash": "77ddd37fea615810d59fbccc19c74d4d777cd8873564a1e4caaff746494b0e5c",
+   "date": "2022-08-16T22:36:00+00:00",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "reuse": "D14A"
+  },
+  "revision": {
+   "key": "IMG021",
+   "path": "field/IMG021.webp",
+   "width": 512,
+   "height": 512,
+   "original": "e6c1b4710570290aa87f676d84b1025fda396f4cba1c2e16d5f72bbe47a8f4b3",
+   "license": "CC0 1.0",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "file": "part-001763.zip / d55c97c8-bcd7-462c-b4ef-dc3d660c8a66.png",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "koala with glasses reading the newspaper, digital art ",
+   "settings": {
+    "seed": 3080813232,
+    "step": 50,
+    "cfg": 7.0,
+    "sampler": 8
+   },
+   "prompt_hash": "cb53a91db9cb4885d49dce285970a028ce93032fb36a18349bf2c5234ed38187",
+   "date": "2022-08-16T22:37:00+00:00",
+   "proof": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  "seconds": 60,
+  "same_recorded_author_hash": true,
+  "changed": "digital art",
+  "scores": [
+   [
+    1,
+    1,
+    2,
+    0
+   ],
+   [
+    2,
+    1,
+    2,
+    2
+   ]
+  ],
+  "review": [
+   "Untuk kolom literasi berita, A belum menentukan medium. B menambah “digital art”. Kacamata dan koran tetap terlihat, sementara bidang biru dan tepi tebal menjauhkan B dari kesan foto. Bingkai kacamata A sulit dipisahkan dari bulu. Di B pertemuan kertas dengan bingkai masih canggung. Kriteria keempat menilai seberapa jelas ini terbaca sebagai ilustrasi redaksi.",
+   "For a news literacy column, A leaves the medium open. B adds “digital art”. Glasses and newspaper remain, while blue fields and thick edges move B away from a photographic look. The glasses in A blend with fur. In B the paper meets the frame awkwardly. The fourth score measures how clearly this reads as an editorial illustration."
+  ],
+  "scale": "0 absent, 1 partial, 2 clear. Task fit, integrity (higher = fewer artifacts), legibility, specified editorial constraint.",
+  "scope": "Internal visual review of the archive pair. Instructional criterion set retrospectively. Server internals, checkpoint and original author intent unreported. No inference of causal isolation beyond recorded controls."
+ },
+ {
+  "id": "CMP24",
+  "primary": "IMG024",
+  "baseline": {
+   "key": "CMP24A",
+   "path": "field/CMP24A.webp",
+   "width": 1024,
+   "height": 576,
+   "original": "e893abcc0cc0d3c578127c386e2ae6fa3b7d717c08d47253e4c63875d8ee480a",
+   "license": "CC0 1.0",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "file": "part-000002.zip / 9d69b885-c040-403e-b4e6-367d00bba3d5.png",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "grand canyon on the moon, digital art, illustration, 4 k, 8 k ",
+   "settings": {
+    "seed": 3552315316,
+    "step": 50,
+    "cfg": 7.0,
+    "sampler": 8
+   },
+   "prompt_hash": "0f8f0eafa6d2549abcb36c610fd220a32f636f0ccc1800cd76bea77a5f31fdfa",
+   "date": "2022-08-20T02:32:00+00:00",
+   "proof": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  "revision": {
+   "key": "IMG024",
+   "path": "field/IMG024.webp",
+   "width": 1024,
+   "height": 576,
+   "original": "1a2100d19e01bbaa711b0591344c5cc923838bcb00b7ae52a7f689ecbb47b8d6",
+   "license": "CC0 1.0",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "file": "part-000002.zip / b3ad50e2-d9bb-4486-bd6a-eb8cb83d3aea.png",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "grand canyon on the moon, grey color, digital art, illustration, 4 k, 8 k ",
+   "settings": {
+    "seed": 3552315316,
+    "step": 50,
+    "cfg": 7.0,
+    "sampler": 8
+   },
+   "prompt_hash": "df63d49b7c7f37ab780b2e795bf2a12b356d13718920b5461196f704b51ff0a7",
+   "date": "2022-08-20T02:33:00+00:00",
+   "proof": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  "seconds": 60,
+  "same_recorded_author_hash": true,
+  "changed": "grey color",
+  "scores": [
+   [
+    1,
+    2,
+    2,
+    0
+   ],
+   [
+    2,
+    2,
+    1,
+    2
+   ]
+  ],
+  "review": [
+   "Untuk sisipan artikel satu tinta, A belum membatasi palet. B menambah “grey color”. Ngarai merah berubah menjadi gugus punggung abu-abu yang rapat. Bidang jauh dan langit menyatu lebih cepat di B. Tak tampak retakan bentuk besar pada keduanya. Nilai keempat mengukur kecocokan palet, tanpa menganggap reproduksi cetak sudah diuji.",
+   "For a one-ink article inset, A leaves the palette open. B adds “grey color”. Red cliffs give way to a dense set of grey ridges. Distant planes and sky merge sooner in B. Neither has a major break in form. The fourth score rates palette fit. No press proof was made."
+  ],
+  "scale": "0 absent, 1 partial, 2 clear. Task fit, integrity (higher = fewer artifacts), legibility, specified editorial constraint.",
+  "scope": "Internal visual review of the archive pair. Instructional criterion set retrospectively. Server internals, checkpoint and original author intent unreported. No inference of causal isolation beyond recorded controls."
+ },
+ {
+  "id": "CMP25",
+  "primary": "IMG025",
+  "baseline": {
+   "key": "CMP25A",
+   "path": "field/CMP25A.webp",
+   "width": 512,
+   "height": 512,
+   "original": "b949be2f808666b92986978ee2f6a38ea20e8518a1de30b34dcb1a051b8b1a79",
+   "license": "CC0 1.0",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "file": "part-001196.zip / edf89129-0119-4287-8b78-fee1b55c1a2c.png",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "cat playing ukulele ",
+   "settings": {
+    "seed": 811985165,
+    "step": 50,
+    "cfg": 7.0,
+    "sampler": 8
+   },
+   "prompt_hash": "444613ced16121d00386888816090b2b1f82a05cda181d8665704cedba61e470",
+   "date": "2022-08-13T18:34:00+00:00",
+   "proof": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  "revision": {
+   "key": "IMG025",
+   "path": "field/IMG025.webp",
+   "width": 512,
+   "height": 512,
+   "original": "c319ba4b04c9030c79c6c5f8eef228d1e260293409f7b95a02cd8d21c8a514f2",
+   "license": "CC0 1.0",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "file": "part-000557.zip / 70ce0e3a-b94e-4abf-af22-008b23bbb280.png",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "sketch of cat playing ukulele ",
+   "settings": {
+    "seed": 811985165,
+    "step": 50,
+    "cfg": 7.0,
+    "sampler": 8
+   },
+   "prompt_hash": "075521fc68a445fdab36b5c09a5496cfb41a8dc3cc53e4dca1ca23d2946a7068",
+   "date": "2022-08-13T18:36:00+00:00",
+   "proof": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  "seconds": 120,
+  "same_recorded_author_hash": true,
+  "changed": "sketch of",
+  "scores": [
+   [
+    1,
+    1,
+    2,
+    0
+   ],
+   [
+    2,
+    1,
+    2,
+    1
+   ]
+  ],
+  "review": [
+   "Kolom tentang hewan penghibur membutuhkan tafsir visual. A tidak menentukan teknik. B menambah “sketch of”. Jalinan cakar dan senar di A dan garis leher alat musik di B perlu diperiksa. Wajah dan alat musik tetap jelas. Nilai keempat menilai kesan sketsa. Garis B lebih kentara tetapi masih ada warna datar yang padat.",
+   "A column about animal performers calls for a visual interpretation. A leaves technique open. B adds “sketch of”. Inspect the paw and strings in A and the neck of the instrument in B. Both keep face and instrument legible. The fourth score rates sketch quality. B has more obvious linework but still uses strong flat colour."
+  ],
+  "scale": "0 absent, 1 partial, 2 clear. Task fit, integrity (higher = fewer artifacts), legibility, specified editorial constraint.",
+  "scope": "Internal visual review of the archive pair. Instructional criterion set retrospectively. Server internals, checkpoint and original author intent unreported. No inference of causal isolation beyond recorded controls."
+ }
+]

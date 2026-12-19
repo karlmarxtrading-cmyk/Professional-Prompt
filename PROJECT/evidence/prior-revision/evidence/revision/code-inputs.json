@@ -1,0 +1,522 @@
+[
+ {
+  "corpus": "SKILL",
+  "member": "skills-main/skills/algorithmic-art/templates/generator_template.js",
+  "sha256": "9ee0f1da52ef8f7bbfde1917123654880890d43f2d388642d71eab6dd78f94c4"
+ },
+ {
+  "corpus": "SKILL",
+  "member": "skills-main/skills/claude-api/shared/evals/report/build-report-lite.mjs",
+  "sha256": "af79ca5fa5f06747dbcaa1d40017c8c8e81e0aa11cb8e32b848043893cdb03c7"
+ },
+ {
+  "corpus": "SKILL",
+  "member": "skills-main/skills/claude-api/shared/evals/report/runner-scaffold.mjs",
+  "sha256": "cd0fd4e56438805c8a7cda23f7fa6ce798868a3b9cfe153087c81c066043314d"
+ },
+ {
+  "corpus": "SKILL",
+  "member": "skills-main/skills/pptx/scripts/apply_theme.js",
+  "sha256": "e440b33c43f2e707076cb64b57ca926ce886564b115c19ee23ac487bdb1a6259"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/archive/imagen-creative-studio/svg_icon/svg_icon_component.js",
+  "sha256": "7d6aaaa12c13aea27e0c9b4fc81bc5dae056e215432b2e70b69fea640455ebee"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/assets/ffmpeg/ffmpeg-core.js",
+  "sha256": "a34873964b0f62aec516bac75e3aa9086ec3535d4d07f0269aa94ea748b6cb71"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/assets/ffmpeg/ffmpeg-core.worker.js",
+  "sha256": "c61b5971feb04a112f960ad7218eaa2def8c606c5dfd50341020a4c521a545f6"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/banana_button/banana_button.js",
+  "sha256": "d620dfc1bf12f38a870ae91ae25638f55592d0d30d99e11abe11a4ce18860007"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/content_credentials/content_credentials.js",
+  "sha256": "7a045d20e1b5c44843ce0b8682a776978328ed6df22e460b60f185bbbb5a2146"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/convert_to_gif_button/convert_to_gif_button.js",
+  "sha256": "f9bd7d511211ac6e17906660aa3212c1d308eff4fcbc7554f089452d02ba43af"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/copy_button/copy_button.js",
+  "sha256": "26d40a91a8f211ff0b7683ffa347bf3be04a869b805b19c3212bb6722d2c0fa8"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/download_button/download_button.js",
+  "sha256": "f1ee018e37f11130c4ebc751ddb145970fef6072be56133f4ed3d303fdb60e02"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/gcs_uploader/gcs_uploader.js",
+  "sha256": "da2eacf98013f53fb0e76aa08be96460fb666ece6bb1249bd542ab6ffc47ccec"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/interactive_tile/interactive_tile.js",
+  "sha256": "d1a9e245b6c2cdf0139f53b608f3ed8c6e9c9b4b20578211ea1deb9522d9bef9"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/library/infinite_scroll_library.js",
+  "sha256": "02ba6211beab0bd2da362e2152c7d59a68ece0541d951cd49286387f0f47b57c"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/library/video_infinite_scroll_library.js",
+  "sha256": "3a903b2cdf7b0b075cd0e5f06473e71d9a3524c86807732101c40242acd865fa"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/mask_editor/mask_editor.js",
+  "sha256": "962790c40c89ae8db3195fdef000ea7d4b019691d9343455f5163fa6323393df"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/media_detail_viewer/media_detail_viewer.js",
+  "sha256": "c683c595b19e6e6b07e483a20265f6885493260ab28a6af368795dd32371fee5"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/media_tile/media_tile.js",
+  "sha256": "d7d0c1757b5923a463f8ac552ea8eac00428860fa88798ef70839a83fcdeb934"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/pixie_compositor/pixie_compositor.js",
+  "sha256": "3430053575e0d099bdc4182ebf422671c7e370e1117db221170db52eb7b9cf93"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/scroll_sentinel/scroll_sentinel.js",
+  "sha256": "f516cd0414510996fa62c2ae9edd222de86e30bff4053b6d50ade7e1d8cd8815"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/search_entry_point/search_entry_point.js",
+  "sha256": "45d92967b56de6b8da6ab13f3d7ab1bc2d3172154be63681374bb922e8f83768"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/selfie_camera/selfie_camera.js",
+  "sha256": "0859625eacaa4a5dd9b94f7c025c9c8941b49eb6183e2a5eafa01b58c3a8de76"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/svg_icon/svg_icon.js",
+  "sha256": "d9569b794804c358bede34eb5475475d4e3606ef61fa626f97b3d62e8320d8d0"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/theme_manager/theme_manager.js",
+  "sha256": "ac370e935b08321622c699e7e8e01c31f15f1de11f62dd859c34b6a5d1813760"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/video_thumbnail/video_thumbnail.js",
+  "sha256": "467fe1992f78e7a7bba86e27949447e176670267abb6573e40ff3e446c3d5b7b"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/welcome_hero/welcome_hero.js",
+  "sha256": "a06533c7628d479da8a0f9df53a2188b5ebaf10abd280817ed7a00fbca0bae2d"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/components/worsfold_encoder/worsfold_encoder.js",
+  "sha256": "b4e9544f8a19f36679874753c2800302d5729046e071c57e30232bcd772d7f4c"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/docs-site/astro.config.mjs",
+  "sha256": "b160947ae421d80f137c77b2594bcb22973b14ebb35d68251346e4db43b280b1"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/docs-site/src/content.config.ts",
+  "sha256": "219d8b0c1870d43ba4e59fa712d262acb61e93101a8234ef75224d026c8ccba1"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mcp-genmedia/sample-agents/genkit/genkit-agent-js/src/index.js",
+  "sha256": "ce96d075fb81250f0cfcb570c3be21c3c8ba3dcc41d3260244693b448a286fc9"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/api/client.ts",
+  "sha256": "ebafb33011be6ab6cea30ef9c2c608c48a1e18190326f04cb63d462c92b4fa59"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/api/types.ts",
+  "sha256": "eb6d3a36a61d36850076ef583b8e3ec65832923f698d668480ef3a890a173786"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/app-root.ts",
+  "sha256": "172737f1a2c86f69af03fdf0a176a6ab4dcc2ded531a83343e74548be9bebb0e"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/components/app-accordion.ts",
+  "sha256": "569a632132de13918ede075c051a58b2e467cc2321762a86341cdd3daf99062e"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/components/app-header.ts",
+  "sha256": "a6c6581da1a7fad68b24d5a248af23c4c94efb4b5972cdb33d1968c8548e699f"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/components/app-sidenav.ts",
+  "sha256": "a261cd4da255e6c4a11c88dbd497a2f87e5d1b71e14aec1d099665c0b96f0c67"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/components/checklist-results.ts",
+  "sha256": "66a8aafea247ac59fe02731e2348420d117b822e9c2f9c8aa8ff43e9c40cfafc"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/components/md-markdown.ts",
+  "sha256": "6c63873506065f81f50469a78cc72270399e17be4cd3d8d4e99ab9bf01b38ae7"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/components/prompt-input.ts",
+  "sha256": "494727cc5dd84c20c1992181586c53ded5d9be89974a64339af6646fd5bc9022"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/main.ts",
+  "sha256": "55b4451cd4c95b1134916e918064f1ccf4907f28c45c9a2a729b2d182a787bed"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/pages/page-checklist.ts",
+  "sha256": "fcec9dc81bf60bf70d549e25d7d4301cfc53a52d177afd5d1b6661eaf1b47145"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/pages/page-stub.ts",
+  "sha256": "311eb939f46c2103a56121225aa757106959691ede7ac1e61570c8f2d3dbfea2"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/router.ts",
+  "sha256": "47ef499e54c3d9202965fafb2bed516b171a5bc6dc87049568544a5a29ca10a6"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/src/theme.ts",
+  "sha256": "636d71261ed360e7267732bf6d9c0a2e227cb08c1da53e895792b25d0f4bb2e2"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/test/app-accordion.test.ts",
+  "sha256": "b2934429ab6726e25551b0f249c0f15256d2c86355d451acd0dd8e51545792aa"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/test/checklist-results.test.ts",
+  "sha256": "7daef19d615beb0f040fbe7325275e67b637cbc392dd6c41e8acf02e05590395"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/test/md-markdown.test.ts",
+  "sha256": "4d296f3269ed4b0844211b2c34d4df27103dbdcbb26cc73203d9b6281c327ca4"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/test/prompt-input.test.ts",
+  "sha256": "573f1332f888efcddb032a027f154054661e956d86ba0596857e62abde6c30aa"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/test/setup.ts",
+  "sha256": "631d1493ae983112b69890aeffa081712dadb23391cd074784b64270e67f4662"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/test/wa-details.test.ts",
+  "sha256": "7787ce8bc6e2600b0582758b5ce30a98217221c67498da655f54b72c0050869c"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/web/vite.config.ts",
+  "sha256": "a4d8c932c6b7c9f8e7773bac6616026d634f1b9eb74c6986928d0f02dae0f9c2"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/run-veo-run/frontend/postcss.config.cjs",
+  "sha256": "25daee9d512341346d61e6f5d3c0660a0e174d09a665ba4f09df4b642e259c46"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/run-veo-run/frontend/src/api/gemini.ts",
+  "sha256": "5af9ccd85045c9098eacd840028022e27aaf2352a4ef10f31cb451ade8f3e482"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/run-veo-run/frontend/src/api/veo.ts",
+  "sha256": "1bb704a432091253a770a170f1d34e97d2367f0b736563d794ef4d86ebf4ff0d"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/run-veo-run/frontend/src/components/github-badge.ts",
+  "sha256": "5d4991bae16ee11a420a789caa699059a80ba03ed7b698d4afcad5a07084f70d"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/run-veo-run/frontend/src/components/image-upload.ts",
+  "sha256": "83f645cc24a95e91e4a772d9df6c65d6f2e18c9c5f964fa91c6a13d6c7a5ab70"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/run-veo-run/frontend/src/components/video-upload.ts",
+  "sha256": "9787aafb0a8dd5f19f32488fd62ebbe56214647fd75b71b9deec5fd5b692911f"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/run-veo-run/frontend/src/my-element.ts",
+  "sha256": "01e0ff670cfca68a2dea248f5c168a6a4c02b2bbde77c12be45591bbfaa319aa"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/run-veo-run/frontend/src/run-veo-run.ts",
+  "sha256": "19b5489a41a5447743c2d6a2fc10ffd3b80c23052a45a17f6670f7a1199b422a"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/run-veo-run/frontend/tailwind.config.js",
+  "sha256": "0db3505fc74f96b810ab4398603f88ffa11b04e4b89ee36704d6e27d6a5560fd"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/run-veo-run/frontend/vite.config.ts",
+  "sha256": "a5ce41aece9f00e322fb432b99ef310873d656928ba5533409fe189c35f1d84b"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/veo-variations/ui/src/components/concept-sidebar.ts",
+  "sha256": "297ddb5f27c78a12c2338e678166cc92b33fe9dc6619c5985e86d4447181ed83"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/veo-variations/ui/src/components/niqe-modal.ts",
+  "sha256": "387c5b19055b926f64ebfd4d9aa1a570f7956e88f257b3507ae95fd325213718"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/veo-variations/ui/src/components/variation-tile.ts",
+  "sha256": "f6bff0fa1998cf0d67a1a688928b75b129c18150fb27401456107e36336d7c11"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/veo-variations/ui/src/main.ts",
+  "sha256": "52a565f8393f18dce1f3cc3c967fb3eae8830395e2f1fcdc5613e89134c96d8d"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/experiments/veo-variations/ui/src/variations-app.ts",
+  "sha256": "6375ec4674548ab26a711678edc1629e4dcc7d052f5f143bebf0d98e5cfa6b9d"
+ },
+ {
+  "corpus": "GEN",
+  "member": "genmedia-creative-studio-main/svg_icon/svg_icon_component.js",
+  "sha256": "a05cf4be592293293448015f323f4cf1f30fc2da63e37323bc54ab15d7577d33"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/AnnouncementBar.tsx",
+  "sha256": "4bc31059d2160d4562d4d90eb3885485b27c66abda30078d7fc6ef33e8fbd804"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/CodeBlock.tsx",
+  "sha256": "fa0ec11a5bea84f460461d151cff2812bd61bdd94a2890384c6f9323aee938e8"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/ContentFileNames.tsx",
+  "sha256": "f9e9c2fc7778f473c4b803a79c8dbeb3b5e141b68fad85526eb6af6aefb5bc10"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/CopyPageDropdown.tsx",
+  "sha256": "98f8ba5f3be5ae5d077210c9a29879cde3c1082ef19dad12a7072b1a00971a11"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/CourseCard.tsx",
+  "sha256": "402a0b8bd37c319b160d8e807636522d39d3f15432506df6b317d639efdbb465"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/PromptFiles.jsx",
+  "sha256": "15189f4599b27bdf6f3457528a5ff085ba4eceabd52d1c25ad0d0200d8bf6c13"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/TabsComponent.tsx",
+  "sha256": "1a7038b2aaf9ba0ffd9d4ba3801f1d1b78f99ac742a24073c9d19cff1d887411"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/button.tsx",
+  "sha256": "03524c86314a349d442634dd8a4cbf7aeaa66fa31c7f9df23d0d55022288083c"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/check.tsx",
+  "sha256": "ea9a43256ff83f6812342fe6b396080f0185d62620200155b78ba6b6fde62f38"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/copy-to-clipboard.tsx",
+  "sha256": "6cd2ed2bdcab3246c8513d4923fa4f82fd1d59efcf2363e3a60d71fe1fef3e87"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/copy.tsx",
+  "sha256": "5c7de1843314b3a53bdada970c8519eea29d31aa3c5011661806aeb683a7b5d7"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/counters.tsx",
+  "sha256": "b0d1b827130c21f7c2fc3cb6f69d8111aef2e9dc64201cdd5cdb43f7069a421e"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/icons/index.ts",
+  "sha256": "5c901a550bf1144b64d8fe21ffa2c2d80cd8fa04bcc45ed6e513452ba4c72a05"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/pre.tsx",
+  "sha256": "64f19ea89ae4cd268605178ccfcc661d6d6dc2500622637da807bdccce4e6718"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/screenshot/index.jsx",
+  "sha256": "4230a94b30d03c6f0a6650cc4169e1c85003dff0f2c6a7cd0c88036df889a80e"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/components/word-wrap.tsx",
+  "sha256": "23527d3b71c9caa18185ff87a9efe3ccd4640409ba2d385b6030ae8672de4a48"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/middleware.js",
+  "sha256": "b0351bd5a94b110af41fe48e1c5fa88bfa7d7c8cc3a4369140980fb412c3c4e2"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/next-env.d.ts",
+  "sha256": "9269d492817e359123ac64c8205e5d05dab63d71a3a7a229e68b5d9a0e8150bf"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/next.config.js",
+  "sha256": "9bffe8d9ec823331e087292d369316617d3d6ed3a8ef07446ea707c696e9fd1f"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/pages/_app.tsx",
+  "sha256": "95149b979427f3000a68fb92f96e9ef9d095898235e8da857a2b456bbf8e7ccc"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/pages/api/contentFiles.js",
+  "sha256": "61d811a06577704bbd126dc1fafd8b08313178fb53aa0d0c7f91016fee260cc2"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/pages/api/getPageContent.ts",
+  "sha256": "37ec2ffb7ae8dc34281608fa57407406c00820b6d714181bf4055b5730b19ec1"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/pages/api/promptsFiles.js",
+  "sha256": "016c234a60e6ace2c91ed2cda39fe0d248775add6a74904fff2d07f4067e453c"
+ },
+ {
+  "corpus": "DAIR",
+  "member": "Prompt-Engineering-Guide-main/theme.config.tsx",
+  "sha256": "83238bf44629428605c1ef5786929ddfe789bfff9806cfa8db9a533a22f81b34"
+ },
+ {
+  "corpus": "JAGO",
+  "member": "src/static/js/app.js",
+  "sha256": "a78c179319da76192ad3270a227ae1bcb811adf955ca856775a88f8c186fbdf3"
+ },
+ {
+  "corpus": "JAGO",
+  "member": "src/static/js/lab-core.js",
+  "sha256": "72a45e8c7ed564836296cf0e2f2a596ddea7659fc70730c3d1a222fff910c0b0"
+ },
+ {
+  "corpus": "JAGO",
+  "member": "src/static/js/labs.js",
+  "sha256": "347838c77a68ddd3971223695773e6106780b445f0af34e7322ef8049ff9d19c"
+ },
+ {
+  "corpus": "JAGO",
+  "member": "src/static/js/search.js",
+  "sha256": "0e5de745262035a182d35483e67173d96b02e1517fdb2ef2fedd23cc05facb26"
+ },
+ {
+  "corpus": "JAGO",
+  "member": "src/static/js/theme.js",
+  "sha256": "e288d3736f41e11e47fcbfc421965eb3b13bd982984ba69e2ffdb44a1cc29792"
+ },
+ {
+  "corpus": "JAGO",
+  "member": "tests/model-tests.cjs",
+  "sha256": "42a6dbff389d547891ea4c2a2e5f5bc9f03ad6986e08ac5b8eb2a8410ef7f969"
+ },
+ {
+  "corpus": "JAGO",
+  "member": "tests/vendor/axe.min.js",
+  "sha256": "29348999450cdf2849a8e70b7912fc2da85a849da39c0d0d5394f51d4a9ed95c"
+ },
+ {
+  "corpus": "JAGO",
+  "member": "website/js/app.js",
+  "sha256": "a78c179319da76192ad3270a227ae1bcb811adf955ca856775a88f8c186fbdf3"
+ },
+ {
+  "corpus": "JAGO",
+  "member": "website/js/lab-core.js",
+  "sha256": "72a45e8c7ed564836296cf0e2f2a596ddea7659fc70730c3d1a222fff910c0b0"
+ },
+ {
+  "corpus": "JAGO",
+  "member": "website/js/labs.js",
+  "sha256": "347838c77a68ddd3971223695773e6106780b445f0af34e7322ef8049ff9d19c"
+ },
+ {
+  "corpus": "JAGO",
+  "member": "website/js/search.js",
+  "sha256": "0e5de745262035a182d35483e67173d96b02e1517fdb2ef2fedd23cc05facb26"
+ },
+ {
+  "corpus": "JAGO",
+  "member": "website/js/theme.js",
+  "sha256": "e288d3736f41e11e47fcbfc421965eb3b13bd982984ba69e2ffdb44a1cc29792"
+ }
+]

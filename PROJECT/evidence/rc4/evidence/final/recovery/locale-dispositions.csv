@@ -1,0 +1,601 @@
+list,lang,key,value,first,decision
+flags,en,a.caption,Step 7 · Download HASIL.ZIP from Work,lesson:19,Specified deliverable filename in an English instruction or example.
+flags,en,a.caption,Step 8 · Upload HASIL.ZIP to ChatGPT for a production readiness audit,lesson:19,Specified deliverable filename in an English instruction or example.
+flags,en,body-a,Step 7 · Download HASIL.ZIP from Work,lesson:19,Specified deliverable filename in an English instruction or example.
+flags,en,body-a,Step 8 · Upload HASIL.ZIP to ChatGPT for a production readiness audit,lesson:19,Specified deliverable filename in an English instruction or example.
+flags,en,body-b,07 · Receive HASIL.ZIP,lab:capstone,Specified deliverable filename in an English instruction or example.
+flags,en,body-blockquote,"{""state"":""full""} → penuh → Kelas sudah penuh.",PA11,Quoted string preserved by the test or bilingual sample output.
+flags,en,body-label,An ad must preserve “Kelas Pagi”. Enter the exact phrase without quotation marks.,PA10,Quoted string preserved by the test or bilingual sample output.
+flags,en,body-label,Receive HASIL.ZIP,builder,Specified deliverable filename in an English instruction or example.
+flags,en,body-li,HASIL.ZIP,VC01,Specified deliverable filename in an English instruction or example.
+flags,en,body-li,h-b01-alur-lengkap-8-langkah-dari-ide-sampai-karya,rec:B01,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-b03-laravel-staging-rasa-production-tanpa-aksi-liar,rec:B03,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-b04-baseline-beku-hanya-perubahan-yang-diminta,rec:B04,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-b05-galeri-marketing-karya-ai-tanpa-memodifikasi-situs-referensi,rec:B05,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-b06-video-reels-90-detik-kekuatan-ai-dan-les-ai,rec:B06,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-b07-revisi-buku-murid-dengan-cara-belajar-super-mudah,rec:B07,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-b08-bank-soal-matematika-skala-besar-dan-audit-data,rec:B08,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-b09-laboratorium-ai-interaktif-yang-mengajarkan-mesinnya,rec:B09,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-b10-penelitian-bersumber-yang-tahan-halusinasi,rec:B10,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-b11-cybersecurity-defensif-dengan-otorisasi-jelas,rec:B11,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p004-belajar-dengan-contoh-salah-dan-benar,rec:P004,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p005-mengurai-jawaban-ai-yang-sulit,rec:P005,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p006-kamus-dari-percakapan,rec:P006,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p007-latihan-bertahap-tanpa-berhenti,rec:P007,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p008-bandingkan-aplikasi-ai-tanpa-fanatisme,rec:P008,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p010-membuat-catatan-setelah-kelas,rec:P010,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p011-brainstorming-website-satu-halaman,rec:P011,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p012-dari-masalah-nyata-menjadi-tiga-solusi,rec:P012,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p014-menyaring-30-ide-tanpa-membuang-gagasan,rec:P014,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p015-riset-benchmark-dan-pembeda-produk,rec:P015,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p017-menguji-ide-sebelum-membangun,rec:P017,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p018-rencana-produk-tanpa-akun,rec:P018,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p019-mencari-fitur-unggulan-dari-karya-sendiri,rec:P019,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p020-menyusun-pitch-dalam-30-detik,rec:P020,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p023-membuat-acceptance-criteria-dari-kalimat-kabur,rec:P023,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p025-menyatukan-dua-dokumen-tanpa-kehilangan-aturan,rec:P025,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p028-kontrak-file-hasil-akhir,rec:P028,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p030-checklist-prd-untuk-murid,rec:P030,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p032-prompt-eksekusi-work-dari-berkas-yang-sudah-ada,rec:P032,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p034-mandat-perbaikan-dari-hasil-audit,rec:P034,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p036-paket-pengarahan-tanpa-mengacak-uiux,rec:P036,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p037-membuat-50-gate-dari-prd,rec:P037,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p038-menangani-sesi-work-yang-terputus,rec:P038,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p039-permintaan-satu-hasil-zip-final-bukan-zip-arahan,rec:P039,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p042-membuktikan-file-hasil-benar-benar-ada,rec:P042,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p043-qa-tampilan-hp-tanpa-horizontal-scroll,rec:P043,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p044-audit-kesetaraan-markdown-dan-html,rec:P044,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p045-menguji-tombol-tanpa-javascript,rec:P045,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p047-audit-keamanan-rahasia-dan-data,rec:P047,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p051-audit-setelah-deployment,rec:P051,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p052-mengkritik-laporan-agen-tanpa-menyerang-orang,rec:P052,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p053-memeriksa-checksum-dan-struktur-zip,rec:P053,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p054-kriteria-gohold-yang-jujur,rec:P054,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p057-perbaiki-satu-bug-tanpa-menambah-fitur,rec:P057,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p058-jangan-sentuh-aplikasi-sumber-referensi,rec:P058,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p060-buat-tabel-ramah-murid,rec:P060,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p061-mengurangi-jargon-tanpa-mengurangi-materi,rec:P061,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p064-mengembalikan-perubahan-liar,rec:P064,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p066-dark-mode-dan-light-mode,rec:P066,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p067-bilingual-tanpa-kehilangan-progres,rec:P067,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p070-kartu-belajar-pengganti-tabel-lebar,rec:P070,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p071-formulir-yang-ramah-siswa,rec:P071,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p072-halaman-marketing-tanpa-klaim-palsu,rec:P072,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p073-tampilan-cetakprint-yang-benar,rec:P073,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p074-audit-tautan-dan-anchor,rec:P074,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p080-lab-klasifikasi-dan-confusion-matrix,rec:P080,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p084-lab-rag-tanpa-mengarang-referensi,rec:P084,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p086-sederhanakan-register-dan-login,rec:P086,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p087-admin-satu-klik-dengan-bukti,rec:P087,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p088-dashboard-pelanggan-yang-tidak-membingungkan,rec:P088,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p090-periksa-owner-terakhir,rec:P090,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p091-checkout-manual-tanpa-pembayaran-nyata,rec:P091,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p092-email-staging-yang-dapat-diuji,rec:P092,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p093-tidak-menambah-mfa-tanpa-mandat,rec:P093,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p095-audit-html-dan-pdf-berdasarkan-markdown,rec:P095,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p096-tabel-panjang-menjadi-kartu-mobile,rec:P096,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p097-buku-panjang-tidak-memaksa-scroll-horisontal,rec:P097,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p098-tipografi-dokumen-nyaman-untuk-siswa,rec:P098,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p099-periksa-font-dan-simbol-matematika,rec:P099,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p100-validasi-struktur-markdown-sebelum-konversi,rec:P100,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p102-pengalaman-pemula-tempel-teks-jadi-dokumen,rec:P102,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p103-uji-perbedaan-versi-sumber,rec:P103,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p104-release-candidate-dengan-jejak-uji,rec:P104,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p108-memperhalus-dialog-tanpa-mengganti-karakter,rec:P108,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p111-editor-dengan-autosave-yang-aman,rec:P111,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p117-audit-kunci-jawaban-matematika,rec:P117,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p119-latihan-adaptif-tanpa-tebakan-sulit,rec:P119,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p122-simulasi-tryout-ptn-2027-tanpa-klaim-resmi,rec:P122,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p124-membuat-kartu-remedial-berdasarkan-kesalahan,rec:P124,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p125-menilai-repo-sebelum-deploy,rec:P125,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p130-rollback-setelah-rilis-buruk,rec:P130,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p131-paket-deploy-zip-yang-bersih,rec:P131,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p132-audit-perubahan-git-sebelum-push,rec:P132,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p134-memulihkan-project-work-tanpa-kehilangan-progres,rec:P134,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p135-menjelaskan-konsep-dari-nol,rec:P135,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p138-latihan-cepat-mental-math,rec:P138,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p139-pembahasan-kesalahan-paling-umum,rec:P139,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p141-membantu-murid-memahami-pembuktian,rec:P141,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p143-persiapan-ptn-dan-snbt,rec:P143,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p144-membuat-instruksi-kode-tanpa-solusi-tersembunyi,rec:P144,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p145-merumuskan-masalah-ml-yang-benar,rec:P145,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p146-membersihkan-data-tanpa-merusak-catatan,rec:P146,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p147-baseline-sebelum-neural-network,rec:P147,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p148-analisis-fairness-dan-kebocoran-data,rec:P148,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p149-menulis-eksperimen-yang-reprodusibel,rec:P149,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p152-membedakan-rag-dari-fine-tuning,rec:P152,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p154-mengajarkan-llm-tanpa-mengarang-mekanisme,rec:P154,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p155-audit-izin-sebelum-penetration-testing,rec:P155,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p158-threat-modeling-untuk-aplikasi-murid,rec:P158,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p161-membangun-laboratorium-latihan-keamanan-lokal,rec:P161,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p162-audit-dependensi-dan-patch,rec:P162,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p164-penjelasan-keamanan-untuk-calon-pelanggan,rec:P164,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p165-jawab-pertanyaan-dengan-referensi-asli,rec:P165,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p166-mengaudit-rujukan-ai-yang-mencurigakan,rec:P166,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p168-membedakan-tren-baru-dari-berita-lama,rec:P168,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p169-merangkum-pdf-tanpa-kehilangan-angka,rec:P169,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p174-membuat-daftar-periksa-fakta-promosi,rec:P174,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p175-revisi-naskah-tanpa-menjalankan-isinya,rec:P175,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p178-membuat-buku-ajar-dari-outline,rec:P178,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p181-mengubah-tulisan-ai-menjadi-html-yang-rapi,rec:P181,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p182-membuat-panduan-langkah-demi-langkah,rec:P182,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p183-menyusun-faq-dari-kendala-nyata,rec:P183,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p184-memperbaiki-tabel-markdown-rusak,rec:P184,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p185-membuat-brief-gambar-edukasi,rec:P185,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p189-ilustrasi-ai-yang-tidak-menyesatkan,rec:P189,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p190-membuat-varian-916-dan-11,rec:P190,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p192-memperbaiki-gambar-dengan-batas-perubahan,rec:P192,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p194-audit-hak-cipta-gambar-promosi,rec:P194,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p199-subtitle-srt-yang-akurat,rec:P199,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p200-musik-dan-sfx-yang-punya-hak-pakai,rec:P200,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p204-membuat-iklan-2d-produk-yang-berbicara,rec:P204,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p208-membuat-halaman-penawaran-kelas,rec:P208,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p209-menjawab-calon-murid-via-whatsapp,rec:P209,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p215-merencanakan-tugas-remote-harian,rec:P215,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p216-memecah-tugas-besar-menjadi-milestone,rec:P216,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p217-menyusun-update-progres-yang-jujur,rec:P217,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p220-menyusun-portofolio-karya-dengan-bukti,rec:P220,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p225-membuat-laporan-profesional,rec:P225,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p230-membuat-laporan-budget-skenario,rec:P230,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p234-membuat-checklist-sebelum-menyerahkan-file,rec:P234,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p235-latihan-satu-kalimat-per-giliran,rec:P235,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p237-simulasi-tanya-jawab-murid,rec:P237,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p240-koreksi-tanpa-mematikan-keberanian-berbicara,rec:P240,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p241-menjelaskan-rumus-matematika-dalam-english,rec:P241,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p243-mengajar-turing-test-dalam-dua-bahasa,rec:P243,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p244-menyiapkan-demo-ai-di-kelas-berbahasa-inggris,rec:P244,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p246-membuat-prompt-superketat-dari-pengalaman-gagal,rec:P246,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p247-menguji-ketepatan-prompt-lewat-output-contoh,rec:P247,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p249-membuat-prompt-untuk-auditor-independen,rec:P249,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p250-membedakan-prompt-ide-dan-prompt-eksekusi,rec:P250,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p253-membuat-prompt-dari-laporan-hold,rec:P253,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p254-prompt-untuk-membedakan-klaim-dari-bukti,rec:P254,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p256-matriks-risiko-sebelum-perubahan,rec:P256,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p257-periksa-migrasi-database,rec:P257,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p259-mengatasi-hasil-lokal-yang-belum-deploy,rec:P259,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p260-jangan-menunggu-human-tester-untuk-tes-otomatis,rec:P260,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p261-mencatat-biaya-sebelum-aktivasi-layanan,rec:P261,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p262-menghindari-kehilangan-data-saat-edit,rec:P262,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p263-mengatasi-proyek-yang-terjebak-looping,rec:P263,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p264-audit-hasil-tanpa-otomatis-menyetujui-rilis,rec:P264,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p265-demo-kelas-ide-jadi-website,rec:P265,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p266-demo-sebelum-dan-sesudah-prompt,rec:P266,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p268-demo-ai-gambar-dan-video,rec:P268,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p269-demo-ai-tanpa-api-berbayar,rec:P269,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p270-demo-audit-aplikasi-hasil-ai,rec:P270,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p272-membuat-kuis-dengan-kunci-dekat-soal,rec:P272,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p273-poster-promosi-les-ai-yang-jujur,rec:P273,Original fragment ID retained in the inventory for link parity.
+flags,en,body-li,h-p274-portofolio-murid-akhir-kursus,rec:P274,Original fragment ID retained in the inventory for link parity.
+flags,en,body-p,"HASIL.ZIP must contain applications that actually exist, not just report files. Open ZIP and check: there's code / source, running instructions, build results if necessary, version and test evidence. Never keep a password or API key inside a ZIP to share.",lesson:19,Specified deliverable filename in an English instruction or example.
+flags,en,body-p,Sample answer: Discuss the idea with ChatGPT → write your own brainstorming.md → have ChatGPT create PRD.md → have ChatGPT prepare a guidance ZIP and separate prompt → let Agent Work implement the brief → discuss Work’s response with ChatGPT → download HASIL.ZIP → audit the ZIP in ChatGPT and repeat the repair cycle if the decision is HOLD.,lesson:exercises,Specified deliverable filename in an English instruction or example.
+flags,en,body-p,[DAFTAR PERUBAHAN] → add three cards; enlarge the text; keep the menu,lesson:library-guide,Original prompt token with English worked substitution.
+flags,en,body-span,Kelas Pagi,PA10,Quoted string preserved by the test or bilingual sample output.
+flags,en,body-strong,HASIL.zip,glossary,Specified deliverable filename in an English instruction or example.
+flags,en,body-td,For example HASIL.ZIP or MP4.,lesson:19,Specified deliverable filename in an English instruction or example.
+flags,en,dt.caption,HASIL.zip,glossary,Specified deliverable filename in an English instruction or example.
+flags,en,h4.caption,Step 7 · Download HASIL.ZIP from Work,lesson:19,Specified deliverable filename in an English instruction or example.
+flags,en,h4.caption,Step 8 · Upload HASIL.ZIP to ChatGPT for a production readiness audit,lesson:19,Specified deliverable filename in an English instruction or example.
+flags,en,label.caption,An ad must preserve “Kelas Pagi”. Enter the exact phrase without quotation marks.,PA10,Quoted string preserved by the test or bilingual sample output.
+flags,en,label.caption,Receive HASIL.ZIP,builder,Specified deliverable filename in an English instruction or example.
+flags,id,a.caption,Bacaan terkait · Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar),rec:P082,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,"Berlatih di PA29 · Diagram, pendidikan dan infografik",methods,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,Diagram alur (flowchart),lesson:03,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,Diagram hubungan bagian website,lesson:25,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,"Diagram, pendidikan dan infografik",academy,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,"Diagram, pendidikan dan infografik · 19",image,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,Google Machine Learning Crash Course,lesson:references,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,Hugging Face LLM Course,lesson:references,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,"Iklan, tutorial dan screen recorder",academy,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,"Istilah penting: ""Lazy Interaction / Lazy Loaded, but Full Production""",lesson:18,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,"LANGKAH 3 — UPLOAD brainstorming.md ke ChatGPT, minta PRD.md , lalu DOWNLOAD",lesson:19,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,"LANGKAH 4 — UPLOAD PRD.md dari komputer/Pustaka, minta SATU ZIP PENGARAHAN + PROMPT TERPISAH, DOWNLOAD",lesson:19,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,LANGKAH 7 — Work memberikan HASIL.ZIP ; kamu DOWNLOAD,lesson:19,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,"Lazy interaction / lazy loaded, but full production",page:3,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,"Local, small, open-weight, dan API",lesson:16,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,"P068 · Lazy interaction / lazy loaded, but full production",lesson:library-guide,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,"PA29 · Diagram, pendidikan dan infografik",image,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,PA32 · Text-to-video dan image-to-video,video,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,"PA34 · Iklan, tutorial dan screen recorder",video,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,SIL Open Font License · Plus Jakarta Sans,about,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,Text-to-video dan image-to-video,academy,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,Tutorial DQN PyTorch,lesson:references,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,a.caption,🧪 Neuron sebagai gerbang logika AND,lesson:13,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,body-a,Bacaan terkait · Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar),rec:P082,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,"Berlatih di PA29 · Diagram, pendidikan dan infografik",methods,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,Diagram alur (flowchart),lesson:03,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,Diagram hubungan bagian website,lesson:25,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,"Diagram, pendidikan dan infografik",academy,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,"Diagram, pendidikan dan infografik · 19",image,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,Google Machine Learning Crash Course,lesson:references,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,Hugging Face LLM Course,lesson:references,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,"Iklan, tutorial dan screen recorder",academy,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,"Istilah penting: ""Lazy Interaction / Lazy Loaded, but Full Production""",lesson:18,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,"LANGKAH 3 — UPLOAD brainstorming.md ke ChatGPT, minta PRD.md , lalu DOWNLOAD",lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,"LANGKAH 4 — UPLOAD PRD.md dari komputer/Pustaka, minta SATU ZIP PENGARAHAN + PROMPT TERPISAH, DOWNLOAD",lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,LANGKAH 7 — Work memberikan HASIL.ZIP ; kamu DOWNLOAD,lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,"Lazy interaction / lazy loaded, but full production",page:3,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,"Local, small, open-weight, dan API",lesson:16,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,"P068 · Lazy interaction / lazy loaded, but full production",lesson:library-guide,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,"PA29 · Diagram, pendidikan dan infografik",image,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,PA32 · Text-to-video dan image-to-video,video,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,"PA34 · Iklan, tutorial dan screen recorder",video,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,SIL Open Font License · Plus Jakarta Sans,about,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,Text-to-video dan image-to-video,academy,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,Tutorial DQN PyTorch,lesson:references,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-a,🧪 Neuron sebagai gerbang logika AND,lesson:13,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-blockquote,"1,0–3,0 “Isi nama” / “Enter a name”. 3,0–5,0 “Tambah” / “Add”.",PA38,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-dd,"Close-up tangan dan produk, latar lembut.",case,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-dd,"Close-up tiga perempat, tekstur sajian jadi fokus.",case,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-dd,"Perlihatkan lip gloss peach di tangan pengguna dengan busana burgundi dalam momen santai. Gunakan close-up perspektif 50 mm dan fokus pada kemasan. Cahaya jendela lembut dari samping menonjolkan tekstur kain dan produk. Pertahankan kemasan, warna, proporsi dan identitas referensi.",case,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-dd,"Perlihatkan satu dimsum diangkat dengan sumpit dari wadah merah di atas meja putih terang. Gunakan close-up tiga perempat dengan perspektif 85 mm, fokus pada tekstur sajian. Cahaya siang lembut dari samping membangun suasana makan santai. Pertahankan bentuk dimsum, warna wadah dan identitas referensi.",case,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-dd,Sebagian benar. Cek bagian ini lagi. Menambah mengubah total menjadi delapan. Mengurutkan hanya memindahkan posisi. Penghapusan mengembalikan enam.,PA34,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-dd,"Sebagian benar. Cek bagian ini lagi. Pada lebar 320 px, judul materi dan bingkai fokus harus tetap terlihat setelah Enter.",PA18,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-dd,Tahan bila terjadi hal berikut. Rekaman diklaim sebagai generasi video atau total berubah hanya karena pengurutan.,PA34,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-dd,Total nilai penjualan,glossary,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-em,Breadth-First Search,lesson:07,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-em,Depth-First Search,lesson:07,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-figcaption,IMG002-before,LABP14,"Experiment code, source filename or technical heading."
+flags,id,body-h1,"Diagram, pendidikan dan infografik",PA29,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h1,"Iklan, tutorial dan screen recorder",PA34,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h1,"Lazy interaction / lazy loaded, but full production",rec:P068,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h1,Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar),lesson:07,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h1,Text-to-video dan image-to-video,PA32,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h2,"Iklan, tutorial dan screen recorder",video,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h3,"P068 — Lazy interaction / lazy loaded, but full production",rec:P068,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h4,", lalu DOWNLOAD",lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h4,; kamu DOWNLOAD,lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h4,Diagram alur (flowchart),lesson:03,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h4,Diagram hubungan bagian website,lesson:25,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h4,"Istilah penting: ""Lazy Interaction / Lazy Loaded, but Full Production""",lesson:18,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h4,"Local, small, open-weight, dan API",lesson:16,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h4,"dari komputer/Pustaka, minta SATU ZIP PENGARAHAN + PROMPT TERPISAH, DOWNLOAD",lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-h4,🧪 Neuron sebagai gerbang logika AND,lesson:13,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-label,"Berapa total 12,25 dan 0.55 dalam unit perseratus?",PA20,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-label,Total VC12 enam detik. Tambah Macro dua detik lalu pindahkan. Berapa total tepat sebelum penghapusan?,PA34,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-li,"(IF–THEN),",lesson:01,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-li,IF–THEN.,lesson:01,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-li,"Membedakan local, open-weight, API, dan RAG",lesson:skills,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-li,Narrative Scene Formula,rec:EXT001,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-li,h-p068-lazy-interaction-lazy-loaded-but-full-production,rec:P068,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,A · Total mencakup dua pekan,VC09,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,"Arahkan perekaman VC12. Tampilkan total awal, tambahkan Macro dua detik, pindah lalu hapus. Nyatakan jenis sumber.",PA34,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,"B lupa durasi dua detik dan angka total. Buka rekaman VC12, catat 6 → 8 → 8 → 6 dan tandai sumbernya sebagai rekaman layar.",PA34,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,"B · Gunakan baris hasil filter yang sama untuk batang, tabel dan total. Pekan 01 harus 50 unit.",VC09,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,"Biaya total juga mencakup penyimpanan, listrik, lisensi, evaluasi, keamanan, dan perawatan.",lesson:16,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,"Buat dasbor penjualan untuk latihan lokal. Gunakan baris hasil filter yang sama untuk batang, tabel dan total. Pekan 01 harus 50 unit. Gunakan HTML semantik, CSS responsif dan JavaScript murni dalam bahasa Indonesia dan Inggris. Uji keyboard, tampilan 320 px, masukan tak sah dan alur utama. Sertakan kode, kasus uji dan catatan perubahan. Tanpa layanan eksternal.",VC09,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,"Buat perencana storyboard untuk latihan lokal. Pindah posisi bidikan tanpa mengubah durasi total. Batasi satu sampai 60 detik bulat per bidikan. Gunakan HTML semantik, CSS responsif dan JavaScript murni dalam bahasa Indonesia dan Inggris. Uji keyboard, tampilan 320 px, masukan tak sah dan alur utama. Sertakan kode, kasus uji dan catatan perubahan. Tanpa layanan eksternal.",VC12,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,"Bukan. Fokus Jago Prompt adalah kemudahan menyiapkan arah konten marketing dan identitas visual brand, bukan menjual tutorial prompting.",case,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Copy sesuai aplikasi yang benar-benar tersedia.,rec:P214,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Diagram dua bingkai pada batas potong. Bandingkan arah gagang dan tinggi isi tanpa menggeser cangkir.,PA33,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Diagram jarak dalam meter. Lingkaran menunjukkan kurir. Kotak menunjukkan kamera. Kecepatan kurir tetap 1 m/detik.,PA31,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Dua diagram teknis menunjukkan ruang yang sama. Periksa apakah masker hanya menutupi kain. Garis bukaan dan sudut pintu harus tetap.,PA27,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Ganti diagram tiga langkah menjadi piktogram. Kembalikan ke teks dan cocokkan urutannya.,PA29,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,"Gunakan baris hasil filter yang sama untuk batang, tabel dan total. Pekan 01 harus 50 unit.",compare,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Hitung tudung yang terpisah dari batang di sekitarnya. Penambahan “and fungi” memberi pembaca petunjuk jenis kehidupan asing. Uji area judul secara terpisah sebelum memasang huruf.,image,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,IMG001-before · 2026-12-13 06:48:48 UTC · 1536 × 1024 · PNG SHA-256,IMG001,"Experiment code, source filename or technical heading."
+flags,id,body-p,IMG002-before · 2026-12-13 06:48:33 UTC · 1536 × 1024 · PNG SHA-256,IMG002,"Experiment code, source filename or technical heading."
+flags,id,body-p,IMG003-before · 2026-12-13 06:49:03 UTC · 1536 × 1024 · PNG SHA-256,IMG003,"Experiment code, source filename or technical heading."
+flags,id,body-p,"Konteks penggunaan. Close-up tangan dan produk dengan latar hangat. Gerakan tangan halus, kamera stabil. Jaga identitas lip gloss dan kesinambungan palet peach, krem dan burgundi.",case,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Menambah mengubah total menjadi delapan. Mengurutkan hanya memindahkan posisi. Penghapusan mengembalikan enam.,PA34,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,"Minta dasar hitung, potongan Rp12.000 dan total Rp68.000. Tambahkan potongan kembali untuk memeriksa total awal. Perhitungan ini cukup untuk audit tanpa meminta proses berpikir privat.",methods,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,"Pada lebar 320 px, judul materi dan bingkai fokus harus tetap terlihat setelah Enter.",PA18,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Pilih bukti untuk tutorial,academy,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Pindah posisi bidikan tanpa mengubah durasi total. Batasi satu sampai 60 detik bulat per bidikan.,web,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Rancang diagram dua lampu untuk foto kue buatan sendiri. Cocokkan letak pantulan dengan arah lampu.,PA23,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Rancang diagram pecahan tiga perempat dengan empat bagian sama.,PA29,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Ringkas data dua kelas menjadi diagram berlabel. Tunjukkan penyebut sebelum membandingkan persentase.,PA29,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,"Sumber ide berasal dari snapshot DAIR.AI, tutorial Anthropic, GenMedia Creative Studio, Agent Skills dan Nano Banana. Karya pihak ketiga tidak disalin ke galeri. Periksa hak penggunaan setiap bahan sebelum menerbitkan.",methods,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Surreal Underwater Scene Popsicle,G65,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Tabel kebenaran cocok untuk AND/OR.,rec:P083,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Total 100; akurasi,lesson:exercises,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Total dan skenario konsisten.,rec:P230,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,Tulis naskah tutorial untuk koreksi anggaran desimal.,PA34,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,"pada contoh gerbang AND, manusia menetapkan bobot. Dalam",lesson:13,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,untuk menggambarkan gerbang logika AND: output baru bernilai 1 bila,lesson:13,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,· Copy sesuai aplikasi yang benar-benar tersedia.,rec:P214,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,· Tabel kebenaran cocok untuk AND/OR.,rec:P083,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,· Total dan skenario konsisten.,rec:P230,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,“Spread the Love” terbaca pada bidang krem yang mengikuti silinder. Kata tengah lebih kecil. Baris mungil di dasar label rusak dan tidak layak dijadikan informasi pangan.,image,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-p,💡 Search,lesson:07,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-span,Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar),learn,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,But full production,glossary,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,But full production:,lesson:18,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,COPAS / Copy–Paste,lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,Change log,lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,"E5. Apa arti ""lazy interaction/lazy loaded, but full production""?",lesson:exercises,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,Hero image,lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,Landing page,lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,Open-weight,glossary,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,Pembuat tutorial,PA34,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,Sistem pakar menaruh IF–THEN di mana?,lesson:exercises,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,The Land of Boggs,lesson:24,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,Tutorial lucu,lesson:23,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,flowing down at the bottom,D07,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,glow in the dark,D08,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,glowing squid and,D15,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,simulasi IF–THEN satu halaman tidak memerlukan Laravel,lesson:18,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,steam at the bottom oil painting,D06,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,total reward,lesson:09,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,with a closed portal,D11,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,with primary color composition,D05,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,with wings extended,D13,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-strong,"“Lazy interaction / lazy loaded, but full production”",lesson:library-guide,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-summary,Demonstrasi personal · 7,shotguide,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-summary,theme-factory,methods,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,"""Perbaiki error login dan jalankan test""",lesson:field-guide,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,"""Tombol Kirim bisa ditekan pakai keyboard (Tab + Enter)""",lesson:02,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,Animasi aturan IF–THEN,lesson:22,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,Catatan proses dan error yang terjadi,lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,IF hangat THEN kipas 40%; IF panas THEN kipas 90%,lesson:06,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,Jalankan dan periksa pesan error build.,lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,Pakai diagram ASCII atau notasi matematika yang didukung,lesson:20,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,Prompt dan percobaan IF–THEN,lesson:start,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,Tempat review dan komentar.,lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,Total nilai kotor barang yang terjual,lesson:19,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,Total nilai penjualan,lesson:terms,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,Try-out,lesson:11,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,berhasil diputar ulang tanpa error,lesson:20,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-td,subscribers; total kanal,lesson:24,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-title,"Diagram, pendidikan dan infografik · Jago Prompt",PA29,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-title,"Iklan, tutorial dan screen recorder · Jago Prompt",PA34,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-title,"P068 · Lazy interaction / lazy loaded, but full production · Jago Prompt",rec:P068,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-title,Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar) · Jago Prompt,lesson:07,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,body-title,Text-to-video dan image-to-video · Jago Prompt,PA32,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,dt.caption,But full production,glossary,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,dt.caption,Open-weight,glossary,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,figcaption.caption,IMG002-before,LABP14,"Experiment code, source filename or technical heading."
+flags,id,h1.caption,"Diagram, pendidikan dan infografik",PA29,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h1.caption,"Iklan, tutorial dan screen recorder",PA34,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h1.caption,"Lazy interaction / lazy loaded, but full production",rec:P068,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h1.caption,Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar),lesson:07,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h1.caption,Text-to-video dan image-to-video,PA32,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h2.caption,"Iklan, tutorial dan screen recorder",video,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h3.caption,"Lazy interaction / lazy loaded, but full production",page:3,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h3.caption,"P068 — Lazy interaction / lazy loaded, but full production",rec:P068,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h4.caption,Diagram alur (flowchart),lesson:03,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h4.caption,Diagram hubungan bagian website,lesson:25,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h4.caption,"Istilah penting: ""Lazy Interaction / Lazy Loaded, but Full Production""",lesson:18,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h4.caption,"LANGKAH 3 — UPLOAD brainstorming.md ke ChatGPT, minta PRD.md, lalu DOWNLOAD",lesson:19,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h4.caption,"LANGKAH 4 — UPLOAD PRD.md dari komputer/Pustaka, minta SATU ZIP PENGARAHAN + PROMPT TERPISAH, DOWNLOAD",lesson:19,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h4.caption,LANGKAH 7 — Work memberikan HASIL.ZIP; kamu DOWNLOAD,lesson:19,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h4.caption,"Local, small, open-weight, dan API",lesson:16,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,h4.caption,🧪 Neuron sebagai gerbang logika AND,lesson:13,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,img.alt,Hitung tudung yang terpisah dari batang di sekitarnya. Penambahan “and fungi” memberi pembaca petunjuk jenis kehidupan asing. Uji area judul secara terpisah sebelum memasang huruf.,image,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,img.alt,“Spread the Love” terbaca pada bidang krem yang mengikuti silinder. Kata tengah lebih kecil. Baris mungil di dasar label rusak dan tidak layak dijadikan informasi pangan.,image,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,label.caption,"Berapa total 12,25 dan 0.55 dalam unit perseratus?",PA20,Indonesian question with shared words or a named control.
+flags,id,label.caption,Total VC12 enam detik. Tambah Macro dua detik lalu pindahkan. Berapa total tepat sebelum penghapusan?,PA34,Indonesian question with shared words or a named control.
+flags,id,meta.content,"Gunakan baris hasil filter yang sama untuk batang, tabel dan total. Pekan 01 harus 50 unit.",VC09,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,meta.content,Pilih bukti untuk tutorial,PA34,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,meta.content,Pindah posisi bidikan tanpa mengubah durasi total. Batasi satu sampai 60 detik bulat per bidikan.,VC12,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,option.caption,"PA29 · Diagram, pendidikan dan infografik",image,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,option.caption,PA32 · Text-to-video dan image-to-video,video,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,option.caption,"PA34 · Iklan, tutorial dan screen recorder",video,"Body-text candidate. Technical vocabulary, borrowed words and example strings lie outside the interface gate."
+flags,id,summary.caption,Demonstrasi personal · 7,shotguide,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,summary.caption,theme-factory,methods,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,title.caption,"Diagram, pendidikan dan infografik · Jago Prompt",PA29,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,title.caption,"Iklan, tutorial dan screen recorder · Jago Prompt",PA34,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,title.caption,"P068 · Lazy interaction / lazy loaded, but full production · Jago Prompt",rec:P068,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,title.caption,Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar) · Jago Prompt,lesson:07,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+flags,id,title.caption,Text-to-video dan image-to-video · Jago Prompt,PA32,"Source or method name, English technical term or standard Indonesian loanword in a localized heading."
+shared,both,a.caption,Prompt Academy,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.aria-label,EN · English,,Download format or endonym in the locale switch.
+shared,both,a.aria-label,ID · Bahasa Indonesia,,Download format or endonym in the locale switch.
+shared,both,img.alt,Jago Prompt,,"Product identity, technical name or same spelling."
+shared,both,option.caption,English,,"Standard technical term, endonym, format, product name or common spelling."
+shared,both,option.caption,Bahasa Indonesia,,"Standard technical term, endonym, format, product name or common spelling."
+shared,both,figcaption.caption,Stable Diffusion · 512 × 512,,Source or experiment identifier.
+shared,both,figcaption.caption,A · Stable Diffusion · 512 × 512,,Source or experiment identifier.
+shared,both,figcaption.caption,B · Stable Diffusion · 512 × 512,,Source or experiment identifier.
+shared,both,option.caption,GenMedia,,"Standard technical term, endonym, format, product name or common spelling."
+shared,both,a.caption,Prompt Builder,,"Proper name, source title, file name, handle or technical term."
+shared,both,h2.caption,Prompt Academy,,"Product identity, technical name or same spelling."
+shared,both,figcaption.caption,Stable Diffusion · 1024 × 512,,Source or experiment identifier.
+shared,both,figcaption.caption,Sora · 1024 × 1024,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 768 × 512,,Source or experiment identifier.
+shared,both,figcaption.caption,A · Stable Diffusion · 768 × 512,,Source or experiment identifier.
+shared,both,figcaption.caption,B · Stable Diffusion · 768 × 512,,Source or experiment identifier.
+shared,both,dt.caption,FAIL,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,HASIL.zip,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,API,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,But full production,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,NOT TESTED,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Deploy,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,RAG,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Baseline,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Source code,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Rollback,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,brainstorming.md,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Codex,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Lazy interaction,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,GO / HOLD,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,BLOCKED,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,TTS / ASR,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Bilingual ID/EN,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,SRT,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Regression test,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Build / dist,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,PASS,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Scope,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Prompt,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,AI Agent Work,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Commit,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Lazy loading,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Benchmark,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Brainstorming,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Audit,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Acceptance criteria,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,PRD.md,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Quality Control / QA,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,SHA-256,,Glossary headword retained. Definitions use the selected language.
+shared,both,th.caption,Status,,"Product identity, technical name or same spelling."
+shared,both,h2.caption,Video,,"Product identity, technical name or same spelling."
+shared,both,a.caption,Apache-2.0,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,Jakarta-wikipedia.ogg,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,WebVTT · ID,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,WebVTT · EN,,"Proper name, source title, file name, handle or technical term."
+shared,both,figcaption.caption,IMG001,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 768 × 768,,Source or experiment identifier.
+shared,both,figcaption.caption,Sora · 933 × 1400,,Source or experiment identifier.
+shared,both,a.caption,Cymber Coffee,,"Proper name, source title, file name, handle or technical term."
+shared,both,h3.caption,Cymber Coffee,,"Technical heading, model, or named example."
+shared,both,dt.caption,Brief,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,CTR / CVR,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Fine-tuning,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,BFS / DFS / A*,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,LUFS,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Softmax,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Inference,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Attention,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Epsilon-greedy,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,GMV,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Open-weight,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Bias (neuron),,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Confusion matrix,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Gradient descent,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Bias (data),,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Reward,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Recall / Precision,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Temperature,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Agent,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Crossover,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Learning rate,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,NLP,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Fitness,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,CTA,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,WER,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Prompt injection,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Token,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Supervised learning,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,TTS,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Chunk,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Parameter,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Training,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Backpropagation,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Loss,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Transformer,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Overfitting,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Seed,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,ASR,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Vibe coding,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,LLM,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,A/B testing,,Glossary headword retained. Definitions use the selected language.
+shared,both,dt.caption,Embedding,,Glossary headword retained. Definitions use the selected language.
+shared,both,a.caption,Apache License 2.0 · GenMedia,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,SIL Open Font License · Plus Jakarta Sans,,"Proper name, source title, file name, handle or technical term."
+shared,both,th.caption,Python,,"Product identity, technical name or same spelling."
+shared,both,th.caption,JavaScript,,"Product identity, technical name or same spelling."
+shared,both,th.caption,Input,,"Product identity, technical name or same spelling."
+shared,both,th.caption,Fuzzy,,"Product identity, technical name or same spelling."
+shared,both,a.caption,Exploration vs Exploitation,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,🔍 Reward hacking,,"Proper name, source title, file name, handle or technical term."
+shared,both,h4.caption,🔍 Reward hacking,,"Technical heading, model, or named example."
+shared,both,h4.caption,Exploration vs Exploitation,,"Technical heading, model, or named example."
+shared,both,a.caption,Overfitting vs underfitting,,"Proper name, source title, file name, handle or technical term."
+shared,both,h4.caption,Overfitting vs underfitting,,"Technical heading, model, or named example."
+shared,both,a.caption,Confusion matrix,,"Proper name, source title, file name, handle or technical term."
+shared,both,h4.caption,Confusion matrix,,"Technical heading, model, or named example."
+shared,both,th.caption,output,,"Product identity, technical name or same spelling."
+shared,both,th.caption,LLM?,,"Product identity, technical name or same spelling."
+shared,both,a.caption,@akuiviii,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,@budisetia952,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,@mikysetiawan99,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,@arifsetiawansss,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,Video,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,Video MOSSÈRU,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,Video ADVAN,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,Video Scarlett,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,@dealswithty,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,TikTok,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,@iqissyy___,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,Animation vs. Math,,"Proper name, source title, file name, handle or technical term."
+shared,both,th.caption,Followers,,"Product identity, technical name or same spelling."
+shared,both,th.caption,Views,,"Product identity, technical name or same spelling."
+shared,both,th.caption,Lab,,"Product identity, technical name or same spelling."
+shared,both,a.caption,Cornell Optimization Wiki,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,CLIPS,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,Google Machine Learning Crash Course,,"Proper name, source title, file name, handle or technical term."
+shared,both,option.caption,हिन्दी · Hindi,,"Standard technical term, endonym, format, product name or common spelling."
+shared,both,option.caption,BFS,,"Standard technical term, endonym, format, product name or common spelling."
+shared,both,option.caption,DFS,,"Standard technical term, endonym, format, product name or common spelling."
+shared,both,label.caption,Bias,,"Standard technical term, endonym, format, product name or common spelling."
+shared,both,a.caption,PRD.md ↓,,"Proper name, source title, file name, handle or technical term."
+shared,both,a.caption,brainstorming.md ↓,,"Proper name, source title, file name, handle or technical term."
+shared,both,title.caption,Prompt Builder · Jago Prompt,,"Product identity, technical name or same spelling."
+shared,both,option.caption,Video,,"Standard technical term, endonym, format, product name or common spelling."
+shared,both,option.caption,Audit,,"Standard technical term, endonym, format, product name or common spelling."
+shared,both,h1.caption,Prompt Builder,,"Product identity, technical name or same spelling."
+shared,both,h2.caption,Audit,,"Product identity, technical name or same spelling."
+shared,both,button.caption,TXT ↓,,Download format or endonym in the locale switch.
+shared,both,button.caption,JSON ↓,,Download format or endonym in the locale switch.
+shared,both,title.caption,Prompt Academy · Jago Prompt,,"Product identity, technical name or same spelling."
+shared,both,h1.caption,Prompt Academy,,"Product identity, technical name or same spelling."
+shared,both,h2.caption,Audio,,"Product identity, technical name or same spelling."
+shared,both,h2.caption,Vibe coding,,"Product identity, technical name or same spelling."
+shared,both,label.caption,Model,,"Standard technical term, endonym, format, product name or common spelling."
+shared,both,label.caption,Studio,,"Standard technical term, endonym, format, product name or common spelling."
+shared,both,option.caption,OpenAI ImageGen,,"Standard technical term, endonym, format, product name or common spelling."
+shared,both,h2.caption,Agent Skills,,"Product identity, technical name or same spelling."
+shared,both,h3.caption,ReAct · ART,,"Technical heading, model, or named example."
+shared,both,h3.caption,Multimodal,,"Technical heading, model, or named example."
+shared,both,h3.caption,RAG,,"Technical heading, model, or named example."
+shared,both,h3.caption,Anthropic 1P · Bedrock,,"Technical heading, model, or named example."
+shared,both,h3.caption,APE · Reflexion,,"Technical heading, model, or named example."
+shared,both,summary.caption,docx,,Skill package identifier or common technical term.
+shared,both,summary.caption,pptx,,Skill package identifier or common technical term.
+shared,both,summary.caption,xlsx,,Skill package identifier or common technical term.
+shared,both,summary.caption,webapp-testing,,Skill package identifier or common technical term.
+shared,both,summary.caption,web-artifacts-builder,,Skill package identifier or common technical term.
+shared,both,summary.caption,frontend-design,,Skill package identifier or common technical term.
+shared,both,summary.caption,template,,Skill package identifier or common technical term.
+shared,both,summary.caption,slack-gif-creator,,Skill package identifier or common technical term.
+shared,both,summary.caption,internal-comms,,Skill package identifier or common technical term.
+shared,both,summary.caption,canvas-design,,Skill package identifier or common technical term.
+shared,both,summary.caption,mcp-builder,,Skill package identifier or common technical term.
+shared,both,summary.caption,brand-guidelines,,Skill package identifier or common technical term.
+shared,both,summary.caption,academy-guide,,Skill package identifier or common technical term.
+shared,both,summary.caption,claude-api,,Skill package identifier or common technical term.
+shared,both,summary.caption,doc-coauthoring,,Skill package identifier or common technical term.
+shared,both,summary.caption,skill-creator,,Skill package identifier or common technical term.
+shared,both,summary.caption,discernment-nudge,,Skill package identifier or common technical term.
+shared,both,summary.caption,algorithmic-art,,Skill package identifier or common technical term.
+shared,both,summary.caption,theme-factory,,Skill package identifier or common technical term.
+shared,both,summary.caption,pdf,,Skill package identifier or common technical term.
+shared,both,figcaption.caption,A · DiffusionDB · Wang et al. · Stable Diffusion Discord · CC0 1.0,,Source or experiment identifier.
+shared,both,a.caption,MIT,,"Proper name, source title, file name, handle or technical term."
+shared,both,figcaption.caption,Illustrious-XL-v0.1.safetensors (ComfyUI txt2img workflow) · StillDrawn dataset · Aaron Smiles (2026) · CC BY 4.0,,Source or experiment identifier.
+shared,both,figcaption.caption,gemini_2.5_flash · StillDrawn dataset · Aaron Smiles (2026) · CC BY 4.0,,Source or experiment identifier.
+shared,both,label.caption,Visual 25%,,"Standard technical term, endonym, format, product name or common spelling."
+shared,both,a.caption,"J. S. Bach · Aria, BWV 988",,"Proper name, source title, file name, handle or technical term."
+shared,both,figcaption.caption,IMG002-before,,Source or experiment identifier.
+shared,both,figcaption.caption,IMG002,,Source or experiment identifier.
+shared,both,figcaption.caption,IMG134,,Source or experiment identifier.
+shared,both,figcaption.caption,IMG133,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 1400 × 487,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 576 × 768,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 896 × 512,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 960 × 640,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 1280 × 512,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 768 × 1344,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 1088 × 640,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 1024 × 768,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 1400 × 350,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 704 × 704,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 512 × 1024,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 512 × 832,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 1024 × 576,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 512 × 704,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 1024 × 1024,,Source or experiment identifier.
+shared,both,figcaption.caption,Stable Diffusion · 1088 × 512,,Source or experiment identifier.
+shared,both,figcaption.caption,A · Stable Diffusion · 512 × 704,,Source or experiment identifier.
+shared,both,figcaption.caption,B · Stable Diffusion · 512 × 704,,Source or experiment identifier.
+shared,both,figcaption.caption,A · Stable Diffusion · 960 × 512,,Source or experiment identifier.
+shared,both,figcaption.caption,B · Stable Diffusion · 960 × 512,,Source or experiment identifier.
+shared,both,figcaption.caption,A · Stable Diffusion · 1024 × 640,,Source or experiment identifier.
+shared,both,figcaption.caption,B · Stable Diffusion · 1024 × 640,,Source or experiment identifier.
+shared,both,figcaption.caption,B · Stable Diffusion · 896 × 512,,Source or experiment identifier.
+shared,both,figcaption.caption,A · Stable Diffusion · 896 × 512,,Source or experiment identifier.
+shared,both,figcaption.caption,A · Stable Diffusion · 640 × 768,,Source or experiment identifier.
+shared,both,figcaption.caption,B · Stable Diffusion · 640 × 768,,Source or experiment identifier.
+shared,both,figcaption.caption,Sora · 1400 × 933,,Source or experiment identifier.
+shared,both,figcaption.caption,GPT-4o · 1024 × 1024,,Source or experiment identifier.
+shared,both,figcaption.caption,GPT-4o · 933 × 1400,,Source or experiment identifier.

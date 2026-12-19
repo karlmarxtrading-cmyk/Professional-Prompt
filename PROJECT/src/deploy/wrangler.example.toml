@@ -1,0 +1,3 @@
+# Inactive template. Use only at the authorized distribution repository root.
+# Set the actual approved Pages project name there. Keep secrets outside this file.
+pages_build_output_dir = "./website"

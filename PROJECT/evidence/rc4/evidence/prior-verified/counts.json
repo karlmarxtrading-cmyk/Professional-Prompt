@@ -1,0 +1,22 @@
+{
+ "website_sha256": "83f20ad2c6225811501e90265da959d1cef23c64b26901f30bfe98281dd2f5e4",
+ "timestamp": "2026-12-13T12:34:44.045124+00:00",
+ "records": 444,
+ "blocks": 2088,
+ "changed_texts": 464,
+ "counts": {
+  "table": 94,
+  "tr": 727,
+  "th": 284,
+  "td": 1816,
+  "math": 3
+ },
+ "variables": 309,
+ "variable_differences": [],
+ "matched_answers": 38,
+ "reviewed_exercise_blocks": 20,
+ "code": 16,
+ "extension": 712,
+ "intent_differences": [],
+ "build": "83f20ad2c6225811501e90265da959d1cef23c64b26901f30bfe98281dd2f5e4"
+}

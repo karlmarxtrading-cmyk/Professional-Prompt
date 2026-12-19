@@ -1,0 +1,123 @@
+{
+ "checked": "2026-12-17T02:23:07+07:00",
+ "snapshot": "e03a2ed871f8066e391b460d20f796fc9b44b2c449017fad9aa696c3d0fe4f63",
+ "original": 9371,
+ "candidate": 9482,
+ "delta": {
+  "UNCHANGED": 7570,
+  "ADDED": 111,
+  "MODIFIED": 1801
+ },
+ "classified": {
+  "Identical": 7570,
+  "Private review desk index for 936 pairs": 4,
+  "Registry, page shell and chapter integration": 2,
+  "Local content, presentation and search": 108,
+  "Narrow-screen reflow at larger text sizes": 2,
+  "Updated stylesheet version in shell": 1682,
+  "Study path integration and CSS version": 50,
+  "Practice download hashes": 1,
+  "Extend route registry": 1,
+  "Index skill IDs": 2,
+  "Python build compression differs, identical members": 20,
+  "Stylesheet version and project hashes": 40
+ },
+ "stable_assets": {
+  ".webp": 792,
+  ".mp4": 90,
+  ".png": 4,
+  ".txt": 3,
+  ".woff2": 5,
+  ".vtt": 8,
+  ".wav": 3
+ },
+ "verified_zips": [
+  [
+   "website/downloads/VC01.zip",
+   13
+  ],
+  [
+   "website/downloads/VC02.zip",
+   13
+  ],
+  [
+   "website/downloads/VC03.zip",
+   13
+  ],
+  [
+   "website/downloads/VC04.zip",
+   13
+  ],
+  [
+   "website/downloads/VC05.zip",
+   13
+  ],
+  [
+   "website/downloads/VC06.zip",
+   13
+  ],
+  [
+   "website/downloads/VC07.zip",
+   13
+  ],
+  [
+   "website/downloads/VC08.zip",
+   13
+  ],
+  [
+   "website/downloads/VC09.zip",
+   13
+  ],
+  [
+   "website/downloads/VC10.zip",
+   13
+  ],
+  [
+   "website/downloads/VC11.zip",
+   11
+  ],
+  [
+   "website/downloads/VC12.zip",
+   11
+  ],
+  [
+   "website/downloads/VC13.zip",
+   11
+  ],
+  [
+   "website/downloads/VC14.zip",
+   11
+  ],
+  [
+   "website/downloads/VC15.zip",
+   11
+  ],
+  [
+   "website/downloads/VC16.zip",
+   11
+  ],
+  [
+   "website/downloads/VC17.zip",
+   11
+  ],
+  [
+   "website/downloads/VC18.zip",
+   11
+  ],
+  [
+   "website/downloads/VC19.zip",
+   11
+  ],
+  [
+   "website/downloads/VC20.zip",
+   11
+  ]
+ ],
+ "matched_control_counts": 1772,
+ "public_files": 3284,
+ "public_bytes": 150765716,
+ "largest": [
+  6551222,
+  "field/VID017.mp4"
+ ]
+}

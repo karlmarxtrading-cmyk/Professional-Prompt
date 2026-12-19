@@ -1,0 +1,25 @@
+{
+ "trial": "pack1",
+ "started": "2026-12-17T02:45:15+07:00",
+ "ended": "2026-12-17T02:48:22+07:00",
+ "snapshot": "e03a2ed871f8066e391b460d20f796fc9b44b2c449017fad9aa696c3d0fe4f63",
+ "archive_check": {
+  "count": 9734,
+  "unpacked": 1080070040,
+  "free_bytes": 81565310976,
+  "crc": "OK",
+  "names": "safe, unique"
+ },
+ "sha256_readback_files": 9734,
+ "manifest": 9483,
+ "website": 3284,
+ "clean_sha256": "e03a2ed871f8066e391b460d20f796fc9b44b2c449017fad9aa696c3d0fe4f63",
+ "legacy_visits": 58,
+ "learning_checkpoints": 10,
+ "errors": [],
+ "raw": [
+  "pack1-journeys.json",
+  "pack1-learn.json",
+  "pack1-build.log"
+ ]
+}

@@ -1,0 +1,1126 @@
+{
+ "at": "2026-12-17T02:24:18+07:00",
+ "runs": [
+  [
+   "vibe-coding/systems/index.html",
+   320,
+   [],
+   {
+    "width": 320,
+    "scroll": 320,
+    "reduced": true,
+    "controls": [
+     [
+      "A",
+      149,
+      46
+     ],
+     [
+      "A",
+      128,
+      46
+     ],
+     [
+      "BUTTON",
+      145,
+      47
+     ],
+     [
+      "BUTTON",
+      150,
+      47
+     ],
+     [
+      "INPUT",
+      186,
+      49
+     ],
+     [
+      "BUTTON",
+      88,
+      56
+     ]
+    ],
+    "scrolls": [],
+    "double_font_width": 320
+   }
+  ],
+  [
+   "vibe-coding/systems/start/index.html",
+   320,
+   [
+    "SUMMARY",
+    470.125,
+    250,
+    66.640625,
+    "solid",
+    "3px",
+    true
+   ],
+   {
+    "width": 320,
+    "scroll": 320,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      252,
+      48
+     ],
+     [
+      "SUMMARY",
+      250,
+      67
+     ],
+     [
+      "BUTTON",
+      284,
+      46
+     ],
+     [
+      "A",
+      284,
+      46
+     ],
+     [
+      "A",
+      284,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      282,
+      480
+     ]
+    ],
+    "double_font_width": 320
+   }
+  ],
+  [
+   "vibe-coding/systems/examples/index.html",
+   320,
+   [],
+   {
+    "width": 320,
+    "scroll": 320,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      252,
+      48
+     ],
+     [
+      "BUTTON",
+      284,
+      44
+     ],
+     [
+      "SUMMARY",
+      250,
+      67
+     ],
+     [
+      "BUTTON",
+      284,
+      46
+     ],
+     [
+      "A",
+      284,
+      46
+     ],
+     [
+      "A",
+      284,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      282,
+      623
+     ],
+     [
+      0,
+      282,
+      480
+     ]
+    ],
+    "double_font_width": 320
+   }
+  ],
+  [
+   "vibe-coding/systems/g/index.html",
+   320,
+   [],
+   {
+    "width": 320,
+    "scroll": 320,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      252,
+      48
+     ],
+     [
+      "SUMMARY",
+      250,
+      67
+     ],
+     [
+      "BUTTON",
+      284,
+      46
+     ],
+     [
+      "A",
+      284,
+      46
+     ],
+     [
+      "A",
+      284,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      282,
+      656
+     ],
+     [
+      0,
+      282,
+      656
+     ],
+     [
+      0,
+      282,
+      656
+     ],
+     [
+      0,
+      282,
+      656
+     ],
+     [
+      0,
+      282,
+      656
+     ],
+     [
+      0,
+      282,
+      656
+     ]
+    ],
+    "double_font_width": 320
+   }
+  ],
+  [
+   "en/vibe-coding/systems/index.html",
+   390,
+   [],
+   {
+    "width": 390,
+    "scroll": 390,
+    "reduced": true,
+    "controls": [
+     [
+      "A",
+      155,
+      46
+     ],
+     [
+      "A",
+      140,
+      46
+     ],
+     [
+      "BUTTON",
+      159,
+      47
+     ],
+     [
+      "BUTTON",
+      166,
+      47
+     ],
+     [
+      "INPUT",
+      264,
+      49
+     ],
+     [
+      "BUTTON",
+      81,
+      56
+     ]
+    ],
+    "scrolls": [],
+    "double_font_width": 390
+   }
+  ],
+  [
+   "en/vibe-coding/systems/start/index.html",
+   390,
+   [
+    "SUMMARY",
+    419.75,
+    320,
+    66.640625,
+    "solid",
+    "3px",
+    true
+   ],
+   {
+    "width": 390,
+    "scroll": 390,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      322,
+      48
+     ],
+     [
+      "SUMMARY",
+      320,
+      67
+     ],
+     [
+      "BUTTON",
+      354,
+      46
+     ],
+     [
+      "A",
+      354,
+      46
+     ],
+     [
+      "A",
+      354,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      352,
+      480
+     ]
+    ],
+    "double_font_width": 390
+   }
+  ],
+  [
+   "en/vibe-coding/systems/examples/index.html",
+   390,
+   [],
+   {
+    "width": 390,
+    "scroll": 390,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      322,
+      48
+     ],
+     [
+      "BUTTON",
+      354,
+      44
+     ],
+     [
+      "SUMMARY",
+      320,
+      67
+     ],
+     [
+      "BUTTON",
+      354,
+      46
+     ],
+     [
+      "A",
+      354,
+      46
+     ],
+     [
+      "A",
+      354,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      352,
+      623
+     ],
+     [
+      0,
+      352,
+      480
+     ]
+    ],
+    "double_font_width": 390
+   }
+  ],
+  [
+   "en/vibe-coding/systems/g/index.html",
+   390,
+   [],
+   {
+    "width": 390,
+    "scroll": 390,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      322,
+      48
+     ],
+     [
+      "SUMMARY",
+      320,
+      67
+     ],
+     [
+      "BUTTON",
+      354,
+      46
+     ],
+     [
+      "A",
+      354,
+      46
+     ],
+     [
+      "A",
+      354,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      352,
+      656
+     ],
+     [
+      0,
+      352,
+      656
+     ],
+     [
+      0,
+      352,
+      656
+     ],
+     [
+      0,
+      352,
+      656
+     ],
+     [
+      0,
+      352,
+      656
+     ],
+     [
+      0,
+      352,
+      656
+     ]
+    ],
+    "double_font_width": 390
+   }
+  ],
+  [
+   "vibe-coding/systems/index.html",
+   768,
+   [],
+   {
+    "width": 768,
+    "scroll": 768,
+    "reduced": true,
+    "controls": [
+     [
+      "A",
+      149,
+      46
+     ],
+     [
+      "A",
+      128,
+      46
+     ],
+     [
+      "BUTTON",
+      150,
+      48
+     ],
+     [
+      "BUTTON",
+      156,
+      48
+     ],
+     [
+      "INPUT",
+      602,
+      50
+     ],
+     [
+      "BUTTON",
+      88,
+      57
+     ]
+    ],
+    "scrolls": [],
+    "double_font_width": 768
+   }
+  ],
+  [
+   "vibe-coding/systems/start/index.html",
+   768,
+   [
+    "SUMMARY",
+    395.46875,
+    649.3125,
+    66.640625,
+    "solid",
+    "3px",
+    true
+   ],
+   {
+    "width": 768,
+    "scroll": 768,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      668,
+      48
+     ],
+     [
+      "SUMMARY",
+      649,
+      67
+     ],
+     [
+      "BUTTON",
+      142,
+      46
+     ],
+     [
+      "A",
+      117,
+      46
+     ],
+     [
+      "A",
+      102,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      698,
+      698
+     ]
+    ],
+    "double_font_width": 768
+   }
+  ],
+  [
+   "vibe-coding/systems/examples/index.html",
+   768,
+   [],
+   {
+    "width": 768,
+    "scroll": 768,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      668,
+      48
+     ],
+     [
+      "BUTTON",
+      104,
+      44
+     ],
+     [
+      "SUMMARY",
+      649,
+      67
+     ],
+     [
+      "BUTTON",
+      142,
+      46
+     ],
+     [
+      "A",
+      117,
+      46
+     ],
+     [
+      "A",
+      102,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      698,
+      698
+     ],
+     [
+      0,
+      698,
+      698
+     ]
+    ],
+    "double_font_width": 768
+   }
+  ],
+  [
+   "vibe-coding/systems/g/index.html",
+   768,
+   [],
+   {
+    "width": 768,
+    "scroll": 768,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      668,
+      48
+     ],
+     [
+      "SUMMARY",
+      649,
+      67
+     ],
+     [
+      "BUTTON",
+      142,
+      46
+     ],
+     [
+      "A",
+      117,
+      46
+     ],
+     [
+      "A",
+      102,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      698,
+      752
+     ],
+     [
+      0,
+      698,
+      752
+     ],
+     [
+      0,
+      698,
+      752
+     ],
+     [
+      0,
+      698,
+      752
+     ],
+     [
+      0,
+      698,
+      752
+     ],
+     [
+      0,
+      698,
+      752
+     ]
+    ],
+    "double_font_width": 768
+   }
+  ],
+  [
+   "en/vibe-coding/systems/index.html",
+   1024,
+   [],
+   {
+    "width": 1024,
+    "scroll": 1024,
+    "reduced": true,
+    "controls": [
+     [
+      "A",
+      155,
+      46
+     ],
+     [
+      "A",
+      140,
+      46
+     ],
+     [
+      "BUTTON",
+      166,
+      49
+     ],
+     [
+      "BUTTON",
+      174,
+      49
+     ],
+     [
+      "INPUT",
+      678,
+      50
+     ],
+     [
+      "BUTTON",
+      81,
+      58
+     ]
+    ],
+    "scrolls": [],
+    "double_font_width": 1024
+   }
+  ],
+  [
+   "en/vibe-coding/systems/start/index.html",
+   1024,
+   [
+    "SUMMARY",
+    411.125,
+    566.359375,
+    66.640625,
+    "solid",
+    "3px",
+    true
+   ],
+   {
+    "width": 1024,
+    "scroll": 1024,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      191,
+      48
+     ],
+     [
+      "SUMMARY",
+      566,
+      67
+     ],
+     [
+      "BUTTON",
+      152,
+      46
+     ],
+     [
+      "A",
+      121,
+      46
+     ],
+     [
+      "A",
+      92,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      632,
+      632
+     ]
+    ],
+    "double_font_width": 1024
+   }
+  ],
+  [
+   "en/vibe-coding/systems/examples/index.html",
+   1024,
+   [],
+   {
+    "width": 1024,
+    "scroll": 1024,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      191,
+      48
+     ],
+     [
+      "BUTTON",
+      109,
+      44
+     ],
+     [
+      "SUMMARY",
+      566,
+      67
+     ],
+     [
+      "BUTTON",
+      152,
+      46
+     ],
+     [
+      "A",
+      121,
+      46
+     ],
+     [
+      "A",
+      92,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      632,
+      632
+     ],
+     [
+      0,
+      632,
+      632
+     ]
+    ],
+    "double_font_width": 1024
+   }
+  ],
+  [
+   "en/vibe-coding/systems/g/index.html",
+   1024,
+   [],
+   {
+    "width": 1024,
+    "scroll": 1024,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      191,
+      48
+     ],
+     [
+      "SUMMARY",
+      566,
+      67
+     ],
+     [
+      "BUTTON",
+      152,
+      46
+     ],
+     [
+      "A",
+      121,
+      46
+     ],
+     [
+      "A",
+      92,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      632,
+      752
+     ],
+     [
+      0,
+      632,
+      752
+     ],
+     [
+      0,
+      632,
+      752
+     ],
+     [
+      0,
+      632,
+      752
+     ],
+     [
+      0,
+      632,
+      752
+     ],
+     [
+      0,
+      632,
+      752
+     ]
+    ],
+    "double_font_width": 1024
+   }
+  ],
+  [
+   "vibe-coding/systems/index.html",
+   1440,
+   [],
+   {
+    "width": 1440,
+    "scroll": 1440,
+    "reduced": true,
+    "controls": [
+     [
+      "A",
+      149,
+      46
+     ],
+     [
+      "A",
+      128,
+      46
+     ],
+     [
+      "BUTTON",
+      152,
+      49
+     ],
+     [
+      "BUTTON",
+      158,
+      49
+     ],
+     [
+      "INPUT",
+      670,
+      50
+     ],
+     [
+      "BUTTON",
+      88,
+      58
+     ]
+    ],
+    "scrolls": [],
+    "double_font_width": 1440
+   }
+  ],
+  [
+   "vibe-coding/systems/start/index.html",
+   1440,
+   [
+    "SUMMARY",
+    421.96875,
+    693.09375,
+    71.28125,
+    "solid",
+    "3px",
+    true
+   ],
+   {
+    "width": 1440,
+    "scroll": 1440,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      271,
+      48
+     ],
+     [
+      "SUMMARY",
+      693,
+      71
+     ],
+     [
+      "BUTTON",
+      142,
+      46
+     ],
+     [
+      "A",
+      117,
+      46
+     ],
+     [
+      "A",
+      102,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      760,
+      760
+     ]
+    ],
+    "double_font_width": 1440
+   }
+  ],
+  [
+   "vibe-coding/systems/examples/index.html",
+   1440,
+   [],
+   {
+    "width": 1440,
+    "scroll": 1440,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      271,
+      48
+     ],
+     [
+      "BUTTON",
+      104,
+      44
+     ],
+     [
+      "SUMMARY",
+      693,
+      71
+     ],
+     [
+      "BUTTON",
+      142,
+      46
+     ],
+     [
+      "A",
+      117,
+      46
+     ],
+     [
+      "A",
+      102,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      760,
+      760
+     ],
+     [
+      0,
+      760,
+      760
+     ]
+    ],
+    "double_font_width": 1440
+   }
+  ],
+  [
+   "vibe-coding/systems/g/index.html",
+   1440,
+   [],
+   {
+    "width": 1440,
+    "scroll": 1440,
+    "reduced": true,
+    "controls": [
+     [
+      "SUMMARY",
+      271,
+      48
+     ],
+     [
+      "SUMMARY",
+      693,
+      71
+     ],
+     [
+      "BUTTON",
+      142,
+      46
+     ],
+     [
+      "A",
+      117,
+      46
+     ],
+     [
+      "A",
+      102,
+      46
+     ]
+    ],
+    "scrolls": [
+     [
+      0,
+      760,
+      760
+     ],
+     [
+      0,
+      760,
+      760
+     ],
+     [
+      0,
+      760,
+      760
+     ],
+     [
+      0,
+      760,
+      760
+     ],
+     [
+      0,
+      760,
+      760
+     ],
+     [
+      0,
+      760,
+      760
+     ]
+    ],
+    "double_font_width": 1440
+   }
+  ]
+ ],
+ "axe": {
+  "kb-320-SX.png": [],
+  "kb-320-SX-start.png": [],
+  "kb-320-SX-examples.png": [],
+  "kb-320-SX-G.png": [],
+  "kb-1024-SX.png": [],
+  "kb-1024-SX-start.png": [],
+  "kb-1024-SX-examples.png": [],
+  "kb-1024-SX-G.png": []
+ },
+ "errors": []
+}

@@ -1,0 +1,4962 @@
+{
+ "website_sha256": "fa30417d4153f482fa63db3e1ee80915efd4e21e0cf0d205a607b5526009ac78",
+ "baseline": "92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0",
+ "started": "2026-12-13T23:45:58.924871+00:00",
+ "completed": "2026-12-13T23:47:55.844025+00:00",
+ "browser": "159.0.8154.6",
+ "system": "Windows-10-10.0.19045-SP0",
+ "errors": [],
+ "summary": [
+  {
+   "language": "id",
+   "cache": "cold",
+   "group": "before",
+   "cls": 0.014345733759714964,
+   "lcp": 720.0,
+   "blocks": 0.0,
+   "blockingMs": 0.0,
+   "domReady": 714.8499994277954,
+   "htmlBytes": 82813.0,
+   "transfer": 239441.0,
+   "requests": 14.0,
+   "cacheCandidates": 0.0,
+   "elements": 1279.0,
+   "choices": 36.0,
+   "exercises": 21.0,
+   "LayoutCount": 6.0,
+   "LayoutDuration": 0.3186725,
+   "RecalcStyleCount": 6.0,
+   "RecalcStyleDuration": 0.0753245,
+   "ScriptDuration": 0.0146105,
+   "TaskDuration": 0.610196,
+   "JSHeapUsedSize": 903544.0,
+   "Nodes": 3379.0
+  },
+  {
+   "language": "id",
+   "cache": "cold",
+   "group": "after",
+   "cls": 0.014345733759714964,
+   "lcp": 668.0,
+   "blocks": 0.0,
+   "blockingMs": 0.0,
+   "domReady": 659.7999997138977,
+   "htmlBytes": 82690.0,
+   "transfer": 233363.0,
+   "requests": 12.0,
+   "cacheCandidates": 0.0,
+   "elements": 1277.0,
+   "choices": 36.0,
+   "exercises": 21.0,
+   "LayoutCount": 5.0,
+   "LayoutDuration": 0.3153585,
+   "RecalcStyleCount": 6.0,
+   "RecalcStyleDuration": 0.07588400000000001,
+   "ScriptDuration": 0.008868000000000001,
+   "TaskDuration": 0.59328,
+   "JSHeapUsedSize": 844480.0,
+   "Nodes": 3377.0
+  },
+  {
+   "language": "id",
+   "cache": "revisit",
+   "group": "before",
+   "cls": 0.0,
+   "lcp": 192.0,
+   "blocks": 1.0,
+   "blockingMs": 25.0,
+   "domReady": 202.15000009536743,
+   "htmlBytes": 0.0,
+   "transfer": 0.0,
+   "requests": 14.0,
+   "cacheCandidates": 13.0,
+   "elements": 1279.0,
+   "choices": 36.0,
+   "exercises": 21.0,
+   "LayoutCount": 3.0,
+   "LayoutDuration": 0.0549895,
+   "RecalcStyleCount": 4.0,
+   "RecalcStyleDuration": 0.029900999999999997,
+   "ScriptDuration": 0.008581,
+   "TaskDuration": 0.170682,
+   "JSHeapUsedSize": 1811580.0,
+   "Nodes": 6797.0
+  },
+  {
+   "language": "id",
+   "cache": "revisit",
+   "group": "after",
+   "cls": 0.00520098533558895,
+   "lcp": 168.0,
+   "blocks": 0.0,
+   "blockingMs": 0.0,
+   "domReady": 134.24999952316284,
+   "htmlBytes": 0.0,
+   "transfer": 0.0,
+   "requests": 12.0,
+   "cacheCandidates": 11.0,
+   "elements": 1277.0,
+   "choices": 36.0,
+   "exercises": 21.0,
+   "LayoutCount": 2.0,
+   "LayoutDuration": 0.039823,
+   "RecalcStyleCount": 3.0,
+   "RecalcStyleDuration": 0.030742,
+   "ScriptDuration": 0.0030905000000000004,
+   "TaskDuration": 0.146529,
+   "JSHeapUsedSize": 1475546.0,
+   "Nodes": 6776.0
+  },
+  {
+   "language": "en",
+   "cache": "cold",
+   "group": "before",
+   "cls": 0.005140335027672229,
+   "lcp": 882.0,
+   "blocks": 0.0,
+   "blockingMs": 0.0,
+   "domReady": 868.9499998092651,
+   "htmlBytes": 80529.0,
+   "transfer": 237157.0,
+   "requests": 14.0,
+   "cacheCandidates": 0.0,
+   "elements": 1279.0,
+   "choices": 36.0,
+   "exercises": 21.0,
+   "LayoutCount": 6.0,
+   "LayoutDuration": 0.33597699999999997,
+   "RecalcStyleCount": 6.0,
+   "RecalcStyleDuration": 0.080767,
+   "ScriptDuration": 0.013091499999999999,
+   "TaskDuration": 0.6037905,
+   "JSHeapUsedSize": 891714.0,
+   "Nodes": 3379.0
+  },
+  {
+   "language": "en",
+   "cache": "cold",
+   "group": "after",
+   "cls": 0.005140335027672229,
+   "lcp": 732.0,
+   "blocks": 0.0,
+   "blockingMs": 0.0,
+   "domReady": 712.2500004768372,
+   "htmlBytes": 80400.0,
+   "transfer": 231073.0,
+   "requests": 12.0,
+   "cacheCandidates": 0.0,
+   "elements": 1277.0,
+   "choices": 36.0,
+   "exercises": 21.0,
+   "LayoutCount": 5.0,
+   "LayoutDuration": 0.3438045,
+   "RecalcStyleCount": 6.0,
+   "RecalcStyleDuration": 0.0713815,
+   "ScriptDuration": 0.011535,
+   "TaskDuration": 0.647229,
+   "JSHeapUsedSize": 844502.0,
+   "Nodes": 3377.0
+  },
+  {
+   "language": "en",
+   "cache": "revisit",
+   "group": "before",
+   "cls": 0.0,
+   "lcp": 150.0,
+   "blocks": 0.0,
+   "blockingMs": 0.0,
+   "domReady": 128.7000002861023,
+   "htmlBytes": 0.0,
+   "transfer": 0.0,
+   "requests": 14.0,
+   "cacheCandidates": 13.0,
+   "elements": 1279.0,
+   "choices": 36.0,
+   "exercises": 21.0,
+   "LayoutCount": 3.0,
+   "LayoutDuration": 0.0341995,
+   "RecalcStyleCount": 4.0,
+   "RecalcStyleDuration": 0.0228095,
+   "ScriptDuration": 0.0071015,
+   "TaskDuration": 0.13190400000000002,
+   "JSHeapUsedSize": 1798124.0,
+   "Nodes": 6796.5
+  },
+  {
+   "language": "en",
+   "cache": "revisit",
+   "group": "after",
+   "cls": 0.0,
+   "lcp": 150.0,
+   "blocks": 0.0,
+   "blockingMs": 0.0,
+   "domReady": 85.7999997138977,
+   "htmlBytes": 0.0,
+   "transfer": 0.0,
+   "requests": 12.0,
+   "cacheCandidates": 11.0,
+   "elements": 1277.0,
+   "choices": 36.0,
+   "exercises": 21.0,
+   "LayoutCount": 1.0,
+   "LayoutDuration": 0.0253515,
+   "RecalcStyleCount": 2.0,
+   "RecalcStyleDuration": 0.019693500000000003,
+   "ScriptDuration": 0.0026645,
+   "TaskDuration": 0.1059585,
+   "JSHeapUsedSize": 1474888.0,
+   "Nodes": 6762.0
+  }
+ ],
+ "samples": [
+  {
+   "group": "before",
+   "cache": "cold",
+   "width": 390,
+   "language": "id",
+   "iteration": 1,
+   "metrics": {
+    "cls": 0.014345733759714964,
+    "lcp": 1056,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 1054.8000001907349,
+    "htmlBytes": 82813,
+    "transfer": 239441,
+    "requests": 14,
+    "cacheCandidates": 0,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 6,
+    "LayoutDuration": 0.28167,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.078013,
+    "ScriptDuration": 0.012389,
+    "TaskDuration": 0.546537,
+    "JSHeapUsedSize": 883976,
+    "Nodes": 3379
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 243.69999980926514
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1156,
+     "duration": 351.5999994277954
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 49.69999980926514
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 91.09999942779541
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21582,
+     "duration": 159.60000038146973
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 2260,
+     "duration": 190.69999980926514
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 10982,
+     "duration": 247.30000019073486
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 1996,
+     "duration": 282.6000003814697
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 5230,
+     "duration": 339.69999980926514
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 438
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 345.80000019073486
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 379.6000003814697
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 473.80000019073486
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "revisit",
+   "width": 390,
+   "language": "id",
+   "iteration": 1,
+   "metrics": {
+    "cls": 0,
+    "lcp": 236,
+    "blocks": 1,
+    "blockingMs": 66,
+    "domReady": 228.5,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 14,
+    "cacheCandidates": 13,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 3,
+    "LayoutDuration": 0.08945,
+    "RecalcStyleCount": 4,
+    "RecalcStyleDuration": 0.025866,
+    "ScriptDuration": 0.00645,
+    "TaskDuration": 0.172759,
+    "JSHeapUsedSize": 1811600,
+    "Nodes": 6797
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "cold",
+   "width": 390,
+   "language": "id",
+   "iteration": 1,
+   "metrics": {
+    "cls": 0.014345733759714964,
+    "lcp": 684,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 673.8999996185303,
+    "htmlBytes": 82690,
+    "transfer": 233363,
+    "requests": 12,
+    "cacheCandidates": 0,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 5,
+    "LayoutDuration": 0.317031,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.097849,
+    "ScriptDuration": 0.009601,
+    "TaskDuration": 0.61697,
+    "JSHeapUsedSize": 790372,
+    "Nodes": 3377
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 44.20000076293945
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1204,
+     "duration": 92.69999980926514
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 60.30000019073486
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 107.70000076293945
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21757,
+     "duration": 119.29999923706055
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 12096,
+     "duration": 156.4000005722046
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 2194,
+     "duration": 285.80000019073486
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 313.6000003814697
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 652.3999996185303
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 495.5
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 327.80000019073486
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "revisit",
+   "width": 390,
+   "language": "id",
+   "iteration": 1,
+   "metrics": {
+    "cls": 0.0104019706711779,
+    "lcp": 160,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 148.19999980926514,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 12,
+    "cacheCandidates": 11,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 3,
+    "LayoutDuration": 0.042239,
+    "RecalcStyleCount": 4,
+    "RecalcStyleDuration": 0.038917,
+    "ScriptDuration": 0.00264,
+    "TaskDuration": 0.163074,
+    "JSHeapUsedSize": 1421708,
+    "Nodes": 6790
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "cold",
+   "width": 390,
+   "language": "id",
+   "iteration": 2,
+   "metrics": {
+    "cls": 0.014345733759714964,
+    "lcp": 1124,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 1113,
+    "htmlBytes": 82690,
+    "transfer": 233363,
+    "requests": 12,
+    "cacheCandidates": 0,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 6,
+    "LayoutDuration": 0.283826,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.106949,
+    "ScriptDuration": 0.010367,
+    "TaskDuration": 0.595572,
+    "JSHeapUsedSize": 844456,
+    "Nodes": 3377
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 27.5
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1204,
+     "duration": 124.10000038146973
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 78.40000057220459
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 340.1000003814697
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21757,
+     "duration": 506.79999923706055
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 12096,
+     "duration": 527.8000001907349
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 2194,
+     "duration": 849.3999996185303
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 961.1000003814697
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 470.30000019073486
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 500.20000076293945
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 869.7000007629395
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "revisit",
+   "width": 390,
+   "language": "id",
+   "iteration": 2,
+   "metrics": {
+    "cls": 0,
+    "lcp": 196,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 121.30000019073486,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 12,
+    "cacheCandidates": 11,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 2,
+    "LayoutDuration": 0.020873,
+    "RecalcStyleCount": 3,
+    "RecalcStyleDuration": 0.02107,
+    "ScriptDuration": 0.003911,
+    "TaskDuration": 0.151334,
+    "JSHeapUsedSize": 1473924,
+    "Nodes": 6760
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "cold",
+   "width": 390,
+   "language": "id",
+   "iteration": 2,
+   "metrics": {
+    "cls": 0.014345733759714964,
+    "lcp": 680,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 673.5999994277954,
+    "htmlBytes": 82813,
+    "transfer": 239441,
+    "requests": 14,
+    "cacheCandidates": 0,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 6,
+    "LayoutDuration": 0.322322,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.08808,
+    "ScriptDuration": 0.013741,
+    "TaskDuration": 0.720719,
+    "JSHeapUsedSize": 903544,
+    "Nodes": 3379
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 30.100000381469727
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1156,
+     "duration": 41
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 45.90000057220459
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 112.39999961853027
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21582,
+     "duration": 114.79999923706055
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 2260,
+     "duration": 146.5
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 10982,
+     "duration": 246.5
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 1996,
+     "duration": 339.69999980926514
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 5230,
+     "duration": 470.69999980926514
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 544.6999998092651
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 413.19999980926514
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 497.3999996185303
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 535
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "revisit",
+   "width": 390,
+   "language": "id",
+   "iteration": 2,
+   "metrics": {
+    "cls": 0,
+    "lcp": 220,
+    "blocks": 1,
+    "blockingMs": 43,
+    "domReady": 206,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 14,
+    "cacheCandidates": 13,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 3,
+    "LayoutDuration": 0.062199,
+    "RecalcStyleCount": 4,
+    "RecalcStyleDuration": 0.031537,
+    "ScriptDuration": 0.009458,
+    "TaskDuration": 0.164286,
+    "JSHeapUsedSize": 1811248,
+    "Nodes": 6797
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "cold",
+   "width": 390,
+   "language": "id",
+   "iteration": 3,
+   "metrics": {
+    "cls": 0.014345733759714964,
+    "lcp": 760,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 756.0999994277954,
+    "htmlBytes": 82813,
+    "transfer": 239441,
+    "requests": 14,
+    "cacheCandidates": 0,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 6,
+    "LayoutDuration": 0.361532,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.09654,
+    "ScriptDuration": 0.012197,
+    "TaskDuration": 0.637557,
+    "JSHeapUsedSize": 903532,
+    "Nodes": 3379
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 46.30000019073486
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1156,
+     "duration": 38
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 74.09999942779541
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 131.30000019073486
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21582,
+     "duration": 181.89999961853027
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 2260,
+     "duration": 240
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 10982,
+     "duration": 253.5
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 1996,
+     "duration": 305.30000019073486
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 5230,
+     "duration": 422
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 482.6000003814697
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 502.0999994277954
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 400.30000019073486
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 330.9000005722046
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "revisit",
+   "width": 390,
+   "language": "id",
+   "iteration": 3,
+   "metrics": {
+    "cls": 0.0104019706711779,
+    "lcp": 180,
+    "blocks": 1,
+    "blockingMs": 8,
+    "domReady": 238.5999994277954,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 14,
+    "cacheCandidates": 13,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 4,
+    "LayoutDuration": 0.059481,
+    "RecalcStyleCount": 5,
+    "RecalcStyleDuration": 0.030173,
+    "ScriptDuration": 0.013457,
+    "TaskDuration": 0.198806,
+    "JSHeapUsedSize": 1813240,
+    "Nodes": 6797
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "cold",
+   "width": 390,
+   "language": "id",
+   "iteration": 3,
+   "metrics": {
+    "cls": 0.014345733759714964,
+    "lcp": 652,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 645.6999998092651,
+    "htmlBytes": 82690,
+    "transfer": 233363,
+    "requests": 12,
+    "cacheCandidates": 0,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 5,
+    "LayoutDuration": 0.313686,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.07132,
+    "ScriptDuration": 0.007529,
+    "TaskDuration": 0.536249,
+    "JSHeapUsedSize": 844468,
+    "Nodes": 3377
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 47.80000019073486
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1204,
+     "duration": 62.19999980926514
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 50.39999961853027
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 74.10000038146973
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21757,
+     "duration": 165
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 12096,
+     "duration": 170.20000076293945
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 2194,
+     "duration": 201.30000019073486
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 228.60000038146973
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 359.8999996185303
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 357
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 374.3999996185303
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "revisit",
+   "width": 390,
+   "language": "id",
+   "iteration": 3,
+   "metrics": {
+    "cls": 0,
+    "lcp": 224,
+    "blocks": 1,
+    "blockingMs": 13,
+    "domReady": 141.89999961853027,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 12,
+    "cacheCandidates": 11,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 1,
+    "LayoutDuration": 0.037777,
+    "RecalcStyleCount": 2,
+    "RecalcStyleDuration": 0.02157,
+    "ScriptDuration": 0.003079,
+    "TaskDuration": 0.123745,
+    "JSHeapUsedSize": 1475600,
+    "Nodes": 6762
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "cold",
+   "width": 390,
+   "language": "id",
+   "iteration": 4,
+   "metrics": {
+    "cls": 0.014345733759714964,
+    "lcp": 528,
+    "blocks": 1,
+    "blockingMs": 0,
+    "domReady": 526.1000003814697,
+    "htmlBytes": 82690,
+    "transfer": 233363,
+    "requests": 12,
+    "cacheCandidates": 0,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 5,
+    "LayoutDuration": 0.333352,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.072534,
+    "ScriptDuration": 0.007624,
+    "TaskDuration": 0.590988,
+    "JSHeapUsedSize": 845728,
+    "Nodes": 3377
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 37.5
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1204,
+     "duration": 54.5
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 34.30000019073486
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 48.30000019073486
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21757,
+     "duration": 81.89999961853027
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 12096,
+     "duration": 118.19999980926514
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 2194,
+     "duration": 123.19999980926514
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 148
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 321.5999994277954
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 394.29999923706055
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 353.0999994277954
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "revisit",
+   "width": 390,
+   "language": "id",
+   "iteration": 4,
+   "metrics": {
+    "cls": 0,
+    "lcp": 176,
+    "blocks": 1,
+    "blockingMs": 20,
+    "domReady": 80,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 12,
+    "cacheCandidates": 11,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 1,
+    "LayoutDuration": 0.040011,
+    "RecalcStyleCount": 2,
+    "RecalcStyleDuration": 0.027593,
+    "ScriptDuration": 0.00281,
+    "TaskDuration": 0.124192,
+    "JSHeapUsedSize": 1475492,
+    "Nodes": 6762
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "cold",
+   "width": 390,
+   "language": "id",
+   "iteration": 4,
+   "metrics": {
+    "cls": 0.014345733759714964,
+    "lcp": 524,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 520.4000005722046,
+    "htmlBytes": 82813,
+    "transfer": 239441,
+    "requests": 14,
+    "cacheCandidates": 0,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 6,
+    "LayoutDuration": 0.365408,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.072633,
+    "ScriptDuration": 0.016315,
+    "TaskDuration": 0.639622,
+    "JSHeapUsedSize": 903556,
+    "Nodes": 3379
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 79.19999980926514
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1156,
+     "duration": 53.89999961853027
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 44.5
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 35.29999923706055
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21582,
+     "duration": 49.69999980926514
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 2260,
+     "duration": 62
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 10982,
+     "duration": 65.09999942779541
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 1996,
+     "duration": 75.30000019073486
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 5230,
+     "duration": 93.80000019073486
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 106.89999961853027
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 498.9000005722046
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 358.80000019073486
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 288.5
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "revisit",
+   "width": 390,
+   "language": "id",
+   "iteration": 4,
+   "metrics": {
+    "cls": 0,
+    "lcp": 152,
+    "blocks": 1,
+    "blockingMs": 26,
+    "domReady": 142,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 14,
+    "cacheCandidates": 13,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 3,
+    "LayoutDuration": 0.047312,
+    "RecalcStyleCount": 4,
+    "RecalcStyleDuration": 0.027375,
+    "ScriptDuration": 0.007704,
+    "TaskDuration": 0.145081,
+    "JSHeapUsedSize": 1811268,
+    "Nodes": 6795
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "cold",
+   "width": 390,
+   "language": "id",
+   "iteration": 5,
+   "metrics": {
+    "cls": 0.014345733759714964,
+    "lcp": 608,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 605.0999994277954,
+    "htmlBytes": 82813,
+    "transfer": 239441,
+    "requests": 14,
+    "cacheCandidates": 0,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 6,
+    "LayoutDuration": 0.303514,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.072636,
+    "ScriptDuration": 0.019544,
+    "TaskDuration": 0.562636,
+    "JSHeapUsedSize": 903544,
+    "Nodes": 3379
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 32.10000038146973
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1156,
+     "duration": 50.19999980926514
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 150.9000005722046
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 131
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21582,
+     "duration": 63.80000019073486
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 2260,
+     "duration": 197.60000038146973
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 10982,
+     "duration": 198.19999980926514
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 1996,
+     "duration": 211
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 5230,
+     "duration": 236.19999980926514
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 237.30000019073486
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 399.19999980926514
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 341.79999923706055
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 286.5999994277954
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "revisit",
+   "width": 390,
+   "language": "id",
+   "iteration": 5,
+   "metrics": {
+    "cls": 0,
+    "lcp": 204,
+    "blocks": 1,
+    "blockingMs": 24,
+    "domReady": 198.30000019073486,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 14,
+    "cacheCandidates": 13,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 3,
+    "LayoutDuration": 0.045505,
+    "RecalcStyleCount": 4,
+    "RecalcStyleDuration": 0.029629,
+    "ScriptDuration": 0.012864,
+    "TaskDuration": 0.177193,
+    "JSHeapUsedSize": 1811560,
+    "Nodes": 6797
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "cold",
+   "width": 390,
+   "language": "id",
+   "iteration": 5,
+   "metrics": {
+    "cls": 0.014345733759714964,
+    "lcp": 980,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 972.1000003814697,
+    "htmlBytes": 82690,
+    "transfer": 233363,
+    "requests": 12,
+    "cacheCandidates": 0,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 5,
+    "LayoutDuration": 0.777752,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.079234,
+    "ScriptDuration": 0.011427,
+    "TaskDuration": 1.05349,
+    "JSHeapUsedSize": 844492,
+    "Nodes": 3377
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 58.19999980926514
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1204,
+     "duration": 62.69999980926514
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 28.300000190734863
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 52.5
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21757,
+     "duration": 107.39999961853027
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 12096,
+     "duration": 142.5999994277954
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 2194,
+     "duration": 168.10000038146973
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 167.10000038146973
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 906.3999996185303
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 780.3999996185303
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 780.1999998092651
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "revisit",
+   "width": 390,
+   "language": "id",
+   "iteration": 5,
+   "metrics": {
+    "cls": 0.0104019706711779,
+    "lcp": 136,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 126.59999942779541,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 12,
+    "cacheCandidates": 11,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 2,
+    "LayoutDuration": 0.039635,
+    "RecalcStyleCount": 3,
+    "RecalcStyleDuration": 0.033891,
+    "ScriptDuration": 0.003102,
+    "TaskDuration": 0.141724,
+    "JSHeapUsedSize": 1475640,
+    "Nodes": 6790
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "cold",
+   "width": 390,
+   "language": "id",
+   "iteration": 6,
+   "metrics": {
+    "cls": 0.014345733759714964,
+    "lcp": 456,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 453.5,
+    "htmlBytes": 82690,
+    "transfer": 233363,
+    "requests": 12,
+    "cacheCandidates": 0,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 5,
+    "LayoutDuration": 0.302564,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.071571,
+    "ScriptDuration": 0.008135,
+    "TaskDuration": 0.553148,
+    "JSHeapUsedSize": 844492,
+    "Nodes": 3377
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 43.10000038146973
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1204,
+     "duration": 67.5
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 22.09999942779541
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 40.29999923706055
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21757,
+     "duration": 44.30000019073486
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 12096,
+     "duration": 56.60000038146973
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 2194,
+     "duration": 86.09999942779541
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 92.5
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 560.2000007629395
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 475.3999996185303
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 336.5
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "revisit",
+   "width": 390,
+   "language": "id",
+   "iteration": 6,
+   "metrics": {
+    "cls": 0.0104019706711779,
+    "lcp": 152,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 151.69999980926514,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 12,
+    "cacheCandidates": 11,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 2,
+    "LayoutDuration": 0.052417,
+    "RecalcStyleCount": 3,
+    "RecalcStyleDuration": 0.038974,
+    "ScriptDuration": 0.004523,
+    "TaskDuration": 0.178917,
+    "JSHeapUsedSize": 1475640,
+    "Nodes": 6791
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "cold",
+   "width": 390,
+   "language": "id",
+   "iteration": 6,
+   "metrics": {
+    "cls": 0.014345733759714964,
+    "lcp": 964,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 966.0999994277954,
+    "htmlBytes": 82813,
+    "transfer": 239441,
+    "requests": 14,
+    "cacheCandidates": 0,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 5,
+    "LayoutDuration": 0.315023,
+    "RecalcStyleCount": 5,
+    "RecalcStyleDuration": 0.066127,
+    "ScriptDuration": 0.01548,
+    "TaskDuration": 0.582835,
+    "JSHeapUsedSize": 903556,
+    "Nodes": 3379
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 205.19999980926514
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1156,
+     "duration": 77
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 227.80000019073486
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 264.1000003814697
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21582,
+     "duration": 352.6000003814697
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 2260,
+     "duration": 416.9000005722046
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 10982,
+     "duration": 419.19999980926514
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 1996,
+     "duration": 434.80000019073486
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 5230,
+     "duration": 460.5
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 547.8000001907349
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 444.80000019073486
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 358.69999980926514
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 574.6999998092651
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "revisit",
+   "width": 390,
+   "language": "id",
+   "iteration": 6,
+   "metrics": {
+    "cls": 0.0104019706711779,
+    "lcp": 160,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 158.89999961853027,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 14,
+    "cacheCandidates": 13,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 3,
+    "LayoutDuration": 0.050498,
+    "RecalcStyleCount": 4,
+    "RecalcStyleDuration": 0.034875,
+    "ScriptDuration": 0.006632,
+    "TaskDuration": 0.168605,
+    "JSHeapUsedSize": 1811632,
+    "Nodes": 6795
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "cold",
+   "width": 1366,
+   "language": "en",
+   "iteration": 1,
+   "metrics": {
+    "cls": 0.005137890054703109,
+    "lcp": 960,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 933.5,
+    "htmlBytes": 80529,
+    "transfer": 237157,
+    "requests": 14,
+    "cacheCandidates": 0,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 6,
+    "LayoutDuration": 0.40706,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.095231,
+    "ScriptDuration": 0.012917,
+    "TaskDuration": 0.691358,
+    "JSHeapUsedSize": 901524,
+    "Nodes": 3379
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 134.69999980926514
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1156,
+     "duration": 38.89999961853027
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 110.5
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 200.39999961853027
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21582,
+     "duration": 296.69999980926514
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 2260,
+     "duration": 424.20000076293945
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 10982,
+     "duration": 427.30000019073486
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 1996,
+     "duration": 464.6000003814697
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 5230,
+     "duration": 745.1999998092651
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 961
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 610.8000001907349
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 523.5
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 864.5
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "revisit",
+   "width": 1366,
+   "language": "en",
+   "iteration": 1,
+   "metrics": {
+    "cls": 0.004576920372854451,
+    "lcp": 152,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 137.60000038146973,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 14,
+    "cacheCandidates": 13,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 4,
+    "LayoutDuration": 0.036089,
+    "RecalcStyleCount": 5,
+    "RecalcStyleDuration": 0.029472,
+    "ScriptDuration": 0.006328,
+    "TaskDuration": 0.156605,
+    "JSHeapUsedSize": 1799864,
+    "Nodes": 6796
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "cold",
+   "width": 1366,
+   "language": "en",
+   "iteration": 1,
+   "metrics": {
+    "cls": 0.005137890054703109,
+    "lcp": 612,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 589.5,
+    "htmlBytes": 80400,
+    "transfer": 231073,
+    "requests": 12,
+    "cacheCandidates": 0,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 5,
+    "LayoutDuration": 0.340253,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.068503,
+    "ScriptDuration": 0.010289,
+    "TaskDuration": 0.642137,
+    "JSHeapUsedSize": 844496,
+    "Nodes": 3377
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 17.699999809265137
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1204,
+     "duration": 20.40000057220459
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 59.80000019073486
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 105.30000019073486
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21757,
+     "duration": 140.80000019073486
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 12096,
+     "duration": 162
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 2194,
+     "duration": 189.4000005722046
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 241.10000038146973
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 429.30000019073486
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 511.4000005722046
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 493.30000019073486
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "revisit",
+   "width": 1366,
+   "language": "en",
+   "iteration": 1,
+   "metrics": {
+    "cls": 0,
+    "lcp": 148,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 83.69999980926514,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 12,
+    "cacheCandidates": 11,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 1,
+    "LayoutDuration": 0.021781,
+    "RecalcStyleCount": 2,
+    "RecalcStyleDuration": 0.016313,
+    "ScriptDuration": 0.003741,
+    "TaskDuration": 0.091017,
+    "JSHeapUsedSize": 1474120,
+    "Nodes": 6762
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "cold",
+   "width": 1366,
+   "language": "en",
+   "iteration": 2,
+   "metrics": {
+    "cls": 0.005137890054703109,
+    "lcp": 788,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 763.6000003814697,
+    "htmlBytes": 80400,
+    "transfer": 231073,
+    "requests": 12,
+    "cacheCandidates": 0,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 5,
+    "LayoutDuration": 0.347356,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.08236,
+    "ScriptDuration": 0.013604,
+    "TaskDuration": 0.652321,
+    "JSHeapUsedSize": 826712,
+    "Nodes": 3377
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 76.80000019073486
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1204,
+     "duration": 118.09999942779541
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 183.5
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 205.89999961853027
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21757,
+     "duration": 201.39999961853027
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 12096,
+     "duration": 206.79999923706055
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 2194,
+     "duration": 339.1000003814697
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 302.79999923706055
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 442.1000003814697
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 461.30000019073486
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 611.2000007629395
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "revisit",
+   "width": 1366,
+   "language": "en",
+   "iteration": 2,
+   "metrics": {
+    "cls": 0.004576920372854451,
+    "lcp": 152,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 119.30000019073486,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 12,
+    "cacheCandidates": 11,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 2,
+    "LayoutDuration": 0.031401,
+    "RecalcStyleCount": 3,
+    "RecalcStyleDuration": 0.024429,
+    "ScriptDuration": 0.002735,
+    "TaskDuration": 0.137838,
+    "JSHeapUsedSize": 1475656,
+    "Nodes": 6790
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "cold",
+   "width": 1366,
+   "language": "en",
+   "iteration": 2,
+   "metrics": {
+    "cls": 0.005427824237654588,
+    "lcp": 804,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 804.3999996185303,
+    "htmlBytes": 80529,
+    "transfer": 237157,
+    "requests": 14,
+    "cacheCandidates": 0,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 5,
+    "LayoutDuration": 0.430389,
+    "RecalcStyleCount": 5,
+    "RecalcStyleDuration": 0.084025,
+    "ScriptDuration": 0.027021,
+    "TaskDuration": 0.74935,
+    "JSHeapUsedSize": 840952,
+    "Nodes": 3379
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 68.69999980926514
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1156,
+     "duration": 47.69999980926514
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 32.69999980926514
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 90.90000057220459
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21582,
+     "duration": 114.39999961853027
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 2260,
+     "duration": 169.89999961853027
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 10982,
+     "duration": 173.80000019073486
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 1996,
+     "duration": 175.20000076293945
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 5230,
+     "duration": 263.5
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 366.5999994277954
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 616.5
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 505.19999980926514
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 496.5
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "revisit",
+   "width": 1366,
+   "language": "en",
+   "iteration": 2,
+   "metrics": {
+    "cls": 0,
+    "lcp": 136,
+    "blocks": 1,
+    "blockingMs": 8,
+    "domReady": 119.80000019073486,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 14,
+    "cacheCandidates": 13,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 3,
+    "LayoutDuration": 0.036309,
+    "RecalcStyleCount": 4,
+    "RecalcStyleDuration": 0.020991,
+    "ScriptDuration": 0.007063,
+    "TaskDuration": 0.119557,
+    "JSHeapUsedSize": 1739972,
+    "Nodes": 6795
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "cold",
+   "width": 1366,
+   "language": "en",
+   "iteration": 3,
+   "metrics": {
+    "cls": 0.005142780000641349,
+    "lcp": 776,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 762.8999996185303,
+    "htmlBytes": 80529,
+    "transfer": 237157,
+    "requests": 14,
+    "cacheCandidates": 0,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 6,
+    "LayoutDuration": 0.372433,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.093432,
+    "ScriptDuration": 0.013266,
+    "TaskDuration": 0.671701,
+    "JSHeapUsedSize": 840968,
+    "Nodes": 3379
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 126.30000019073486
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1156,
+     "duration": 61
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 128
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 171.69999980926514
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21582,
+     "duration": 237.9000005722046
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 2260,
+     "duration": 239.10000038146973
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 10982,
+     "duration": 246
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 1996,
+     "duration": 312.8999996185303
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 5230,
+     "duration": 414
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 498
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 522.5999994277954
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 416.5
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 363.8999996185303
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "revisit",
+   "width": 1366,
+   "language": "en",
+   "iteration": 3,
+   "metrics": {
+    "cls": 0.004576920372854451,
+    "lcp": 132,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 114.69999980926514,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 14,
+    "cacheCandidates": 13,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 4,
+    "LayoutDuration": 0.03231,
+    "RecalcStyleCount": 5,
+    "RecalcStyleDuration": 0.033898,
+    "ScriptDuration": 0.005549,
+    "TaskDuration": 0.141677,
+    "JSHeapUsedSize": 1740024,
+    "Nodes": 6795
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "cold",
+   "width": 1366,
+   "language": "en",
+   "iteration": 3,
+   "metrics": {
+    "cls": 0.005142780000641349,
+    "lcp": 1156,
+    "blocks": 1,
+    "blockingMs": 3,
+    "domReady": 1133.3999996185303,
+    "htmlBytes": 80400,
+    "transfer": 231073,
+    "requests": 12,
+    "cacheCandidates": 0,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 5,
+    "LayoutDuration": 0.407429,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.138284,
+    "ScriptDuration": 0.014394,
+    "TaskDuration": 0.776414,
+    "JSHeapUsedSize": 845756,
+    "Nodes": 3377
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 44.30000019073486
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1204,
+     "duration": 85.30000019073486
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 306.80000019073486
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 504.80000019073486
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21757,
+     "duration": 432.5999994277954
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 12096,
+     "duration": 558.6000003814697
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 2194,
+     "duration": 691.9000005722046
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 925.7999992370605
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 667.5
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 546.6999998092651
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 466.30000019073486
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "revisit",
+   "width": 1366,
+   "language": "en",
+   "iteration": 3,
+   "metrics": {
+    "cls": 0,
+    "lcp": 180,
+    "blocks": 1,
+    "blockingMs": 4,
+    "domReady": 87.89999961853027,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 12,
+    "cacheCandidates": 11,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 1,
+    "LayoutDuration": 0.028922,
+    "RecalcStyleCount": 2,
+    "RecalcStyleDuration": 0.021992,
+    "ScriptDuration": 0.002594,
+    "TaskDuration": 0.117198,
+    "JSHeapUsedSize": 1475968,
+    "Nodes": 6762
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "cold",
+   "width": 1366,
+   "language": "en",
+   "iteration": 4,
+   "metrics": {
+    "cls": 0.005137890054703109,
+    "lcp": 536,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 522.4000005722046,
+    "htmlBytes": 80400,
+    "transfer": 231073,
+    "requests": 12,
+    "cacheCandidates": 0,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 6,
+    "LayoutDuration": 0.27149,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.062765,
+    "ScriptDuration": 0.007757,
+    "TaskDuration": 0.538313,
+    "JSHeapUsedSize": 844508,
+    "Nodes": 3377
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 29.699999809265137
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1204,
+     "duration": 60.69999980926514
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 51.30000019073486
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 63.60000038146973
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21757,
+     "duration": 103.80000019073486
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 12096,
+     "duration": 135.4000005722046
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 2194,
+     "duration": 215.80000019073486
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 378.9000005722046
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 417.19999980926514
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 348.5999994277954
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 445.19999980926514
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "revisit",
+   "width": 1366,
+   "language": "en",
+   "iteration": 4,
+   "metrics": {
+    "cls": 0.004576920372854451,
+    "lcp": 160,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 141.30000019073486,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 12,
+    "cacheCandidates": 11,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 2,
+    "LayoutDuration": 0.050074,
+    "RecalcStyleCount": 3,
+    "RecalcStyleDuration": 0.027974,
+    "ScriptDuration": 0.003495,
+    "TaskDuration": 0.158703,
+    "JSHeapUsedSize": 1475656,
+    "Nodes": 6790
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "cold",
+   "width": 1366,
+   "language": "en",
+   "iteration": 4,
+   "metrics": {
+    "cls": 0.005137890054703109,
+    "lcp": 468,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 452.1000003814697,
+    "htmlBytes": 80529,
+    "transfer": 237157,
+    "requests": 14,
+    "cacheCandidates": 0,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 6,
+    "LayoutDuration": 0.293317,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.062834,
+    "ScriptDuration": 0.012263,
+    "TaskDuration": 0.535546,
+    "JSHeapUsedSize": 881944,
+    "Nodes": 3379
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 15.300000190734863
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1156,
+     "duration": 22.399999618530273
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 42.90000057220459
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 33.90000057220459
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21582,
+     "duration": 34.5
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 2260,
+     "duration": 39.80000019073486
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 10982,
+     "duration": 69.5
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 1996,
+     "duration": 107
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 5230,
+     "duration": 105.19999980926514
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 107.60000038146973
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 372.4000005722046
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 316.1000003814697
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 360.5
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "revisit",
+   "width": 1366,
+   "language": "en",
+   "iteration": 4,
+   "metrics": {
+    "cls": 0,
+    "lcp": 184,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 165.19999980926514,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 14,
+    "cacheCandidates": 13,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 3,
+    "LayoutDuration": 0.024008,
+    "RecalcStyleCount": 4,
+    "RecalcStyleDuration": 0.021134,
+    "ScriptDuration": 0.00714,
+    "TaskDuration": 0.123064,
+    "JSHeapUsedSize": 1798132,
+    "Nodes": 6797
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "cold",
+   "width": 1366,
+   "language": "en",
+   "iteration": 5,
+   "metrics": {
+    "cls": 0.005137890054703109,
+    "lcp": 1088,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 1074.5,
+    "htmlBytes": 80529,
+    "transfer": 237157,
+    "requests": 14,
+    "cacheCandidates": 0,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 6,
+    "LayoutDuration": 0.299521,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.077509,
+    "ScriptDuration": 0.014524,
+    "TaskDuration": 0.53588,
+    "JSHeapUsedSize": 901512,
+    "Nodes": 3379
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 319.8999996185303
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1156,
+     "duration": 174.39999961853027
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 169.4000005722046
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 191.10000038146973
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21582,
+     "duration": 267
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 2260,
+     "duration": 338.8999996185303
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 10982,
+     "duration": 350.4000005722046
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 1996,
+     "duration": 388.19999980926514
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 5230,
+     "duration": 483.6000003814697
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 572.7000007629395
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 357.79999923706055
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 340
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 444.19999980926514
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "revisit",
+   "width": 1366,
+   "language": "en",
+   "iteration": 5,
+   "metrics": {
+    "cls": 0,
+    "lcp": 212,
+    "blocks": 1,
+    "blockingMs": 15,
+    "domReady": 188.5,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 14,
+    "cacheCandidates": 13,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 3,
+    "LayoutDuration": 0.037681,
+    "RecalcStyleCount": 4,
+    "RecalcStyleDuration": 0.024485,
+    "ScriptDuration": 0.013102,
+    "TaskDuration": 0.140744,
+    "JSHeapUsedSize": 1799824,
+    "Nodes": 6797
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "cold",
+   "width": 1366,
+   "language": "en",
+   "iteration": 5,
+   "metrics": {
+    "cls": 0.005142780000641349,
+    "lcp": 676,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 660.9000005722046,
+    "htmlBytes": 80400,
+    "transfer": 231073,
+    "requests": 12,
+    "cacheCandidates": 0,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 4,
+    "LayoutDuration": 0.304402,
+    "RecalcStyleCount": 5,
+    "RecalcStyleDuration": 0.057665,
+    "ScriptDuration": 0.010622,
+    "TaskDuration": 0.58957,
+    "JSHeapUsedSize": 844508,
+    "Nodes": 3377
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 83.19999980926514
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1204,
+     "duration": 108.59999942779541
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 104.59999942779541
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 131.10000038146973
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21757,
+     "duration": 151.79999923706055
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 12096,
+     "duration": 179.69999980926514
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 2194,
+     "duration": 246.69999980926514
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 307.8999996185303
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 374.80000019073486
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 330.6000003814697
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 306.30000019073486
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "revisit",
+   "width": 1366,
+   "language": "en",
+   "iteration": 5,
+   "metrics": {
+    "cls": 0,
+    "lcp": 140,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 76,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 12,
+    "cacheCandidates": 11,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 1,
+    "LayoutDuration": 0.017493,
+    "RecalcStyleCount": 2,
+    "RecalcStyleDuration": 0.017293,
+    "ScriptDuration": 0.002215,
+    "TaskDuration": 0.085843,
+    "JSHeapUsedSize": 1473644,
+    "Nodes": 6762
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "cold",
+   "width": 1366,
+   "language": "en",
+   "iteration": 6,
+   "metrics": {
+    "cls": 0.005142780000641349,
+    "lcp": 968,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 944.1999998092651,
+    "htmlBytes": 80400,
+    "transfer": 231073,
+    "requests": 12,
+    "cacheCandidates": 0,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 6,
+    "LayoutDuration": 0.390174,
+    "RecalcStyleCount": 6,
+    "RecalcStyleDuration": 0.07426,
+    "ScriptDuration": 0.012448,
+    "TaskDuration": 0.688013,
+    "JSHeapUsedSize": 844484,
+    "Nodes": 3377
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 98.19999980926514
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1204,
+     "duration": 236
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 51.80000019073486
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 105.20000076293945
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21757,
+     "duration": 166
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 12096,
+     "duration": 297.8999996185303
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 2194,
+     "duration": 472.6000003814697
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 993.1000003814697
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 793.8999996185303
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 660.9000005722046
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 570.1999998092651
+    }
+   ]
+  },
+  {
+   "group": "after",
+   "cache": "revisit",
+   "width": 1366,
+   "language": "en",
+   "iteration": 6,
+   "metrics": {
+    "cls": 0,
+    "lcp": 148,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 78.90000057220459,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 12,
+    "cacheCandidates": 11,
+    "elements": 1277,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 1,
+    "LayoutDuration": 0.019602,
+    "RecalcStyleCount": 2,
+    "RecalcStyleDuration": 0.017395,
+    "ScriptDuration": 0.00215,
+    "TaskDuration": 0.094719,
+    "JSHeapUsedSize": 1474120,
+    "Nodes": 6762
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "cold",
+   "width": 1366,
+   "language": "en",
+   "iteration": 6,
+   "metrics": {
+    "cls": 0.005427824237654588,
+    "lcp": 1116,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 1105.6000003814697,
+    "htmlBytes": 80529,
+    "transfer": 237157,
+    "requests": 14,
+    "cacheCandidates": 0,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 5,
+    "LayoutDuration": 0.266158,
+    "RecalcStyleCount": 5,
+    "RecalcStyleDuration": 0.065678,
+    "ScriptDuration": 0.010693,
+    "TaskDuration": 0.471801,
+    "JSHeapUsedSize": 901484,
+    "Nodes": 3379
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 12196,
+     "duration": 89.30000019073486
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 1156,
+     "duration": 84.90000057220459
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 39221,
+     "duration": 379.5
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 13570,
+     "duration": 377.29999923706055
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 21582,
+     "duration": 371.5
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 2260,
+     "duration": 376.20000076293945
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 10982,
+     "duration": 380.19999980926514
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 1996,
+     "duration": 379.6000003814697
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 5230,
+     "duration": 419
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 11287,
+     "duration": 440.8999996185303
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 12116,
+     "duration": 326.19999980926514
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 12544,
+     "duration": 280
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 12488,
+     "duration": 289
+    }
+   ]
+  },
+  {
+   "group": "before",
+   "cache": "revisit",
+   "width": 1366,
+   "language": "en",
+   "iteration": 6,
+   "metrics": {
+    "cls": 0,
+    "lcp": 148,
+    "blocks": 0,
+    "blockingMs": 0,
+    "domReady": 94.5,
+    "htmlBytes": 0,
+    "transfer": 0,
+    "requests": 14,
+    "cacheCandidates": 13,
+    "elements": 1279,
+    "choices": 36,
+    "exercises": 21,
+    "LayoutCount": 3,
+    "LayoutDuration": 0.017712,
+    "RecalcStyleCount": 4,
+    "RecalcStyleDuration": 0.020169,
+    "ScriptDuration": 0.009788,
+    "TaskDuration": 0.096991,
+    "JSHeapUsedSize": 1798116,
+    "Nodes": 6797
+   },
+   "resources": [
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/theme.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/styles.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/education.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/academy.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/css/demos.css",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/app.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/decisions.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/js/academy.js",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/brand/logo-jago-prompt-96.png",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    },
+    {
+     "path": "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     "bytes": 0,
+     "duration": 0
+    }
+   ]
+  }
+ ],
+ "probe": [
+  {
+   "language": "id",
+   "group": "before",
+   "startup": 36,
+   "result": [
+    {
+     "text": "prompt",
+     "indices": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      10,
+      12,
+      15,
+      21,
+      29,
+      31,
+      34
+     ],
+     "cost": 1
+    },
+    {
+     "text": "bukti",
+     "indices": [
+      3,
+      6,
+      11,
+      16,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25,
+      28
+     ],
+     "cost": 1.3000001907348633
+    },
+    {
+     "text": "evidence",
+     "indices": [],
+     "cost": 0.6000003814697266
+    },
+    {
+     "text": "xyzabcnohit",
+     "indices": [],
+     "cost": 0.19999980926513672
+    },
+    {
+     "text": "",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ],
+     "cost": 0.10000038146972656
+    }
+   ],
+   "after": 36,
+   "active": 36
+  },
+  {
+   "language": "id",
+   "group": "after",
+   "startup": 0,
+   "result": [
+    {
+     "text": "prompt",
+     "indices": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      10,
+      12,
+      15,
+      21,
+      29,
+      31,
+      34
+     ],
+     "cost": 2.6999998092651367
+    },
+    {
+     "text": "bukti",
+     "indices": [
+      3,
+      6,
+      11,
+      16,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25,
+      28
+     ],
+     "cost": 0.3000001907348633
+    },
+    {
+     "text": "evidence",
+     "indices": [],
+     "cost": 0.19999980926513672
+    },
+    {
+     "text": "xyzabcnohit",
+     "indices": [],
+     "cost": 0
+    },
+    {
+     "text": "",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ],
+     "cost": 0.19999980926513672
+    }
+   ],
+   "after": 0,
+   "active": 36
+  },
+  {
+   "language": "en",
+   "group": "before",
+   "startup": 36,
+   "result": [
+    {
+     "text": "prompt",
+     "indices": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      10,
+      12,
+      15,
+      21,
+      29,
+      31,
+      34
+     ],
+     "cost": 2.6999998092651367
+    },
+    {
+     "text": "bukti",
+     "indices": [],
+     "cost": 0.5
+    },
+    {
+     "text": "evidence",
+     "indices": [
+      3,
+      6,
+      11,
+      19,
+      22,
+      23,
+      24,
+      28
+     ],
+     "cost": 0.19999980926513672
+    },
+    {
+     "text": "xyzabcnohit",
+     "indices": [],
+     "cost": 0
+    },
+    {
+     "text": "",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ],
+     "cost": 0.19999980926513672
+    }
+   ],
+   "after": 36,
+   "active": 36
+  },
+  {
+   "language": "en",
+   "group": "after",
+   "startup": 0,
+   "result": [
+    {
+     "text": "prompt",
+     "indices": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      10,
+      12,
+      15,
+      21,
+      29,
+      31,
+      34
+     ],
+     "cost": 2.5
+    },
+    {
+     "text": "bukti",
+     "indices": [],
+     "cost": 0.20000076293945312
+    },
+    {
+     "text": "evidence",
+     "indices": [
+      3,
+      6,
+      11,
+      19,
+      22,
+      23,
+      24,
+      28
+     ],
+     "cost": 0.19999980926513672
+    },
+    {
+     "text": "xyzabcnohit",
+     "indices": [],
+     "cost": 0.09999942779541016
+    },
+    {
+     "text": "",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ],
+     "cost": 0.10000038146972656
+    }
+   ],
+   "after": 0,
+   "active": 36
+  }
+ ],
+ "scope": "Six paired series per language in alternating order. Each fresh context visits the same URL twice. CDP durations are seconds, Performance Observer and navigation use ms. The startup accessor counter is a separate diagnostic. No origin or network guarantee."
+}

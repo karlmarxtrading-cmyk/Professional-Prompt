@@ -1,0 +1,368 @@
+- main:
+  - navigation "Breadcrumb":
+    - link "Home":
+      - /url: ../index.html
+    - link "Prompt Academy":
+      - /url: ../academy/index.html
+  - heading "Method atlas" [level=1]
+  - paragraph: When to choose a method and how to test its limitations.
+  - region "Choosing a method":
+    - heading "Choosing a method" [level=2]
+    - paragraph: Choose a situation. Decide what you would test before revealing the discussion.
+    - text: Learning goal
+    - combobox "Learning goal":
+      - option "Writing instructions" [selected]
+      - option "Testing reasoning"
+      - option "Managing workflows"
+      - option "Checking evidence"
+      - option "Reviewing creative work"
+      - option "Identifying risks"
+      - option "All goals"
+    - text: Search within this goal
+    - searchbox "Search within this goal"
+    - status: 6 of 6 exercises
+    - article "Zero-shot baseline":
+      - heading "Zero-shot baseline" [level=3]
+      - paragraph: You have three ticket labels and ten new complaints. What should you save before adding examples?
+      - group:
+        - text: Show discussion · Zero-shot baseline
+        - paragraph: Define each label and save the ten initial predictions. Reuse the complaints after revision and flag any case that fits none of the labels.
+        - link "Practise in PA02 · Instruction structure and constraints":
+          - /url: ../academy/pa02/index.html
+        - text: Concept reference · DAIR.AI
+        - code: pages/techniques/zeroshot.en.mdx
+    - article "Few-shot boundaries":
+      - heading "Few-shot boundaries" [level=3]
+      - paragraph: All positive examples mention shipping. How would you test whether the model relies on that word?
+      - group: Show discussion · Few-shot boundaries
+    - article "Active-Prompt":
+      - heading "Active-Prompt" [level=3]
+      - paragraph: An expert can review one item. All five predictions agree on A. B splits three to two between labels. Which comes first?
+      - group: Show discussion · Active-Prompt
+    - article "Meta prompting":
+      - heading "Meta prompting" [level=3]
+      - paragraph: Two teams write meeting notes and incident reports. What part of the task structure can they share?
+      - group: Show discussion · Meta prompting
+    - article "Directional Stimulus Prompting":
+      - heading "Directional Stimulus Prompting" [level=3]
+      - paragraph: An event summary names the speakers but misses the time. Which cue would you try?
+      - group: Show discussion · Directional Stimulus Prompting
+    - article "Automatic Prompt Engineer":
+      - heading "Automatic Prompt Engineer" [level=3]
+      - paragraph: One of twelve candidate instructions wins on the five examples used during drafting. Is that enough?
+      - group: Show discussion · Automatic Prompt Engineer
+  - heading "Notes by module" [level=2]
+  - heading "PA01 · Goals, audience and definition of done" [level=2]:
+    - text: PA01 ·
+    - link "Goals, audience and definition of done":
+      - /url: ../academy/pa01/index.html
+  - paragraph: An appealing invitation can still omit preparation. Circle the action and time.
+  - group: Source locations
+  - heading "PA02 · Instruction structure and constraints" [level=2]:
+    - text: PA02 ·
+    - link "Instruction structure and constraints":
+      - /url: ../academy/pa02/index.html
+  - paragraph: Column order is a contract. Swapping task and deadline changes what the receiver reads.
+  - group: Source locations
+  - heading "PA03 · Expert roles and scope" [level=2]:
+    - text: PA03 ·
+    - link "Expert roles and scope":
+      - /url: ../academy/pa03/index.html
+  - paragraph: A role selects a perspective. A title grants neither record access nor sign-off.
+  - group: Source locations
+  - heading "PA04 · Separate data from instructions" [level=2]:
+    - text: PA04 ·
+    - link "Separate data from instructions":
+      - /url: ../academy/pa04/index.html
+  - paragraph: Delimiters mark provenance. Restrict tools and validate the result separately because boundaries alone cannot guarantee compliance.
+  - heading "Data boundaries" [level=3]
+  - paragraph: Escape a review as a JSON value, label its source and keep permissions outside text. Test strings resembling separators.
+  - group: Source locations
+  - heading "PA05 · Structured outputs and formats" [level=2]:
+    - text: PA05 ·
+    - link "Structured outputs and formats":
+      - /url: ../academy/pa05/index.html
+  - paragraph: A quoted number parses as text but breaks the counting contract. Test zero and extra keys too.
+  - heading "Structured output" [level=3]
+  - paragraph: Check syntax, type, range and meaning in order. An impossible date still fails a valid object.
+  - group: Source locations
+  - heading "PA06 · Zero-shot and few-shot" [level=2]:
+    - text: PA06 ·
+    - link "Zero-shot and few-shot":
+      - /url: ../academy/pa06/index.html
+  - paragraph: A mixed example defines a boundary the extremes miss. Reserve unseen items for testing without leaking answers.
+  - heading "Zero-shot → few-shot" [level=3]
+  - paragraph: Start without demonstrations for a baseline. Add class-boundary demonstrations and retest without recycling evaluation data as examples.
+  - heading "Active prompting" [level=3]
+  - paragraph: Prioritize cases where answers disagree. Have a specialist label them first. Measure whether confusion falls on fresh data.
+  - group: Source locations
+  - heading "PA07 · Context, references and evidence" [level=2]:
+    - text: PA07 ·
+    - link "Context, references and evidence":
+      - /url: ../academy/pa07/index.html
+  - paragraph: A citation must support the adjacent claim. The right venue may still lack the relevant hours.
+  - heading "Generated knowledge" [level=3]
+  - paragraph: Turn model-generated assumptions into a research checklist. Check each against a primary source before use.
+  - group: Source locations
+  - heading "PA08 · Task decomposition and verification" [level=2]:
+    - text: PA08 ·
+    - link "Task decomposition and verification":
+      - /url: ../academy/pa08/index.html
+  - paragraph: Separate units, calculation and verification. A short equation is checkable without asking for internal reasoning.
+  - heading "Decomposition · PAL" [level=3]
+  - paragraph: Extract box and item counts first. Use a bounded calculator for multiplication. Verify the unit and never run unreviewed model code.
+  - heading "Tree of Thoughts · Graph" [level=3]
+  - paragraph: Compare alternative plans under the same constraints. Prune invalid branches. A graph helps when paths share dependencies. Skip the overhead for simple tasks.
+  - group: Source locations
+  - heading "PA09 · Hallucination, uncertainty and sources" [level=2]:
+    - text: PA09 ·
+    - link "Hallucination, uncertainty and sources":
+      - /url: ../academy/pa09/index.html
+  - paragraph: The denominator sets the scope. Declaring victory requires a closed count and complete data.
+  - heading "Factuality" [level=3]
+  - paragraph: Test stale evidence separately from empty context. Record claims that should have been withheld despite fluent prose.
+  - group: Source locations
+  - heading "PA10 · Metaprompts and targeted revision" [level=2]:
+    - text: PA10 ·
+    - link "Metaprompts and targeted revision":
+      - /url: ../academy/pa10/index.html
+  - paragraph: Retest count, language and digit exclusion. Adding humour changes the intent.
+  - heading "Critic · deconstructor · rewriter" [level=3]
+  - paragraph: Map task instructions, examples, unique constraints and general advice. Mark contradictions with a short excerpt and suggest one change. After trimming, recheck every special constraint.
+  - heading "APE · Reflexion" [level=3]
+  - paragraph: Generate instruction candidates, select on validation cases and record failure patterns for revision. Reserve a new test set for the final decision.
+  - group: Source locations
+  - heading "PA11 · Prompt chaining and handoffs" [level=2]:
+    - text: PA11 ·
+    - link "Prompt chaining and handoffs":
+      - /url: ../academy/pa11/index.html
+  - paragraph: The handoff expects a defined key. A misspelling must stop the chain before publication.
+  - heading "Directional Stimulus Prompting" [level=3]
+  - paragraph: Try a keyword cue to guide a summary. Compare two versions under the same word limit. Check whether the target facts appear without introducing factual errors.
+  - heading "Retrieval pipeline" [level=3]
+  - paragraph: Separate retrieval from synthesis with an input-output contract. Optimize the failing step and rerun end-to-end tests.
+  - group: Source locations
+  - heading "PA12 · Tool use and action permissions" [level=2]:
+    - text: PA12 ·
+    - link "Tool use and action permissions":
+      - /url: ../academy/pa12/index.html
+  - paragraph: Names do not establish equal content. Enforce limits at the tool boundary and review the log.
+  - heading "ReAct · ART" [level=3]
+  - paragraph: Design a checkable sequence of tool requests and observations. Retrieve comparable tool examples. Stop or seek input on empty observations. Cap calls.
+  - group: Source locations
+  - heading "PA13 · Retrieval, RAG and context engineering" [level=2]:
+    - text: PA13 ·
+    - link "Retrieval, RAG and context engineering":
+      - /url: ../academy/pa13/index.html
+  - paragraph: Score retrieval and answer separately. Fluent text can still cite the wrong month.
+  - heading "RAG" [level=3]
+  - paragraph: Test relevance of the top three spans. Record a source ID per claim and abstain on missing evidence. Vary chunk size before changing models.
+  - group: Source locations
+  - heading "PA14 · Agent Skills and reusable procedures" [level=2]:
+    - text: PA14 ·
+    - link "Agent Skills and reusable procedures":
+      - /url: ../academy/pa14/index.html
+  - paragraph: A positive test checks function. A negative test exposes an overbroad trigger.
+  - heading "Anthropic 1P · Bedrock" [level=3]
+  - paragraph: Separate the learning goal from provider calls. Store expected answers, inputs and scoring outside the adapter so SDK changes do not alter tests.
+  - group: Source locations
+  - heading "PA15 · Prompt auditing and controlled experiments" [level=2]:
+    - text: PA15 ·
+    - link "Prompt auditing and controlled experiments":
+      - /url: ../academy/pa15/index.html
+  - paragraph: Separate the rewriting instruction, its revised prompt and the final artifact. Repeat generations to measure spread.
+  - heading "Self-consistency" [level=3]
+  - paragraph: Compare independent final answers. Log frequency and ties. A majority can share the same bias, so verify against a reference.
+  - heading "Pairwise metaprompt" [level=3]
+  - paragraph: Check whether the rewriter adds useful detail while retaining constraints. Randomize A/B, score fidelity first and measure variation across briefs.
+  - group: Source locations
+  - 'heading "PA16 · Vibe coding: needs to PRD" [level=2]':
+    - text: PA16 ·
+    - 'link "Vibe coding: needs to PRD"':
+      - /url: ../academy/pa16/index.html
+  - paragraph: Conflicts must be reproducible. A single-device prototype cannot ensure multi-user sync.
+  - group: Source locations
+  - heading "PA17 · Architecture, data and state" [level=2]:
+    - text: PA17 ·
+    - link "Architecture, data and state":
+      - /url: ../academy/pa17/index.html
+  - paragraph: View state and persisted data have different lifetimes. Validate the shape on read.
+  - group: Source locations
+  - heading "PA18 · Professional UI/UX direction" [level=2]:
+    - text: PA18 ·
+    - link "Professional UI/UX direction":
+      - /url: ../academy/pa18/index.html
+  - paragraph: Colour signals priority. Focus order proves it for keyboard users.
+  - group: Source locations
+  - heading "PA19 · Agent execution and controlled diffs" [level=2]:
+    - text: PA19 ·
+    - link "Agent execution and controlled diffs":
+      - /url: ../academy/pa19/index.html
+  - paragraph: Check membership as well as order. Deletion can make the top result look correct.
+  - group: Source locations
+  - heading "PA20 · Debugging, security and testing" [level=2]:
+    - text: PA20 ·
+    - link "Debugging, security and testing":
+      - /url: ../academy/pa20/index.html
+  - paragraph: Integer truncation loses fractions. Check boundaries before conversion and render input as safe text.
+  - group: Source locations
+  - heading "PA21 · Deployment and GO/HOLD release" [level=2]:
+    - text: PA21 ·
+    - link "Deployment and GO/HOLD release":
+      - /url: ../academy/pa21/index.html
+  - paragraph: Test results bind to one build. A file change requires a retest before promotion.
+  - group: Source locations
+  - heading "PA22 · Subject, composition and hierarchy" [level=2]:
+    - text: PA22 ·
+    - link "Subject, composition and hierarchy":
+      - /url: ../academy/pa22/index.html
+  - paragraph: Negative space serves a purpose. Check whether texture behind planned lettering reduces contrast.
+  - heading "Nano Banana · framing" [level=3]
+  - paragraph: Distinguish layout, palette and identity references. Use an original fictional object. Ask for clear space on a specified side and test it with a real layout.
+  - group: Source locations
+  - heading "PA23 · Light, color and material" [level=2]:
+    - text: PA23 ·
+    - link "Light, color and material":
+      - /url: ../academy/pa23/index.html
+  - paragraph: Highlight width reveals a light change. Compare handle edges before inferring shape fidelity.
+  - group: Source locations
+  - heading "PA24 · Camera, lens and perspective" [level=2]:
+    - text: PA24 ·
+    - link "Camera, lens and perspective":
+      - /url: ../academy/pa24/index.html
+  - paragraph: Name the feature to resolve. A focal length in a prompt cannot prove which lens was used.
+  - group: Source locations
+  - heading "PA25 · Brand identity and typography" [level=2]:
+    - text: PA25 ·
+    - link "Brand identity and typography":
+      - /url: ../academy/pa25/index.html
+  - paragraph: Check each glyph at output size. HTML lettering makes localization easier to correct.
+  - group: Source locations
+  - heading "PA26 · Product, ads and e-commerce" [level=2]:
+    - text: PA26 ·
+    - link "Product, ads and e-commerce":
+      - /url: ../academy/pa26/index.html
+  - paragraph: The outline is observable. Capacity and heat resistance require separate specifications. Compare handle mounts.
+  - group: Source locations
+  - heading "PA27 · Interior and architectural direction" [level=2]:
+    - text: PA27 ·
+    - link "Interior and architectural direction":
+      - /url: ../academy/pa27/index.html
+  - paragraph: Use the plan for positions and a material photo for texture. Recheck every angle after revision.
+  - heading "Interior design" [level=3]
+  - paragraph: Lock the plan before styling. Choose a view, revise one surface per pass and log shifted openings.
+  - group: Source locations
+  - heading "PA28 · Character consistency and editing" [level=2]:
+    - text: PA28 ·
+    - link "Character consistency and editing":
+      - /url: ../academy/pa28/index.html
+  - paragraph: Distinguish occlusion from loss. Compare matching angles before rejecting a result.
+  - heading "Character sheet" [level=3]
+  - paragraph: Separate subject and setting. Lock distinctive features without inferring personal traits. Test profile and front views before reuse.
+  - group: Source locations
+  - heading "PA29 · Diagrams, education and infographics" [level=2]:
+    - text: PA29 ·
+    - link "Diagrams, education and infographics":
+      - /url: ../academy/pa29/index.html
+  - paragraph: Reconcile labels and heights with the table. Colour alone excludes readers unable to distinguish it.
+  - heading "Multimodal" [level=3]
+  - paragraph: Transcribe image labels to a table, reconcile numbers to the source and test alt text with the visual hidden.
+  - group: Source locations
+  - heading "PA30 · Story, shots and storyboard" [level=2]:
+    - text: PA30 ·
+    - link "Story, shots and storyboard":
+      - /url: ../academy/pa30/index.html
+  - paragraph: Lock order and duration before producing frames. Revise a failed shot in isolation and recheck the cut.
+  - heading "Storyboarder" [level=3]
+  - paragraph: Divide narrative into scenes and frames. Version still and motion prompts separately. Check both adjacent frames and duration after a change.
+  - group: Source locations
+  - heading "PA31 · Camera movement and blocking" [level=2]:
+    - text: PA31 ·
+    - link "Camera movement and blocking":
+      - /url: ../academy/pa31/index.html
+  - paragraph: Lateral travel shifts background relative to subject. A pan from a fixed point produces different perspective.
+  - heading "Video prompt health" [level=3]
+  - paragraph: Mark subject, location, time, action, shot size, movement, sound and style. Remove conflicting camera moves in the same interval.
+  - group: Source locations
+  - heading "PA32 · Text-to-video and image-to-video" [level=2]:
+    - text: PA32 ·
+    - link "Text-to-video and image-to-video":
+      - /url: ../academy/pa32/index.html
+  - paragraph: A reference constrains the start but identity may drift later. Check first, middle and final frames.
+  - group: Source locations
+  - heading "PA33 · Continuity and temporal consistency" [level=2]:
+    - text: PA33 ·
+    - link "Continuity and temporal consistency":
+      - /url: ../academy/pa33/index.html
+  - paragraph: Combine narrative intent, end state and next change. An unexplained liquid jump breaks continuity.
+  - heading "Extend video" [level=3]
+  - paragraph: Lock travel direction and exit point. Carry the identity description, final frame and next clip objective. Also inspect the cut muted.
+  - group: Source locations
+  - heading "PA34 · Ads, tutorials and screen recording" [level=2]:
+    - text: PA34 ·
+    - link "Ads, tutorials and screen recording":
+      - /url: ../academy/pa34/index.html
+  - paragraph: Record the real interaction to support a feature claim. Check captions do not cover required controls.
+  - group: Source locations
+  - heading "PA35 · Video evaluation and optimization" [level=2]:
+    - text: PA35 ·
+    - link "Video evaluation and optimization":
+      - /url: ../academy/pa35/index.html
+  - paragraph: Separate prompt quality from realization. In image-conditioned evaluation compare opening frames too. Timestamp defects before ranking.
+  - heading "Realization quality" [level=3]
+  - paragraph: Timestamp defects. Check flicker, shape drift, smoothness and unintended motion. Score source fidelity separately from beauty.
+  - group: Source locations
+  - heading "PA36 · Voice direction and narration" [level=2]:
+    - text: PA36 ·
+    - link "Voice direction and narration":
+      - /url: ../academy/pa36/index.html
+  - paragraph: Validate reading time by recording. Emotional direction does not grant voice rights.
+  - group: Source locations
+  - heading "PA37 · Music, ambience and mixing" [level=2]:
+    - text: PA37 ·
+    - link "Music, ambience and mixing":
+      - /url: ../academy/pa37/index.html
+  - paragraph: Gain difference is a test setting. Measure final peaks and loudness separately and compare with channel requirements.
+  - group: Source locations
+  - heading "PA38 · Subtitles and final editing" [level=2]:
+    - text: PA38 ·
+    - link "Subtitles and final editing":
+      - /url: ../academy/pa38/index.html
+  - paragraph: Align boundaries with actions, text and sound. Inspect the longer language on a small screen.
+  - group: Source locations
+  - heading "PA39 · Multi-agent production and supervision" [level=2]:
+    - text: PA39 ·
+    - link "Multi-agent production and supervision":
+      - /url: ../academy/pa39/index.html
+  - paragraph: Version every handoff. Inspect assembled duration and synchronization before accepting the next version.
+  - heading "Ad director" [level=3]
+  - paragraph: Planner locks runtime and claims. Artist delivers numbered frames. Sound supplies licensed stems. Editor checks lengths and escalates revisions.
+  - group: Source locations
+  - heading "PA40 · Portfolio capstone and audit" [level=2]:
+    - text: PA40 ·
+    - link "Portfolio capstone and audit":
+      - /url: ../academy/pa40/index.html
+  - paragraph: One passing case supports one claim. Keep a package digest, log failures and let others rerun the test.
+  - group: Source locations
+  - heading "Agent Skills" [level=2]
+  - group: academy-guide
+  - group: algorithmic-art
+  - group: brand-guidelines
+  - group: canvas-design
+  - group: claude-api
+  - group: discernment-nudge
+  - group: doc-coauthoring
+  - group: docx
+  - group: frontend-design
+  - group: internal-comms
+  - group: mcp-builder
+  - group: pdf
+  - group: pptx
+  - group: skill-creator
+  - group: slack-gif-creator
+  - group: theme-factory
+  - group: web-artifacts-builder
+  - group: webapp-testing
+  - group: xlsx
+  - group: template
+  - paragraph: Ideas draw on the DAIR.AI snapshot, Anthropic tutorial, GenMedia Creative Studio, Agent Skills and Nano Banana. Third-party illustrations were excluded. Check each asset before publishing.

@@ -1,0 +1,91 @@
+2026-12-17T02:18:39+07:00 semantics8
+Internal comparison 47 e03a2ed871f8066e391b460d20f796fc9b44b2c449017fad9aa696c3d0fe4f63
+OK semantics8
+2026-12-17T02:18:46+07:00 interactions
+id 390 dark MC01
+id 390 dark MC02
+id 390 dark MC03
+id 390 dark MC04
+id 390 dark MC05
+id 390 dark MC06
+id 390 dark MC07
+id 390 dark MC08
+id 390 dark MC09
+id 390 dark MC10
+id 390 dark MC11
+id 390 dark MC12
+id 390 dark MC13
+id 390 dark MC14
+id 390 dark MC15
+id 390 dark MC16
+id 390 dark MC17
+id 390 dark MC18
+id 390 dark MC19
+id 390 dark MC20
+en 1366 light MC01
+en 1366 light MC02
+en 1366 light MC03
+en 1366 light MC04
+en 1366 light MC05
+en 1366 light MC06
+en 1366 light MC07
+en 1366 light MC08
+en 1366 light MC09
+en 1366 light MC10
+en 1366 light MC11
+en 1366 light MC12
+en 1366 light MC13
+en 1366 light MC14
+en 1366 light MC15
+en 1366 light MC16
+en 1366 light MC17
+en 1366 light MC18
+en 1366 light MC19
+en 1366 light MC20
+id 768 light MC01
+id 768 light MC02
+id 768 light MC03
+id 768 light MC04
+id 768 light MC05
+id 768 light MC06
+id 768 light MC07
+id 768 light MC08
+id 768 light MC09
+id 768 light MC10
+id 768 light MC11
+id 768 light MC12
+id 768 light MC13
+id 768 light MC14
+id 768 light MC15
+id 768 light MC16
+id 768 light MC17
+id 768 light MC18
+id 768 light MC19
+id 768 light MC20
+en 390 dark MC01
+en 390 dark MC02
+en 390 dark MC03
+en 390 dark MC04
+en 390 dark MC05
+en 390 dark MC06
+en 390 dark MC07
+en 390 dark MC08
+en 390 dark MC09
+en 390 dark MC10
+en 390 dark MC11
+en 390 dark MC12
+en 390 dark MC13
+en 390 dark MC14
+en 390 dark MC15
+en 390 dark MC16
+en 390 dark MC17
+en 390 dark MC18
+en 390 dark MC19
+en 390 dark MC20
+OK 80 96 4
+OK interactions
+2026-12-17T02:22:54+07:00 race8
+0 {'open': True, 'setup': True, 'mounted': True, 'media_error': None, 'ready': 0, 'log': [[2649.2999992370605, 'click', 'SUMMARY', False, False], [2699.5, 'toggle', 'DETAILS', False, False], [2916, 'click', 'BUTTON', True, False]]}
+0 {'open': True, 'setup': True, 'mounted': True, 'media_error': None, 'ready': 0, 'log': [[2322.6000003814697, 'click', 'SUMMARY', False, False], [2353.7000007629395, 'toggle', 'DETAILS', False, False], [2505.2999992370605, 'click', 'BUTTON', True, False]]}
+48 0
+OK race8

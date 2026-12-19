@@ -1,0 +1,24 @@
+Keramik|Ceramics|Ikuti garis kilap dari tepi ke badan. Apakah bagian yang mengilap masih berada pada satu permukaan?|Follow the highlight from rim to body. Does the shine stay on the same surface?
+Produk|Products|Buat garis besar objek tanpa warna. Bagian mana yang masih membedakannya dari produk lain?|Trace the silhouette without colour. Which part still distinguishes this product?
+Kuliner|Food|Pilih dua bahan yang bersentuhan. Adakah tepi yang menjelaskan mana yang menumpuk di atasnya?|Choose two ingredients that touch. Which edge reveals what sits on top?
+Buah|Fruit|Bandingkan kulit dan bagian dalam. Ubah satu kata bahan dan perkirakan permukaan mana yang akan berubah.|Compare skin and flesh. Change one material word and predict which surface will change.
+Botani|Botany|Ikuti satu batang hingga ke ujung. Tandai percabangan yang tidak menyambung sebelum menambah detail bunga.|Trace a stem to its tip. Mark any disconnected branch before adding floral detail.
+Makro|Macro|Cari titik paling tajam. Jika titik ini bergeser, detail apa yang pertama kali hilang?|Locate the sharpest point. If it moved, which detail would be lost first?
+Ruang baca|Reading spaces|Pilih dua benda untuk memperkirakan skala. Periksa bagaimana ukurannya berubah menuju belakang.|Pick two scale cues. Check how their apparent size changes towards the back.
+Interior|Interiors|Tarik garis melalui tepi perabot. Apakah arah garis selaras dengan lantai?|Extend the edges of the furniture. Are those lines consistent with the floor?
+Arsitektur|Architecture|Perpanjang tepi dinding dan atap. Apakah pertemuannya masuk akal dari posisi kamera ini?|Extend wall and roof edges. Could they meet from this camera position?
+Permukiman|Settlements|Ikuti jalur terdekat menuju latar. Di mana perbedaan ukuran paling jelas memberi kesan jauh?|Follow the closest path into the background. Where does relative size suggest distance most clearly?
+Teknik gambar|Illustration|Periksa batas dua bidang warna. Kata apa yang menjelaskan tepi tajam atau lembut di situ?|Examine the boundary between two colours. Which word accounts for a hard or soft edge?
+Tekstur|Texture|Bandingkan bagian terang dengan bayangan. Apakah pola permukaan mengikuti bentuk benda?|Compare light and shade. Does the surface pattern wrap around the object?
+Miniatur|Miniatures|Temukan petunjuk skala terkecil. Bayangkan petunjuk itu hilang dan nilai kembali ukuran objek.|Find the smallest scale cue. Imagine it removed and reassess the size of the object.
+Mesin|Machines|Ikuti satu sambungan mekanis. Bisakah bagian itu bergerak tanpa menembus bagian lain?|Trace a mechanical joint. Could the part move without passing through another part?
+Sayap|Wings|Bandingkan sisi kiri dan kanan dengan mempertimbangkan sudut pandang. Tandai bagian yang tumpang tindih.|Compare both sides while accounting for viewpoint. Mark overlaps.
+Satwa|Animals|Perhatikan kaki atau sirip pada titik tumpu. Apakah siluetnya terpisah dari lingkungan?|Examine a paw or fin where it rests. Is its outline distinct from the background?
+Grafis|Graphic design|Perkecil tampilan. Elemen apa yang terbaca pertama, dan apakah itu prioritas brief?|Reduce the view. What reads first, and does that match the brief?
+Antariksa|Space|Pilih dua benda langit. Apakah arah cahaya dan skala membantu membedakan jaraknya?|Choose two celestial objects. How do light direction and scale convey distance?
+Perairan|Water|Telusuri garis air. Tentukan detail mana yang seharusnya tampak dalam pantulan dan apa yang terjadi di hasil ini.|Trace the waterline. Identify what you expect to see reflected, then check the result.
+Lanskap|Landscape|Pisahkan tiga lapisan kedalaman. Tentukan apakah warna, ukuran atau kabut yang memisahkan dua lapisan paling jauh.|Separate three depth planes. Do colour, size or haze separate the two farthest planes?
+Makan|Eating|Ikuti satu suapan di awal, tengah, dan akhir. Catat waktu saat tangan, alat, dan makanan berpisah secara tidak wajar.|Follow one bite at the start, middle and end. Note when the hand, utensil and food separate unnaturally.
+Bermain musik|Playing music|Jeda saat tangan mendekati instrumen. Cari perubahan jumlah senar, titik kontak, atau bentuk alat. Klip ini tanpa audio.|Pause as a hand nears the instrument. Look for changes in string count, contact or shape. These clips are silent.
+Tari|Dance|Pilih satu ujung lengan atau kostum. Ikuti lintasannya selama putaran. Bedakan bagian yang tersembunyi dari bagian yang hilang.|Pick a sleeve or costume edge. Follow its path through a turn. Distinguish occlusion from disappearance.
+Referensi|Reference|Pilih satu sifat yang bisa diterapkan pada subjek milik Anda sendiri. Tulis arahan baru tanpa menyalin bentuk khas seniman.|Choose one quality to apply to your own subject. Write a new direction without copying an artist’s distinctive forms.

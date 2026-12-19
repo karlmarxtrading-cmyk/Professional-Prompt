@@ -1,0 +1,62 @@
+{
+ "website_sha256": "57460d8598ddbf004f7b5bc77a45158cc1e29c3ee4cf30b92f2cdd435b171c4b",
+ "clean_sha256": "57460d8598ddbf004f7b5bc77a45158cc1e29c3ee4cf30b92f2cdd435b171c4b",
+ "algorithm": "SHA256 of sorted lines: lower-case SHA256, two spaces, POSIX website-relative path, LF",
+ "files": 1857,
+ "bytes": 16509023,
+ "largest": [
+  [
+   "data/search/en-practical.json",
+   399954
+  ],
+  [
+   "data/search/id-practical.json",
+   399821
+  ],
+  [
+   "assets/media/images/IMG002.webp",
+   282906
+  ],
+  [
+   "assets/media/images/IMG002-before.webp",
+   281348
+  ],
+  [
+   "assets/media/images/IMG003-before.webp",
+   189852
+  ],
+  [
+   "assets/media/images/IMG003.webp",
+   168296
+  ],
+  [
+   "data/search/en-genmedia.json",
+   154700
+  ],
+  [
+   "data/search/id-genmedia.json",
+   153952
+  ],
+  [
+   "assets/media/images/IMG001-before.webp",
+   92014
+  ],
+  [
+   "assets/media/screen-id.mp4",
+   85337
+  ],
+  [
+   "assets/media/screen-en.mp4",
+   77252
+  ],
+  [
+   "assets/media/images/IMG002-before-960.webp",
+   76638
+  ]
+ ],
+ "timestamp": "2026-12-13T09:06:28.725895+00:00",
+ "environment": "Windows-10-10.0.19045-SP0",
+ "python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+ "node": "v24.22.3",
+ "build": "1236 HTML pages · 444 legacy prompt records · 34 labs · 40 modules · 20 projects"
+}

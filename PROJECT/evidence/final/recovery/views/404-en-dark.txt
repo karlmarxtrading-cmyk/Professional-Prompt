@@ -1,0 +1,11 @@
+- main:
+  - navigation "Breadcrumb":
+    - link "Home":
+      - /url: /en/index.html
+  - paragraph: "404"
+  - heading "Page not found" [level=1]
+  - paragraph: There is no page at this address. Open the learning map or search for the title you remember.
+  - link "Home":
+    - /url: /en/index.html
+  - link "Search":
+    - /url: /en/search/index.html

@@ -1,0 +1,2264 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "start": "2026-12-14T06:40:44.153263+00:00",
+ "completed": "2026-12-14T06:41:16.025064+00:00",
+ "errors": [],
+ "results": [
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 0,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     520.5,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     544.1000003814697,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     560.6000003814697,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     642.6999998092651,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     642.8999996185303,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 1,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     148,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     157.5999994277954,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     167.69999980926514,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     249.69999980926514,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     249.89999961853027,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 2,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     176.30000019073486,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     187.9000005722046,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     238,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     308.1000003814697,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     308.20000076293945,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 3,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     120,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     132.4000005722046,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     140.30000019073486,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     202.60000038146973,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     202.80000019073486,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 4,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     124.39999961853027,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     137.39999961853027,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     144,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     213,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     213.0999994277954,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 5,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     161.30000019073486,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     175.9000005722046,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     184.4000005722046,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     257.6000003814697,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     257.80000019073486,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 6,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     116.60000038146973,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     131.9000005722046,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     137,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     201.30000019073486,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     201.5,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 7,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     172.10000038146973,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     186.30000019073486,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     196.4000005722046,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     301.4000005722046,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     301.6000003814697,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 8,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     158.10000038146973,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     171.60000038146973,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     181.69999980926514,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     254.30000019073486,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     254.4000005722046,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 9,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     121.40000057220459,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     127.30000019073486,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     138.4000005722046,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     202.60000038146973,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     202.80000019073486,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 10,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     123.59999942779541,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     130.89999961853027,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     152.69999980926514,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     231.0999994277954,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     231.30000019073486,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 11,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     142.89999961853027,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     152.5999994277954,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     171.5999994277954,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     241.79999923706055,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     242,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 12,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     108.89999961853027,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     124.79999923706055,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     132.69999980926514,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     198,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     198.19999980926514,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 13,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     142.4000005722046,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     154.10000038146973,
+     "click",
+     "BUTTON",
+     false,
+     false
+    ],
+    [
+     163.10000038146973,
+     "toggle",
+     "DETAILS",
+     true,
+     true
+    ],
+    [
+     223.70000076293945,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     223.9000005722046,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 14,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     135.4000005722046,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     153.10000038146973,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     158.4000005722046,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     228.9000005722046,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     229,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 15,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     113.60000038146973,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     124.5,
+     "click",
+     "BUTTON",
+     false,
+     false
+    ],
+    [
+     133.80000019073486,
+     "toggle",
+     "DETAILS",
+     true,
+     true
+    ],
+    [
+     197.70000076293945,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     197.9000005722046,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 16,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     179.10000038146973,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     189.89999961853027,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     222.69999980926514,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     323.1000003814697,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     323.3999996185303,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 17,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     144.10000038146973,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     154.69999980926514,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     175.9000005722046,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     262.6000003814697,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     262.69999980926514,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 18,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     140.30000019073486,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     148.19999980926514,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     164,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     243.69999980926514,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     243.69999980926514,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 19,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     120,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     131.80000019073486,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     143.30000019073486,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     246.69999980926514,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     246.89999961853027,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 20,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     245,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     252.89999961853027,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     274.69999980926514,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     353.30000019073486,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     353.5,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 21,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     188,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     205.19999980926514,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     212.5,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     319.0999994277954,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     319.19999980926514,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 22,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     178.39999961853027,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     188.5,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     213.69999980926514,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     302.5,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     302.5,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "width": 390,
+   "case": 23,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     345.20000076293945,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     355,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     388.70000076293945,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     535.1000003814697,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     535.3000001907349,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 0,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     483.5,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     504.29999923706055,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     534.0999994277954,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     631.5999994277954,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     631.7999992370605,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 1,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     190.79999923706055,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     202.69999980926514,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     254.29999923706055,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     356.0999994277954,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     356.19999980926514,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 2,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     162.39999961853027,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     179.5999994277954,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     184.89999961853027,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     266,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     266.19999980926514,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 3,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     184.70000076293945,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     200,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     222.5,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     329.4000005722046,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     330.20000076293945,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 4,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     220,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     231.10000038146973,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     265.30000019073486,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     363,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     363.1000003814697,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 5,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     160.4000005722046,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     169.60000038146973,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     190.5,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     258.30000019073486,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     258.5,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 6,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     194,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     216.69999980926514,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     235.5,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     332.1000003814697,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     332.30000019073486,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 7,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     268.79999923706055,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     282.19999980926514,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     347.19999980926514,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     451.69999980926514,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     452,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 8,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     234.5,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     254.30000019073486,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     270.19999980926514,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     364,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     364.1000003814697,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 9,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     172.20000076293945,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     191.9000005722046,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     208.30000019073486,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     306.1000003814697,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     306.20000076293945,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 10,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     216,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     233.80000019073486,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     261.5999994277954,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     422.5,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     422.69999980926514,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 11,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     191.60000038146973,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     202.19999980926514,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     224.30000019073486,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     298.80000019073486,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     299,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 12,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     172.30000019073486,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     187.5,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     215.80000019073486,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     308.9000005722046,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     309.1000003814697,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 13,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     249.19999980926514,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     265.19999980926514,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     309.3999996185303,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     437.5999994277954,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     437.5999994277954,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 14,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     262.80000019073486,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     279.6000003814697,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     415,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     625.3999996185303,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     625.5,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 15,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     222,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     232.10000038146973,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     260.5,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     373.19999980926514,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     373.30000019073486,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 16,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     234.30000019073486,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     251.0999994277954,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     276.69999980926514,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     376.8999996185303,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     377.19999980926514,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 17,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     176.30000019073486,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     194.60000038146973,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     210.9000005722046,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     297.80000019073486,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     298,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 18,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     184.19999980926514,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     202,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     226.30000019073486,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     324.6000003814697,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     324.80000019073486,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 19,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     204.0999994277954,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     214.79999923706055,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     240.79999923706055,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     343.19999980926514,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     343.29999923706055,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 20,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     143.60000038146973,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     161.60000038146973,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     171.30000019073486,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     238.30000019073486,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     238.4000005722046,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 21,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     194.39999961853027,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     205.89999961853027,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     233.69999980926514,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     337.29999923706055,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     337.3999996185303,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 22,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     172.4000005722046,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     184.10000038146973,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     210.4000005722046,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     311.20000076293945,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     311.30000019073486,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "width": 1366,
+   "case": 23,
+   "open": true,
+   "setup": true,
+   "mounted": true,
+   "media_error": null,
+   "ready": 4,
+   "log": [
+    [
+     174.69999980926514,
+     "click",
+     "SUMMARY",
+     false,
+     false
+    ],
+    [
+     188.19999980926514,
+     "toggle",
+     "DETAILS",
+     false,
+     false
+    ],
+    [
+     205.0999994277954,
+     "click",
+     "BUTTON",
+     true,
+     false
+    ],
+    [
+     308.5999994277954,
+     "loadeddata",
+     "VIDEO",
+     true,
+     true
+    ],
+    [
+     308.79999923706055,
+     "playing",
+     "VIDEO",
+     true,
+     true
+    ]
+   ]
+  }
+ ]
+}

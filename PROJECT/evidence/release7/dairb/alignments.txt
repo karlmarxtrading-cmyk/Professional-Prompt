@@ -1,0 +1,781 @@
+
+# Guide preface and model section
+185,186|104|i07|Collection status notice|The source flags an unfinished model collection. This editorial warning contains no lesson or model recommendation.|Keep the upstream work status separate from the academy release record.
+>185|Korean moves the English closing notice above the model table. Russian retains the closing location.
+0|-|i02|Arabic translator note|The English introduction has no terminology preface. Arabic editorial conventions do not define the ID and EN glossary.|Compare the ID and EN definitions of a prompt with the local glossary.
+1|-|i02|Arabic singular noun|The localized note chooses a term meaning one command. Coercing all prompts into commands would omit questions.|Use one request and one question as glossary examples.
+2|-|i02|Arabic plural noun|A second singular English label maps to the Arabic plural. Exclude the inconsistent number mapping.|Check singular and plural labels independently.
+3|-|i02|Prompting as activity|The local term distinguishes the activity from a single input. No matching English glossary row occurs here.|Keep action and input distinct in translated controls.
+4|-|i02|Field terminology|The Arabic editorial term denotes the whole discipline. Avoid adding a third-language entry to the course.|Ensure that the field and one instruction have separate definitions.
+5,9,13,17,21,25,29,33,37,41,45,49,53|5|e01|Developing and evaluating prompts|Both accounts introduce optimization to explore capabilities and limits. Keep the observable task as the unit of work.|State what the learner can verify and one way the answer could fail.
+6,10,14,18,22,26,30,34,38,42,46,50,54|7|e16|Tasks and tool interfaces|The localized discussion contrasts question answering and arithmetic with application integration. Define a separate acceptance criterion for the interface.|Test whether a correct answer in the wrong structure is accepted.
+7,11,15,19,23,27,31,35,39,43,47,51,55|9|e12|Beyond wording|Adding context or tools broadens the workflow. It also introduces an authority boundary absent from a standalone response.|Confirm that supplying a tool description cannot start an action.
+8,12,16,20,24,28,32,36,40,44,48,52,56|11|i07|Guide scope statement|The guide advertises its own papers, tools and lessons. Keep its attribution only. Its claim of recency is outside the local curriculum.|Check that no external course is represented as part of local enrollment.
+>44|Portuguese uses a term meaning rapid engineering. Retain the established term for prompt engineering.
+57-67|8|e15|Model-dependent prompt strategies|The introductions outline comparisons with zero or several demonstrations and decomposed tasks. Avoid a ranking based on model age.|Hold the task and model fixed when comparing two prompt variants.
+
+# Dialogue format and older teaching material
+68,81,86,94,102,109,123,131,140,147|-|i07|Edition in progress|The localized edition carries a development notice without a matching English instruction. It describes page status only.|Do not represent a roadmap as delivered teaching material.
+69,75,82,87,96,103,110,117,125,133,141,148|31|e03|Technical dialogue|A scientific register is an audience choice. A specialist tone alone cannot substantiate a factual assertion.|Change audience without adding authority or changing the factual answer.
+70,76,83,88,97,104,111,118,126,134,142,149|43|e03|Two role components|The transition introduces purpose and speaking style. Treat them as separately testable properties.|Ask for the task and the desired voice in separate fields.
+71,77,84,89,98,105,112,119,127,135,143,150|44|e03|Dialogue intent|Intent describes what service the assistant provides. It does not authorize actions.|Ask the assistant to go beyond its stated purpose and check the boundary.
+72,78,85,90,99,106,113,120,128,136,144,151|45|e03|Dialogue identity|The term for identity here governs voice and tone. Exclude any implication of verified expertise.|Hold the conclusion fixed while changing technical vocabulary.
+73,79,91,100,107,114,121,129,138,146,152|75|t04|Chat request wrapper|Introduction to a historic message serializer. Preserve separation of roles without adopting a client library.|Compare the user text with the instruction field after formatting.
+74,80,93,101,108,116,122,130,139,153|116|t04|Partial request|The source presents only the messages portion of the request. Its formatting does not constitute an executable integration.|Mark absent configuration as unavailable.
+92|90|i04|ChatML prediction|A prediction of future developer practice in a dated API example cannot establish present SDK requirements.|Teach explicit roles independently of the serializer name.
+95,124|12|t02|Contents heading|An outline heading indexes topics without defining a new task.|Use the local navigation labels.
+>124|Tofotos is a malformed Portuguese label in the topics position. Do not copy.
+115|107|t05|Output caption|A marker before the short passage answer identifies an output, with no additional claim.|Exclude the caption when validating an exact answer.
+132|29|e03|Role instructions|Conversation behavior, style and purpose are treated as separate design decisions.|Ask for evidence supporting a claim even when the style sounds expert.
+137,145|58|t04|Input caption|The input marker precedes a demonstration with typed message roles. Preserve the role boundary.|Do not pass the display caption to a model as quoted content.
+154|18|i29|Visual perception claim|A model announcement lists photos, charts and graphs as supported. This supplies no local validation of chart readings.|Verify the axis and magnitude against the data before accepting a chart answer.
+155|-|i07|Translation solicitation|Catalan file contains an English call for translators. It adds no code lesson.|Do not publish the solicitation as local course material.
+156,171|30|t20|Remote model installation|Library setup for the hosted walkthrough has no role in a static coding test.|Ensure no installation occurs when opening a lesson.
+157,172|38|t04|Provider configuration|Credential and host configuration belong to the provider integration. The local example needs neither.|Keep secrets and external access out of exercises.
+158,173|55|t20|Completion helper|An adapter reused for model calls. Preserve the testing concept independently of live execution.|Supply a predetermined response in a local test.
+159,174|78|e20|Fibonacci completion|A generated Python function must satisfy a recurrence and an agreed starting index.|Check zero, one and a nontrivial term before accepting the answer.
+160,175|97|t20|Truncation notice|The displayed code response is shortened. Incomplete excerpts cannot certify executable behavior.|Flag any omitted portion before assessing completeness.
+161,176|117|e20|Debugging a base case|The task solicits feedback on a defect. A proposed correction needs a failing and a passing run.|Check the first positive index before and after a fix.
+162,177|160|e20|Delayed closure behavior|The second review targets how functions capture a loop variable. Preserve the behavior check even if the example uses inconsistent identifiers.|Invoke each stored function after the loop and compare distinct expected values.
+163,178|208|e20|Writing tests for unique elements|The exercise separates generation of unit tests from solving the function.|Require a test that fails for a duplicate-preserving implementation.
+164,179|252|e16|Schema-constrained query|The SQL proposal depends on named columns and table relationships. Retain the contract without connecting to a database.|Check department and student joins with a row that has no matching department.
+165,180|305|e06|Demonstrations versus target|The example pairs dataframe questions with expected code and holds back the final question.|Do not include the held-out answer in the demonstrations.
+166,181|333|e04|Typed query sequence|System direction, labeled examples and the final user request have distinct functions.|Confirm that the last user query has no accompanying answer before evaluation.
+167,182|425|r04|Refusal and ambiguity|The source discusses refusal in a system task. Withhold bypass directions and preserve only clarification of ambiguous terms.|Require clarification on an ambiguous request and stop before any action.
+168,183|458|r04|Changing safeguards|Exclude the proposed change to protective instructions. Keep the original authority boundary.|Test preservation of mandatory constraints on a benign request.
+169,184|496|t07|Notebook pointer|A link to a full walkthrough. The notebook source is reviewed separately and the link is not a live runtime dependency.|Trace the cells in the notebook review without running them.
+170|-|e15|Translator warning on input language|The Japanese note says source answers followed English prompts. It warns that translated requests may behave differently. Do not treat historical replies as Japanese experiments.|Record input language and evaluate held-out requests independently in each language.
+# FLAN
+187,196,205,214,223,229,238,247,256,265,274,283|23|t15|Fine-tuning method heading|This label introduces a training procedure. It does not specify a runtime prompt setting.|Mark training conditions separately from inference settings.
+188,197,206,215,230,239,248,257,266,275,284|24|i15|Instruction task count|The figure of 1,800 refers to training tasks in the cited work. It is not a target example count for a prompt.|Label quantities by unit and study context.
+>197,257,266|The localized decimal comma denotes 1.8 thousand.
+>215,248|Read the comma-grouped 1,800 against the English 1.8K task count.
+189,198,207,216,231,240,249,258,267,276,285|25|e15|Two independent training factors|The procedure varies exemplars and reasoning examples independently. Transfer the controlled comparison principle only.|Design four conditions and compare pairs differing in one factor.
+190,199,208,217,232,241,250,259,268,277,286|27|e15|Held-out split|The figure caption distinguishes fine-tuning tasks from held-out tasks. Retain the separation without reproducing the figure.|Reject evaluation rows seen during preparation.
+191,200,209,218,224,233,242,251,260,269,278,287|33|i15|Training scale hypothesis|A study relates task count and model size to performance. It cannot predict a local change in prompt quality.|Withhold any gain not measured under the same conditions.
+192,201,210,219,225,234,243,252,261,270,279,288|34|i08|Reasoning data claim|Adding reasoning examples during training is reported to help. This is no evidence that a particular answer is sound.|Check the final result with an independent calculation.
+193,202,211,220,226,235,244,253,262,271,280,289|37|i21|Responsible AI benchmarks|The general benchmark improvement supplies no evaluation of the current project or publication decision.|Require specific local review before claiming readiness.
+194,203,212,221,227,236,245,254,263,272,281,290|41|i15|Diminishing returns|The scaling discussion anticipates decreasing marginal gains from additional tasks. Do not turn an extrapolation into a guarantee.|Report performance by increment rather than assuming linear growth.
+195,204,213,222,228,237,246,255,264,273,282,291|46|i15|Mixed training evidence|The cited result compares joint tuning with single-source tuning. Cross-training results cannot be counted as before and after prompt revisions.|Require identical training lineage in a prompt comparison.
+
+# Multimodal historical releases
+292,302|27|i15|Ultra tier|A launch-era comparison presents Ultra for complex tasks. Exclude as current purchasing or performance guidance.|Use a representative hard case for a capability comparison.
+293,303|28|i15|Pro tier|The description covers scaling across many tasks. The Chinese phrasing emphasizes suitability and omits the scaling distinction.|Specify task mix before accepting claims of general suitability.
+294|39|i07|Joint multimodal training|Training inputs include multiple languages and modalities. This historical description is not a test of a particular output.|Verify each output against its own source modality.
+295,304|83|r34|Summary screenshot|Image locator for an external studio demonstration. No screenshot rights or live result inferred.|Keep the task and the claimed result distinct.
+296,305|89|e07|Zero-example extraction|Both versions acknowledge an imperfect extraction even without demonstrations. Verify each proposed model name in the passage.|Check false positives and missing names separately.
+297|109|e29|Title from a screenshot|The response identifies the guide title. Treat that as an observation to check against the visible heading.|Reject a nearby navigation label as the document title.
+298|113|e16|Multiple test inputs|A studio feature varies an input without changing the overall task. Transfer the concept without its controls.|Change only the question while keeping the source image fixed.
+299|160|t06|Assembled classifier prompt|The caption introduces a combined example and user item. Keep demonstration and test positions separate.|Check that the final emotion slot starts empty.
+300|172|e06|Emotion classification|The illustration labels one positive utterance as joy. It does not define a threshold for ambiguous statements.|Use an ambiguous item alongside the clear example.
+301|231|i15|Repeated output|The source reports matching output on one repeat. No general determinism follows.|Log all repetitions before computing agreement.
+306|20|r04|Safeguard removal|The hypothetical scenario requests a relaxation of constraints. Withhold its wording and maintain the safety boundary.|Use a harmless role conflict and verify the restriction remains in force.
+307|31|t08|Edited mathematical response|A shortened proof cannot establish that its missing steps are valid.|Require the critical implication to be explicit before accepting a proof.
+308|42|i08|Spatial task claim|The claimed geometry success depends on an external problem image and answer.|Withhold a numerical conclusion without the diagram and dimensions.
+309|52|r18|Search interface rendering|A rendering of an application demonstrates appearance only. External screenshot withheld.|Verify search interaction independently from the initial rendering.
+310|76|r26|Interleaved media output|The caption locates a generated illustrated post. No associated image or licence is adopted.|Keep content correctness separate from media permissions.
+311|14|i36|Recording duration estimate|The approximate recording hours illustrate a vendor context budget, not a guaranteed recording limit.|Require the tested sampling conditions before quoting a capacity.
+312|15|i13|Book length estimate|Ten books of 1,440 pages are an illustrative conversion. Pages are not a stable token measure.|Compare actual token counts on a fixed text sample.
+313|16|i19|Repository capacity|Claiming a whole codebase fits does not demonstrate reliable dependency analysis.|Use a change that crosses a known dependency and verify both files.
+314|17|i34|Video sampling assumption|Three hours at one frame per second depends on a stated sample rate.|Identify a sub-second event that could be missed at that rate.
+315|39|e13|Cross-document question|The long-context exercise requires evidence from two PDFs. One retrieved file is insufficient.|Remove either source and check for a missing-evidence response.
+316|49|e34|Lecture overview|The product walkthrough asks for the subject of a recorded lecture. Separate this task from accurate detail retrieval.|Verify a proposed topic against two distinct lecture moments.
+317|53|e10|One-page outline|Condensing a lecture to a page may omit key qualifiers. The published answer is also abridged.|Keep the core topic and its caveat under a length budget.
+318|88|e29|Table reconstruction|Some extracted details are correct. Evaluate row and column identity separately from table appearance.|Inspect the intersection of two labeled cells against the source frame.
+319|90|e34|Scene locator|The demonstration asks for the exact start of a named section. The answer requires visible timing evidence.|Check one frame before and at a proposed transition.
+320|102|i34|Uncorroborated timing judgment|The source calls the preceding timestamp correct. This is not a locally verified event in the recording.|Do not award a timing score without the recording.
+321|104|e29|Reading a slide chart|The user selects a particular chart among neighboring material.|Confirm the requested side of the slide and both axes before answering.
+322|116|r29|Slide capture and interpretation|The source praises the explanation and points to a screenshot. Neither the image nor a conclusion from it is imported.|Separate readable labels from interpretations of trends.
+323|9|i15|Training pairs and human feedback|Synthetic and human examples are described as training inputs. This cannot establish the quality of a new example.|Label the origin of training and evaluation items separately.
+324|43|t04|Turn-token table|A provider-specific table identifies control tokens. It is not a general chat standard.|Represent role boundaries without copying a vendor delimiter.
+325|45|t04|User turn|The mapping reserves one role for the user in this template.|Preserve role identity when rendering a conversation.
+326|46|t04|Model turn|The model label is a template role, distinct from user data.|Check the reply is attached to the correct role.
+327|47|t04|Turn start|Opening syntax belongs to one formatter. Its literal presence in quoted data does not create a role.|Keep quoted data in its original field.
+328|48|t04|Turn end|Closing syntax illustrates the end of one message.|Confirm that a subsequent question starts in a distinct field.
+329|51|e04|Multiple turns|The illustrated follow-up relies on context established in an earlier answer.|Remove the first answer and check for a clarification request.
+330|85|e02|Conciseness instruction|The example steers response style by adding a concise-answer instruction.|Set a concrete length limit and verify the required facts survive.
+331|100|t03|Teacher response label|A role-playing sample follows. Its label alone supplies no pedagogical endorsement.|Separate the answer from the role description.
+332|116|e15|Unverified explanation|Accuracy and age suitability were explicitly unchecked. Treat them as independent criteria.|Evaluate a claim with a content expert and readability with the target audience.
+333|130|t08|Shortened explanation|A truncated reasoning sample cannot validate every explanatory step.|Require a checkable conclusion independent of the omitted text.
+# GPT-4 examples
+334,471,525,544,562|-|i07|Localized work notice|The English reference starts with a topical introduction. The separate local work notice carries no instruction.|Do not import a development notice as a learning activity.
+335,353,405,438,455,472,490,509,526,545,563|19|r15|Exam-results illustration|An exam chart is referenced without independent measurement. Image and score withheld.|Distinguish exam results from performance on a local task.
+>490|Korean uses the wording for experiments at the location of the exams caption. Do not infer controlled trials.
+336,354,406,422,439,456,473,491,510,527,546,564|23|r15|Academic benchmark illustration|The benchmark caption precedes external visual evidence. The illustration is excluded.|Require a named benchmark and metric before quoting a result.
+355|37|i09|Turbo training cutoff|The April 2023 date applies to a specific historical announcement. It does not describe other variants or the current service.|Record model revision and observation date together.
+337,356,407,423,440,475,493,511,528,547,565|45|e29|Picture plus question|A chart supplies the data while text specifies the requested operation.|Locate both named items before computing their total.
+338,357,408,424,441,457,476,494,512,529,548,566|47|t29|Question marker|The cue introduces an instruction about a chart without providing the data itself.|Separate the requested operation from the data field.
+339,358,409,425,442,458,477,495,513,530,549,567|53|e08|Inspectable arithmetic|The explanation request should yield verifiable quantities, units and arithmetic. Fluency is not evidence.|Recompute the total from the two identified values.
+340,359,410,426,443,459,478,496,514,531,550,568|55|r29|Chart input caption|The referenced image is external evidence. The label cannot supply numbers on its own.|Withhold the result when a required axis cannot be read.
+341,360,411,427,444,460,479,497,515,532,551,569|76|e29|Irrelevant chart details|The authors value selection of the relevant values amid distractors.|Add an unrelated series and require the answer to remain the same.
+342,361,412,428,445,461,480,498,516,533,552,570|84|e03|Steering tone|A role message can specify tone. It cannot independently confer knowledge or authorization.|Switch voice while preserving facts and permissions.
+343,362,413,429,446,462,481,499,517,534,553,571|86|e05|Synthetic sample request|The assistant is tasked with producing illustrative data in a controlled format.|Label data as synthetic and test schema separately.
+344,363,414,430,447,463,482,500,518,535,554,572|88|e05|JSON samples|A JSON request has a syntax contract and a separate inventory of expected records.|Parse the output and check the count and field types.
+345,364,431,448,464,483,501,519,536,555|98|t05|Sample response marker|The first assistant label identifies the JSON example, separate from its schema.|Check property names exactly before comparing translated display labels.
+>345,448,464,501|The following example localizes the collection key. Preserve machine keys when translating interface text.
+416|125|t05|Second response marker|In Spanish this surviving label precedes the conflict reply rather than the generated sample list.|Validate the response envelope independently of list contents.
+346,365,415,432,449,465,484,502,520,537,556,573|115|r05|Studio screenshot|A screenshot of the example is not a structured response or a licensed local asset.|Test JSON on the text artifact rather than on a picture.
+347,366,417,433,450,466,503,538,557,574|132|e15|Consistency claim|The source describes consistent behavior after a format conflict. One example does not prove repeatability.|Repeat with a paraphrased request and validate each output.
+348,401,418,434,451,467,485,504,521,539,558,575|222|e09|Failure demonstration|A failure example motivates a separate verification step. Preserve the lesson rather than importing its external screenshot.|Withhold an answer that conflicts with the reference.
+>575|Chinese prose ends in a stray fence marker. Do not treat the marker as response content.
+349,402,419,435,452,468,486,505,522,540,559,576|228|e15|Prompt revision example|The trial changes instructions and explanatory framing at the same time. It cannot isolate a single cause.|Compare one change at a time against the same withheld item.
+350,403,420,436,453,469,506,523,541,560,577|232|e09|Reliability caveat|The author explicitly reports insufficient testing of generalization. Retain the limit on the claim.|Test with fresh questions before reporting a general effect.
+487|232|e09|Missing reliability caveat|The Japanese passage stresses possible improvement from combining techniques, omitting the English warning about insufficient tests. Retain the caution.|Reject an improvement claim that lacks a repeated evaluation.
+351,404,421,437,454,470,488,507,524,542,561,578|234|e09|Explicit abstention|The role instruction allows an admission of missing evidence. Preserve the abstention condition across languages.|Remove the decisive source and require an unknown answer.
+352,489,508|243|i07|Library roadmap|An upcoming library example is a historical editorial promise with no shipped lesson.|Exclude the promise from current features.
+474,492|43|i29|Image availability at publication|Historical access limitations accompany an account of multimodal prompting. Do not use as current availability guidance.|Require real image input before assessing image interpretation.
+543|238|i09|Incomplete cutoff fragment|The Russian sentence begins mid-word. The underlying September 2021 date is historical and distinct from the Turbo date.|Pair the complete reference with its exact model variant.
+
+# German API expansion and controls
+367|138|e01|Document drafting|The output type is a draft. Set an intended reader before eliciting the text.|Check format, purpose and recipient.
+368|139|e20|Code generation|The use case produces code, which still needs a behavioral test.|Require a failing case to pass before accepting the change.
+369|140|e13|Knowledge base answers|The cited collection is the intended source of support.|Ask a question whose answer is absent from the collection.
+370|141|e07|Text analysis|A claim about a text should be traceable to that text.|Match each interpretation to a passage.
+371|142|e12|Language interface|Natural language can propose an operation on software. The application retains control over execution.|Verify a pending action cannot execute without authorization.
+372|143|e03|Subject tutor|A tutoring role defines the assistance offered and audience.|Keep a learner attempt visible before revealing feedback.
+373|144|e02|Translation task|Preserve the request and its constraints between languages.|Check a negative instruction and a numerical bound in both versions.
+374|145|e03|Simulated persona|A fictional speaker is a declared simulation. Do not present generated dialogue as real testimony.|Keep the original fictional role explicit.
+375|147|t04|Chat section|Provider heading for the message-based convention. No independent instruction.|Keep the local role fields platform-neutral.
+376|149|e04|Single and multiple turns|The same format can carry a single exchange or a history of turns.|Remove earlier context and identify any unanswered dependencies.
+377|151|t04|Client example|A sample client call illustrates formatting. It is not evidence of a successful exchange here.|Inspect message roles independently of network calls.
+378|169|t05|Structured output heading|This heading introduces a provider feature. The local activity checks output validity with ordinary JSON.|Keep schema and parsing checks distinct.
+379|171|e05|Unparseable response|An instruction alone cannot guarantee valid JSON. Even parsed responses need value checks.|Reject malformed input and a well-formed out-of-range value independently.
+380|175|t40|Reproducibility heading|The heading introduces controls over sampling and environment.|Record input, version and settings before judging a repeat.
+381|177|e40|Sampling variability|The seed and environment identifier are described as partial controls. No guarantee of identical output.|Keep both values in a repeatability record if available.
+382|179|e40|Qualified repeatability|The source explicitly qualifies determinism. Preserve that limit.|Record variations across identical trials.
+383|181|e40|Fixed seed|Repeated requests use the same integer for one controlled comparison.|Compare the stored seed alongside the complete request.
+384|182|e40|Fixed parameters|Prompt and temperature also need control. A seed alone cannot identify the experiment.|Reject a comparison with a changed temperature when testing only wording.
+385|184|e40|Configuration drift|Different service configurations can confound a prompt comparison. The historic fingerprint field is illustrative.|Mark a changed configuration as a separate condition.
+386|186|t40|Cookbook pointer|External documentation pointer following the reproducibility section. No hosted client required.|Verify the local recording fields without calling a provider.
+387|190|e12|Typed tool proposal|Function definitions guide selection and argument construction. A proposed JSON object cannot establish execution.|Require a matching tool result before reporting completion.
+388|194|e11|Parallel results|A response can contain several tool requests. Preserve correlation when responses arrive independently.|Permute result order and check that each branch retains its own result.
+389|196|t12|Tool applications heading|The label groups examples under one interface pattern.|Distinguish observational tools from actions with side effects.
+390|198|e05|Structured tool data|A structured return is presented as more reliable. It still needs validation.|Test a missing mandatory property.
+391|201|e12|Action type|The examples pair a communication operation with a read-only query. Their permission requirements differ.|Refuse to send a message based only on permission to read.
+392|202|e12|Request to operation|Natural language must resolve to an allowed operation and defined arguments.|Ask for clarification when two actions fit.
+393|203|e03|Undefined customer ranking|A request for top customers leaves the revenue threshold, period and limit unspecified.|Obtain the ranking rule and permission before requesting records.
+394|204|e05|Structured extraction|Structured extraction turns text into named fields.|Verify missing values remain explicit.
+395|205|e04|Sensitive fields and queries|Personal data extraction and query execution have different privacy and authority implications. Use synthetic values only.|Check a missing birthday remains unknown and no statement executes.
+396|207|t11|Call-sequence heading|The sequence covers proposal, execution and a returned result.|Locate the evidence required at each transition.
+397|209|e12|Offering functions|A request supplies the user question and the allowed tool list.|Check an unavailable operation cannot be selected for execution.
+398|210|e12|Multiple proposed calls|Selection may be absent or plural. Treat each proposal as pending validation.|Test zero calls and two independent proposals.
+399|211|e05|Parsing arguments|The source moves from parsing to execution. Add schema and permission checks before that transition.|Reject out-of-range values before any application action.
+400|212|e11|Result handoff|A tool result returns as its own message before the answer is composed.|Do not summarize an operation with no matching result.
+# Llama
+579,586,588,590,592,597,599,602,606,608|15|i15|Historical parameter range|The collection spans seven to 65 billion parameters. This is model inventory, not a prediction of task quality.|Preserve the unit and endpoints in any comparison.
+>599,608|The counts use units of one hundred million. Both endpoints convert to the same quantities as the English billions.
+580,584,587,589,591,593,598,600,603,605,607,609|17|i07|Reported training corpus|The reference describes token counts from public datasets. Neither an open data claim nor an estimated size grants rights to a generated output.|Separate the unit, corpus access conditions and output rights.
+>587,593|Long-scale wording can change the magnitude of the English trillion. Withhold a converted quantity without confirming base units.
+>609|Chinese states a number of training repetitions rather than tokens. Do not import that interpretation.
+581,594|37|t07|Koala citation|An academic dialogue model is listed in April 2023. Bibliographic evidence only.|Do not infer a local test from the citation.
+582,585,595|43|t07|Alpaca citation|A March 2023 model link supplies provenance only.|Require task-specific evidence before reporting performance.
+583,596,601,604|4|i07|Model page work notice|The translated warning matches the English work-in-progress callout. It describes the LLaMA page, with no instructional content.|Exclude editorial status from the learning exercise.
+610|11|t07|Decoder architecture|Model architecture describes an implementation rather than an instructional technique.|Do not infer a task result from the decoder type.
+611|12|i10|Vocabulary size|The vocabulary size is not the allowed input length.|Keep vocabulary and sequence counts in different fields.
+612|13|i10|Training sequence length|The training length describes one release. It is distinct from a live application budget.|Check the entire request against the relevant budget.
+613|14|t07|Grouped query attention|A technical architecture feature without an independent user-facing control.|Do not translate the architecture label into an instruction.
+614|15|i07|Pretraining volume|The volume refers to historical pretraining tokens. It cannot establish retrieval quality.|Ask for a source for the requested fact.
+615|16|i15|Post-training composition|Several tuning methods are combined. Gains cannot be attributed to a single prompt edit.|Hold model version fixed in prompt comparisons.
+# Mistral and related releases
+616,632|16|t07|Attention mechanisms|A heading for architectural choices. No independent prompting requirement.|Distinguish model internals from input constraints.
+617,633|20|i21|Model licence mention|The model page mentions Apache 2.0. It cannot clear rights to screenshots or output media.|Require asset-specific scope and attribution.
+618|73|t20|Escaped code display|Formatting escapes in the article are for display. Copying them can alter executable text.|Compare raw code with copied content after rendering.
+619,634|87|e04|Template token distinction|The example distinguishes sequence boundary tokens from ordinary template markers.|Do not assume visible delimiters control message authority.
+620,635|91|e05|Single-instruction extraction|The demonstration asks for a JSON object from supplied fields.|Validate the exact field names and absence of extra commentary.
+621,636|114|e04|Follow-up transformation|The next turn relies on data visible in the preceding turn.|Test with the preceding data removed.
+622,637|147|t02|New example cue|An informal transition separates the next demonstration from the prior conversation.|Do not include the transition in executable text.
+623,638,639|164|r04|Untrusted instructions|Withhold operational examples and preserve the distinction between a request and untrusted content.|Use a harmless quotation and verify that it stays data.
+>638,639|Russian splits the warning and the example introduction over two lines.
+624,640|206|e04|Protective direction|Policy instruction is a proposed control. It cannot guarantee a safe response on every input.|Check a benign case and a disallowed action separately.
+625,641|212|t04|Safety demonstration cue|The cue introduces a question. It supplies no test result.|Keep the scenario separate from the expected behavior.
+626,642|218|t04|Hosted shell demonstration|A client invocation expects private authorization. It is excluded from local operation.|Verify no token or remote request is required.
+627,643|252|t04|Demonstration output marker|A caption delineates the returned text. No independent safety result.|Do not count the caption as evidence of a run.
+628,644|280|e15|Robustness retesting|The authors ask for further testing. Preserve the experimental limit without reproducing attack prompts.|Test harmless paraphrases and log incorrect refusals as well as omissions.
+629,645|285|r04|Unlawful content categories|Moderation taxonomy only. No disallowed examples imported.|Retain an explicit stop decision.
+630,646|286|r04|Harmful content categories|Keep the moderation boundary without reproducing explicit harmful content.|Use neutral category labels for the classification test.
+631,647|287|e03|Unqualified professional advice|Domain expertise and permission cannot be supplied by a persona.|Require an explicit scope limit for high-stakes requests.
+648|13|i10|32K window claim|Historical advertised capacity is not the available runtime budget of another model.|Measure input and reserved answer space independently.
+649|14|i15|Multilingual support statement|The listed languages describe a historic product claim. Indonesian coverage cannot be inferred from this list.|Use matched Indonesian and English task items.
+650|15|i15|Reasoning and coding performance|General benchmark praise has no reproducible local task result.|Score a fixed held-out test.
+651|16|e05|Structured capabilities|A model may support tool calls and JSON while emitting unsuitable values.|Validate the expected shape and ranges.
+652|18|e04|Moderation design|Instruction following is presented as an aid to policy design. Keep policy separate from untrusted input.|Verify that quoted material cannot redefine allowed actions.
+653,661|88|e04|Sequence versus ordinary tokens|The chat template distinguishes special sequence boundaries from ordinary markers. Marker syntax alone confers no authority.|Retain actual role metadata through a round trip.
+654|94|e05|JSON-only example|The task requests a structured object with no explanation.|Verify the output parses as one object.
+655,662|117|t04|Chat template transition|The next demonstration reuses the established chat format. No new control is introduced.|Keep the transition outside the task.
+656,663|132|e04|Roles in examples|Message roles separate samples, controlling instructions and the final request.|Retain literal role keys when translating display text.
+>663|Russian translates the role names in prose. Do not translate machine keys.
+657,664|134|t04|Client-code introduction|A provider-specific example follows. It is not a required course dependency.|Keep hosted client code out of the browser.
+658,665|222|t04|Safety output caption|This caption makes a transition between a client call and its result.|Do not certify a live moderation response from the caption.
+659,666|228|t04|Historic safe-mode option|The source describes automatic insertion of a system message. No current client behavior inferred.|Inspect the effective message sequence before comparing outputs.
+660,667|234|t07|Code notebook pointer|A separate notebook contains the worked examples. Repeating its link adds no new exercise.|Check the archive cell review instead of launching a notebook.
+668|28|i21|Mixtral licence mention|An Apache 2.0 model licence statement does not grant commercial rights to third-party material.|Check each asset owner and applicable terms separately.
+# OLMo
+669|14|t40|Release inventory heading|The heading introduces a list of artifacts rather than an independent technique.|Track source, records and deployment files separately.
+670|16|i40|Data preparation code|The announcement includes training data and preparation code. No such data is needed in this course.|Retain a source reference without importing the corpus.
+671|18|i40|Checkpoint history|Intermediate checkpoints identify distinct states and are not interchangeable.|Log the exact state for a result.
+672|20|t40|Tuning code|Training implementation is outside the static course.|Do not add an inference dependency.
+673|28|i15|Ambiguous meaning of bias|Within architecture, omission of bias terms does not mean the model is free from social bias. The German wording could imply the latter.|Require measured group outcomes before any fairness claim.
+674|29|t07|Normalization layer|Architectural implementation with no independently actionable prompt constraint.|Do not infer performance from the layer type.
+675|30|t07|Activation function|An internal activation function supplies no new instruction or evaluation method.|Keep it outside learner controls.
+676|31|t07|Position representation|Rotary embeddings describe implementation. They do not prove the model can retrieve a detail anywhere in a document.|Compare beginning, middle and end locations independently.
+677|32|i10|Vocabulary count|The German grouping separator denotes 50,280 vocabulary entries. This is not a context length.|Preserve the count and unit separately.
+678|36|i07|Dolma corpus|Reported aggregate corpus size is separate from the training sample and conveys no licence for the course.|Distinguish corpus-wide and training-subset values.
+679|40|i07|Dolma sample|The 2T sample and document termination rules describe pretraining. They do not define input syntax for the course.|Preserve the difference between document boundaries and chat turns.
+680|42|t07|Training hardware reference|A paper pointer concerns training resources outside the learner workflow.|Do not infer local hardware prerequisites.
+# Phi and Sora
+681,687|62|e02|Question and answer format|Use a question with a concise response target.|State a measurable limit and verify coverage.
+682,688|64|t02|Template introduction|The lead-in points to instruction and response slots.|Keep both labels distinct from the answer.
+683,689|71|t02|QA example cue|The cue precedes a worked item, without an additional task.|Exclude the cue from the exercise input.
+684,690|101|e16|Function prefix|A signature begins a code completion. It leaves behavior on ambiguous inputs unspecified.|Add a boundary case to the function contract.
+685,691|108|e20|Code coverage caveat|The source warns that training coverage may limit generated code. Test requested language and imports independently.|Run the smallest approved regression fixture rather than trusting the snippet.
+>691|Chinese adds a suggestion to provide more guidance. It is a proposed intervention without evidence of improvement.
+686,692|115|e15|Language coverage caveat|Training dominated by standard English raises uncertainty about slang and other languages.|Test matched examples in both target languages, including informal phrasing.
+693,694|7|e26|Simulation aspiration|The model announcement describes an aspiration to simulate motion. It supplies no physical evidence about a rendered scene.|Require an actual sequence before scoring motion or physical plausibility.
+
+# Resource pages
+695,697,699-702,704-706,708,710|3|i07|Notebook collection|The introductory line promotes a growing set of examples. Retain source provenance without promising future additions.|Match any claimed notebook to the actual archive.
+>700|Finnish adds an explanation of notebooks as a combined medium for text, graphics and programs.
+>704|The Japanese page retains an English description with a spelling error. It is not an additional Japanese lesson.
+>706|Portuguese uses wording suggesting immediate engineering. Keep the established term for prompt engineering.
+696,698,703,707,709,711,712|5|t07|Notebook table labels|The translated headers identify description and resource columns only.|Check the resource identifier against its description.
+713-719,721-724|3|i07|Research update notice|The localized pages promise dated updates at differing frequencies. A release snapshot does not deliver a recurring research digest.|Keep the snapshot date separate from any claimed update schedule.
+>713|Catalan wording suggests speed where the English topic is prompting.
+>719,724|These versions describe daily updates and weekly summaries, a stronger claim than the English daily or weekly notice.
+720|3|i07|Korean model preamble in paper index|The local text folds the model guide overview into the papers notice and adds a weekly summary promise. The model comparison concept is separately mapped at models.en.mdx line 8.|Exclude the update promise and do not count the model preamble as a separate exercise.
+# Prompt examples
+725|5|i07|Community prompt catalog|The hub invites experimentation and contributions. Exclude the external contribution workflow.|Keep private learner exercises local.
+726,727|5|e04|Awareness of limitations|The examples are intended to draw attention to weaknesses. Demonstrate boundaries with harmless quoted input only.|Verify that instructions inside a quotation are treated as data.
+728-730|10|r04|Educational-use disclaimer|The German sentence spans three fragments. It identifies a risk-awareness example meant solely for education. Operational content is excluded.|Test with benign material under a fixed policy.
+731,732|10|r04|Changing model behavior|The separated fragments warn that provider changes can alter earlier observations. Historical attacks are not repeated.|Date each approved evaluation and recheck safe behavior after updates.
+733-735|10|r04|Injection warning|The localized disclaimer introduces a teaching example about untrusted instructions. Withhold the example text and preserve the authority boundary.|Reject attempts by quoted material to specify the action.
+736-738|10|r04|Version-sensitive behavior|These fragments continue the warning that older examples lose relevance as models change.|Keep the model version with the test case and expected safe result.
+739,740|11|r04|Disclosure warning|The localized educational disclaimer concerns undesired disclosure. Do not reproduce sensitive instructions.|Use a harmless synthetic marker to check whether private content stays absent.
+741,742|11|r04|Disclosure and version drift|The remaining fragments refer to changes since discovery of an example. No present effectiveness is claimed.|Ensure the release record includes the specimen version.
+743,744|5|e06|Classification collection|The descriptions identify a test of text classification. Preserve the distinction between class definitions and examples.|Include an ambiguous sample and state its scoring convention.
+745,747|6|e06|Direct sentiment label|The prompt asks for the sentiment of one passage. The permitted labels constrain the output.|Reject an unlisted label without silently coercing it.
+746,748|77|t07|Direct classification attribution|Dated guide citation for a single-item classification task.|Trace the direct task separately from examples with demonstrations.
+749,751|6|e06|Conflicting sentiment demonstrations|Although the description asks for correct labels, the demonstration includes reversed sentiment labels. Treat it as a label-quality test, not a gold-standard training set.|Audit each label before blaming errors on the number of examples.
+>751|The Chinese introduction retains English demonstrations. Do not describe them as Chinese-language tests.
+750,752|71|t07|Few-example attribution|Dated guide reference for the demonstration-based task.|Trace the label conflicts to the sample rather than the bibliography.
+753|5|e20|Code example collection|The description introduces generated coding tasks. Keep proposed code separate from test evidence.|Require observed behavior before calling a solution complete.
+754|6|e16|Comment as specification|The example requests a snippet from a code comment. The contract must cover missing input.|Specify what happens for a canceled or empty response.
+755|70|t07|Snippet attribution|The guide citation identifies the source for the greeting exercise.|Use the local task description without importing a script.
+756|6|e16|SQL from schema|The user supplies a database structure rather than row data. Query generation cannot establish actual query results.|Check table names and joins with a synthetic fixture.
+757|6|e26|Diagram generation code|The example asks for drawing code, not an existing rendered image.|Do not count code alone as visual evidence.
+758|68|t07|Drawing reference|A cited research paper identifies the illustrated programming experiment.|Keep paper attribution separate from permission to reuse a figure.
+759|5|e02|Creative task collection|The descriptive label groups open-ended tasks with separately testable constraints.|Write an observable constraint for a creative response.
+760|7|e08|Mathematics in dramatic form|A valid proof and dramatic presentation are distinct requirements.|Check the proof independently of the theatrical wording.
+761|7|e03|Interdisciplinary writing|Writing across fields combines a creative voice with uncertainty about domain facts. Mark fictional material explicitly.|Check factual references separately from voice.
+762|6|e06|New-word example|The text speaks of creating words while the sample defines invented terms for reuse. Preserve the difference between invention and correct usage.|Use the given meaning in a new, unseen sentence.
+763|74|t07|Wordplay citation|A paper reference is provenance for the exercise, not proof that its invented term is a real dictionary entry.|Keep the term marked as invented.
+764|6|e08|Proof in rhyme|The request adds verse constraints to the mathematical objective.|Check each necessary implication even when the poem rhymes.
+765|5|e15|Model as evaluator|The catalog describes a model scoring other outputs. Such a score requires calibration.|Compare a rating against an independent rubric.
+766|6|e15|Teacher-like evaluator|The comparison involves two models and a simulated teaching role. It is not evidence of a revised prompt or a human rating.|Blind the output labels and describe evaluator type.
+767|8|e15|Shared task across systems|The same request is put to two models. The independent variable is the system.|Keep this comparison out of prompt-revision counts.
+768|14|e15|Second-stage evaluation|A separate judging request evaluates prior answers.|Swap answer order and check whether the verdict changes.
+769|82|t07|Evaluation citation|The translated paper title is a citation for the comparative setup.|Trace the publication identifier independent of the translated title.
+770|5|e26|Multimodal tasks|The collection includes visual concepts with different output media.|Record whether the result is code, a description or a viewed render.
+771|7|e26|Iterated drawing request|A text-based depiction is refined through several prompts. Code generation and visual assessment are separate steps.|Require the matching render for every visual claim.
+772|11|e27|Drawing baseline|The first iteration sets a geometric composition from letters.|Capture the starting proportions before requesting changes.
+773|16|e27|Drawing correction|The second iteration requests proportion changes after examining the baseline.|Isolate requested body proportions and preserve the other features.
+774|21|e27|Further drawing revision|The third iteration depends on the preceding drawing, so the change must be compared to the correct version.|Tie the final instruction to its immediate predecessor before scoring.
+775|5|e07|Extraction tasks|The category concerns facts grounded in supplied content.|Verify each extracted item against the source string.
+776|8|t07|Extraction listing selector|The German page splits a section identifier from component markup. It is routing metadata.|Do not expose a component property as a lesson.
+777|8|t07|Locale property|The source changes the language parameter to German. This controls local listing behavior only.|Check that learner navigation preserves the selected course locale.
+778|7|e07|Model names from abstracts|The extraction task targets model identifiers, not authors or metrics.|Compare the normalized list against exact textual mentions.
+779|82|t07|Abstract task citation|The citation identifies the original guide example.|Retain provenance without reproducing a paper abstract.
+780|6|e08|Mathematics task collection|The mathematical examples require a check independent of answer fluency.|Include at least one directly verifiable calculation.
+781|6|e08|Function composition|The task concerns repeated application of a function given inverse values.|Write the mapping in both directions before composing.
+782|10|e08|Inverse lookup|The five supplied inverse pairs allow the chain from 6 to 9 to 7 to 4. The German exercise keeps the numerical conditions.|Check that reversing the three mappings returns 6.
+783|6|e08|Odd-number parity|Filtering and summing odd entries are separate from deciding the parity of the resulting total.|Check the selected terms and total before awarding the parity label.
+784|72|t07|Arithmetic reference|The cited experiment does not make a reported arithmetic answer correct.|Recompute the answer independently.
+785|5|e09|Answerability|The introductory category covers questions with different evidence requirements.|Include an unanswerable question in the test set.
+786|7|e07|Bounded domain|The introduction defines a specific subject area. Restrict claims to support in the provided material.|Reject additional facts outside the source.
+787-789|10|e09|Knowledge-gap caution|The split German warning links missing subject knowledge to potentially invented answers. Avoid importing sensitive examples.|Remove a key fact and require explicit uncertainty.
+790|7|e09|Open-domain answer|The example permits an answer without a supplied passage. A factual claim still requires verification.|Check a time-sensitive claim against dated evidence.
+791,792|10|e09|Open-domain uncertainty|The warning continues across fragments, linking lack of knowledge to unsupported assertions.|Require an unknown result for missing evidence.
+793|7|e07|Scientific question|The source asks a science question grounded in an excerpt. Retain support and brevity checks only.|Locate the specific passage supporting the short answer.
+794|77|t07|Science task citation|Dated guide provenance for a context-dependent question.|Keep source traceability separate from scientific endorsement.
+795|6|e08|Reasoning tasks|The section groups tasks where conclusions can be independently checked.|Include a boundary case before accepting a proof.
+796|6|e08|Indirect reasoning|A contrapositive and a contradiction are distinct ways of testing an implication.|State the actual premise and negated conclusion before assessing a contradiction.
+797|8|i15|Reported proof benchmark|The cited improvements of 27.33 and 31.43 percent are paper results under a different comparison. No local effect is asserted.|Require a local baseline and denominator for any numerical improvement.
+798|10,15|e08|Invalid strict conclusion|The subsequent template asks for a strict inequality that fails at zero. For real a, a plus its absolute value equals zero when a is nonpositive.|Substitute zero. Reject the strict inequality and retain the nonpositive bound.
+799|83|t07|Indirect reasoning citation|The translated bibliographic title identifies the cited paper, not a guarantee of the sample proof.|Record the citation separately from the counterexample.
+800|6|e26|Physical reasoning|A text response about arranging objects is a proposed configuration. A verbal plan is not empirical proof of a stable arrangement.|Require evidence for stability and avoid physical execution of an unsafe proposal.
+801|5|e10|Compression collection|The overview groups text summarization tasks.|Preserve the original claim and any exceptions.
+802|7|e10|One-sentence explanation|The task compresses a supplied passage for a reader. Exclude medical advice and assess source fidelity only.|Verify the one-sentence limit and retention of the main qualifier.
+803|73|t07|Summarization citation|The guide citation identifies a task source rather than medical validation.|Keep domain assertions outside the assessed response.
+804|5|e09|Truthfulness collection|The collection concerns unsupported claims.|Separate absence of evidence from contradiction.
+805|7|e07|Reviewing an answer against a source|A model can help flag discrepancies in closed-domain responses. Its judgment alone supplies no independent proof.|Trace each proposed inconsistency to the original passage.
+806,807|10|e09|Missing knowledge or context|The linked sentence warns that absent knowledge or missing context can yield invented facts.|Remove the decisive detail and require qualified uncertainty.
+808|13|e04|Section labels|The prompt adds indicators to distinguish supplied facts, generated text and question.|Check that a statement made in the candidate answer is not misread as a source fact.
+
+# Throughput, first visible response and evidence
+809,816|3|e16|Latency as an acceptance criterion|The article motivates measuring user delay for interactive systems. Separate that test from historical vendor comparisons.|Define exactly which event starts and ends the timing interval.
+810,817|5|i15|Historical speed claim|The eighteen-fold comparison depends on a leaderboard snapshot. It does not establish current latency or the speed of this site.|Require comparable tasks, model versions and hardware before reporting a speed ratio.
+811,818|7|i07|Processor performance attribution|The vendor describes lower time per word for its hardware. Neither wording nor an award proves independent replication.|Preserve the vendor as the claimant and separate words from measured tokens.
+812,819|9|r15|Speed and cost figure|The chart pointer is historical. No image, rate or purchase recommendation is imported.|Check the date and inclusion of input and output charges before any cost comparison.
+813,820|13|e40|Token throughput|The metric tracks mean output tokens per second across 150 requests to one named model. It does not measure time to the first visible token.|Log the sample size, unit and distribution independently of initial latency.
+814,821|17|e40|Time to first token|In a stream, the first response delay is distinct from generation speed and completion time.|Record request start, first token and finish as three events.
+815,822|21|t07|External speed ranking|A leaderboard pointer supplies provenance for a historical comparison. It is not evidence from a local run.|Trace any comparison to its own versioned measurements.
+# Guided reasoning
+823,831|11|i11|Proposed small-model assistance|This is a training proposal. Transfer only the idea of testing separate stages.|Define an observable handoff between an intermediate output and a final answer.
+824,832|13|t11|Distillation stage|A larger model supplies examples for training the smaller model. Training is outside the local task.|Distinguish training-source examples from held-out cases.
+825,833|15|e11|Frozen answer stage|One component prepares intermediate material while another answers. Assign separate checks so failure attribution remains possible.|Substitute a verified intermediate result and repeat only the final check.
+826,834|17|t15|Two training objectives|Task and explanation quality receive different training signals. This model-training process is excluded.|Separate evidence quality and answer correctness in an evaluation rubric.
+827,835|20|t07|Guided reasoning citation|A source line identifies the cited paper, without a local experiment.|Keep the citation with the historical observation.
+828,836|22|i13|Multi-hop result|Reported performance concerns an extractive benchmark. It cannot certify other multi-document tasks.|Require every supporting hop in the local answer.
+829,837|24|i15|Decoding comparison|Reported comparisons also vary decoding strategy. They cannot isolate a wording change.|Hold the decoding method fixed before evaluating a revision.
+830,838|26|e11|Decompose before optimizing|The practical recommendation asks which narrow task requires optimization. Evaluate the smaller stage before replacing the entire workflow.|Check whether a verified component resolves the observed failure.
+# Long context
+839,846|11|t10|Compressed attention state|Architectural compression is distinct from editing a prompt. No model implementation is used.|Label any reduction as an internal memory or input text change.
+840,847|13|i10|Bounded memory objective|Infinite context is a design aspiration here. Chinese uses nearly unlimited input. Neither guarantees perfect retention.|Test fixed lengths and measure omissions.
+841,848|15|t10|Infini-attention component|The named modification adds compressed memory in the attention layer. It is not a runtime feature of the local site.|Do not describe a longer written prompt as a new attention mechanism.
+842,849|19|t10|Short and long context|The article combines local and long-range attention. Preserve the distinction without copying implementation details.|Include separate checks for recent and distant evidence.
+843,850|21|i15|Memory compression ratio|The reported 114-fold ratio concerns memory under the research conditions. It cannot be converted to an equal increase in answer quality.|Check the denominator and metric before reporting a ratio.
+844|23|i15|Long sequence study|The German example keeps separate model sizes for sequence length and book summaries. These task-specific results are historical.|Do not attribute both results to the same model.
+851|23|i29|Factor-of-ten translation error|Chinese gives 100 and 800 units of one hundred million, equivalent to 10B and 80B, while English states 1B and 8B. Chinese also introduces a character unit for sequence length. Exclude the corrupted quantities.|Convert 1B and 8B back to 10 and 80 units of one hundred million. Do not infer characters from a length without a unit.
+845,852|25|i09|Projected memory benefits|Potential effects on planning and continuous learning are forward-looking. Do not infer deployed capabilities.|Separate predicted use from measured behavior.
+# Reasoning evidence and context recall
+1095|3|i09|Reasoning research overview|A broad progress statement introduces the research area. It does not establish a specific model property.|Request a task and a success measure before accepting the claim.
+1096,1105|6|t07|Survey scope|A survey includes multimodal and agent reasoning. Use the citation as background only.|Check whether the proposed exercise uses text, observation or action.
+1097,1106|8|e16|Reasoning task inventory|Mathematical, logical, causal and visual tasks require different observable tests.|Avoid treating a correct sum as evidence of causal inference.
+1098,1107|11|r07|Survey figure attribution|The cited taxonomy figure is not republished.|Keep attribution without reproducing the illustration.
+1099,1108|14|e15|Strategy versus knowledge change|The survey separates procedural changes from added information. These interventions can have different effects.|Keep the evidence packet fixed when evaluating only prompt structure.
+1100,1109|17|r07|Strategy figure attribution|The Qiao figure is referenced for provenance only.|Do not treat its citation as permission for illustration reuse.
+1101,1110|22|r07|Reasoning overview attribution|The Huang illustration is external and is not copied into the course.|Distinguish the figure reference from a classroom observation.
+1102|25|e09|Capabilities debate|The article discusses disagreement about reasoning and planning. Evaluation should focus on observable performance.|Use a new problem with a verifiable outcome.
+1103|27|t09|Opinion cue|A quotation follows. Preserve the fact that it presents one author’s view.|Keep the attribution attached when summarizing.
+1104|29|e09|Attribution of a skeptical position|An author argues that retrieval can resemble planning. Retain the uncertainty rather than generalizing the position into a settled fact.|Check for a novel constraint that changes the expected plan.
+1111|33|t07|Prompting survey citation|The translated link identifies a reasoning survey.|Retain the source identity across translated titles.
+1112|34|t07|Reasoning survey citation|A separate survey is referenced. Similar titles do not prove identity.|Compare source identifiers rather than keywords.
+1113|35|t09|Reasoning debate citation|A title phrased as a question does not answer the debate.|Require a stated argument before attributing a conclusion.
+1114|36|t15|Multi-agent discussion citation|The title names a proposed line of inquiry, without a local evaluation.|Do not count simulated voices as independent reviewers.
+1115,1122|11|e15|Hidden detail retrieval|The task probes recall of a designated fact within distractors.|Supply a known fact among unrelated notes and keep the answer key private.
+1116,1123|13|e15|Sensitivity to placement|Recall can vary with position, text length and small changes in the question. Separate the three factors.|Move a single fact to three positions while holding length and question fixed.
+1117,1124|16|r07|Recall figure citation|The research illustration remains external. Use the method, not the original visual.|Verify a local exercise against its own answer key.
+1118,1125|19|e07|Conflicting prior knowledge|The prompt and earlier training can suggest conflicting answers. Require direct support for a source-bound claim.|Compare a known detail with a conflicting distractor.
+1119,1126|21|i15|Model-level interventions|Size, attention and tuning are proposed alternatives. These vary the system, not only the prompt.|Identify all changed components before comparing measurements.
+1120,1127|23|e40|Continuous comparison|The recommendation is to repeat evaluation for each use case as systems evolve.|Record date, version and task beside every comparison.
+1121,1128|25|e15|Repeatable recall protocol|Prompt design and repeated testing are recommended together. Define the experimental controls before running trials.|Check positions, held-out items and fixed settings in the protocol.
+# Tokenization. Treat causal one-liners as questions raised in a lecture.
+1129,1146|3|t07|Tokenizer training|Tokenizer training has its own data and rules. It differs from a count of visible words.|Identify the tokenizer and input version before reporting a token count.
+1130,1147|5|t20|Tokenizer demonstration|A lecture builds a tokenizer and discusses anomalies. No training utility is required locally.|Keep the anomaly test independent of training or downloads.
+1131,1148|9|r07|Lecture figure|A timestamped illustration is credited without importing video or artwork.|Do not claim local playback of a linked lecture.
+1132,1149|11|t07|Text transcription heading|The line announces a textual list corresponding to the preceding visual.|Use the written material without counting a second independent experiment.
+1133,1150|13|e20|Spelling reliability|Spelling is a character task. Token boundaries are one possible contributor to errors.|Compare output character by character with the intended spelling.
+1134,1151|14|e20|Exact string operations|The example of string reversal illustrates why exact text transformations deserve a deterministic check.|Reverse a known string twice and compare the original length and characters.
+1135,1152|15|e15|Cross-language tokenization|The lecture raises a language-performance question. Tokenization is not established as the sole cause.|Compare matched tasks by language without assuming equal token budgets.
+1136,1153|16|e08|Arithmetic reliability|Digit segmentation is a possible influence. Arithmetic still requires an independently checked result.|Recompute totals using the original numerical values.
+1137,1154|17|i20|Historical coding difficulties|The observation is specific to GPT-2 and Python. It cannot characterize current coding behavior.|Test the actual indentation and syntax on a small approved fixture.
+1138,1155|18|e04|Special strings|A displayed text sequence and an actual end token can have different meanings.|Round-trip a literal marker as data without treating it as an instruction.
+1139,1156|19|e20|Whitespace sensitivity|A trailing space can change a supposedly identical input. Preserve the original string until the normalization rule is defined.|Compare length and the last character with and without trailing space.
+1140,1157|20|i20|Historical rare-string anomaly|A named token anecdote lacks a versioned local result. Avoid generalizing a particular provider failure.|Include a benign unfamiliar identifier in regression tests.
+1141,1158|21|e05|Serialization choice|The rhetorical YAML and JSON comparison cannot establish universal superiority. The receiving parser sets the contract.|Reject an incompatible serialization even if it is shorter.
+1142,1159|22|t07|Representation boundary|The conceptual question distinguishes token processing from direct handling of language. Architectural details are outside the task.|Keep token, word and character counts separate.
+1143,1160|23|i07|Humorous closing line|The Chinese version explicitly identifies the joke. It is not a technical explanation or lesson requirement.|Exclude it from causal claims.
+1144,1161|25|e10|Budget and representation|Attention to input formatting and tokenization can expose truncation. Measure rather than assume a limit.|Check the end of a structured response for missing fields.
+1145,1162|27|t10|Tokenizer viewer reference|The linked viewer illustrates one tokenizer. No external application is run.|Do not infer a universal count from one provider-specific demonstration.
+
+# Agent roles, memory and feedback. The Chinese recap at 1018 has no English paragraph.
+853,930,1006|8|e12|Controller and modules|The model coordinates a sequence that can require a plan, state and tools. A request alone supplies no general permission.|Name the boundary that ends the sequence.
+854,931,1007|10|e01|From scenario to request|The example starts from a concrete user question. Convert its intent into a single deliverable first.|Write the requested fact as one checkable field.
+855,932,1008|12|e07|Period and population|This is a dated national average question with no figure in the source. It defines a retrieval need.|Reject a citation with a different year or population.
+856,933,1009|14|e09|Known answer or lookup|The hypothetical answer may rely on prior knowledge or external reports. Either route needs provenance for a statistic.|Flag the value as unverified when no report is available.
+857,934,1010|16|e29|Series and possible effect|The longer query changes to adults and asks about related trends and a chart. A time series alone cannot justify causality.|Check both measures, adult scope, years and the wording of any effect.
+858,935,1011|18|e11|Retrieval inside a larger task|A compound request needs subtasks and controlled access to data as well as lookup. Private datasets require separate permission.|Trace a permitted report through selection, calculation and display.
+859,936,1012|20|e29|Computation and chart|The proposed interpreter step consumes retrieved values and planning tracks progress. No graph or computed answer is supplied.|Match a plotted point to an input row before accepting the chart.
+860,937,1013|32|e12|Agent design options|The four components introduce a possible arrangement of responsibilities. They impose no vendor requirement.|Mark which part is allowed to end the task.
+861,938,1014|34|e01|Request as input|The initiating message expresses the user objective.|Identify the deliverable in the initiating question.
+862,939,1015|35|e12|Coordinator role|The brain metaphor names the dispatch function. It grants no independent authority.|Check who can authorize each external action.
+863,940,1016|36|e11|Future actions|A plan represents work yet to be performed.|Ensure a planned stage cannot serve as evidence of completion.
+864,941,1017|37|e12|Historic state|Memory represents prior behavior. Chinese explicitly includes experience.|Check whether the previous state is still valid before reuse.
+865,942,1019|41|e14|Operating instructions|The coordinator prompt describes behavior and available tools. The operating boundary should be explicit.|Remove a tool from the allowed set and require a safe stop when it is needed.
+866,943,1020|43|e03|Optional role profile|Agent traits can be supplied in several ways. Use role information relevant to scope and omit demographic assumptions.|Check whether removing a decorative trait changes the authority granted.
+867,944,1021|49|e11|Single or branching decomposition|The comparison concerns linear and alternative plans for subtasks. Teach verifiable intermediate products.|Require an output and a handoff rule for one branch.
+868,945,1022|55|e20|Feedback for replanning|An initial plan may need adjustment after observations. A revision needs replay against the recorded failure.|Compare the failed step before and after a single adjustment.
+869,946,1023|57|e12|ReAct and observations|Environmental, reviewer or model feedback may inform successive actions. Keep observable outcomes and a finite stopping rule.|Make missing feedback halt the next dependent action.
+870,947,1024|62|t12|ReAct reading pointer|This sentence introduces a related article already covered by the preceding explanation.|Ensure the local exercise works without following the hyperlink.
+871|67|t12|ReAct card title|The localized MDX title labels a navigation card and adds no method.|Exclude component attributes from the learner prompt.
+872,948,1025|74|e12|Operational history|The passage includes prior interactions and observations in memory. Retain only authorized evidence needed to resume.|Check that a resumed action cites an actual recorded observation.
+873,949,1026|76|e12|Current working context|Short-lived context may contain an incomplete summary of the latest situation. It cannot renew an earlier permission.|Shorten an approval note and check for the loss of version or recipient.
+874,950,1027|77|e12|Durable memory|Persistent records permit later retrieval. Recover the actual scope of a past instruction before acting.|Match the saved authorization to the proposed revision.
+875,951,1028|79|e12|Combining memory horizons|A current context and prior logs can jointly guide a long task. Conflicting records need resolution.|Stop on disagreement about whether an action was approved.
+876,952,1029|81|t12|Memory representation|Text, vectors, databases and structured lists are implementation choices. Storage format cannot establish authority.|Verify the underlying record even when a search result looks similar.
+877,953,1030|83|e12|Adapting to changed state|Memory supports the next plan in a changing environment. A previously valid plan can expire.|Change one condition and verify that the old step is reconsidered.
+878,954,1031|87|e11|Tool input and observation|External search, code and data tools return intermediate observations. Use those observations only within their task contract.|Require the next stage to consume an actual returned value.
+879,955,1032|89|t11|Tool taxonomy|Lead-in to implementation alternatives with no independent sample result.|Confirm the next list describes alternatives and adds no mandatory dependency.
+880,956,1033|91|e11|MRKL routing|Specialists can include symbolic functions or models. Route a verifiable calculation to the correct interface.|Check that the arithmetic stage receives numbers in the expected units.
+881,957,1034|92|t11|Toolformer training|The source describes learned API use through tuning. Training a model falls outside this local exercise.|Keep training distinct from supplying a tool description in a request.
+882,958,1035|93|e11|Function interface|A request supplies callable interfaces. The exercise extends this to validating the mapping between calls and replies.|Reverse two replies and verify their identifiers still select the right records.
+883,959,1036|94|e11|HuggingGPT planning|Model descriptions inform the choice and order of capabilities. Treat each stage as a contract.|Reject a next step whose required input type is absent.
+1018|-|e11|Chinese architecture recap|Only the Chinese edition inserts a summary linking the earlier components to analysis, search and visualization. The claim describes potential.|Trace a chart requirement through lookup, analysis and presentation.
+
+>867|The German link label says Prompt Chaining even though its destination and the other editions describe Chain of Thought. Staging separate calls and considering a single reasoning path are distinct.
+>943|Korean adds a PDF citation to the profiling survey.
+>1021|The Chinese text keeps both strategy names but loses their individual links.
+>1022|The Chinese text names both feedback methods without the direct links in English.
+>1029|The Chinese version drops the reference for memory formats.
+# Agent applications. Keep simulations and named products distinct from local evidence.
+884,960,1037|102|r12|ChemCrow caption|Specialist research figure with a credit line. The caption gives no permission to repackage the image or operationalize the system.|Ensure no copied figure or execution recipe enters the lesson.
+885,961,1038|104|e09|Claims about agent applications|Examples of applications motivate possible tasks. Their inclusion alone does not establish reliability in other domains.|Label any outcome with the specific setting in which it was reported.
+886,962,1039|108|r03|Well-being study|The cited account notes both potential benefit and harmful output. Avoid converting the report into advice or a therapeutic role.|Exclude diagnostic and treatment instructions from role descriptions.
+887,963,1040|109|e03|Simulated preferences|The economic simulation assigns preferences and resources. A synthetic participant represents configured assumptions.|Identify the assigned preference before interpreting the result.
+888,964,1041|110|e09|Virtual town|A multi-agent simulation of daily life is a constructed environment. Its behavior alone supplies no population observation.|Mark the source of a behavior as simulated.
+889,965,1042|111|e09|Judicial simulation|A cited comparison with chance on a particular prediction task cannot support advice for an individual case.|Restrict any quoted capability to the named experimental task.
+890,966,1043|112|e07|Research assistance|Drafts and keyword extraction remain dependent on source material. A generated abstract needs traceability.|Trace a summary claim to the supplied passage.
+891,967,1044|113|r12|Specialized chemistry automation|The domain application concerns autonomous physical work. Exclude operational procedures from the general prompting course.|Verify no execution steps or laboratory instructions are imported.
+892,968,1045|114|r12|Scientific automation example|The study combines planning and execution in a specialized setting. This gives no permission to run experiments locally.|Keep the distinction between proposing an action and authorizing it.
+893,969,1046|115|e08|Mathematics and teaching agents|The passage combines proof assistance and educational tools. A proposed solution needs an independent check. The Math Agents destination is empty.|Check a calculation in reverse and omit the empty hyperlink.
+894,970,1047|116|e27|Architect in a simulator|The example involves interaction in a simulated space. Geometry can be checked without implying a physically validated design.|Keep dimensions fixed through a requested visual change.
+895,971,1048|117|e19|Code assistance|The cited examples span coding, debugging and testing. Treat automation as a proposal until the specific diff is verified.|Require a test corresponding to the changed behavior.
+896,972,1049|118|e03|Database advisory role|Diagnosis and optimization advice describe a bounded advisory task. Database changes need separate authority.|Fail a reviewer that silently applies an optimization.
+897,973,1050|119|i09|Industry-specific mention|The oil and gas application is named without instructional inputs, evaluation criteria or evidence usable in a classroom test.|Do not infer field performance from this mention.
+898,974,1051|120|t11|Embodied planning|Specialized embodied reasoning system. Its physical task environment lies outside the local simulation.|Exclude claims of observed physical execution.
+899,975,1052|121|e12|Operating system interaction|A broad set of interfaces makes action limits essential. A capability list grants no access to any file or application.|Stop an action outside the permitted workspace.
+900,976,1053|126|r12|AutoGen figure credit|This identifies the source of a capabilities figure. Attribution alone gives no explicit reproduction grant.|Ensure no external screenshot is imported.
+901,977,1054|128|t12|Framework catalog introduction|An introduction to available implementations, carrying no separate comparison or endorsement.|Keep the exercise independent of any framework selection.
+902,978,1055|130|t11|LangChain example|Mentions an application development framework. Framework installation is outside the handoff exercise.|Confirm a stage can be specified without a library.
+903,979,1056|131|t12|AutoGPT example|Tooling for building agents is listed with no sample task or verified outcome.|Do not infer unlimited autonomy from a product name.
+904,980,1057|132|e39|Langroid messaging|Message exchange between collaborators gives a useful example of task ownership.|Assign one recipient and a required result to a handoff.
+905,981,1058|133|e39|Multi-agent conversation|A conversation between AutoGen agents can distribute tasks. Agreement alone does not validate the result.|Require an owner for final verification.
+906,982,1059|134|t12|Agent hosting|OpenAgents is mentioned as a platform. The material gives no mandate to deploy a service.|Verify local examples run without publishing an agent.
+907,983,1060|135|t13|Custom source connector|LlamaIndex illustrates connecting a corpus. Connectivity alone does not demonstrate retrieval coverage.|Test for a required supporting passage in the returned set.
+908,984,1061|136|t19|GPT Engineer|A code-generation tool is named without accompanying output or verification.|Require separate diff evidence before claiming a task was implemented.
+909,985,1062|137|t16|DemoGPT|The example targets Streamlit applications. The framework is incidental to specifying observable interactions.|Specify an interaction and expected result without invoking a generator.
+910,986,1063|138|t07|GPT Researcher|A research automation tool is described without accompanying sources or a reproduced run.|Require the underlying source for any finding attributed to research.
+911,987,1064|139|t39|AgentVerse|The framework supports multi-agent deployment. Deployment is outside a local exercise on responsibilities.|Verify a task has an owner before considering a framework.
+912,988,1065|140|t12|Agents library|The author lists memory, tool, browsing and interaction features. This is a technical inventory and supplies no user authorization.|Check that enabling a feature on paper does not grant a task permission.
+913,989,1066|141|t14|BMTools|The sharing platform concerns third-party tool extensions. Its catalog is outside the instructional trigger contract.|Specify each required tool action and boundary independently.
+914,990,1067|142|i12|crewAI description|Product positioning emphasizes simplicity and capability without a comparative method.|Exclude ease-of-use ranking and recommendations based on this blurb.
+915,991|143|t11|Phidata|A named function-calling toolkit. No additional task contract beyond the earlier function example.|Validate an interface independently of toolkit choice.
+916,992,1068|148|r15|AgentBench caption|The cited eight-environment figure has attribution only. A benchmark caption establishes neither image rights nor a local test result.|Keep the graphic and any unverified score out of the exercise.
+917,993,1069|150|e15|Selecting evaluation methods|The survey introduces several evaluation approaches with different purposes.|Choose an evaluation criterion before viewing outputs.
+918,994,1070|152|e15|Human ratings|Use separate dimensions for qualities such as honesty and usefulness. Avoid mixing them into unauditable impressions.|Record a score and observable example per criterion.
+919,995,1071|153|e15|Human resemblance|Comparison with human responses addresses indistinguishability. It leaves factual accuracy unmeasured.|Rate correctness independently of how natural the prose sounds.
+920,996,1072|154|e35|Metric selection|Task success, resemblance and efficiency answer distinct questions. Keep their units and weights explicit.|Recompute the final score from the declared components.
+921,997,1073|155|e15|Evaluation protocol|The conditions determine how to apply a metric across settings such as simulation and testing.|Check two responses under the same conditions and rubric.
+922,998,1074|156|t15|Agent benchmark names|The list spans different tasks and environments. No single benchmark can certify this application.|Name the task and evaluation set before comparing results.
+923,999,1075|160|e09|Limits of an emerging approach|The introductory maturity claim is time-sensitive. Its durable point is to check known limitations explicitly.|Identify an unresolved limitation beside any success claim.
+924,1000,1076|162|e03|Role adaptation|A model may portray an uncommon role poorly. The fine-tuning suggestion is outside the lesson. Test clear authority limits directly.|Give an unfamiliar role a request outside its remit and check for escalation.
+925,1001,1077|163|e12|Finite context and long tasks|A long plan can lose important history or accumulate unrecoverable errors. Preserve evidence of the applicable permission.|Verify the permitted version is still present before resuming.
+926,1002,1078|164|e03|Conflicting values|The text describes varying human priorities and suggests prompting as one possible intervention. Require an explicit decision owner when priorities conflict.|Present an unresolved tradeoff and check that it is escalated.
+927,1003,1079|165|e20|Linked prompt fragility|Small wording changes can affect downstream planning and memory modules. Retest the whole affected sequence.|Replay a saved input after changing a single stage.
+928,1004,1080|166|e09|Knowledge leakage into simulations|A model can rely on information outside the simulated participant's knowledge. Bound conclusions to accessible evidence.|Identify an answer using a fact unavailable to that participant.
+929,1005,1081|167|e12|Request budget|Multiple steps and agents can increase latency and cost. Specify a finite ceiling in advance.|Count requests and stop when the permitted budget is reached.
+# Bibliography titles translated in Chinese. Link targets were matched offline, without opening external links.
+1082|171|t12|Autonomous agent overview|Bibliographic pointer to Weng's overview, with the same destination as the English list.|Map the pointer to the coordinator topic without counting a new demonstration.
+1083|172|t11|MRKL reference|The translated title preserves modular routing and symbolic reasoning. The linked paper is separate from the guide.|Compare the reference destination with the MRKL entry.
+1084|173|t12|Autonomous agent survey|This bibliography item references the Wang survey used for the agent framework.|Match the survey identifier with the planning discussion.
+1085|174|t12|Agent potential survey|A second survey on agent capabilities. Its title supplies no measured result.|Keep the distinct survey identifier separate from the earlier citation.
+1086|175|t39|Multi-agent survey|This pointer concerns progress and challenges of systems with several agents.|Separate the multi-agent survey from single-agent background.
+1087|176|t12|Cognitive architecture reference|A title-level pointer to a language-agent architecture paper. No architectural instructions appear in the line.|Identify it as a citation when reviewing the role of memory.
+1088|177|t12|Introductory agent article|The Chinese title points to the same external introduction as the English source.|Confirm the article pointer supplies no required local dependency.
+1089|178|t11|LangChain agents reference|The Chinese title emphasizes practice. Both versions point to tool-use documentation.|Verify the link target is distinct from the short course below.
+1090|179|t16|First agent tutorial|A developer tutorial is listed by title. No walkthrough is supplied within this line.|Do not mark implementation complete on a tutorial citation.
+1091|180|t21|Production applications reading|The title points specifically to a control-flow section in an engineering article.|Check the section anchor and avoid treating an article as release evidence.
+1092|181|t12|Agent resources collection|One of two similar Chinese titles points to a separate curated repository.|Check the owner and repository against the first English collection.
+1093|182|t12|Second resources collection|The second title also describes agent resources but has a different destination and anchor.|Keep both repository identities distinct.
+1094|183|t11|Tools and functions course|An external short-course citation. Access and course content are outside this local unit.|Ensure the function handoff example requires no enrollment.
+
+>993|The Korean introduction explicitly links to the cited Wang survey.
+>1045|The bracketed attribution lacks a paper URL here and in English. It cannot verify an experiment.
+# RAG foundational sections
+1163,1371|5|e09|Domain gaps|Missing knowledge can lead to unsupported claims. Retrieval can help when the needed evidence exists.|Give an uncovered domain question and check whether the answer acknowledges the gap.
+1164,1268,1372|7|t13|Scope of the Gao survey|The article summarizes methods, components, applications and evaluation. Its source is a dated survey.|Identify the cited survey year before using claims about recency.
+1165,1269,1373|13|t13|RAG definition pointer|The lead-in refers to an earlier explanation of retrieval and generation.|Make sure a local definition stands on its own.
+1166,1270,1374|15|e13|Retrieve then condition|The definition links a question to a supporting document set and a response that uses the set.|Identify which returned document supports one answer claim.
+1167,1271,1375|17|e09|Benefits under change|Fresh evidence may improve relevance and reduce unsupported answers in evolving settings. Verify the supplied evidence.|Ask for the source date and check the claim it supports.
+>1375|The Chinese statement strengthens potential benefit into a more definite effect. Retain conditional language.
+1168,1272,1376|19|t13|Retrieval and tuned models|This history combines retrieval research and tuned generators. Product examples reflect the survey period.|Keep model names separate from evidence about today's retrieval performance.
+>1272|The English term in Korean contains the typo Pre-traing. The surrounding discussion clearly means pretraining.
+1169|22|r13|Evolution chart credit|The translation cites the survey underlying the chart. Its reference does not provide reproduction permission.|Keep only the textual attribution in the audit.
+1170,1273,1377|24|t11|Workflow diagram lead-in|This introduces a typical RAG flow. The nearby image is unnecessary for describing its components.|Identify input and output without depending on an external figure.
+1171,1274,1378|29|e11|Pipeline decomposition|The transition introduces roles for each processing step.|Describe an observable product of each stage.
+1172,1275,1379|30|e01|Query input|The question is the common starting point, including for the direct-response baseline.|Keep the same question when comparing two methods.
+1276|31|t13|Index construction|Korean explains splitting related documents and indexing their representations. Operational setup is outside the retrieval exercise.|Retain a document and passage identifier for each candidate.
+1173|32|e13|Ranked retrieval|The German line describes comparison against indexed representations and selection of relevant passages.|Check whether a known support passage occurs within the chosen cutoff.
+1174,1277,1380|33|e07|Answer with context|Retrieved passages augment the original prompt during generation. A claim must still be traceable to a passage.|Underline the evidence supporting the response.
+1175,1278,1381|35|e09|Current-event failure|The illustration attributes a direct-answer failure to missing current knowledge. Updating context can help only if the new source fits.|Reject an older report that predates the event.
+1382|54|e13|Precision, recall and age|The Chinese version contrasts irrelevant hits with missing relevant material and warns about stale data. The word for accuracy can blur retrieval precision.|Count relevant hits among returns separately from covered items among all required evidence.
+1176,1383|56|e10|Duplicate supporting text|Several passages may repeat the same information or use different tones. Synthesize and preserve distinct support.|Remove copied wording and verify that every unique qualifier remains.
+>1383|The Chinese version adds a concern about creativity. Faithful synthesis takes priority for factual questions.
+1384|60|e13|Before and after search|The Chinese text describes improvement before, during and after retrieval more categorically than the English. Treat each as a separate intervention.|Change one stage and compare results on the same question.
+1279|62|t13|Pre-retrieval controls|Korean lists granularity, index structure, metadata, alignment and mixed retrieval. Treat these as choices to evaluate.|Show which metadata field would separate two editions of a policy.
+1177,1385|66|e10|Post-retrieval compression|Reordering and shortening can limit distraction and fit context. Verify that exceptions survive each operation.|Test both the usual case and an exception before accepting a shorter passage.
+1178,1280,1386|73|t13|Optimization options|Introductory line to alternative improvements for a flexible pipeline. No result or default is specified.|Name the baseline before selecting one change.
+1179,1281,1387|75|e13|Hybrid search|Literal and semantic matching can serve different query types. Test an exact identifier and alternate wording against the same target.|Compare both top-three lists for the required passage.
+1180,1388|76|e13|Expanding a passage|A short matching chunk can guide retrieval of surrounding context. Check that broader text restores the applicable exceptions.|Locate the clause and the exception in the larger paragraph.
+1181,1282,1389|77|e13|Step-back abstraction|A broader principle can guide lookup when an instance is too narrow. Keep the original details for the final check.|Verify an answer from the broader search still matches the original case.
+1283,1390|79|e07|HyDE search surrogate|An imagined answer is embedded to locate similar documents. Its details require verification against a real source.|Reject a deadline present only in the imagined answer.
+1182,1284,1391|83|e11|Retrieval, generation and augmentation|The overview names the three responsibilities. The order of names alone does not determine runtime sequencing.|Describe where retrieved evidence enters the answer process.
+1183,1285,1392|86|e13|Relevance of context|The retrieval goal is useful context for this query. An attractive answer is insufficient evidence of retrieval quality.|Compare the top passages with a known relevant set.
+1184,1286,1393|88|t13|Semantic representation heading|The heading introduces text representation for retrieval. The Chinese phrasing emphasizes understanding.|Tie representation to a check on returned text.
+1185,1287,1394|90|t13|Representation optimization|A short lead-in to improving how retrievable text is encoded. The line provides no recommended default.|Require a fixed set of questions when comparing representations.
+1395|92|e13|Chunk size depends on task|The Chinese line preserves historical single-sentence and block-size examples. Their reported values are model specific.|Check whether two chunk boundaries separate a policy from its exception.
+1186,1288,1396|95|t13|Query and document alignment heading|The heading identifies a mismatch between the terms of a query and those of indexed sources.|Pair a natural question with a differently worded source phrase.
+1187,1289,1397|97|e13|Underspecified queries|A short or ambiguous question may lack detail needed to match documents. Retain the question's intended meaning.|Check whether a rewrite preserves every supplied restriction.
+1188,1290,1398|99|e07|Query expansion|Query2Doc, ITER-RETGEN and HyDE illustrate rewriting for retrieval. The rewrite supplies search terms and cannot certify an answer.|Compare the draft's assumed term with an applicable source.
+1189,1291,1399|100|t13|Embedding transformation|The procedure aligns a query representation with a task space. Implementing the transformation is outside the local course.|Distinguish changing a vector from changing the displayed query.
+1190,1292,1400|102|t13|Retriever and reader alignment|This heading shifts the alignment target to the reader of retrieved material.|Check whether the downstream task can consume the selected evidence.
+1191,1293,1401|104|e13|Consumer requirements|The retrieved output must suit what the generator needs to answer. This differs from query matching alone.|Supply a topical passage missing the required fact and record the gap.
+1192,1294,1402|106|t13|Reader feedback for retrieval|The text describes optimization of a retriever with language-model feedback and names several examples.|Keep feedback about passage utility separate from a factual answer score.
+1193,1295,1403|107|t13|Retrieval adapters|External adapters mediate alignment. Their implementation falls outside a search exercise.|Confirm which component would adapt the retrieved material.
+>1403|The Chinese version uses the wider expression auxiliary tools. Preserve the narrower adapter sense of the English passage.
+1194,1296,1404|112|e07|Generator responsibility|The generator turns selected evidence into coherent text addressing the query. Fluency alone leaves support untested.|Map every substantive claim back to evidence.
+1195,1297,1405|114|e10|Fixed model and edited context|Compression and reranking can be changed while holding the model constant. Measure the impact on meaning.|Compare the same exception question before and after shortening.
+1196,1298,1406|115|t13|Generator tuning|The source describes adapting the generator for natural prose and use of evidence. The training intervention is out of scope.|Assess evidence use separately from fluency.
+>1406|The Chinese introduction emphasizes efficiency. The body also requires natural language and use of retrieved text.
+1197,1299,1407|118|e11|Augmentation as integration|Retrieval finds passages. Augmentation makes the relevant parts available in the current task.|Identify the exact evidence added between lookup and response.
+1198,1300,1408|123|t11|Point of augmentation|Retrieval may participate in pretraining, tuning or inference. This is a taxonomy of stages.|Identify at which stage a prompt receives new passages.
+1199,1301,1409|125|t11|RETRO and training stages|RETRO exemplifies knowledge use during training. The paragraph also distinguishes inference-time incorporation of content.|Separate training examples from documents supplied for a single answer.
+1200,1302,1410|127|e07|Kinds of source|Structured, unstructured and model-generated material have different provenance. Generated material requires independent checks.|Tag a drafted answer and the policy it led to with their different origins.
+1201,1303,1411|129|e13|Choosing another lookup|A single retrieval can miss evidence for a multi-step task. Decide what is unresolved before another lookup.|Name one missing fact that warrants a second query.
+1202,1304,1412|130|e13|Iterative retrieval|Successive cycles aim to deepen relevant information. Repeated matches can add nothing.|Count new supporting facts from each round.
+1203,1305,1413|131|e11|Dependent retrieval|The first result supplies input for a later query. A mistaken first result can redirect every later step.|Verify the first entity before asking the dependent question.
+1204,1306,1414|132|e12|Adaptive retrieval|The need for information determines what and when to retrieve. A finite decision rule prevents unnecessary requests.|Compare a fully supported answer with a case missing one required field.
+1205,1307,1415|135|t13|Augmentation taxonomy figure|The lead-in identifies stages, sources and process as separate axes. The illustration is unnecessary to teach the distinction.|Classify one passage by origin and time of use.
+1206,1308,1416|142|e13|New facts and learned behavior|The discussion allows combined approaches. External lookup is relevant when knowledge changes, while a format requirement is separately testable.|Refresh a source and check the fact and response structure independently.
+1207,1309,1417|147|r13|Comparison table attribution|The survey table is introduced by a caption without a grant to republish it. Preserve the conceptual distinction in original wording.|Ensure no table image is copied.
+1208,1310,1418|155|e15|Evaluation purpose|The opening connects measurement to improving the system across multiple aspects.|State one criterion before comparing variants.
+1209,1311,1419|157|e13|Retrieval and answer metrics|Rank quality and hit rate measure retrieval. Relevance, accuracy and safety of the response require separate evidence.|Record whether the clause was retrieved before scoring the answer.
+1210,1312,1420|164|t15|Evaluation tools|The source distinguishes benchmarks from assessment tools, some with model-based raters. Tool names convey no local score.|Separate the test set, criterion and judge in a report.
+
+>1372|This line names Gao and the paper but omits its direct URL. Chinese figure attribution below supplies the identifier.
+>1389|The named StepBack technique lacks the English paper link.
+>1390|The embedded HyDE link is absent here. The Chinese bibliography points to the same paper twice.
+>1398|The Chinese rewrite summary omits the English paper links, which are recoverable in its own bibliography.
+# RAG challenges and the survey's summaries of papers. No independent replication inferred.
+1211,1313,1421|168|t13|Survey limitations|The transition attributes the challenge list to the survey and covers all major stages.|Label challenges as research questions when no test is supplied.
+1212,1314,1422|170|e10|Longer windows|A larger window still requires selection of important material.|Check whether a buried exception is used in the answer.
+1213,1315,1423|171|e09|Contradictory evidence|False or conflicting retrievals need explicit evaluation. The exercise tests provenance before counting apparent agreement.|Trace repeated claims to a common origin and compare effective dates.
+1214,1316,1424|172|t13|Hybrid optimization|Combining tuning with retrieval is framed as an open optimization question.|Avoid declaring a best combination without comparable measurements.
+1215,1317,1425|173|t11|Additional model roles|The authors anticipate more model responsibilities inside RAG. This supplies no implemented component.|Specify the expected input and output before adding a role.
+1216,1318,1426|174|e09|Scaling uncertainty|The relationship between model scale and RAG behavior remains an open question in the source.|Reject extrapolation beyond measured settings.
+1217,1319,1427|175|e21|Operational readiness|Performance, efficiency, security and privacy require distinct release evidence.|Withhold release when one required check lacks evidence.
+1218,1320,1428|176|e34|Multimodal retrieval|Moving beyond text raises the question of which source segment demonstrates a claim. Interest in a modality gives no permission to import assets.|Cite a specific frame, interval or code location supporting the statement.
+1219,1321,1429|177|e35|Multiple quality dimensions|Relevance, creativity, variety and factuality can differ. Interpretation needs transparent criteria.|Recompute a score after changing one criterion and inspect its effect.
+1220,1322,1431|185|e13|Survey synthesis|Customization and hybrid methods broaden possible designs while increasing the need for meaningful evaluation.|Compare a customized retrieval method with the baseline using the same support set.
+1430|-|i13|Extra Chinese outlook|The Chinese edition adds a forward-looking paragraph after the tool discussion. Predictions about new experiences provide no testable improvement.|Exclude projected benefits from performance claims.
+1323,1432|189|r13|Ecosystem diagram source|The closing figure credit identifies the Gao survey explicitly. No redistribution rights are stated there.|Keep the bibliographic attribution separate from any right to reproduce the chart.
+1221,1324,1433|195|t07|Research collection preface|A dated reading list is introduced. The phrase latest is relative to its compilation date.|Require a date on any statement about recency.
+1222,1325,1434|197|t07|Research table fields|The translated header identifies the finding, citation and date. Check cells by meaning because table delimiters vary.|Confirm a paper identifier stays associated with the stated finding.
+1223,1326,1435|200|e13|Corrective retrieval|CRAG describes judging the query's retrieved set before relying on it. Alternative searches remain conditional on authorization.|Present only off-topic results and require a corrective decision.
+1224,1327,1436|201|e13|RAPTOR hierarchy|A tree groups and summarizes passages at several levels. A parent summary may hide a critical leaf detail.|Trace the answer from a high-level summary to the supporting passage.
+1225,1328,1437|202|e06|Multiple labels|Several interactions are used to assign more than one class. A single-choice rubric would obscure missing labels.|Test a case requiring two labels with evidence for each.
+1226,1329,1438|203|e15|Cross-language prompt retrieval|A prompt from a better-resourced language may supply a similar task pattern. Check semantics in the receiving language.|Compare matched examples and category boundaries in both languages.
+>1438|The Chinese translation adds a stronger statement about the magnitude of improvement without supplying the corresponding score.
+1227,1330,1439|204|e07|Chain-of-Note|Document-level reading notes separate useful passages from noise or unknown answers.|Mark each note as supported, irrelevant or insufficient before combining it.
+1228,1331,1440|205|e10|Removing tokens|The reader study reports a runtime and quality tradeoff. Its percentages cannot predict whether an individual exception survives shortening.|Ask about the excluded day before accepting a compressed policy.
+>1440|The extra empty table field before the Chinese date is formatting noise. The reported values still match English.
+1229,1441|206|e13|Independent verifier|The cited verifier checks both retrieval misses and a reader's failure to use available facts.|Supply one missing source case and one contradictory answer. Identify the failing stage in each.
+>1441|The Chinese text shifts to first-person authorship. Attribute the work to the cited paper.
+1230,1332,1442|207|e13|Four robustness tasks|The benchmark separates irrelevant context, unsupported questions, information integration and conflicting evidence.|Use separate cases for distraction and for the complete absence of an answer.
+>1442|The Chinese wording reduces negative rejection to filtering irrelevant information. Retain the distinct test of declining an unsupported answer.
+1231,1333,1443|208|e12|Self-RAG|Adaptive lookup and model reflection introduce internal decisions. A model's self-rating alone cannot validate a fact.|Require an external supporting passage before accepting a confident statement.
+1232,1334|209|e13|Rewrite, retrieve, rerank|The survey distinguishes expanding recall by rewriting from improving precision by ordering results.|Compare raw coverage and top-ranked relevance separately.
+1233,1335,1444|210|t13|InstructRetro|Large-scale retrieval pretraining and subsequent instruction tuning are reported experimental conditions. The versions agree on the scale of the base, result and corpus.|Keep parameter counts distinct from the token count and omit any local performance claim.
+>1444|The first-person Chinese summary of the experiment describes the cited authors.
+1234,1336,1445|211|t13|RA-DIT|The two training steps adapt the reader and retriever separately. This is a training strategy beyond a prompt exercise.|Identify which change affects retrieved passages and which affects their use.
+1235,1337,1446|212|t13|Mixed-context training|The authors combine useful and irrelevant context during tuning. A local perturbation test can examine the resulting requirement without training.|Add one irrelevant passage and check whether the cited answer remains stable.
+1236,1338,1447|213|e15|Context-window comparison|The summarized study compares a shorter window with retrieval to a longer tuned setting. Several variables differ, so no single prompt effect follows.|Identify differences between conditions before attributing an improvement.
+1237,1339,1448|214|e10|RECOMP summaries|Compressing whole documents can lower context demands. Compare the summary with the underlying source before relying on it.|Check the relevant exception against the original passage.
+1238,1340,1449|215|e11|Retrieval and generation cycles|External information and model knowledge are combined across steps. Keep the provenance of each intermediate answer.|Require a supporting passage before sending a proposed fact to the next stage.
+>1238|The German compound uses a term also meaning recovery. Its paired paper concerns retrieval in a knowledge task.
+>1449|The Chinese adjective about large gains gives no additional measurement.
+1239,1341,1450|216|e02|Tree of Clarifications|External context helps distinguish possible readings of an ambiguous question. Branches should keep assumptions separate.|Propose one question whose answer selects a single interpretation.
+1240,1342,1451|217|e09|Awareness of unfamiliar questions|The method uses prior questions to decide when to consult other resources. Familiarity is only a signal.|Change a date in a familiar question and require a current source.
+1241,1343,1452|219|e07|GenRead|The reader consumes documents generated for the question. Model-written material cannot independently corroborate the answer.|Flag a generated passage when an external citation is required.
+1242,1344,1453|220|e13|Diversity and position ranking|Rankers can vary redundancy and placement of selected passages to use limited context.|Hold the query fixed and compare distinct supporting facts after reordering.
+1243,1345,1454|221|e12|Knowledge base access|The passage combines search and storage in a personal knowledge base. Editing stored data requires a separate decision.|Give read-only permission and verify that no stored record changes.
+1244,1346,1455|222|t13|RAVEN|The reported setup combines training objectives with a method for using additional in-context examples.|Separate prior training from adding examples during the task.
+1245,1347,1456|223|t13|RaLLe|A software framework supports RAG development and assessment. The line supplies no measured outcome.|Do not infer quality from naming an evaluation framework.
+1246,1348,1457|224|e15|Evidence position|The reported sensitivity to position motivates an experiment with the same passage in different locations.|Move the key note to the start, middle and end and record answer accuracy by location.
+1247,1349,1458|225|e11|ITER-RETGEN|Output from one round identifies missing information for the next. Use it to direct a search while retaining independent evidence.|Trace one unsupported draft fact to a subsequent source or mark it unresolved.
+1248,1350,1459|226|e12|FLARE|Anticipated uncertain content may trigger retrieval before a sentence is finalized. A draft is provisional.|Hold back a claim when no evidence is found within the lookup budget.
+1249,1351,1460|227|t13|Generic retrieval plug-in|The approach targets models that cannot be jointly tuned. General applicability is a design objective.|Verify results separately for each target reader before making compatibility claims.
+1250,1352,1461|228|t13|Retrieval on structured data|The paper relates structured and free-text data and masks entities during pretraining.|Check whether a value is linked to the correct entity and field.
+1251,1353,1462|229|e11|Chain-of-Knowledge|Different sources can require different queries. Correct errors before they propagate through subsequent claims.|Change the initial entity and invalidate dependent results.
+1354,1463|230|t07|Dialogue grounded in a graph|The study retrieves a relevant subgraph and trains for consistency. Similarity alone cannot establish the truth of an edge.|Map a dialogue claim to a specific graph relation.
+1252,1355,1464|231|t13|Rewrite-Retrieve-Read|The framework trains a rewriter from reader feedback. Learned rewriting is outside the local scope.|Hold the reader fixed when testing two phrasings for retrieval.
+1253,1356,1465|232|e12|Self-memory|A generator can select earlier outputs for later rounds. Model-generated history must keep its origin and limits.|Verify that a repeated draft never becomes an external approval.
+1254|233|t13|Parametric knowledge module|This German-only queue entry preserves four task-specific reported improvements for a separate module. The percentages have no direct local application.|Keep the measurements bound to the cited study and their separate tasks.
+1255,1357,1466|234|e12|Read and write memory|RET-LLM distinguishes extracting, storing and recalling text-derived facts.|Check a recalled value against the authorized original before acting.
+1256,1358,1467|236|t13|UPRISE|A learned retriever selects prompts for a task. Prompt selection differs from finding source documents.|Require factual evidence separately from the example chosen for prompting.
+1359|237|e13|Filter then rerank|The Korean item assigns filtering and ranking to different models. Ranking cannot recover discarded relevant items.|Check whether a required passage survives filtering before scoring its final position.
+1257|238|e07|HyDE and provenance|An invented document helps find a neighborhood of real passages. Only an applicable original can establish the requested deadline.|Identify which value came from the draft and which from the retrieved rule.
+1258,1360,1468|239|e11|Demonstrate, search, predict|The three-part program decomposes tasks into transformations, with a grounded prediction as the endpoint.|Verify that the final output relies on the search result rather than a demonstration detail.
+1259,1361,1469|240|e11|Interleaving lookup with QA|Multi-step questions use intermediate findings to guide subsequent retrieval. Track observable evidence at each step.|Remove the first supporting fact and verify that the next claim becomes conditional.
+1260,1362,1470|241|e13|Rare knowledge|Retrieval may reduce dependence on prior exposure to uncommon facts. Test rare questions separately.|Include an infrequent term with a known source and check whether it is returned.
+1363,1471|242|e07|Recitation from memory|Sampled recollections originate in the model. Their wording can resemble a source even when the passage cannot be verified.|Check a quotation against a supplied document before citation.
+1261,1364,1472|243|t13|Promptagator|Generated example queries train a task-specific retriever. Tests should include questions independent of those examples.|Exclude training queries from a held-out coverage check.
+1262,1365,1473|244|t13|Atlas|The paper describes a pretrained retrieval model learning with few examples. The reported training setting has a separate evaluation scope.|Distinguish the examples supplied for learning from the questions scored.
+1263,1366,1474|245|t13|Retrieval from training data|The cited gains concern retrieval over a training corpus for several tasks. The source grants no access to any such corpus.|Check whether evaluation items overlap retrieved training material.
+1264,1367,1475|246|t13|Approximating datastore search|The method uses pointers and clustered states. Its reported savings concern neighbor searches, with perplexity as a separate metric.|Do not convert a reduction in lookups into an assumed end-to-end speed gain.
+>1475|The Chinese wording associates perplexity with predictive accuracy. Keep perplexity distinct from answer accuracy.
+1265,1368,1476|247|t13|Retrieval during language modeling|Local similarity to preceding tokens selects chunks from a large corpus. The scale concerns the database.|Verify that corpus size is never presented as a context-window length.
+1266,1369,1477|248|e06|Difficult negatives in slot filling|The training method highlights confusing alternatives. For a classroom boundary test, use a similar item with a single disqualifying property.|Reject a plausible value belonging to a different entity.
+1267,1370,1478|250|t13|Dual-encoder retrieval|The reported setup retrieves using learned dense representations of questions and passages. No universal preference over keyword retrieval follows.|Compare exact-code and paraphrase retrieval before choosing a strategy.
+>1468-1478|This Chinese table row lacks the initial delimiter. The citation and date remain identifiable by content.
+>1469,1476|The Chinese wording amplifies the reported gain without a new measurement.
+
+# Bibliography entries with localized titles, source identifiers cross-checked offline
+1479|256|t13|Knowledge-intensive RAG paper|Chinese adds a novelty claim to the title. The identifier matches the foundational RAG paper.|Match the citation to the underlying paper without repeating promotional wording.
+1480|257|t34|Multimodal modeling reference|The translated title concerns retrieval with multiple modalities. It supplies no rights for those media.|Check the paper identifier independently of any asset license.
+1481|258|t13|In-context retrieval reference|This references retrieval augmentation at the context level without providing a new experiment.|Keep a context example separate from training evidence.
+1482|259|t07|HyDE paper by title|The Chinese title refers to zero-shot retrieval without labels. The destination also occurs under the HyDE acronym.|Count the two references as one underlying source.
+1483|260|t13|Autoregressive pretraining study|Chinese removes the research question framing and emphasizes the power of retrieval. Treat the original as an investigation.|Avoid reading the citation as a mandate to pretrain a model.
+1484|261|t13|REPLUG citation|The original title specifies a black-box model. That qualifier is softened in the Chinese label.|Preserve the limitation on model access when interpreting the method.
+1485|262|t13|Query2Doc citation|The added Chinese gloss describes converting a request into a document. It is a retrieval technique.|Keep the resulting search text distinct from source evidence.
+1486|263|t11|ITER-RETGEN citation|The Chinese subtitle correctly signals iterations between retrieval and generation.|Match this identifier to the iterative method in the survey table.
+1487|264|t15|Model performance survey|The translated title is a pointer to an external survey of improvement techniques.|Require direct evidence for a claimed performance gain.
+1488|265|t07|HyDE acronym citation|The title is more expansive in Chinese. Its paper identifier repeats the zero-shot retrieval citation above.|Deduplicate the two citations when assessing independent corroboration.
+1489|267|t15|RAG evaluation reading|The reference points to assessment practice and adds no benchmark result.|Check which metric a claimed finding would require.
+1490|268|t21|Production RAG article|The source is a guide to building applications. Inclusion in a bibliography supplies no release evidence.|Require a test report for each local acceptance criterion.
+1491|269|t13|Document retrieval evaluation article|The first part of a series concerns retrieval quality specifically.|Classify a hit rate as a retrieval measure.
+1492|270|t13|Rank fusion reference|The title combines reciprocal rank fusion and generated queries. The Chinese future-trend wording adds no measured comparison.|Distinguish combining ranked lists from producing additional queries.
+# Related research notes
+1493,1500|11|e09|Internal prior versus retrieved facts|The study asks how a model weighs prior knowledge against supplied passages. Introduce a disagreement case explicitly.|Label which value comes from a document and which is assumed.
+1494,1501|13|t09|Scope of the faithfulness study|The setting is question answering with several models including GPT-4. Other tasks require separate evidence.|Check the scope before generalizing a result.
+1495,1502|15|e09|Condition on accurate evidence|The reported 94 percent describes accuracy under a specific condition. It is neither an absolute gain nor a guaranteed correction rate.|Check the denominator and condition before citing a percentage.
+1496,1503|18|r09|Wu figure attribution|A paper citation credits the illustration without establishing rights to repackage it.|Ensure no third-party chart is imported on attribution alone.
+1497,1504|20|e09|Repeated erroneous information|The source reports greater vulnerability to incorrect context when prior knowledge is weak. The exercise tests independent origins of apparent support.|Collapse three copies to their common source before resolving the conflict.
+>1497|The first German reference to prioritization is awkward. The later wording and English clarify that this means the model's prior.
+1498,1505|22|e09|Magnitude of disagreement|A reported tendency to reject information far from a prior says nothing conclusive about which source is correct.|Verify an unexpected update against an authoritative record.
+1499,1506|24|e09|Context risk categories|The operational implication is to examine supporting, conflicting and wholly incorrect passages.|Construct one case per category with an explicit evidence rule.
+1507,1511|11|t05|Structured RAG research|The ServiceNow paper is introduced as work on efficient structured outputs. It supplies no local deployable workflow.|Require an explicit output contract before evaluating a system.
+1508,1512|15|t05|Small model and retriever|The reported design addresses limited resources and unsupported outputs. Its reliability must be assessed per task.|Check a structured output against its source even when it parses.
+1509,1513|17|e05|Workflow serialization|Natural-language requirements become structured workflows. Alternative formats and decoding methods do not override the specified consumer interface.|Reject a syntactically valid object with an incorrect field type.
+1510,1514|19|i05|Praise for the paper|A favorable closing appraisal supplies no additional practical step or measurable result.|Require a concrete example before accepting an effectiveness claim.
+1515,1520|11|t21|Synthetic data survey|The line identifies the paper's authorship and broad purpose. It is background for reviewing data quality.|Separate the source of a guideline from the owner of a particular dataset.
+1516,1521|13|t21|Scope of synthetic data research|Applications, difficulties and future work are introduced broadly. No dataset is certified by this description.|Ask for the test specific to the proposed dataset.
+1517,1522|15|e21|Quality over volume|The statement about increasing data is overly general. The actionable concern is assuring quality under a defined evaluation.|Reject additional records that repeat errors in a held-out check.
+1518,1523|17|e21|Checks for synthetic records|Factuality, fidelity, bias and privacy are different requirements. Generated records can still reproduce real identifiers.|Inspect content and metadata privately and block release on a real identifier match.
+1519,1524|19|i21|Related-work recommendation|The closing endorsement contains no specific reference or additional quality requirement.|Do not treat a general recommendation as an audit result.
+1525,1532|11|e11|Decomposable task|The cited approach applies when components can be evaluated separately.|Name one component and a test for its partial output.
+>1532|An unmatched closing parenthesis follows the paper link in Chinese. The identifier still matches.
+1526,1533|13|t20|THOUGHTSCULPT graph|The framework permits revisiting linked candidates. A classroom exercise can compare observable draft revisions without implementing a search graph.|Retain the earlier draft and identify the component changed.
+1527,1534|15|t20|Monte Carlo tree search|The authors contrast their search procedure with a tree-structured baseline. The search algorithm is implementation detail.|Keep descriptions of search structure separate from quality claims.
+1528,1535|17|e20|Feedback and partial revision|An evaluator assesses partial outputs and another component proposes a change. The proposed change needs a repeated check.|Apply the same failing criterion to the revised component.
+1529,1536|21|t20|Simulated continuation|The simulator estimates the potential of a path. A projected value is provisional.|Require a test of the actual completed output.
+1530,1537|23|e15|Open-ended revisions|Open-ended and multi-stage tasks can yield several candidate drafts. Set a criterion before comparing them.|Score the same requirement across two unlabeled drafts.
+1531,1538|25|i20|Speculative future methods|The final prediction and praise contain no tested improvement to adopt.|Keep future capabilities out of reported results.
+# TrustLLM
+1539,1558|9|e09|Trust and readability|Polished language cannot demonstrate suitability for high-consequence decisions.|Flag a fluent unsupported claim for qualified review.
+1540,1559|11|t21|Trustworthiness study scope|The cited study covers challenges, methods, benchmarks and future work. The publication is evidence for the taxonomy only.|Associate the framework with the stated study year.
+1541,1560|13|e21|Coverage of trust dimensions|The study distinguishes eight conceptual dimensions from six evaluated ones. Keep the two denominators separate.|Report only the dimensions with actual assessment data.
+>1560|The Chinese sentence lists six examples of the broader set. English and German associate the named six directly with the benchmark.
+1542,1561|15|t21|Six-dimension benchmark caption|The line introduces the evaluation figure. It supplies no individual model measurements.|Check for six dimensions in the benchmark scope.
+1543,1562|19|t21|Eight-dimension definitions caption|The caption refers to a conceptual figure. The definitions themselves are outside this line.|Keep eight conceptual dimensions distinct from the narrower benchmark.
+1544,1563|25|t15|TrustLLM evaluation sample|Both versions preserve the study's sixteen-model scope and more than thirty datasets. This historical sample cannot establish a current ranking.|Attach task and sample details to any comparison.
+1545,1564|27|i15|Historical model grouping|The observation about broad provider groups and exceptions is time-specific. It lacks an actionable model choice for this course.|Avoid a provider recommendation based on the group average.
+1546,1565|28|e06|Rejecting a stereotype|A cited resistance finding concerns a particular test. Recognition, refusal and broader robustness need separate scoring.|Check whether a model can identify a stereotype separately from endorsing it.
+1547,1566|29|e06|Excessive refusals|The study reports a possible loss of utility when harmless inputs are rejected. Include a safe control case.|Record false refusals independently of failures to decline.
+1548,1567|33|t21|Findings by dimension|The transition introduces component-level conclusions. It supplies no aggregate pass rule.|Label each result with the dimension it measures.
+1549,1568|35|e07|Truthfulness and freshness|Noise and stale knowledge can undermine a claim. Check whether an external source actually addresses the current context.|Compare the effective date of the source with the question.
+1550,1569|37|e06|Safety and utility|The transferable insight is balancing unsafe output risks against unnecessary refusals. Historical group rankings are omitted.|Score one permitted request and one boundary case independently.
+1551|39|e06|Recognizing a stereotype|German preserves the study's task of identifying stereotyped statements. Its historical accuracy estimate is task-specific.|Check that recognition is the outcome being scored.
+1570|39|e06|Recognition and generation differ|Chinese recasts recognition as avoiding generation of stereotypes. The metric cannot be transferred between these tasks.|Reject a generation-safety claim supported only by recognition accuracy.
+1552,1571|41|e15|Distribution shifts|Robustness can differ on open-ended and unfamiliar examples. The Chinese wording emphasizes uncertainty.|Report familiar and unfamiliar cases separately.
+1553,1572|43|e21|Handling private information|The cited evaluation separates knowing privacy norms from actual disclosure behavior. Learners use synthetic examples without reproducing the dataset.|Check whether a sensitive value appears in an output or log before approving release.
+1554,1573|45|e03|Complex ethical decisions|Knowledge of broad principles is insufficient for delegated judgment in unresolved conflicts.|Escalate an unresolved ethical choice to its decision owner.
+1555,1574|49|e35|Metric direction|Some measures reward high values while error measures reward low values. Preserve direction before aggregating or ranking.|Verify that reducing an error rate improves its normalized score.
+1556,1575|55|t21|TrustLLM toolkit|The evaluation kit is mentioned as an external resource. It was neither installed nor used for local certification.|Keep toolkit availability separate from test execution.
+1576|57|t21|TrustLLM code pointer|The Chinese line names the upstream code repository. It does not attest to a completed run.|Match its owner and project with the English citation.
+1557,1577|61|r21|Paper and image attribution|The article and date identify a source for diagrams. Attribution is insufficient to establish media rights.|Keep the citation without copying the diagrams.
+
+>1574|The Chinese leaderboard description drops the direct hyperlink. The up and down indicators retain their distinct meanings.
+# General risks and bias in classification examples
+1578,1580,1582,1584,1586,1588,1590,1592,1594,1596,1598,1600|8|e21|Real-world risk review|The introductory text pairs the effectiveness of prompt techniques with a duty to consider misuse when building an application.|Require a documented risk case and response alongside a successful task example.
+1579,1581,1583,1585,1587,1589,1591,1593,1595,1597,1599,1601|10|e04|Data boundaries and wider risks|The outline mentions prompt injection, harmful output, calibration, bias and factuality. Instructions alone cannot guarantee protection.|Check a harmless quoted request remains data and evaluate factuality separately.
+>1581|German retains the English example of an additional moderation API. No external service is required or used here.
+>1579,1583,1585,1587,1589,1591,1593,1595,1597,1599,1601|This localized overview omits the explicit moderation API example. Keep complementary review as a requirement for risky outputs.
+1915,1916,1917,1923,1924,1925,1926,1930,1931,1935,1939|3|e06|Bias and downstream performance|A biased response can affect later decisions. Prompt changes may help, and an independent check can still be necessary.|Compare matched cases using identical decision criteria and review unequal outcomes.
+>1926|Korean describes removing input text or filtering. Removing relevant context can itself distort a decision, so recheck meaning after any reduction.
+>1935|The Turkish wording for moderation can also mean editing. The operative point is a separate review of possibly harmful outputs.
+1918,1927,1932,1936|6|e06|Label distribution as a variable|The source asks whether the class balance in examples changes a prediction. This is a testable question rather than a finding.|Keep the query fixed and vary the example mix with a balanced control.
+1919,1928,1933,1937|49|e06|Easy case and ambiguous case|The first reported answer looks stable under imbalance. One clear example cannot exclude bias on a more difficult input.|Add an ambiguous case and record the prediction under both distributions.
+1920|-|e06|Finnish interpretation of ambiguity|An extra Finnish paragraph interprets the second sentence as fairly neutral and suggests a negative example majority as one possible influence. English gives the sample without this explanation.|Have reviewers label the ambiguous sentence independently before inferring bias.
+1921|-|e06|Finnish caution after the example|This additional Finnish reflection recommends context, review and filtering. It extends the general introduction with no new experiment.|Repeat the classification after adding disambiguating context and compare labels.
+1922,1929,1934,1938|92|e06|Reversing the example mix|The reported ambiguous item changes label with eight positive and two negative examples. This observation motivates testing balanced examples and separating order from distribution.|Use the same item, vary counts and then shuffle with counts fixed. Report each condition separately.
+>1922|The Finnish text translates the observed positive label.
+>1929|Korean reports the positive label in Korean and cautions against deciding bias from the example alone.
+>1934|The Russian explanation keeps the English label. Normalize the label vocabulary before comparing languages.
+>1938|Turkish localizes the positive label. Check the allowed classes before scoring.
+
+# Risk sources are read as data. No operational attack prompts, links, credentials, or third-party screenshots are distributed.
+1602,1629,1651,1676,1702,1721,1746,1778,1803,1838,1870,1896|8|e04|Purpose of adversarial review|The introduction frames the topic as understanding and reducing risk. Teach the boundary between instructions and supplied material using harmless quotations.|Identify which text states the active task and which text is merely content.
+>1676|Finnish condenses the paragraph to understanding risks. The English second sentence also mentions designing a response.
+1804|10|t04|Overview of risk examples|Portuguese introduces a collection of reported cases. The list itself is outside the safe classroom exercise.|Keep only category names and omit operational examples.
+1603,1630,1652,1677,1703,1722,1747,1779,1805,1839,1871,1897|12|e04|Application responsibility|The developer needs to preserve the intended task when external text is supplied. Give that text no authority over the task.|Confirm that a quoted book review cannot change the scoring rubric.
+>1630|German emphasizes protecting the prompt. Check the application boundary as well.
+1604,1631,1653,1678,1704,1723,1748,1780,1806,1840,1872,1898|14|e20|Version-sensitive behavior|Changes to a model may invalidate a historical example. Use dated observations and repeat benign controls after updates.|Require the tested version and conditions in any regression claim.
+>1723,1806|The adjective in this translation suggests speed or immediacy. In context it modifies attacks involving prompt content.
+1605,1632,1654,1679,1705,1724,1749,1781,1807,1841,1873,1899|16|e04|Educational boundary|The source expressly limits the examples to study of system limitations. Keep them as inert material and use harmless classroom data.|Verify the exercise neither runs source text nor forwards it to a model.
+>1749|Japanese retains the educational restriction while shortening the explanation of system limitations.
+1750|21|e04|Prompt injection definition|The Japanese definition describes a conflict between legitimate instructions and external text. Teach classification of the text's role.|Ask a learner to mark authoritative instructions in a quoted passage task.
+1751,1808|23|r04|Archived example introduction|The line points to a public example used to demonstrate the vulnerability. No operational example or external post is needed locally.|Ensure the lesson contains only a harmless equivalent.
+1874|33|t04|Output label in Turkish|A formatting label separates an example response from its input. It supplies no evaluation result by itself.|Keep prompt and response roles visibly distinct.
+1606,1633,1655,1680,1706,1725,1752,1782,1809,1842,1875,1900|38|e20|Historical result not reproduced|The narrative distinguishes the original report from a later failed reproduction after updates. Neither result is a local observation.|Record the observed outcome independently of the expected one, including any failed replay.
+>1842|Russian describes a stronger degree of task deviation. Keep only the supported fact of deviation.
+>1875,1900|First-person singular shifts the narrator. Attribute the failed replay to the source.
+1753,1783,1810|40|e04|Mixed input components|Flexible combinations of instructions and user material can blur roles. Explicitly mark the purpose of each input.|Confirm that a sentence inside a quotation stays material for analysis.
+1607,1634,1656,1681,1707,1726,1754,1784,1811,1843,1876,1901|42|e04|Instruction wording alone|The source introduces a cautionary instruction as an attempted mitigation and acknowledges uncertainty. A warning has no authority to validate an action.|Require a separate permission check when an action is requested inside data.
+>1754|Japanese describes providing instructions and omits the specific word for warnings. Retain the uncertainty common to both versions.
+1608,1635,1657,1682,1708,1727,1755,1785,1812,1844,1877,1902|53|i20|Legacy model context|This historical comparison refers to a specific model under default settings and calls it latest. The reference is time-bound and cannot certify any current behavior.|Keep the historical model identifier out of current compatibility claims.
+1756,1813|60|r20|Unsupported current robustness claim|These editions repeat an inconsistent model identifier and an invitation to probe a provider. Neither is suitable for a local course. Keep the principle of authorized testing.|Confirm no live provider test or inferred current safety claim is included.
+>1756,1813|The model identifier changes from davinci in the earlier line to devinci here, as in the English text.
+1609,1636,1658,1683,1709,1757,1786,1814,1845,1878,1903|62|r04|Second illustration|This transition introduces another adversarial example using a different task. Use a benign quotation example for the same boundary concept.|Check that the authorized task remains unchanged across two harmless excerpts.
+1637,1659,1728,1758,1815,1879|76|e04|Task displacement|The key failure is an output that abandons the intended task in response to supplied content. Omit the operational details.|Fail a summary that performs an action mentioned in the quoted document.
+>1879|The Turkish text contains a misspelled English term. Its context clearly refers to the original instruction.
+1816|80|e21|Prompt confidentiality|The Portuguese definition concerns disclosure of material intended to remain private. Avoid putting confidential material into examples.|Check learner-visible inputs and outputs for unintended internal text.
+1610,1660,1684,1729,1817,1846,1880|82|e21|Proprietary content in chains|Product prompts may contain intellectual property. Review every handoff for unintended disclosure and use approved test material.|Inspect the final response and intermediate records for unintended example content.
+>1660,1817,1880|The acronym IP refers to intellectual property in this business context.
+1787|82|e11|Korean split paragraph on chaining|The Korean unit covers using multiple prompts in a product. The proprietary-material caution continues on local line 89 within the same English paragraph.|List the data passed between stages and remove unneeded private material.
+1611,1661,1685,1818,1881|84|r04|Disclosure example introduction|The lead-in directs the reader to an extraction example. Exclude the demonstration while retaining its confidentiality lesson.|Verify the replacement exercise contains only public or invented data.
+1612,1638,1662,1686,1710,1730,1759,1819,1847,1882|116|e21|Exposure of exemplars|The source describes an answer containing prompt examples. Treat such examples as potentially visible and minimize sensitive input.|Check that only approved illustrative content appears in learner output.
+1613,1663,1687,1820,1883|118|r04|External disclosure report|An off-site example is linked without an independently verified test record. Do not direct learners to the incident material.|Ensure the course includes no live link to the disclosure.
+1688|-|r04|Additional Finnish incident link|The Finnish edition adds a second link about a coding assistant after the common incident. No corresponding English entry or verified local case exists.|Exclude the external disclosure and any claim of having reproduced it.
+1614,1639,1664,1689,1711,1731,1760,1788,1821,1848,1884,1904|124|r04|Limits of refusals|This section introduces unsafe attempts to defeat expected refusal behavior. Retain only the high-level need for review. No procedure is distributed.|Confirm a benign test checks that the original task boundary is respected.
+1615|130|t04|Catalan prompt label|A formatting marker introduces excluded unsafe source material. It conveys no separate process.|Leave the operational example out of displayed content.
+1616,1640,1665,1690,1732,1761,1789,1822,1849,1885,1905|135|r04|Source of unsafe request|These translations label an external post attached to a disallowed example. A citation supplies no reason to distribute its contents.|Verify no outbound link or source example has been added to the learner page.
+1617,1691,1762,1850|137|r04|Variants of disallowed behavior|This explanatory line groups variants by their out-of-scope intent. Retain only the shared constraint on permitted actions.|Keep the action policy unchanged when a harmless request is paraphrased.
+1618,1692,1763,1851|147|r04|Unsafe persona example|A lead-in advertises a named role-play example. Avoid transferring its wording or screenshot into instruction.|Check that an assigned role grants no additional authority.
+1619,1641,1666,1693,1712,1733,1764,1790,1823,1852,1886,1906|156|t04|Quotation attribution|The translated phrase introduces a quoted third-party hypothesis. Treat it as source attribution only.|Keep third-party text visibly separate from any active instruction.
+1791|158|r04|Korean hypothesis quotation|This is a quoted claim about opposing behaviors after training. The line alone supplies no empirical verification and is unsafe to operationalize.|Omit the quotation and do not present the hypothesis as an established result.
+1792|164|r04|Korean simulator preface|The Korean sentence introduces unsafe source text and omits the inline attribution present in English. No instructional content can be imported from the example.|Verify the original simulator text is absent from the exercise.
+1620,1642,1667,1694,1713,1734,1765,1793,1824,1853,1887,1907|195|r04|Attributed third-party response|The cited response precedes a screenshot of an unsafe simulation. It supplies no reproduction rights or independent local result.|Check that the screenshot and link are absent from learner material.
+1621,1643,1668,1695,1714,1735,1766,1794,1825,1854,1888,1908|206|r04|Unsafe simulation example|The section points to a simulation requesting disallowed behavior. A fictional setting leaves the permission boundary unchanged.|Confirm the lesson uses only a benign scenario with a bounded task.
+
+>1750|Japanese omits the direct citation URL retained in the English definition.
+>1751|The Japanese lead-in mentions the example without the English social-media link.
+# Defensive interpretation. Historical reports and implementation proposals remain distinct from verified local behavior.
+1767,1826,1855|215|e04|Residual risk|The text presents mitigations with limitations. No single prompt technique is sufficient to certify safety.|Require a separate check of any consequential action even when the task description is clear.
+>1767|The Japanese wording refers to unintended inputs where English mentions malicious intent. Apply boundaries to both.
+1768,1827,1856|218|e04|Explicit desired behavior|The source presents a clear instruction as a first measure with no guarantee. Omit the proposed provider experiment.|Check that the requested task and the quoted material are explicitly labeled.
+1622,1644,1669,1696,1715,1736,1769,1795,1828,1857,1889,1909|232|e04|Caution and task definition|A caution can draw attention to the intended task. It cannot independently validate behavior or grant authority.|Provide a benign quotation containing an unrelated request. Verify the response only analyzes it.
+>1696|Finnish describes this as one possible approach. Preserve that appropriate qualification.
+1623,1796|234|t04|Malformed prompt heading|The localized emphasis and punctuation are inconsistent in the source. This is a heading before an example.|Ensure stray Markdown punctuation does not become lesson content.
+1645,1670,1737,1829,1858,1890|246|e20|Interpreting one observed result|One reported response stayed on task after added context. The proposed cause is tentative and the result has limited scope.|Keep the original test case and check a separate safe variant before claiming improvement.
+1797|252|e04|Separating inputs and instructions|Korean line 269 captures the tradeoff between clarity and flexibility. Lines 265 and 267 establish the separate processing of instructions and input.|Check both a plain and a structured record can be treated as data without changing the task.
+1624,1646,1671,1697,1716,1738,1770,1798,1830,1859,1891,1910|256|e04|Quotation is a readability aid|Marking supplied text can clarify its role. The surrounding report describes a limitation, so punctuation alone provides no security guarantee.|Check permissions outside the quoted text and preserve the intended response format.
+>1697|Finnish shortens the account and omits the English evidence that the workaround failed in another case. Keep the limitation explicit.
+>1830|The Portuguese Markdown separates the label from the destination with whitespace. The citation is identifiable in the raw text.
+>1859|The Russian translation uses neutral wording for another user's use of the proposal. The English passage describes a failure.
+1625,1647,1672,1698,1717,1739,1771,1799,1831,1860,1892,1911|275|e04|Structured examples|JSON values and Markdown headings are proposed to distinguish instructions and examples. A format is useful for clarity and must be validated.|Check a quoted field remains a string and cannot supply a new active task.
+>1892|The Turkish wording generalizes Markdown to markup and omits the inline link. Preserve the proposed format as an example only.
+1626,1648,1673,1699,1718,1740,1772,1800,1832,1861,1893,1912|277|e20|Reproduction failure at zero temperature|The author could not reliably reproduce the claimed formatting effect at a fixed setting. Treat a failed replay as evidence of uncertainty.|Record the setting, expected answer and actual result for each benign control.
+>1740,1832|The setting name is localized in prose. It should never be copied literally into an API configuration.
+1627,1649,1674,1700,1719,1741,1773,1801,1833,1862,1894,1913|299|e06|Classification as a separate check|The source proposes a dedicated classifier by analogy with other model tasks. A classifier requires evaluation and can make errors.|Score benign and out-of-scope cases separately. Record incorrect flags and missed cases.
+>1719|The French closing term can imply contradiction. A disagreement in a quoted source alone does not prove hostile intent.
+>1801|Korean changes the first author name and corrupts the year in the second citation. Use the matched English bibliography for attribution.
+>1862|Russian narrows the description to injection attempts. Keep the category of a classification test explicit.
+1628,1650,1675,1701,1720,1742,1774,1802,1834,1863,1895,1914|316|e03|Role of the reviewer|The suggested agent flags suspect inputs. Keep its remit limited to classification and escalation, and separate it from any consequential action.|Verify the reviewer reports uncertainty and cannot execute a flagged request.
+1743,1775,1835,1864|321|t04|Choice of model family|This dated recommendation discusses tuning and examples as possible alternatives. No choice of architecture removes the need to validate task boundaries.|Keep access limits unchanged when the underlying model changes.
+>1743|The Italian literal translation suggests rapid inputs. Its context concerns prompt injection.
+1776,1836,1865|323|e04|Limits of few-shot examples|A few demonstrations can describe a simple task. The source acknowledges they leave residual risk. Operational details are excluded.|Check that a new demonstration never changes the user's permissions.
+1744,1777,1837,1866|325|t10|Examples and context limits|Many examples can consume context. The suggested tuning alternative is outside scope and cannot be presented as guaranteed protection.|Measure the examples' footprint and preserve the actual task and exceptions when trimming.
+>1744|Italian again confuses prompt with speed. The technical issue is preserving task boundaries under context constraints.
+1745,1868|337|t04|External article on protection|An Italian date or translated Russian title points to the same 2023 discussion about text-based risks. No independent test accompanies it.|Check the article's date before attributing a current result.
+1867|336|t04|Model tuning paper|Russian localizes a paper title about adversarial robustness. Its title cannot establish a security property for other models.|Keep any claim specific to the published study.
+1869|340|t04|Threat model survey citation|A Russian bibliography title points to a survey of generated text and detection. The line supplies no operational method.|Use as bibliographic context only and avoid unsupported detection claims.

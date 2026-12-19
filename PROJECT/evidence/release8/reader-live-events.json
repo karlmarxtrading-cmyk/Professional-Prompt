@@ -1,0 +1,120 @@
+{
+ "started": "2026-12-14T06:51:33.409258+00:00",
+ "ended": "2026-12-14T06:54:46.378944+00:00",
+ "version": "159.0.4402.55",
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "events": [
+  {
+   "time": "2026-12-14T06:51:51.709693+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-14T06:52:50.167838+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-14T06:53:12.535085+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-14T06:53:12.561957+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-14T06:53:18.695986+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-14T06:53:23.610261+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-14T06:53:23.611705+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-14T06:53:23.630228+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-14T06:53:29.891462+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": false,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-14T06:54:03.120643+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-14T06:54:03.122139+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  }
+ ],
+ "errors": [],
+ "scope": "DOM events only. Confirm spoken output separately. No microphone."
+}

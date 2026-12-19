@@ -1,0 +1,266 @@
+{
+ "website_sha256": "92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0",
+ "time": "2026-12-13T20:58:57.312178+00:00",
+ "browser": "159.0.8154.6",
+ "checks": [],
+ "journeys": [],
+ "playback": [
+  {
+   "key": "V03A",
+   "lang": "id",
+   "initial_requests_mp4": 0,
+   "src": "V03A.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V03B",
+   "lang": "id",
+   "initial_requests_mp4": 0,
+   "src": "V03B.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V13A",
+   "lang": "id",
+   "initial_requests_mp4": 0,
+   "src": "V13A.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V13B",
+   "lang": "id",
+   "initial_requests_mp4": 0,
+   "src": "V13B.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V25A",
+   "lang": "id",
+   "initial_requests_mp4": 0,
+   "src": "V25A.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V25B",
+   "lang": "id",
+   "initial_requests_mp4": 0,
+   "src": "V25B.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V29A",
+   "lang": "id",
+   "initial_requests_mp4": 0,
+   "src": "V29A.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V29B",
+   "lang": "id",
+   "initial_requests_mp4": 0,
+   "src": "V29B.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V08A",
+   "lang": "en",
+   "initial_requests_mp4": 0,
+   "src": "V08A.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V08B",
+   "lang": "en",
+   "initial_requests_mp4": 0,
+   "src": "V08B.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V20A",
+   "lang": "en",
+   "initial_requests_mp4": 0,
+   "src": "V20A.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V20B",
+   "lang": "en",
+   "initial_requests_mp4": 0,
+   "src": "V20B.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V34A",
+   "lang": "en",
+   "initial_requests_mp4": 0,
+   "src": "V34A.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V34B",
+   "lang": "en",
+   "initial_requests_mp4": 0,
+   "src": "V34B.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  }
+ ],
+ "range_tests": [
+  {
+   "key": "V03A",
+   "status": 206,
+   "content": "bytes 103-399/342427"
+  },
+  {
+   "key": "V03B",
+   "status": 206,
+   "content": "bytes 103-399/426589"
+  },
+  {
+   "key": "V13A",
+   "status": 206,
+   "content": "bytes 103-399/409495"
+  },
+  {
+   "key": "V13B",
+   "status": 206,
+   "content": "bytes 103-399/236469"
+  },
+  {
+   "key": "V25A",
+   "status": 206,
+   "content": "bytes 103-399/542110"
+  },
+  {
+   "key": "V25B",
+   "status": 206,
+   "content": "bytes 103-399/340941"
+  },
+  {
+   "key": "V29A",
+   "status": 206,
+   "content": "bytes 103-399/494951"
+  },
+  {
+   "key": "V29B",
+   "status": 206,
+   "content": "bytes 103-399/509006"
+  },
+  {
+   "key": "V08A",
+   "status": 206,
+   "content": "bytes 103-399/858260"
+  },
+  {
+   "key": "V08B",
+   "status": 206,
+   "content": "bytes 103-399/592920"
+  },
+  {
+   "key": "V20A",
+   "status": 206,
+   "content": "bytes 103-399/255901"
+  },
+  {
+   "key": "V20B",
+   "status": 206,
+   "content": "bytes 103-399/169365"
+  },
+  {
+   "key": "V34A",
+   "status": 206,
+   "content": "bytes 103-399/442810"
+  },
+  {
+   "key": "V34B",
+   "status": 206,
+   "content": "bytes 103-399/589717"
+  }
+ ],
+ "axe": [],
+ "external": [],
+ "errors": []
+}

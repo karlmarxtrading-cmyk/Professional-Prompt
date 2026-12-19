@@ -1,0 +1,162 @@
+29|Buat kartu kosakata “pucuk”. Hubungkan kata ke ujung tunas dengan satu garis yang tidak menutup daun.|Make a vocabulary card for “shoot”. Point to a new shoot with one line that leaves the leaf visible.
+27|Beri koordinat lokal pada taman rekaan. Dari titik B2 menghadap utara, di sisi mana bangku C2 harus muncul?|Grid a fictional park. From B2 facing north, which side should show the bench at C2?
+28|Gandakan robot penjaga kebun untuk dua musim. Bedakan catnya dan pertahankan tepat tiga ruas lengan.|Show a garden robot in two seasons. Vary the paint and keep exactly three arm segments.
+29|Petakan syarat peminjaman buku menjadi tiga simpul. Telusuri jalur jika kartu belum aktif.|Map a book loan rule into three nodes. Trace the path for an inactive card.
+29|Ubah catatan kebun ke dua slide. Taruh satu temuan pada tiap slide dan sertakan angka asalnya.|Turn garden notes into two slides. Keep one finding on each slide and include its source number.
+28|Pisahkan perlengkapan kurir fiktif dari siluetnya. Tunjukkan letak setiap pengait ketika dipasang lagi.|Separate a fictional courier’s equipment from the silhouette. Mark how every clasp reconnects.
+30|Susun tiga tahap pembuatan cangkir tanah liat. Periksa apakah telinga cangkir muncul sesudah pembentukan.|Plan three stages of making a clay cup. Check that the handle appears after shaping.
+25|Buat lembar baca huruf M dengan gambar mangga dan meja. Periksa keterbacaan saat dicetak seukuran kartu.|Lay out an M reading card with a mango and a moon. Check legibility at card size.
+24|Bandingkan serat linen dan rami pada jarak yang sama. Tandai perbedaan arah tenun.|Compare linen and jute at equal magnification. Mark the difference in weave direction.
+22|Tempatkan kupu-kupu raksasa di pelabuhan rekaan. Buktikan skalanya lewat dua kapal di bawah sayap.|Place a giant butterfly in an invented harbour. Show scale with two boats beneath its wings.
+24|Uraikan mainan roda air menjadi rangka, poros dan sudu. Periksa keselarasan lubang poros.|Separate a toy water wheel into frame, axle and paddles. Check the axle holes align.
+23|Rancang boneka pir berbahan felt. Arahkan cahaya samping agar jahitan tetap terbaca di sisi gelap.|Design a felt pear toy. Use side light that keeps stitching visible in the shade.
+23|Ubah ikon awan menjadi kaca. Uji apakah pola kotak di belakangnya tetap terlihat melalui bagian tebal.|Turn a cloud icon into glass. Check whether a background grid remains visible through thick areas.
+24|Gambarkan balon berbentuk bintang laut. Tempatkan sambungan bahan mengikuti kelima lengan.|Describe a starfish balloon. Follow each of the five arms with a material seam.
+27|Terjemahkan sketsa kios menjadi tampak isometrik. Cek posisi jendela terhadap pintu dari dua sisi.|Translate a kiosk sketch into an isometric view. Check window and door positions from two sides.
+23|Rancang diagram dua lampu untuk foto kue buatan sendiri. Cocokkan letak pantulan dengan arah lampu.|Draw a two-light plan for an original cake photo. Match the highlights to the light directions.
+28|Buat kartu tokoh rekaan dari deskripsi sukarela. Hapus seluruh dugaan umur dan latar pribadi dari foto.|Create a fictional character card from volunteered details. Remove age and personal history guesses based on appearance.
+25|Tata koran untuk kota khayalan. Beri label fiksi dan uji apakah tanggal cerita mudah ditemukan.|Lay out a newspaper for an imaginary town. Mark it as fiction and test whether readers can locate the story date.
+29|Buat bagan tiga fasilitator rekaan. Pisahkan arah pelaporan dari hubungan kerja setara.|Diagram three fictional facilitators. Distinguish reporting lines from peer relationships.
+28|Rancang dua penjaga arsip untuk cerita asli. Masing-masing harus dikenali hanya dari siluet dan alatnya.|Design two archive keepers for an original story. Make each identifiable from silhouette and tools alone.
+28|Tunjukkan tiga tahap tumbuh pohon mekanik. Pertahankan bentuk akar di setiap tahap.|Show three growth stages of a mechanical tree. Keep its root geometry unchanged.
+22|Rancang tiga bingkai bersarang pada dinding. Hentikan pengulangan sebelum subjek pusat tak terbaca.|Plan three nested frames on a wall. Stop the recursion while the centre remains readable.
+30|Susun komik tentang dua makhluk rekaan bertukar peta. Pastikan peta hanya berpindah sekali.|Plan a comic about two original creatures trading a map. Make the map change hands exactly once.
+23|Warnai model perahu tanpa cat. Simpan putih pada tepi layar dan periksa limpahan warna ke tiang.|Colour an unpainted boat model. Preserve white sail edges and inspect colour spill onto the mast.
+25|Tata kutipan orisinal lima kata. Uji apakah pembaca masih bisa membedakan kutipan dan kredit pada layar kecil.|Typeset an original five-word quote. Test whether quote and credit remain distinguishable on a small screen.
+22|Bentangkan panorama pasar terapung fiktif. Buat arah lalu lintas perahu konsisten di tiga bidang kedalaman.|Compose an imaginary floating market panorama. Keep boat traffic coherent across three depth planes.
+30|Buat empat bidikan adegan membuka toko. Pertahankan engsel pintu di sisi yang sama.|Plan four shots of a shop opening. Keep door hinges on the same side.
+25|Terangkan pecahan di papan kapur. Pastikan pembilang, garis dan penyebut terbaca dari belakang kelas.|Explain fractions on a chalkboard. Keep numerator, bar and denominator readable from the back row.
+28|Buat patung mini dari tokoh tukang jam rekaan. Pertahankan kacamata bundar saat skala berubah.|Miniaturise a fictional clockmaker. Keep the round glasses when scale changes.
+29|Buat lini waktu penjelajah fiksi dari tiga catatan bertanggal. Tandai jeda waktu yang belum dijelaskan.|Build a fictional explorer timeline from three dated records. Flag unexplained gaps.
+27|Rancang peta kampus imajiner dengan panah utara. Pastikan rute ke aula tidak menembus gedung.|Design a fictional campus map with a north arrow. Check the path to the hall avoids buildings.
+28|Ubah gambar siput robot orisinal menjadi patung meja. Cocokkan jumlah antena dan orientasi spiralnya.|Turn an original robot snail drawing into a desk figure. Match antenna count and spiral orientation.
+27|Ambil sudut pandang pejalan kaki dari panah pada denah rekaan. Cocokkan sisi halte dan pohon.|Derive a walking view from an arrow on an invented plan. Verify the sides of the bus stop and tree.
+29|Letakkan penanda kebun di atas ilustrasi pot. Gunakan hanya nama dari daftar yang diberikan guru.|Overlay garden labels on illustrated pots. Use only names from the teacher’s list.
+27|Modelkan perpustakaan dari tiga persegi panjang. Periksa apakah dua pintu tetap bisa dijangkau.|Model a library from three rectangles. Check that both doorways stay accessible.
+28|Tampilkan petugas stasiun rekaan dalam tiga era fiktif. Hanya seragam dan perlengkapan yang berubah.|Show a fictional station clerk in three invented eras. Change only uniform and equipment.
+22|Gabungkan dua acuan milik sendiri. Ambil komposisi dari satu dan palet dari yang lain. Catat jika bentuk ikut tersalin.|Combine two owned references. Take composition from one and palette from the other. Flag shape leakage.
+23|Terangkan area gelap kain tanpa memutihkan benang. Uji dengan membandingkan tiga lipatan yang sama.|Lift fabric shadows without whitening the thread. Compare the same three folds.
+28|Atur dua robot mengikuti sketsa pose orisinal. Pastikan masing-masing memegang ujung tali yang berbeda.|Pose two robots using an original gesture sketch. Ensure each grips a different end of the rope.
+27|Buat sisi belakang rumah kaca dari denah. Cocokkan tinggi atap dan letak cerobong depan.|Describe the back of a greenhouse from a plan. Match roof height and front chimney position.
+28|Rancang stiker gurita untuk tiga emosi. Hitung kembali delapan lengan pada setiap stiker.|Design three mood stickers for an octopus. Recount all eight arms in each.
+28|Rancang kostum panggung dari sketsa burung orisinal. Terjemahkan bentuk sayap menjadi lengan kain yang bisa ditekuk.|Design a stage costume from an original bird sketch. Translate wings into bendable fabric sleeves.
+28|Susun lembar depan dan samping pengurus mercusuar fiktif. Pertahankan kantong di sisi kiri tubuh.|Plan front and side views of an invented lighthouse keeper. Keep the pocket on the left side of the body.
+25|Warnai garis gambar sepeda memakai tiga contoh warna. Uji apakah bingkai dan ban tetap terpisah saat dicetak abu-abu.|Colour bicycle line art with three swatches. Check frame and tyre separation in greyscale.
+29|Ringkas data dua kelas menjadi diagram berlabel. Tunjukkan penyebut sebelum membandingkan persentase.|Condense two class datasets into a labelled chart. Show the denominator before comparing percentages.
+28|Coba tiga bentuk rambut pada kepala manekin rekaan. Pertahankan posisi telinga dan cahaya.|Test three hairstyles on an invented mannequin. Preserve ear position and light.
+24|Tandai sumbu rotasi miniatur kincir. Tarik garis penunjuk ke bagian yang tepat tanpa menutup pusatnya.|Label a miniature windmill’s axis. Point to the correct part without covering its centre.
+23|Ubah bentuk biji kopi menjadi pahatan batu. Tunjukkan beda kilau permukaan poles dan permukaan kasar.|Model a coffee bean as carved stone. Show different highlights on polished and rough surfaces.
+29|Kelompokkan isi keranjang sayur berdasarkan warna. Cocokkan jumlah benda dengan daftar masukan.|Group a vegetable basket by colour. Reconcile object counts with the supplied list.
+29|Peragakan 24 dikurangi 5 dengan titik. Pastikan lima tanda tercoret dan 19 titik tidak tertutup.|Show 24 minus 5 using dots. Verify five marks are crossed and 19 dots remain visible.
+23|Beri warna perkiraan pada foto benda lama milik sendiri. Tandai warna yang tidak didukung catatan sejarah.|Propose colours for an owned historical object photo. Label guesses unsupported by historical notes.
+22|Tata topi, tas dan jaket di lantai. Pastikan setiap benda memiliki batas yang dapat dibedakan.|Arrange a hat, bag and jacket on the floor. Make every outline distinguishable.
+28|Ganti celemek penjaga toko fiktif. Lindungi tangan dan alat yang berada di depan kain.|Change a fictional shopkeeper’s apron. Protect the hands and tools in front of the fabric.
+27|Rancang tiga sudut pandang bangku lipat. Pertahankan jarak antarengsel saat dilihat dari samping.|Plan three views of a folding stool. Preserve hinge spacing from the side.
+30|Susun adegan memetik buah dari lebar ke dekat. Pastikan tangan yang memetik tetap sama.|Stage fruit picking from wide to close. Keep the picking hand consistent.
+28|Ubah posisi penari kertas dari duduk ke berdiri. Jaga panjang ruas dan jumlah lipatan.|Move a paper dancer from sitting to standing. Preserve limb lengths and fold count.
+27|Ubah sketsa ruang baca menjadi gambaran berwarna. Cocokkan titik hilang rak dan lantai.|Turn a reading-room sketch into a colour study. Align shelf and floor vanishing points.
+25|Tambahkan tanda pembuat pada cetakan karya sendiri. Uji keterbacaannya tanpa menutup subjek.|Place a maker’s mark on an owned print. Check readability without obscuring the subject.
+29|Jelaskan bayangan dengan satu lampu dan kubus. Tandai bagian yang diamati dan bagian yang diprediksi.|Explain shadows using one lamp and a cube. Separate observations from predictions.
+25|Anotasi dua kekeliruan pada poster kelas. Sertakan nomor sehingga koreksi tidak bergantung pada merah.|Mark two faults on a classroom poster. Add numbers so corrections do not depend on red.
+26|Susun lapisan roti isi terpisah. Cocokkan urutan saat disatukan dengan contoh produk.|Separate sandwich layers vertically. Match their reassembled order to the product example.
+30|Buat komik empat panel tentang hujan pertama. Uji urutan baca tanpa dialog.|Plan a four-panel comic about the first rain. Test reading order without dialogue.
+28|Rancang figur pengantar surat orisinal. Jaga bentuk tas pada gambar kemasan dan tampak belakang.|Design an original mail carrier figure. Match the bag on the packaging and rear view.
+27|Ubah blok taman bacaan dari peta ke isometrik. Cocokkan dua jalan masuk beserta orientasinya.|Translate a reading park from map to isometric view. Match the two entrances and their orientation.
+28|Atur ekspresi boneka dari sketsa emosi milik sendiri. Ubah alis tanpa menggeser jarak mata.|Set a puppet expression from an owned emotion sketch. Change brow angles without moving the eyes.
+30|Perlihatkan sketsa, bentuk, warna dan bayang dalam empat panel. Gunakan komposisi yang sama.|Show sketch, forms, colour and shade in four panels. Preserve composition.
+23|Uji warna pipi pada manekin. Bandingkan sampel di bawah cahaya hangat dan netral.|Test cheek colour on a mannequin. Compare the swatch under warm and neutral light.
+25|Buat legenda palet untuk topeng panggung. Hubungkan tiap warna ke zona topeng dengan kode bernomor.|Create a stage-mask palette key. Link each colour to a numbered region.
+27|Petakan pulau terapung ciptaan sendiri. Uji agar jembatan bertemu dua tepian.|Map an original floating island. Check that each bridge meets both shores.
+25|Bentuk kata HUJAN dari jejak tetes air. Periksa keterbacaan huruf J sebelum dan setelah diperkecil.|Build the word HUJAN from raindrop trails. Check the letter J before and after reduction.
+28|Susun tiga pose robot petugas kebun. Uji apakah kabel tetap tersambung ke lengan yang benar.|Plan three poses for a gardening robot. Check the cable stays on the correct arm.
+26|Rancang kantong teh fiktif berisi 12 saset. Pastikan angka di depan dan samping konsisten.|Design an imaginary pouch of 12 tea sachets. Match the front and side counts.
+23|Terapkan tekstur kertas pada kotak krem. Pertahankan kontur dan bayangan jatuh.|Apply a paper texture to a cream box. Preserve the contour and cast shadow.
+28|Ubah bentuk kepala robot dari bulat menjadi oval. Kunci jarak kedua lampu indikator.|Reshape a round robot head into an oval. Preserve indicator light spacing.
+23|Bandingkan lampu depan dan lampu samping pada vas yang sama. Tunjuk sisi gelap tiap versi.|Compare front and side lighting on one vase. Point out the shadow side of each.
+28|Rancang figur perawat tanaman dari balok kayu. Hindari logo dan periksa apakah engsel lutut sejajar.|Design a plant keeper from wooden blocks. Omit logos and align the knee joints.
+28|Buat robot pemilah sampah orisinal dengan tiga bejana. Bedakan bejana dengan bentuk dan warna.|Invent a sorting robot with three bins. Distinguish the bins by shape and colour.
+24|Pisahkan komponen lampu meja secara visual. Tunjukkan urutan kap, dudukan dan alas pada satu sumbu.|Visually separate a desk lamp. Show shade, support and base in order along one axis.
+29|Pasangkan nama hidangan ke daftar bahan yang tersedia. Tandai porsi yang belum diketahui tanpa menebak nilai gizi.|Match dishes to the supplied ingredient list. Flag missing serving sizes without guessing nutritional values.
+26|Pisahkan siluet ceret dari latar. Periksa tepi cerat di atas alas hitam dan putih.|Isolate a kettle silhouette. Inspect spout edges on black and white backgrounds.
+22|Perluas sisi kanan lukisan meja milik sendiri. Periksa kesinambungan serat kayu di batas sambungan.|Extend an owned table painting to the right. Inspect grain continuity along the join.
+27|Buat rekonstruksi rekaan dari peta desa buatan kelas. Tandai tiga bagian yang hanya perkiraan.|Imagine a reconstruction from a classroom village map. Label three speculative areas.
+22|Susun papan gaya untuk pakaian musim hujan. Tetapkan satu warna utama dan dua tekstur pendamping.|Build a rainy season clothing board. Select one lead colour and two supporting textures.
+26|Potret konsep lilin kecil bersama cangkir polos. Bandingkan ukuran relatif tanpa menyatakan ukuran pasti.|Compose a small candle concept next to a plain cup. Compare relative size without claiming exact dimensions.
+27|Tempatkan patung burung kertas rekaan di alun-alun. Sesuaikan garis pijak dan arah bayangan.|Place an original paper bird statue in a plaza. Align ground contact and shadow angle.
+25|Terapkan pola daun pada kendaraan pengantar fiktif. Jaga jendela serta lampu tetap bebas.|Apply a leaf motif to an imaginary delivery van. Keep windows and lights unobstructed.
+30|Tata dua adegan komik orisinal agar tatapan tokoh mengarah ke panel berikutnya. Uji tanpa panah.|Arrange two original comic panels so gaze leads to the next frame. Test without arrows.
+23|Ubah gambar kebun milik sendiri menjadi arsiran dua tingkat. Periksa pemisahan daun dan batang.|Translate an owned garden image into two levels of hatching. Verify leaf and stem separation.
+27|Buat tampak rangka rumah pohon. Bedakan garis depan dan garis tersembunyi dengan pola garis.|Describe a treehouse wireframe. Use different strokes for visible and hidden edges.
+27|Bangun taman dari bentuk kubus orisinal. Pertahankan lebar jalur dua kubus dari gerbang ke bangku.|Plan an original block garden. Keep the path two cubes wide from gate to bench.
+23|Pindahkan tampilan tanah liat dari bola uji ke simbol daun milik sendiri. Pertahankan celah di tengah simbol.|Transfer a clay finish from a test sphere to an original leaf mark. Preserve the opening in the centre.
+27|Turunkan posisi kursi dari denah ruang tunggu ke tampak mata. Cocokkan posisi dengan dua jendela.|Project waiting room chairs from a floor plan to eye level. Check positions against two windows.
+22|Buat dua bingkai untuk meja yang sama. Ubah tinggi kamera saja dan tandai bagian permukaan yang bertambah.|Frame one table twice. Change camera height only and mark the added visible surface.
+28|Buat kartu anggota perpustakaan rekaan dengan maskot burung. Beri penanda contoh, tanpa identitas pribadi.|Create a fictional library card with a bird mascot. Add a specimen label and no personal data.
+25|Rancang kartu A6 lipat dua. Pastikan judul tetap pada sisi depan setelah dilipat.|Plan a folded A6 card. Check the title remains on the front after folding.
+28|Rancang pion dan benteng dari bentuk buah. Bedakan keduanya saat dilihat sebagai siluet.|Design a fruit-shaped pawn and rook. Distinguish them in silhouette.
+23|Pisahkan pencahayaan hangat dan sejuk di satu wajah patung. Pertahankan posisi hidung dan mata.|Split warm and cool lighting on a sculpted face. Preserve nose and eye positions.
+26|Buat seri tiga bros dengan satu pola ombak. Bandingkan letak pengait pada tampak belakang.|Plan three brooches around one wave pattern. Compare clasp positions from behind.
+25|Terapkan simbol daun orisinal ke tas dan buku. Jaga rasio tinggi terhadap lebarnya.|Apply an original leaf symbol to a bag and book. Preserve its height-to-width ratio.
+23|Proyeksikan ilustrasi ikan di atas meja gelap. Periksa apakah tepi cahaya tetap terbaca di dekat permukaan.|Project a fish illustration above a dark desk. Check luminous edges near the surface.
+22|Tunjukkan pembuatan patung buah raksasa pada festival fiktif. Gunakan kursi sebagai petunjuk skala.|Depict a giant fruit sculpture under construction at a fictional fair. Use chairs as scale cues.
+27|Turunkan tapak bangunan dari ilustrasi udara fiktif. Pisahkan atap dari jalan setapak.|Trace a building footprint from a fictional aerial drawing. Separate roof and paths.
+24|Pisahkan kancing, jarum jam dan pegas dari desain jam khayalan. Periksa jumlah komponen pada legenda.|Separate buttons, hands and spring in an invented clock design. Check component counts against the key.
+26|Hapus satu lapis tomat pada ilustrasi roti isi. Kunci arah bayangan dan posisi roti atas.|Remove one tomato layer in a sandwich illustration. Lock the shadow angle and top bun position.
+24|Bandingkan foto kain milik sendiri dengan hasil pemulihan. Tandai pola serat yang ditambahkan tanpa bukti.|Compare an owned cloth photo with a restoration. Flag invented weave details.
+27|Rancang diorama stasiun kecil dari sketsa. Pertahankan dua rel sejajar dan satu peron.|Plan a miniature station from a sketch. Keep two parallel tracks and one platform.
+29|Buat komik belajar durasi dengan tiga panel. Pastikan waktu akhir panel pertama sama dengan awal panel berikutnya.|Plan a three-panel comic on duration. Match each panel’s end time to the next start.
+28|Buat enam ekspresi untuk maskot biji kopi orisinal. Pertahankan satu lekukan tengah.|Plan six expressions for an original bean mascot. Preserve one central crease.
+26|Rekonstruksi bagian kue fiktif yang hilang. Labeli hasil sebagai interpretasi dan tunjukkan batas edit.|Reconstruct a missing slice of a fictional cake. Label the result as interpretation and mark the edit boundary.
+25|Susun antarmuka lomba lari dua tokoh orisinal. Ukur ruang yang tersisa untuk waktu dan nama.|Lay out a race interface for two original runners. Measure room for time and names.
+24|Buat penampang termos konsep. Bedakan lapisan luar, celah dan bagian dalam dengan tanda berbeda.|Draw a concept flask section. Differentiate outer shell, gap and lining with distinct marks.
+25|Rancang poster pencarian kucing rekaan. Tulis label cerita fiksi tanpa mencantumkan kontak nyata.|Plan a fictional missing cat poster. Label it as a story and omit real contact details.
+26|Susun empat kotak teh di rak. Pastikan nama tiap varian masih terlihat dari depan.|Arrange four tea boxes on a shelf. Keep each variant name visible from the front.
+27|Rancang stan pameran komik asli. Periksa apakah pengunjung dapat bergerak dari pintu ke meja baca.|Design an original comic exhibition stand. Check the path from entry to reading table.
+22|Ubah garis sederhana menjadi kebun doodle. Pertahankan ruang kosong di pusat untuk satu kata.|Turn simple lines into a doodle garden. Keep a blank centre for one word.
+27|Kurasi tiga karya abstrak buatan kelas di galeri rekaan. Sejajarkan pusat gambar dengan garis mata.|Curate three original classroom abstracts in a fictional gallery. Align artwork centres at eye level.
+25|Rancang kartu cerita bertema gerhana. Pastikan nomor tetap terbaca pada garis hias gelap.|Design an eclipse story card. Keep the number legible against dark ornament.
+29|Perlihatkan perkembangan sepeda rekaan dalam empat tahap monokrom. Tandai perubahan tanpa warna.|Show four stages of an imaginary bicycle in monochrome. Mark changes without colour.
+23|Buat konsep botol cendera mata berkaca hijau. Periksa apakah pantulan mengikuti kelengkungan leher.|Plan a green glass souvenir bottle. Check highlights follow the neck curve.
+27|Modelkan toko buku mini dengan tangga. Bandingkan tinggi anak tangga terhadap tinggi pintu.|Plan a miniature bookshop with stairs. Compare step height to doorway height.
+28|Rancang avatar penyiar fiktif berbentuk lentera. Kunci letak mulut saat kepala berputar.|Design an original lantern presenter avatar. Stabilise mouth position as the head rotates.
+25|Tata poster perjalanan kereta fiksi. Tempatkan judul di ruang kosong tanpa menutupi papan peron.|Lay out a fictional rail journey poster. Place the title clear of the platform sign.
+27|Rancang ruang baca sinematik dengan dua kursi. Cocokkan sumber cahaya antara tampak depan dan samping.|Design a cinematic reading lounge with two chairs. Match lighting across front and side views.
+30|Pisahkan irisan jeruk dengan garis gerak komik. Tunjukkan tiga tahap tanpa menambah irisan.|Separate orange slices using comic motion lines. Show three stages without adding slices.
+25|Terapkan motif awan ke kereta rekaan. Jaga pola tetap tersambung pada dua gerbong.|Apply a cloud motif to a fictional train. Check the pattern across two carriages.
+27|Buat denah taman bertema jam. Tunjukkan rute melingkar yang kembali ke gerbang awal.|Plan a clock-themed park. Show a circular path returning to the starting gate.
+29|Hubungkan tujuh titik menjadi rasi rekaan. Pertahankan jumlah titik dan tandai bahwa peta bersifat fiktif.|Link seven dots into an invented constellation. Preserve the count and label the chart as fictional.
+22|Ubah panorama bukit menjadi latar telepon. Sisakan ruang untuk jam dan hindari memotong puncak.|Reframe a hill panorama for a phone. Reserve clock space and keep the peak intact.
+25|Buat poster film khayalan tentang hujan di terminal. Uji urutan baca judul, tanggal dan nama acara.|Plan a fictional poster about rain at a terminal. Check the reading order of title, date and event name.
+26|Ubah profil perpustakaan rekaan menjadi label media penyimpanan retro. Hindari nama akun nyata.|Translate a fictional library profile into a retro disk label. Omit real account names.
+23|Ganti cangkang jam meja menjadi bahan tembus pandang. Periksa apakah angka tetap terbaca.|Change a desk clock shell to transparent material. Check the numbers remain readable.
+22|Bingkai kucing lewat lubang intip. Posisikan wajah di tengah dan uji lengkung garis tepi pintu.|Frame a cat through a peephole. Centre its face and check curvature at the door edges.
+27|Rancang ruang kerja penyelamat lebah rekaan. Beri setiap alat tempat yang tetap pada dua sudut pandang.|Design a fictional bee rescuer’s study. Keep tools in consistent locations across two views.
+26|Buat etalase mesin capit berisi enam bentuk buah. Pastikan benda di sudut tidak ikut terduplikasi.|Design a claw machine display with six fruit shapes. Check corner objects for duplicates.
+25|Buat tanda huruf “Awan” dengan ruang negatif. Uji huruf pertama pada ukuran 24 piksel.|Design an “Awan” wordmark using negative space. Test the first letter at 24 pixels.
+29|Susun status karakter penjelajah rekaan. Pastikan batang 30 dari 60 terisi setengah.|Lay out a fictional explorer status card. Ensure a 30 out of 60 bar is half full.
+29|Ganti diagram tiga langkah menjadi piktogram. Kembalikan ke teks dan cocokkan urutannya.|Convert a three-step diagram into pictograms. Translate it back to text and verify order.
+24|Buat foto konsep pena menyentuh layar gambar. Sejajarkan ujung pena dengan awal garis.|Plan a pen-display detail shot. Align the nib with the beginning of the stroke.
+28|Buat stiker percakapan orisinal berbentuk dua daun. Uji apakah maknanya tetap terbaca tanpa tulisan.|Design original two-leaf chat stickers. Check whether meaning survives without text.
+30|Susun dua panel fiksi tentang menulis surat untuk masa lalu. Gunakan objek kenangan tanpa data pribadi.|Plan two fictional panels about writing to the past. Use a keepsake without personal information.
+28|Bentuk potret tiga dimensi tokoh orisinal dengan pipi bulat dan rambut kertas. Uji konsistensi profil.|Design an original 3D portrait with round cheeks and paper hair. Verify the profile.
+25|Buat kartu perpustakaan rekaan bertema sirkuit. Sisakan bidang polos untuk kode kelas.|Design a circuit-themed fictional library card. Reserve a plain area for a class code.
+23|Gambarkan plakat akrilik di bawah satu lampu. Periksa pembiasan garis di belakangnya.|Describe an acrylic plaque under one light. Inspect refraction of a line behind it.
+28|Buat maskot meja berbentuk tunas. Pastikan bentuk daun konsisten pada tiga ekspresi.|Design a desktop seedling mascot. Keep leaf shape consistent across three expressions.
+26|Buat magnet kota rekaan berbentuk jembatan. Pastikan detail tetap jelas pada lebar lima sentimeter.|Plan a bridge magnet for a fictional city. Keep detail clear at five centimetres wide.
+29|Letakkan empat kudapan pada peta kepulauan rekaan. Cocokkan posisi dengan legenda bernomor.|Place four snacks on a fictional archipelago map. Match locations with a numbered key.
+29|Rancang kartu cuaca kelas dengan data contoh. Tandai jam pengamatan dan satuan suhu.|Design a classroom weather card with sample data. Mark observation time and temperature units.
+27|Susun sudut toko alat gambar mini. Periksa jalan masuk dari tampak atas.|Plan a miniature art supply shop corner. Verify the entrance from above.
+25|Rancang layar lomba strategi asli. Tandai giliran aktif dengan bentuk dan warna.|Design an original strategy contest screen. Mark the current turn with shape and colour.
+26|Lipat pola kotak teh menjadi kemasan. Uji apakah tulisan tutup menghadap pembaca saat dibuka.|Fold a tea carton net into a package. Check lid text orientation when opened.
+22|Susun dua cetakan instan rekaan pada meja. Pastikan bingkai depan tidak menutupi subjek belakang.|Arrange two fictional instant prints on a desk. Keep the rear subject visible.
+22|Geser tiga pita vertikal pada gambar gedung. Pertahankan garis atap di luar area efek.|Shift three vertical strips of a building study. Preserve roof lines outside the effect.
+24|Bentangkan pola permukaan silinder ke bidang datar. Cocokkan garis pada kedua ujung sambungan.|Unwrap a cylinder pattern onto a flat surface. Match the lines at both seam edges.
+22|Gambarkan refleksi manekin lewat lensa lebar. Tentukan batas lengkung yang dapat diterima.|Describe a wide-angle mannequin reflection. Specify acceptable edge curvature.
+28|Tempatkan dua tokoh fiksi ciptaan sendiri pada panggung. Periksa arah tatapan mereka.|Place two original fictional characters on a stage. Check their gaze directions.
+25|Buat sketsa antarmuka sosial rekaan berlabel DEMO. Hilangkan nama pengguna dan jumlah interaksi palsu.|Sketch an invented social interface labelled DEMO. Omit account names and fabricated engagement counts.
+27|Buat tampak isometrik kamar belajar mini. Pertahankan ukuran relatif kasur dan meja.|Plan an isometric miniature study room. Preserve relative bed and desk sizes.
+27|Ubah ilustrasi udara kota imajiner ke isometrik. Pastikan arah utara konsisten dengan sumber.|Convert an invented aerial town drawing to isometric view. Keep north aligned with the source.
+23|Beri cahaya dua warna pada manekin busana. Periksa agar detail jahitan tetap terlihat.|Use two-colour light on a fashion mannequin. Check that stitching remains visible.
+28|Tampilkan pohon yang sama dalam empat musim. Kunci bentuk percabangan dan posisi kamera.|Show one tree in four seasons. Lock branch geometry and camera position.
+24|Rancang patung kertas berlapis. Tunjukkan ketebalan kertas lewat bayangan antarbidang.|Design a layered paper figure. Reveal paper thickness through shadows between planes.
+29|Plot tujuh durasi tidur rekaan untuk latihan grafik. Bedakan data kosong dari nilai nol.|Plot seven fictional sleep durations for a chart exercise. Distinguish missing data from zero.

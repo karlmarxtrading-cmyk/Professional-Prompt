@@ -1,0 +1,31 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "utc": "2026-12-14T06:47:30.958453+00:00",
+ "matched": 902,
+ "distinct_references": 29,
+ "roles": {
+  "brand": 4,
+  "font": 5,
+  "illustrative_new": 3,
+  "screenshot": 80,
+  "thumbnail": 16,
+  "generated_output": 8,
+  "caption": 8,
+  "screen_recording": 2,
+  "poster": 76,
+  "listening_mix": 2,
+  "narration_excerpt": 1,
+  "full": 242,
+  "card": 242,
+  "generated_video": 74,
+  "brief_output": 99,
+  "baseline_comparison": 7,
+  "study_video": 14,
+  "study_poster": 14,
+  "conditioning_image": 5
+ },
+ "publication": {
+  "WITHHELD": 902
+ },
+ "scope": "Local register, hashes and references. Publication is outside the authorization. No inference that all licenses are restrictive or that a license grants likeness clearance."
+}

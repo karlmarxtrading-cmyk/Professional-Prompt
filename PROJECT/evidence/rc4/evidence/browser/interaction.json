@@ -1,0 +1,788 @@
+{
+ "checks": [
+  {
+   "gate": "A11Y02",
+   "case": "id-light home keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 46,
+    "missing": [],
+    "visible_rings": 46
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "id-light rec:P001 keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 34,
+    "missing": [],
+    "visible_rings": 34
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "id-light builder keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 33,
+    "missing": [],
+    "visible_rings": 33
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "id-light lab:fuzzy keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 26,
+    "missing": [],
+    "visible_rings": 26
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "id-light lab:capstone keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 39,
+    "missing": [],
+    "visible_rings": 39
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "id-light about keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 26,
+    "missing": [],
+    "visible_rings": 26
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "id-light case keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 40,
+    "missing": [],
+    "visible_rings": 40
+   }
+  },
+  {
+   "gate": "FUN09",
+   "case": "id-light  custom variable survives language change",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC01",
+   "case": "id-light  builder mode and draft survive language change",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN13",
+   "case": "id-light  project journal retained across language switch",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC03",
+   "case": "id-light GM038 original and two genuine translations",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC03",
+   "case": "id-light GM039 original and two genuine translations",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN10",
+   "case": "id-light  historical source is distinguished from its class adaptation",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN11",
+   "case": "id-light  fetch failure retains static links and retry recovers",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:expert operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:fuzzy operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:search operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:genetic operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:rl operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:statistics operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:classifier operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:neuron operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:nlp operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:attention operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:rag operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:media operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:audit operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light lab:capstone operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y02",
+   "case": "id-dark home keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 46,
+    "missing": [],
+    "visible_rings": 46
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "id-dark rec:P001 keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 34,
+    "missing": [],
+    "visible_rings": 34
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "id-dark builder keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 33,
+    "missing": [],
+    "visible_rings": 33
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "id-dark lab:fuzzy keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 26,
+    "missing": [],
+    "visible_rings": 26
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "id-dark lab:capstone keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 39,
+    "missing": [],
+    "visible_rings": 39
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "id-dark about keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 26,
+    "missing": [],
+    "visible_rings": 26
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "id-dark case keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 40,
+    "missing": [],
+    "visible_rings": 40
+   }
+  },
+  {
+   "gate": "FUN09",
+   "case": "id-dark  custom variable survives language change",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC01",
+   "case": "id-dark  builder mode and draft survive language change",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN13",
+   "case": "id-dark  project journal retained across language switch",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC03",
+   "case": "id-dark GM038 original and two genuine translations",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC03",
+   "case": "id-dark GM039 original and two genuine translations",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN10",
+   "case": "id-dark  historical source is distinguished from its class adaptation",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN11",
+   "case": "id-dark  fetch failure retains static links and retry recovers",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:expert operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:fuzzy operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:search operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:genetic operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:rl operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:statistics operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:classifier operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:neuron operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:nlp operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:attention operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:rag operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:media operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:audit operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark lab:capstone operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-light home keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 46,
+    "missing": [],
+    "visible_rings": 46
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-light rec:P001 keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 34,
+    "missing": [],
+    "visible_rings": 34
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-light builder keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 33,
+    "missing": [],
+    "visible_rings": 33
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-light lab:fuzzy keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 26,
+    "missing": [],
+    "visible_rings": 26
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-light lab:capstone keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 39,
+    "missing": [],
+    "visible_rings": 39
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-light about keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 26,
+    "missing": [],
+    "visible_rings": 26
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-light case keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 40,
+    "missing": [],
+    "visible_rings": 40
+   }
+  },
+  {
+   "gate": "FUN09",
+   "case": "en-light  custom variable survives language change",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC01",
+   "case": "en-light  builder mode and draft survive language change",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN13",
+   "case": "en-light  project journal retained across language switch",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC03",
+   "case": "en-light GM038 original and two genuine translations",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC03",
+   "case": "en-light GM039 original and two genuine translations",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN10",
+   "case": "en-light  historical source is distinguished from its class adaptation",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN11",
+   "case": "en-light  fetch failure retains static links and retry recovers",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:expert operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:fuzzy operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:search operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:genetic operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:rl operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:statistics operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:classifier operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:neuron operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:nlp operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:attention operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:rag operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:media operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:audit operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light lab:capstone operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-dark home keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 46,
+    "missing": [],
+    "visible_rings": 46
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-dark rec:P001 keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 34,
+    "missing": [],
+    "visible_rings": 34
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-dark builder keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 33,
+    "missing": [],
+    "visible_rings": 33
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-dark lab:fuzzy keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 26,
+    "missing": [],
+    "visible_rings": 26
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-dark lab:capstone keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 39,
+    "missing": [],
+    "visible_rings": 39
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-dark about keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 26,
+    "missing": [],
+    "visible_rings": 26
+   }
+  },
+  {
+   "gate": "A11Y02",
+   "case": "en-dark case keyboard reaches all visible controls",
+   "pass": true,
+   "detail": {
+    "controls": 40,
+    "missing": [],
+    "visible_rings": 40
+   }
+  },
+  {
+   "gate": "FUN09",
+   "case": "en-dark  custom variable survives language change",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC01",
+   "case": "en-dark  builder mode and draft survive language change",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN13",
+   "case": "en-dark  project journal retained across language switch",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC03",
+   "case": "en-dark GM038 original and two genuine translations",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC03",
+   "case": "en-dark GM039 original and two genuine translations",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN10",
+   "case": "en-dark  historical source is distinguished from its class adaptation",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN11",
+   "case": "en-dark  fetch failure retains static links and retry recovers",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:expert operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:fuzzy operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:search operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:genetic operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:rl operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:statistics operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:classifier operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:neuron operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:nlp operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:attention operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:rag operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:media operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:audit operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark lab:capstone operative control, accessible result and reset",
+   "pass": true,
+   "detail": null
+  }
+ ]
+}

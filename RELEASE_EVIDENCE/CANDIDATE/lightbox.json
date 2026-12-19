@@ -1,0 +1,43 @@
+{
+ "at": "2026-12-17T02:19:49+07:00",
+ "trigger": "empty URL is an uninitialized closed dialog",
+ "decoded": [
+  [
+   "case",
+   "id",
+   0,
+   "http://127.0.0.1:53697/assets/media/composition.webp"
+  ],
+  [
+   "case",
+   "id",
+   1,
+   "http://127.0.0.1:53697/assets/media/light.webp"
+  ],
+  [
+   "case",
+   "id",
+   2,
+   "http://127.0.0.1:53697/assets/media/detail.webp"
+  ],
+  [
+   "case",
+   "en",
+   0,
+   "http://127.0.0.1:53697/assets/media/composition.webp"
+  ],
+  [
+   "case",
+   "en",
+   1,
+   "http://127.0.0.1:53697/assets/media/light.webp"
+  ],
+  [
+   "case",
+   "en",
+   2,
+   "http://127.0.0.1:53697/assets/media/detail.webp"
+  ]
+ ],
+ "errors": []
+}

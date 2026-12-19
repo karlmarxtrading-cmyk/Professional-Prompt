@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Expert inclusive boundary and empty room",
+    "pass": true
+  },
+  {
+    "name": "Fuzzy centre, endpoints and overlap",
+    "pass": true
+  },
+  {
+    "name": "BFS shortest path, blocked map and no steps",
+    "pass": true
+  },
+  {
+    "name": "DFS order differs, reaches target",
+    "pass": true
+  },
+  {
+    "name": "Genetic repeatability, elitism and bounds",
+    "pass": true
+  },
+  {
+    "name": "Q update arithmetic and terminal state",
+    "pass": true
+  },
+  {
+    "name": "Statistics extremes and descriptive variance",
+    "pass": true
+  },
+  {
+    "name": "Held-out confusion matrix and empty precision",
+    "pass": true
+  },
+  {
+    "name": "Neuron zero and weighted negative sum",
+    "pass": true
+  },
+  {
+    "name": "Tokenization punctuation, case, empty input",
+    "pass": true
+  },
+  {
+    "name": "Attention weights and probabilities sum to one",
+    "pass": true
+  },
+  {
+    "name": "Bilingual retrieval and honest empty result",
+    "pass": true
+  },
+  {
+    "name": "Audit only credits populated explicit labels",
+    "pass": true
+  }
+]

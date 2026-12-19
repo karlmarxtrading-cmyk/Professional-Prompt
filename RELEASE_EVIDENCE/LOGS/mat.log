@@ -1,0 +1,25 @@
+25 lesson:16 1 0
+50 lab:expert 1 0
+75 write 1 0
+100 VC17 1 0
+125 PA22 1 0
+150 LABP07 1 0
+175 MC02 1 0
+200 SX-context 1 0
+225 SX-M18 1 0
+250 about 2 0
+275 lesson:23 2 0
+300 lab:neuron 2 0
+325 IMG133 2 0
+350 PA04 2 0
+375 PA29 2 0
+400 LABP14 2 0
+425 MC09 2 0
+450 SX-M24 2 0
+475 SX-M29 2 0
+checked 486 2 [['case', 'id', {'missing': [], 'checks': [True, True, True, True], 'broken': [''], 'title': 'Studi kasus · Jago Prompt', 'controls': 15}], ['case', 'en', {'missing': [], 'checks': [True, True, True, True], 'broken': [''], 'title': 'Case studies · Jago Prompt', 'controls': 15}]] []
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\matrix.py", line 47, in <module>
+    assert not issues and not errs
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

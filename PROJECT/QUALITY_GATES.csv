@@ -1,0 +1,9 @@
+﻿id,requirement,status,observation,evidence,website_sha256
+Q01,Relevansi media terhadap tujuan belajar,PASS,Bukti proyek NEW-PED01 NEW-MED03. Pemeriksaan internal.,ACCEPTANCE_GATES_REGISTER.csv,89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9
+Q02,Media dapat ditampilkan atau diputar,PASS,Bukti proyek NEW-MED05. Pemeriksaan internal.,ACCEPTANCE_GATES_REGISTER.csv,89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9
+Q03,Dasar penggunaan seluruh media untuk publikasi,BLOCKED,Bukti proyek MED03 NEW-MED04. Konfirmasi lanjutan diperlukan.,ACCEPTANCE_GATES_REGISTER.csv,89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9
+Q04,Setiap contoh menyediakan analisis dan penerapan yang relevan,PASS,Bukti proyek NEW-PED01. Pemeriksaan internal.,ACCEPTANCE_GATES_REGISTER.csv,89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9
+Q05,"Keaslian, simulasi berlabel dan tidak ada duplikasi pengisi",PASS,Bukti proyek NEW-MED03. Pemeriksaan internal.,ACCEPTANCE_GATES_REGISTER.csv,89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9
+Q06,Tidak menjanjikan keluaran media yang tidak tersedia,PASS,Bukti proyek FUN15. Pemeriksaan internal.,ACCEPTANCE_GATES_REGISTER.csv,89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9
+Q07,"Masterclass ID dan EN beserta 20 bab, 50 gerbang, 20 soal dan 31 istilah",PASS,Bukti proyek NEW-TECH02. Pemeriksaan internal.,ACCEPTANCE_GATES_REGISTER.csv,89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9
+Q08,"Navigasi, latihan, evaluasi, ekspor dan pemulihan berfungsi",PASS,Bukti proyek NEW-UX03. Pemeriksaan internal.,ACCEPTANCE_GATES_REGISTER.csv,89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9

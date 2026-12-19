@@ -1,0 +1,86 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "utc": "2026-12-14T06:46:27.788270+00:00",
+ "total": 5560,
+ "status": {
+  "bounded decision": 1073,
+  "baseline": 3335,
+  "OPEN": 1152
+ },
+ "by_source": {
+  "ANTH": {
+   "baseline": 45,
+   "bounded decision": 6
+  },
+  "DAIR": {
+   "bounded decision": 479,
+   "baseline": 568,
+   "OPEN": 512
+  },
+  "GEN": {
+   "baseline": 246,
+   "bounded decision": 524,
+   "OPEN": 640
+  },
+  "JAGO": {
+   "bounded decision": 53,
+   "baseline": 1751
+  },
+  "NANO": {
+   "baseline": 259,
+   "bounded decision": 8
+  },
+  "SKILL": {
+   "bounded decision": 3,
+   "baseline": 466
+  }
+ },
+ "previous_open": 2225,
+ "current_open": 1152,
+ "bounded_rules": {
+  "registry": 1,
+  "bundle-overview": 1,
+  "reference-redirect": 1,
+  "section-rights": 6,
+  "finder-metadata": 2,
+  "operations": 45,
+  "toolchain": 25,
+  "build-isolation": 138,
+  "external-renderer": 39,
+  "python-namespace": 6,
+  "service-boundary": 30,
+  "control-surface": 65,
+  "notebook-roles": 19,
+  "connector-fixture": 67,
+  "transport": 13,
+  "fixture-review": 74,
+  "port-example": 10,
+  "fixture-data": 5,
+  "contribution": 1,
+  "tutorial-overview": 2,
+  "workshop-dependency": 2,
+  "hints": 1,
+  "bibliographic": 4,
+  "site-config": 9,
+  "localized-disposition": 271,
+  "localized-navigation": 120,
+  "site-control": 17,
+  "graphics-held": 31,
+  "legacy-guide": 7,
+  "guide-safety": 1,
+  "annotation-interface": 1,
+  "lecture": 1,
+  "source-delivery": 5,
+  "old-release-record": 3,
+  "prior-implementation": 6,
+  "identical-source": 28,
+  "test-lineage": 11,
+  "derived-index": 5
+ },
+ "notebook_cells": 429,
+ "cells_open": 0,
+ "page_dependencies": 673,
+ "other_linked_pages": 161,
+ "broken_input": "genmedia-creative-studio-main/assets/ffmpeg/ffmpeg-core.worker.js",
+ "scope": "Document role, prior treatment and topic routing are not complete semantic review. Unresolved dependencies in linked, duplicate or translated material are cumulative obligations. Do not add file counts and digest counts."
+}

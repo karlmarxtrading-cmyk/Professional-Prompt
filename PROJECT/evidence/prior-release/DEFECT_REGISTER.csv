@@ -1,0 +1,11 @@
+﻿id,area,finding,action,retest,status,evidence
+D01,UI,Nomor pertanyaan dan ID terbelah di 320 piksel,Lebar minimum dan larangan pemecahan label,"210 tampilan diuji, nol sisa",RESOLVED,evidence/release/readability.json
+D02,Pencarian,ID galeri juga digunakan gerbang G30 G35 G47,Identitas indeks gerbang memakai awalan tersendiri,Pencarian dan tautan fragmen diuji di kedua bahasa,RESOLVED,evidence/release/interactions.json
+D03,Performa,Daftar hasil bergeser saat indeks muncul,Ruang hasil dan status pemuatan diperbaiki,Bandingkan median Cari pada dua bahasa,RESOLVED,PERFORMANCE_REPORT.md
+D04,QA,Nama unduhan Blob terbaca sebagai URL,Pisahkan peran nama berkas dan alamat statis,Semua tautan dan 96 keluaran unduh diuji,RESOLVED,evidence/release/interactions.json
+D05,QA,Pemeriksa sentuh mencari checkbox sebagai tautan,Uji sasaran nyata dan label yang dapat diketuk,51 sasaran lulus,RESOLVED,evidence/final/parity/touch.json
+D06,QA,Firefox gagal memulai halaman dalam sandbox,Ulang dalam proses browser lokal yang diizinkan,36 pemeriksaan khusus dan 56 pemeriksaan inti lintas mesin,RESOLVED,evidence/release/engines.json
+D07,QA,Bukti akuisisi terikat hash RC4,Bandingkan register asal kemudian hash ulang setiap aset pada situs final,902 berkas dengan bukti lokal,RESOLVED,evidence/final/recovery/release-rights.json
+D08,Playback,Tiga klip melaporkan frame terlewat saat pengujian bersamaan,Ulang pemutaran normal dengan beban lebih rendah,Nol frame terlewat pada uji ulang. Hasil awal disimpan. Risiko tetap ada di perangkat sibuk,RETEST PASSED / MONITOR,evidence/release/playback-concurrent.json
+D09,QA,Timeout pada smoke ekstraksi pertama,"Catat setiap navigasi, tunggu daftar siap dan periksa input saat indeks tertunda secara terpisah",58 kunjungan kandidat dan empat skenario awal lulus. Penyebab timeout belum terisolasi,RETEST PASSED / MONITOR,evidence/release/clean-install.json
+D10,Dokumentasi,13 studi kasus awal tanpa alamat di register lama,Hubungkan kasus dengan artefak primer dan rute aktual tanpa mengubah laporan RC4,159 pasangan alamat dan fragmen diperiksa,RESOLVED,evidence/release/retained-work-orders.csv

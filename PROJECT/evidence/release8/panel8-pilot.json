@@ -1,0 +1,742 @@
+{
+ "website_sha256": "e16a5ae6c6aa012e398c6da070d9c441e870be7176ab0897cf28666cd3873dd7",
+ "started": "2026-12-14T06:19:20.924070+00:00",
+ "updated": "2026-12-14T06:20:00.511439+00:00",
+ "results": [
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID004C",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.88,
+    1.94,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID013",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.4,
+    1.7,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID014",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.4,
+    1.7,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID021",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    4,
+    2,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID022",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    4,
+    2,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID024",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    2,
+    1,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID027",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    4,
+    2,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID032",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    2,
+    1,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID004C",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.88,
+    1.94,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID013",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.4,
+    1.7,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID014",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.4,
+    1.7,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID021",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    4,
+    2,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID022",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    4,
+    2,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID024",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    2,
+    1,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID027",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    4,
+    2,
+    null
+   ]
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID032",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    2,
+    1,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID004C",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.88,
+    1.94,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID013",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.4,
+    1.7,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID014",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.4,
+    1.7,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID021",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    4,
+    2,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID022",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    4,
+    2,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID024",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    2,
+    1,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID027",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    4,
+    2,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID032",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    2,
+    1,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID004C",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.88,
+    1.94,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID013",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.4,
+    1.7,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID014",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.4,
+    1.7,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID021",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    4,
+    2,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID022",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    4,
+    2,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID024",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    2,
+    1,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID027",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    4,
+    2,
+    null
+   ]
+  },
+  {
+   "engine": "firefox",
+   "version": "159.0",
+   "width": 1366,
+   "lang": "en",
+   "id": "proof-VID032",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    2,
+    1,
+    null
+   ]
+  },
+  {
+   "engine": "webkit",
+   "version": "27.2",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID004C",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.88,
+    1.94,
+    null
+   ]
+  },
+  {
+   "engine": "webkit",
+   "version": "27.2",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID013",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.4,
+    1.7078499,
+    null
+   ]
+  },
+  {
+   "engine": "webkit",
+   "version": "27.2",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID014",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    3.4,
+    1.7,
+    null
+   ]
+  },
+  {
+   "engine": "webkit",
+   "version": "27.2",
+   "width": 390,
+   "lang": "id",
+   "id": "proof-VID021",
+   "before": false,
+   "began": false,
+   "mounted": 1,
+   "after": 1,
+   "cues": 3,
+   "editors": 1,
+   "focus": true,
+   "position": [
+    true,
+    4,
+    2,
+    null
+   ]
+  }
+ ],
+ "errors": [
+  "blob:http://127.0.0.1:54144/4012c448-3685-421c-b410-fa431d35f346",
+  "blob:http://127.0.0.1:54144/07bdc559-5d5c-4f91-8893-ad1c2a7b723a",
+  "blob:http://127.0.0.1:54144/257a2fcd-513c-4815-93d3-46eaf8ec4d46",
+  "blob:http://127.0.0.1:54144/3f53d147-e8cf-426f-9216-2ad5564b7ace",
+  "blob:http://127.0.0.1:54144/989f58aa-b4ee-44e8-9b38-d0a56369277e",
+  "blob:http://127.0.0.1:54144/05a9fe55-f8df-4b10-b10c-a545688b033d",
+  "blob:http://127.0.0.1:54144/9876f091-8a26-4aff-91d1-9c01d0340c5b",
+  "blob:http://127.0.0.1:54144/d1c2220a-70bd-4550-b2c4-585777b2e8ff",
+  "blob:http://127.0.0.1:54144/4621724f-21ae-4db6-8323-4643e00bf2e9",
+  "blob:http://127.0.0.1:54144/089f4c32-f1a5-4a8b-b03b-4dcaae512205",
+  "blob:http://127.0.0.1:54144/4f12311f-c5f8-4892-a9bf-4775c9e84e2c",
+  "blob:http://127.0.0.1:54144/cbd0a4a1-04f0-426f-9745-b88b9cb929ae"
+ ],
+ "scope": "Synchronous DOM activation is a deliberate ordering test. Physical keyboard and native user timing are measured separately."
+}

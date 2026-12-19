@@ -1,0 +1,540 @@
+id,collection,status,original_sha256,orig_language,source,locator,visual
+P001,practical,published,8fe7c8f1a7ce65112a27518d23a31466025a07b6690dfd9cdf85de52ff4b1a2d,id,PERPUS PROMPT(1).html,h-p001-jelaskan-satu-topik-kepada-pemula,no_verified_media
+P002,practical,published,1dc6a5ce1a1ab8fd74baacc71f476a4091ba5c8d24a6c286db6a4293e7c2cbd1,id,PERPUS PROMPT(1).html,h-p002-mengubah-pertanyaan-kabur-menjadi-jelas,no_verified_media
+P003,practical,published,afa5108756668cbdf7410c062d45146b6533d7699a101efc159de9dcd9760840,id,PERPUS PROMPT(1).html,h-p003-peta-kemampuan-ai-berdasarkan-tujuan,no_verified_media
+P004,practical,published,fe9809b027308651fdb92e71e6a0d3702c79b42fd701502b822482d075729bc9,id,PERPUS PROMPT(1).html,h-p004-belajar-dengan-contoh-salah-dan-benar,no_verified_media
+P005,practical,published,f5f435f1e40bed3b3d05e34c4bf3d65cdb9da00880bf3575ea884c80f214a5ab,id,PERPUS PROMPT(1).html,h-p005-mengurai-jawaban-ai-yang-sulit,no_verified_media
+P006,practical,published,c69a0418781371eff86c4cd2ece02cc9de82078644bfe76e3cb7c1868e42031e,id,PERPUS PROMPT(1).html,h-p006-kamus-dari-percakapan,no_verified_media
+P007,practical,published,4fb4b355d94d042d1f2b3a19dbe2cd44c742688eee0af33deb86a5e447ee424f,id,PERPUS PROMPT(1).html,h-p007-latihan-bertahap-tanpa-berhenti,no_verified_media
+P008,practical,published,def5afd6b83f3f5ab6029db1267d9dee4306a5cf8bbdcb060e4e1c2bde8bbe72,id,PERPUS PROMPT(1).html,h-p008-bandingkan-aplikasi-ai-tanpa-fanatisme,no_verified_media
+P009,practical,published,b029d67917742ad14cfcf608a36c8525f82b63cede788d50975f4b64c7aef196,id,PERPUS PROMPT(1).html,h-p009-belajar-melalui-eksperimen-kecil,no_verified_media
+P010,practical,published,bceb7dba487e14227bc6e014ec0183b91011e0bd94250cad0e2d8f933b02b62c,id,PERPUS PROMPT(1).html,h-p010-membuat-catatan-setelah-kelas,no_verified_media
+P011,practical,published,105a51edbb69b35862690199c64a11eef620e9a0611d1e0dc6982fd1b1314393,id,PERPUS PROMPT(1).html,h-p011-brainstorming-website-satu-halaman,no_verified_media
+P012,practical,published,0c46257b77901d4335f332a0f5f2efa4b2960b38b06f8870a6db2fde0c725868,id,PERPUS PROMPT(1).html,h-p012-dari-masalah-nyata-menjadi-tiga-solusi,no_verified_media
+P013,practical,published,e0b9f28bc203e0dd15a4d9b05f1f020140285b7f92d8087fa8188529d7dcf1b0,id,PERPUS PROMPT(1).html,h-p013-menemukan-produk-pendidikan,no_verified_media
+P014,practical,published,01c175f45a4f9ee7a5b3a5ea403ffedc055255930330c0a7603a3acbe30e42fc,id,PERPUS PROMPT(1).html,h-p014-menyaring-30-ide-tanpa-membuang-gagasan,no_verified_media
+P015,practical,published,302fa9f3f98e6062d1dd33e2a47ba4224a505ecfa325025cd533e7eac79eb763,id,PERPUS PROMPT(1).html,h-p015-riset-benchmark-dan-pembeda-produk,no_verified_media
+P016,practical,published,5fcad343d4527c5d045b1b01031ebe0b82b528c7f3fc716d6402a5e2930187db,id,PERPUS PROMPT(1).html,h-p016-peta-perjalanan-pengguna-pemula,no_verified_media
+P017,practical,published,6205c6de94b8feae3148f4655e279a78bbd3f5e1c16f81d4d49178093884d053,id,PERPUS PROMPT(1).html,h-p017-menguji-ide-sebelum-membangun,no_verified_media
+P018,practical,published,791277fc8a37c23c2f355da696a8a7233bb9d9e3dc11895b07461c7f2273acba,id,PERPUS PROMPT(1).html,h-p018-rencana-produk-tanpa-akun,no_verified_media
+P019,practical,published,e582c0ba2a35e256e4409e1df2351afd4db414e3834c23eea7e21d59b21c37fe,id,PERPUS PROMPT(1).html,h-p019-mencari-fitur-unggulan-dari-karya-sendiri,no_verified_media
+P020,practical,published,30189ff5710c51ef770906bde54f30b5d740b4a856b15b286809e629e703c390,id,PERPUS PROMPT(1).html,h-p020-menyusun-pitch-dalam-30-detik,no_verified_media
+P021,practical,published,4214a01380f08828efa13902fcb0b68d1e88310a9df3d7fc7fc72e9d3a3e0d51,id,PERPUS PROMPT(1).html,h-p021-membuat-brainstormingmd-rapi,no_verified_media
+P022,practical,published,14661becc20f0801d73ed0486ee6c04359ab1bbe442f0a56e48cfd1d2d69f8d3,id,PERPUS PROMPT(1).html,h-p022-mengubah-brainstorming-menjadi-prdmd,no_verified_media
+P023,practical,published,f209fb1f9c9952974572fec3ad3d4b421d5e64a4eec4b4e34cf1a18437d974e1,id,PERPUS PROMPT(1).html,h-p023-membuat-acceptance-criteria-dari-kalimat-kabur,no_verified_media
+P024,practical,published,3e3c4f2c83e28a53dc63e7c3ebeaa2ca8c233c5cd4f9a226f93f8f5449909c29,id,PERPUS PROMPT(1).html,h-p024-mengunci-source-of-truth,no_verified_media
+P025,practical,published,305171c1dbce43f4ee425c403deb6149ca00db0c0db57dcff5af6dbeda821b8c,id,PERPUS PROMPT(1).html,h-p025-menyatukan-dua-dokumen-tanpa-kehilangan-aturan,no_verified_media
+P026,practical,published,662320808bdd49e1bc2b0162d3810a8f8df2d2a565915c5d9f74c72f333ef6b2,id,PERPUS PROMPT(1).html,h-p026-membuat-daftar-fitur-per-aktor,no_verified_media
+P027,practical,published,6f6192a4c468a15a31271c647cbed504903baf4966e0a28b860a4d30f23d85e5,id,PERPUS PROMPT(1).html,h-p027-spesifikasi-bilingual-indonesiainggris,no_verified_media
+P028,practical,published,5077d8f8cdf166a4e0085912173dcf8ddda8cbc80b798d20048cb7b04a63191a,id,PERPUS PROMPT(1).html,h-p028-kontrak-file-hasil-akhir,no_verified_media
+P029,practical,published,4398ca5d2e674313150efb36ec99e3775e55bf6349aa2aa570a69a86a61b45e2,id,PERPUS PROMPT(1).html,h-p029-prioritas-wajib-versus-tambahan,no_verified_media
+P030,practical,published,d293b7c21a2175bec5c8cda6a5610705dca86ccecd45d1d832a1c3ac2e0fe42f,id,PERPUS PROMPT(1).html,h-p030-checklist-prd-untuk-murid,no_verified_media
+P031,practical,published,5e9a36cb50107e48005bf8bb2035129cae9b4ed46bdf4457717e92e53a3a795b,id,PERPUS PROMPT(1).html,h-p031-membuat-paket-zip-pengarahan-prompt-terpisah,no_verified_media
+P032,practical,published,c8dbea5540583df0c1b8ef93158585f5b83f1942fd41f7f47be792f12a104be8,id,PERPUS PROMPT(1).html,h-p032-prompt-eksekusi-work-dari-berkas-yang-sudah-ada,no_verified_media
+P033,practical,published,059334397161d2afefa001850b679808bd62d367550a2b8de00f7ff61cf24370,id,PERPUS PROMPT(1).html,h-p033-mandat-lingkup-superketat,no_verified_media
+P034,practical,published,eec3e50cba8a031ec58c0b45b0db0ad962cd543e9d1662c599b3b886fac1da47,id,PERPUS PROMPT(1).html,h-p034-mandat-perbaikan-dari-hasil-audit,no_verified_media
+P035,practical,published,32db8e0f336bf1e0550e15e99d62a7063a49e9715d1cf00fc202d409924193a9,id,PERPUS PROMPT(1).html,h-p035-menginstruksikan-agen-bekerja-langsung-di-lingkungan-resmi,no_verified_media
+P036,practical,published,9f3f889e39601cbc5351cadd0b9d728138dad2af54854f5eac30af06ef729591,id,PERPUS PROMPT(1).html,h-p036-paket-pengarahan-tanpa-mengacak-uiux,no_verified_media
+P037,practical,published,45352dfc8f88dc8a14c4b2a43d88a4c7baaa96f4861b996c727c5aaeb95f4d4f,id,PERPUS PROMPT(1).html,h-p037-membuat-50-gate-dari-prd,no_verified_media
+P038,practical,published,f651d53a1532b7a75027d2d686b5acb35a8646ff99aca12639281680338b2748,id,PERPUS PROMPT(1).html,h-p038-menangani-sesi-work-yang-terputus,no_verified_media
+P039,practical,published,e8192a33c27649366bd4fb4496cdf2171e84065b9186b334a14d68f4fbb57ff8,id,PERPUS PROMPT(1).html,h-p039-permintaan-satu-hasil-zip-final-bukan-zip-arahan,no_verified_media
+P040,practical,published,0742334e6f3ed6f9b9d7ba7ddf9d1a035503dbd205a8babe211415dc9b92401a,id,PERPUS PROMPT(1).html,h-p040-menyikapi-blocked-secara-jujur,no_verified_media
+P041,practical,published,6871c24ae557d8cb9f64f9bd4863f29e493829c5959b24bafd61cf000cba3d2b,id,PERPUS PROMPT(1).html,h-p041-audit-zip-terhadap-prd-per-persyaratan,no_verified_media
+P042,practical,published,4719a29ae5fb422d2e9048f6a59ab4490800dfbd20ee7525cf5d2516b62ec7de,id,PERPUS PROMPT(1).html,h-p042-membuktikan-file-hasil-benar-benar-ada,no_verified_media
+P043,practical,published,746f5f2dde28781af49771928191e6c7e2282c2af8fb2f93ab1cd56c61123b79,id,PERPUS PROMPT(1).html,h-p043-qa-tampilan-hp-tanpa-horizontal-scroll,no_verified_media
+P044,practical,published,00332978d63f67eda2aeafccd79d08a95ecf14f347197e6448dd0a6285ffa1c6,id,PERPUS PROMPT(1).html,h-p044-audit-kesetaraan-markdown-dan-html,no_verified_media
+P045,practical,published,d88503d2d2aa43788c3b5061c362d2ca70f45397bf43588ba28c3606d1925835,id,PERPUS PROMPT(1).html,h-p045-menguji-tombol-tanpa-javascript,no_verified_media
+P046,practical,published,caebb11a81534f6652cb800f8d29ddca4143878ea46beb3159add52aa84fe946,id,PERPUS PROMPT(1).html,h-p046-audit-aksesibilitas-dasar,no_verified_media
+P047,practical,published,453b457cf428ffb369adcd3de2d39d21249473559209a90275db8c62e05750d7,id,PERPUS PROMPT(1).html,h-p047-audit-keamanan-rahasia-dan-data,no_verified_media
+P048,practical,published,0175279e72d686c20e57fe015a2864e6078f7112053e1ca2256b6662f18f8a39,id,PERPUS PROMPT(1).html,h-p048-uji-kondisi-gagal,no_verified_media
+P049,practical,published,14326a2e1fce62692ca276d066e6b4d892098765c4ea04e6d961b404a29b068d,id,PERPUS PROMPT(1).html,h-p049-menguji-klaim-angka-besar,no_verified_media
+P050,practical,published,0f710cc798509abc3aa0cf7e04d06ddeb75cfcf70ee4cc047b2d430e11436ca8,id,PERPUS PROMPT(1).html,h-p050-audit-performance-berbasis-metrik,no_verified_media
+P051,practical,published,beb5e1b02c84e3fd8388024de7b78150b9aaf19468380dcce5510e38186e8907,id,PERPUS PROMPT(1).html,h-p051-audit-setelah-deployment,no_verified_media
+P052,practical,published,e80b25a7d99d58be378bcc72eddb885a7d1d9781769a9b70ee6f7a32a702ff94,id,PERPUS PROMPT(1).html,h-p052-mengkritik-laporan-agen-tanpa-menyerang-orang,no_verified_media
+P053,practical,published,8d557004ee66cd0f28b7f76bd8aeb3cd0ca890b5a33554841065e6d1af316e21,id,PERPUS PROMPT(1).html,h-p053-memeriksa-checksum-dan-struktur-zip,no_verified_media
+P054,practical,published,195ffcc46fe7095f3d8369e9971621b2e885a009bb1c77ae33642a7fa02d5ee8,id,PERPUS PROMPT(1).html,h-p054-kriteria-gohold-yang-jujur,no_verified_media
+P055,practical,published,1bfcff6b260e59321b35ca19db3f294e4d8e772d8b32658c0a90f13a784a800b,id,PERPUS PROMPT(1).html,h-p055-larangan-redesign-menyeluruh,no_verified_media
+P056,practical,published,fd66eb2ae7fa760ba945ee797802f5b7ddd105b0abfc631bcea315171b016314,id,PERPUS PROMPT(1).html,h-p056-revisi-tulisan-saja,no_verified_media
+P057,practical,published,11e242806e85516de4b6ac8f00dc378375b1361e4f99046eaa84f075f509f876,id,PERPUS PROMPT(1).html,h-p057-perbaiki-satu-bug-tanpa-menambah-fitur,no_verified_media
+P058,practical,published,8499d1e6715a2429d98cde16b2f724dde07e0c7c8d8a76f22b39b7a2ea0b6a5a,id,PERPUS PROMPT(1).html,h-p058-jangan-sentuh-aplikasi-sumber-referensi,no_verified_media
+P059,practical,published,55079157f5253538e54d8b9c4f0d7ee14f3dca4f5c1cfab20c72a88ba5ddb6b3,id,PERPUS PROMPT(1).html,h-p059-perbesar-hirarki-tulisan-saja,no_verified_media
+P060,practical,published,3ea5c77e40eb12f2b8a7882156dca1998ab52e1d0d0783da2157b52234b888bc,id,PERPUS PROMPT(1).html,h-p060-buat-tabel-ramah-murid,no_verified_media
+P061,practical,published,aff170c684d59d2c1e7ec9df282280f58fd60ecad567449a1c33234aef3a1194,id,PERPUS PROMPT(1).html,h-p061-mengurangi-jargon-tanpa-mengurangi-materi,no_verified_media
+P062,practical,published,8e5688ae565346f894d3de69d6b72e03c3fd595468c13fe51e61089939b621d4,id,PERPUS PROMPT(1).html,h-p062-mempertahankan-pertanyaan-identik,no_verified_media
+P063,practical,published,545ff5983952cd71d705a2bf65ed34940f601439e6a5c7e8dd66b6b7f5d279b9,id,PERPUS PROMPT(1).html,h-p063-menahan-usulan-desain-ai,no_verified_media
+P064,practical,published,566bb4fd5cb85272173fadf39697e50aa101aae89c4f356f919cb304ac958fb0,id,PERPUS PROMPT(1).html,h-p064-mengembalikan-perubahan-liar,no_verified_media
+P065,practical,published,f37607b411ed2b0dbee7ce1f9c9fceaaa2167d642b62914cd2691991625230f9,id,PERPUS PROMPT(1).html,h-p065-html-satu-file-mandiri,no_verified_media
+P066,practical,published,daef1fe3fb1f52eaf4ba6c3677877c386eecc4466f335b6ab42d415705295ecf,id,PERPUS PROMPT(1).html,h-p066-dark-mode-dan-light-mode,no_verified_media
+P067,practical,published,92575922d13d1edfeb6c6798064e685668643bf0ad0fd8190b8c0e68a8b04ebf,id,PERPUS PROMPT(1).html,h-p067-bilingual-tanpa-kehilangan-progres,no_verified_media
+P068,practical,published,4533df216f77606902ed2ce9ade8185a31f33ff768cba98e40a8bab716112bda,id,PERPUS PROMPT(1).html,h-p068-lazy-interaction-lazy-loaded-but-full-production,no_verified_media
+P069,practical,published,3b3ea8e68e02c7c203aeb2cd72e200570d0bfc323ced2aac276b82840181f6ce,id,PERPUS PROMPT(1).html,h-p069-navigasi-buku-panjang,no_verified_media
+P070,practical,published,3c7067e173589b816277478159ffc95fcd70b4f3b915aec34c19a743717e1183,id,PERPUS PROMPT(1).html,h-p070-kartu-belajar-pengganti-tabel-lebar,no_verified_media
+P071,practical,published,348cf9543139c0a0476771ba09633110172ea3ab13b5964caf83dba467a2eaa3,id,PERPUS PROMPT(1).html,h-p071-formulir-yang-ramah-siswa,no_verified_media
+P072,practical,published,cbba95032a37b3526057d53fcc553001f0248f2ea81568ba2a556a3e2487a518,id,PERPUS PROMPT(1).html,h-p072-halaman-marketing-tanpa-klaim-palsu,no_verified_media
+P073,practical,published,9e83f570831edafaa9159022a54ef0ad1e3b839de2a9e96ce84c71911b364ca0,id,PERPUS PROMPT(1).html,h-p073-tampilan-cetakprint-yang-benar,no_verified_media
+P074,practical,published,4d0c96d298c5927ca37c47f91a13d3d20d9841fc66a124a2e8fd75a70999f8aa,id,PERPUS PROMPT(1).html,h-p074-audit-tautan-dan-anchor,no_verified_media
+P075,practical,published,2af411dfdc27ada79feacfa77c5ee6457e66f358153b8966be56f118c00e2c01,id,PERPUS PROMPT(1).html,h-p075-lab-expert-system,no_verified_media
+P076,practical,published,9cffc5f9433f5d94ef7b83559e43b9947a7aaf77169398c910560b873f2f035c,id,PERPUS PROMPT(1).html,h-p076-lab-fuzzy-logic,no_verified_media
+P077,practical,published,af20261fc748b22cc21c1e0b69a0b454eaa3712a76ec511274fb7f97cb081463,id,PERPUS PROMPT(1).html,h-p077-lab-genetic-algorithm,no_verified_media
+P078,practical,published,9c5b1334ad74decfe1149cec73c169b9892b4bc160913d2be596458438cb7982,id,PERPUS PROMPT(1).html,h-p078-lab-reinforcement-learning,no_verified_media
+P079,practical,published,1d697d826a5a1dabfdaef67a4bad2d703d9e4209764f7158b03c6bc8cbf61d64,id,PERPUS PROMPT(1).html,h-p079-lab-machine-learning-regresi,no_verified_media
+P080,practical,published,dd4f7277e818efe071b93b239256e6c5eb76fa3a4594e37e2dc2db893fb288ff,id,PERPUS PROMPT(1).html,h-p080-lab-klasifikasi-dan-confusion-matrix,no_verified_media
+P081,practical,published,6638f6648d3497fb42708083c69241937ca5d0715897e5c02519e53564744cb1,id,PERPUS PROMPT(1).html,h-p081-lab-nlp-berbasis-aturan,no_verified_media
+P082,practical,published,24a77727ab7ae9980299c52637c5149d4a43f8c14070e53ad57c5d40c40c4cd1,id,PERPUS PROMPT(1).html,h-p082-lab-pencarian-bfsdfsa,no_verified_media
+P083,practical,published,08efa144651d73134699e1a5f0f27a22fc5e156af63ad4a0dbbc7bc4609b0a09,id,PERPUS PROMPT(1).html,h-p083-lab-neural-network-satu-neuron,no_verified_media
+P084,practical,published,4b84b51018fa749782929eb32b31f022a183d46775c3cb5b48cbee5ae006acb0,id,PERPUS PROMPT(1).html,h-p084-lab-rag-tanpa-mengarang-referensi,no_verified_media
+P085,practical,published,70567794a7dd1642a9fd194de314c78c5193982657879e66ce3d8f2644d8fb62,id,PERPUS PROMPT(1).html,h-p085-audit-alur-free-ke-premium,no_verified_media
+P086,practical,published,7c4209c6efee5a078a15c8dc26d0a7afc7e183934c3db14e332c2a9ccd1020ce,id,PERPUS PROMPT(1).html,h-p086-sederhanakan-register-dan-login,no_verified_media
+P087,practical,published,7ee09de1d1d46c5c8fd3026250b589b971505c0668a446ab3737d72554a02de6,id,PERPUS PROMPT(1).html,h-p087-admin-satu-klik-dengan-bukti,no_verified_media
+P088,practical,published,6f0754adfd16bd44011aa098bf136d1999ea6d148e9bffd68f58af4b09a3726c,id,PERPUS PROMPT(1).html,h-p088-dashboard-pelanggan-yang-tidak-membingungkan,no_verified_media
+P089,practical,published,14f362083454be1590b4202107fad052e24c87688877db94e6eb392596d2ce25,id,PERPUS PROMPT(1).html,h-p089-panel-owneradmin-bergaya-filament,no_verified_media
+P090,practical,published,17fe9b7132685bfecf440a2113c569fc276aad7c0eaf7e4e31dbdc5e4c54ea33,id,PERPUS PROMPT(1).html,h-p090-periksa-owner-terakhir,no_verified_media
+P091,practical,published,c694075ab358fdfd429ac9e2aa40b7540f7f9f79ffa416c858428e36af4207a6,id,PERPUS PROMPT(1).html,h-p091-checkout-manual-tanpa-pembayaran-nyata,no_verified_media
+P092,practical,published,8010c764b9fcb8bcae570d32c67e7bdb1582123320c246d07c3f5a203a2b59f1,id,PERPUS PROMPT(1).html,h-p092-email-staging-yang-dapat-diuji,no_verified_media
+P093,practical,published,4079aa0cefdbbbc5cdb3412d9e2297bc0488b4848c334c8e432fb02d642b6a88,id,PERPUS PROMPT(1).html,h-p093-tidak-menambah-mfa-tanpa-mandat,no_verified_media
+P094,practical,published,281100a4206152929103ed53161006be15c3f69a9bede521a331bf80ffab328f,id,PERPUS PROMPT(1).html,h-p094-staging-rasa-production-bukan-production,no_verified_media
+P095,practical,published,dfe002befca8459a49ae330ec171ecffee8bbd5e055ee35803a5f791a30150dd,id,PERPUS PROMPT(1).html,h-p095-audit-html-dan-pdf-berdasarkan-markdown,no_verified_media
+P096,practical,published,e2691556374f024002539f1bc67eb6422e21551eb016a31221d9655cb4eddef2,id,PERPUS PROMPT(1).html,h-p096-tabel-panjang-menjadi-kartu-mobile,no_verified_media
+P097,practical,published,9957ce4f3e8dce4e8ab2fcac1aa2b1206a4055fb9827f0098f618da3a87dac4e,id,PERPUS PROMPT(1).html,h-p097-buku-panjang-tidak-memaksa-scroll-horisontal,no_verified_media
+P098,practical,published,1326a1e4da09b140c19172807b5bab932daa2d0a204fa94b652f21ef135743f6,id,PERPUS PROMPT(1).html,h-p098-tipografi-dokumen-nyaman-untuk-siswa,no_verified_media
+P099,practical,published,2ad8e1432d983088a69459e5d4ad2611bf891b09d1c0428d9272397acc451c69,id,PERPUS PROMPT(1).html,h-p099-periksa-font-dan-simbol-matematika,no_verified_media
+P100,practical,published,c9f52b67cae30bb462e831e43f0a1039f3bb54b922e020156fea37a3fe3eb391,id,PERPUS PROMPT(1).html,h-p100-validasi-struktur-markdown-sebelum-konversi,no_verified_media
+P101,practical,published,c65f10d8dee622ca7bde48086a247012d28be19c7e64705aeb2db0c7aaaaebe8,id,PERPUS PROMPT(1).html,h-p101-konversi-harus-mendukung-offline,no_verified_media
+P102,practical,published,337aaf41d4580c2a855de1a5d5388b1daef517292bc28f9d98eea853f66d5475,id,PERPUS PROMPT(1).html,h-p102-pengalaman-pemula-tempel-teks-jadi-dokumen,no_verified_media
+P103,practical,published,45288df3c08017cc867e2d7bd729cfd61d749e10b26f9c53997e56f702c1c89c,id,PERPUS PROMPT(1).html,h-p103-uji-perbedaan-versi-sumber,no_verified_media
+P104,practical,published,5136608b18ffe0a2dc2f20be881dbd08d877ccb4bae2627c9f97894d39e85914,id,PERPUS PROMPT(1).html,h-p104-release-candidate-dengan-jejak-uji,no_verified_media
+P105,practical,published,189bb6a135403eea983f55f3d46e65961ef8b457a17a426b3348e297560b14e7,id,PERPUS PROMPT(1).html,h-p105-mengubah-ide-menjadi-outline-novel,no_verified_media
+P106,practical,published,5d3ebff405bbc20f2463552a5bdbc8126bddc581bacc1950450116dcbc4a6ae8,id,PERPUS PROMPT(1).html,h-p106-membuat-profil-tokoh-konsisten,no_verified_media
+P107,practical,published,3e138d55f47c8284aeb359171c7436442600b9083cb3c53cd04f01c7b3303a76,id,PERPUS PROMPT(1).html,h-p107-melacak-kronologi-novel-panjang,no_verified_media
+P108,practical,published,1e216e308d6608872edeffd0daa11b885288424833281906ba48d2357e511f7f,id,PERPUS PROMPT(1).html,h-p108-memperhalus-dialog-tanpa-mengganti-karakter,no_verified_media
+P109,practical,published,cd6e78345adecc2fff72fdbda880caeaffa895c615ee308b7081c07c8a12fb01,id,PERPUS PROMPT(1).html,h-p109-membuat-tiga-opsi-akhir-bab,no_verified_media
+P110,practical,published,be304c5acaf6b8e3e08032405334ecd2d308ebe47e105de8b95b28389b0430f9,id,PERPUS PROMPT(1).html,h-p110-menilai-pacing-secara-terukur,no_verified_media
+P111,practical,published,285a3be0b869c5a8cd22fba75bf13b417d449d8902e01702819499990789035a,id,PERPUS PROMPT(1).html,h-p111-editor-dengan-autosave-yang-aman,no_verified_media
+P112,practical,published,9c8073908b12a067bc774a0f0d341b400fa0b20515ba2cd3a2d832dd5f11c52e,id,PERPUS PROMPT(1).html,h-p112-menguji-export-novel,no_verified_media
+P113,practical,published,81c654b0adb29fb71154e2760691347283b5bf05722e2070ff134610da5b0412,id,PERPUS PROMPT(1).html,h-p113-menyusun-blurb-belakang-buku,no_verified_media
+P114,practical,published,efbb705d3f2f0f351551df8f7f6d4cb678f4469dea41fe4b86811f2d6e0e63f8,id,PERPUS PROMPT(1).html,h-p114-menyiapkan-pitch-penerbit,no_verified_media
+P115,practical,published,84369ecb4d06f664f6fc3cfdfb2baf4302966790949aaa362bf7bd678d63a2b7,id,PERPUS PROMPT(1).html,h-p115-merancang-blueprint-ribuan-soal,no_verified_media
+P116,practical,published,23ed0493bb0199bb2a6bf861b5ab91db695263c982711915b69a8f69e9faa689,id,PERPUS PROMPT(1).html,h-p116-membuat-20-mcq-bermutu,no_verified_media
+P117,practical,published,58ee27e4507be33f58a213a6f8f6a75d89a3d87b0e1384e8b614e2bca5b7a9b1,id,PERPUS PROMPT(1).html,h-p117-audit-kunci-jawaban-matematika,no_verified_media
+P118,practical,published,6d5f6cae6f76d8c41f59a29200b1e311291eb91274e8e4766fd3f2ee59c34807,id,PERPUS PROMPT(1).html,h-p118-paket-pembahasan-langsung-di-bawah-soal,no_verified_media
+P119,practical,published,e769dd024a55bf3fc8c93ff5a86e51c81c0ecd9f6f0b7a6f794fe1bc24e76b39,id,PERPUS PROMPT(1).html,h-p119-latihan-adaptif-tanpa-tebakan-sulit,no_verified_media
+P120,practical,published,dd65c2c9bc9fe8e76a788c39b54e67838a17abc719f75b36a8fa256b30328d7e,id,PERPUS PROMPT(1).html,h-p120-game-petualangan-bertingkat,no_verified_media
+P121,practical,published,48d083351d5d67a5facfbdc46546c72adf90493d117cab5d4775b8d082f63d28,id,PERPUS PROMPT(1).html,h-p121-uji-kecocokan-jawaban-pecahan,no_verified_media
+P122,practical,published,92fdb27a99fbd20244b41e3ead978f8f3c1abdad898de8c53ae64109d286b2b0,id,PERPUS PROMPT(1).html,h-p122-simulasi-tryout-ptn-2027-tanpa-klaim-resmi,no_verified_media
+P123,practical,published,6604b4d548a1ad371908e86e1b194ab49914667a4856bae8a4cc32328f7e9891,id,PERPUS PROMPT(1).html,h-p123-validasi-bank-soal-besar-secara-otomatis,no_verified_media
+P124,practical,published,0ae0ab9d62867c3601590637351d236bf1971adfcf2a5a208dcc28751afaed8f,id,PERPUS PROMPT(1).html,h-p124-membuat-kartu-remedial-berdasarkan-kesalahan,no_verified_media
+P125,practical,published,a546b70091b16f4bf4b94ade3f30acc6454fc20f83b8ee4da0d44e9a3bed08ae,id,PERPUS PROMPT(1).html,h-p125-menilai-repo-sebelum-deploy,no_verified_media
+P126,practical,published,2d32b0c0feddcab0556dadb4dcd877ea0c7e78ccd39bea0013ca6dd93f834012,id,PERPUS PROMPT(1).html,h-p126-setelan-cloudflare-pages-statis,no_verified_media
+P127,practical,published,cc393b4c66f2fa6560b4a0304361a4de7f9a9c204508862aa37501acdc37e0f2,id,PERPUS PROMPT(1).html,h-p127-setelan-laravel-cloud-staging,no_verified_media
+P128,practical,published,00e308ef95c11142cfd72e6ba0394d6a89bb89e04385fd2012f234cd7c85bd5b,id,PERPUS PROMPT(1).html,h-p128-menjaga-main-tetap-aman,no_verified_media
+P129,practical,published,ecc9ef6a27b5be9f91f03d6a20404bd14d721574e13944f765ada13bda397cb9,id,PERPUS PROMPT(1).html,h-p129-menjawab-konflik-merge,no_verified_media
+P130,practical,published,6e11348b792e2f907cc23b172db76bbd7e68f374fe106cd1a4c19f85433c81ac,id,PERPUS PROMPT(1).html,h-p130-rollback-setelah-rilis-buruk,no_verified_media
+P131,practical,published,5d4d5065d3d61852333b46b72da207f40032fa3cff8a7a3a5e512a89a0c7db15,id,PERPUS PROMPT(1).html,h-p131-paket-deploy-zip-yang-bersih,no_verified_media
+P132,practical,published,5a0c3e8564ba97b9483775e9041fbe6ca3162bdecc6c327c79ef2cd6c4184af5,id,PERPUS PROMPT(1).html,h-p132-audit-perubahan-git-sebelum-push,no_verified_media
+P133,practical,published,e97de1d737600018a17947912f9b026d5df99bd44a754f1246628edfdb258744,id,PERPUS PROMPT(1).html,h-p133-cek-deployment-sungguhan,no_verified_media
+P134,practical,published,ae15d896c3747cfd9b2c55058bfc0f0f06c392d0333a887be36c314f266e7a91,id,PERPUS PROMPT(1).html,h-p134-memulihkan-project-work-tanpa-kehilangan-progres,no_verified_media
+P135,practical,published,67661a0c0bc75bc3ca0aca5a14985bcd5e50968016d4886ed2e3748adbff0745,id,PERPUS PROMPT(1).html,h-p135-menjelaskan-konsep-dari-nol,no_verified_media
+P136,practical,published,6e06dbfc6e96114a069999a04d9a21df7483979f21c8df3ed727d300ffd80497,id,PERPUS PROMPT(1).html,h-p136-mencari-jalan-penyelesaian-alternatif,no_verified_media
+P137,practical,published,fdd6f725695fd4f11814338684d9f6cc86714d72cb3afff9cc775fd8da960ea5,id,PERPUS PROMPT(1).html,h-p137-mengaudit-soal-olimpiade,no_verified_media
+P138,practical,published,a0438f22ec6e9ea66150ff03e8cdf145e01bf74a9192a9c33d79cfc8f7133ff3,id,PERPUS PROMPT(1).html,h-p138-latihan-cepat-mental-math,no_verified_media
+P139,practical,published,42674fb770f9f8ce78e9fada916af5906f3221e129bf7770f0cc48afe7d8a363,id,PERPUS PROMPT(1).html,h-p139-pembahasan-kesalahan-paling-umum,no_verified_media
+P140,practical,published,247ff5fe5923ed03531f78635ce7ca1b2346a9124e2f2058b7ba71d8850cb50a,id,PERPUS PROMPT(1).html,h-p140-membuat-visualisasi-fungsi,no_verified_media
+P141,practical,published,5212d0b0cf62e035dd93623fc4d2d05f32ba77bf2c0aeece962e35a022b20c53,id,PERPUS PROMPT(1).html,h-p141-membantu-murid-memahami-pembuktian,no_verified_media
+P142,practical,published,8425239d16c81843ae5b0ebeaef940073074a015a4f444b9fb0bede64662c8c8,id,PERPUS PROMPT(1).html,h-p142-menilai-jawaban-esai-adil,no_verified_media
+P143,practical,published,ecb5b9e875d34c72cc1fa0835b839833866a48c2f1cd9e74e3d03313dfc40967,id,PERPUS PROMPT(1).html,h-p143-persiapan-ptn-dan-snbt,no_verified_media
+P144,practical,published,23ead2289f44292d75613ec2db13cf2d8d78baf74a9149c98958eb5d6f386dd7,id,PERPUS PROMPT(1).html,h-p144-membuat-instruksi-kode-tanpa-solusi-tersembunyi,no_verified_media
+P145,practical,published,60b8f974f8da0fc1d99363d027d2235a753d4e3f26c6e7fec9e4abcc3a999bb4,id,PERPUS PROMPT(1).html,h-p145-merumuskan-masalah-ml-yang-benar,no_verified_media
+P146,practical,published,6d643ddada875f47a52f12f45bee5581ee24f7be819cc8259d6177785c6ca2c4,id,PERPUS PROMPT(1).html,h-p146-membersihkan-data-tanpa-merusak-catatan,no_verified_media
+P147,practical,published,1ed6d96023007a31a95a39147ce855676dde4adff1dbe22caf26f59d5c9e3e83,id,PERPUS PROMPT(1).html,h-p147-baseline-sebelum-neural-network,no_verified_media
+P148,practical,published,3a128464d254baf75e675758a6b93821c5fdcee8b802b957256dc53961e7f279,id,PERPUS PROMPT(1).html,h-p148-analisis-fairness-dan-kebocoran-data,no_verified_media
+P149,practical,published,abf9b0ab52914a75c02ba42c197ead2b2e86e16a4ca782a02ec6d72ac77f74cc,id,PERPUS PROMPT(1).html,h-p149-menulis-eksperimen-yang-reprodusibel,no_verified_media
+P150,practical,published,048db10b90679180cde898b6eff797f0ae417e0932c9de4152be16d3bcc42028,id,PERPUS PROMPT(1).html,h-p150-menginterpretasi-confusion-matrix,no_verified_media
+P151,practical,published,80c13c2fc42f7ce3bb5881659e4d93234ea1cc71c93de0849db18fd8dcb8cb26,id,PERPUS PROMPT(1).html,h-p151-anomali-cyber-defensif-berbasis-ml,no_verified_media
+P152,practical,published,ac4959d05864163b7f68aaf8b552c7a2e9195c4b738b1087c291fd17617b4cb2,id,PERPUS PROMPT(1).html,h-p152-membedakan-rag-dari-fine-tuning,no_verified_media
+P153,practical,published,c5ab4d8e183ef226c147f3be86410138bf2e2ee21f4c04ed040c6dc651025cca,id,PERPUS PROMPT(1).html,h-p153-menguji-model-lokal-kecil,no_verified_media
+P154,practical,published,f0e116049a5933c025916d78e2350753deeff33fb2f4687f7f88f8a66c3d62b1,id,PERPUS PROMPT(1).html,h-p154-mengajarkan-llm-tanpa-mengarang-mekanisme,no_verified_media
+P155,practical,published,6d3fe5ac8df1fbb9b356809d80101330ad551bcd556e93ab5e72c0c686a536fc,id,PERPUS PROMPT(1).html,h-p155-audit-izin-sebelum-penetration-testing,no_verified_media
+P156,practical,published,bdf41715e840bc0223bd87f71579bc91892883f9e3b8ea79f3396c090190638f,id,PERPUS PROMPT(1).html,h-p156-checklist-keamanan-aplikasi-web,no_verified_media
+P157,practical,published,ea6038a94803351ea284d982ac4039e0bbaea2da3f64fd7b52671262f07d996c,id,PERPUS PROMPT(1).html,h-p157-menganalisis-log-login-mencurigakan,no_verified_media
+P158,practical,published,6bbf8276b0b8a9cc3559333d4f8c0ac4fef6fc5092a3fbf90964805ba090bee8,id,PERPUS PROMPT(1).html,h-p158-threat-modeling-untuk-aplikasi-murid,no_verified_media
+P159,practical,published,0de542faa5aa75515a273456b27fcd2e955d75af6431332264118b511e73e41d,id,PERPUS PROMPT(1).html,h-p159-menguji-hak-akses-idor-secara-aman,no_verified_media
+P160,practical,published,d758d6090f2757498408c3795abd4d50ef04d0c00c4a027d6af4ebf5afd5adcb,id,PERPUS PROMPT(1).html,h-p160-penanganan-vulnerability-disclosure,no_verified_media
+P161,practical,published,e232fc8a9a28cc4e98d324312ffa1dc4cf28eeda3a4bc4af085f9e4e296ebb58,id,PERPUS PROMPT(1).html,h-p161-membangun-laboratorium-latihan-keamanan-lokal,no_verified_media
+P162,practical,published,476e84876d6e35c4491f50600b0ac2fe1191c61e1d7ce89726d71f7aab039edb,id,PERPUS PROMPT(1).html,h-p162-audit-dependensi-dan-patch,no_verified_media
+P163,practical,published,67d5344630fa274b03d3c0a12442fa2061f67400668afa07476f1225ed3a0c90,id,PERPUS PROMPT(1).html,h-p163-simulasi-respons-insiden,no_verified_media
+P164,practical,published,c3155740dd003d2cc19376a69f8cc75e876472f9883277755b062c56f2a0b3d3,id,PERPUS PROMPT(1).html,h-p164-penjelasan-keamanan-untuk-calon-pelanggan,no_verified_media
+P165,practical,published,23bf95f4d40b07b90a17a61688c8c7f6da8c382504b1314aa6f0ad66cb16987c,id,PERPUS PROMPT(1).html,h-p165-jawab-pertanyaan-dengan-referensi-asli,no_verified_media
+P166,practical,published,688500ebe3ccf3bcf0adf28e7ed931a351314c15d6c7d0e6b56c9d4194382560,id,PERPUS PROMPT(1).html,h-p166-mengaudit-rujukan-ai-yang-mencurigakan,no_verified_media
+P167,practical,published,5932af6202e2fde9237ee1abe361fc1975953099a4394dc0e8e90a2c492727c1,id,PERPUS PROMPT(1).html,h-p167-riset-tiga-perspektif,no_verified_media
+P168,practical,published,306158e162c31749c72f0d91ba9e601ff0104aa9455c0df68626ef22505a8c7a,id,PERPUS PROMPT(1).html,h-p168-membedakan-tren-baru-dari-berita-lama,no_verified_media
+P169,practical,published,7880a77f05a570f7d61e1d18f51fd86b2346ead72331e91e928b4d8f64acbdde,id,PERPUS PROMPT(1).html,h-p169-merangkum-pdf-tanpa-kehilangan-angka,no_verified_media
+P170,practical,published,e75ce7bc0412dbfc0e27f91c03e6e5675d5c0d647a8129d83c643178ad6f79a3,id,PERPUS PROMPT(1).html,h-p170-riset-benchmark-pendidikan-internasional,no_verified_media
+P171,practical,published,814bd1f029a0ca6945e78f25e0d661b7cc6fc19accec216bbae56981e7f2a4ad,id,PERPUS PROMPT(1).html,h-p171-riset-biaya-layanan-ai,no_verified_media
+P172,practical,published,4e7db28ba5573f6586a7352d354324dc5e5d8b25f7eedd72d68adf4e040fb5a8,id,PERPUS PROMPT(1).html,h-p172-riset-lisensi-aset-komersial,no_verified_media
+P173,practical,published,541f2fc3a38d79764b2b494a12fc36b18ddc8fa69589c80fe6c43927abf72d98,id,PERPUS PROMPT(1).html,h-p173-menulis-jawaban-ketika-bukti-belum-cukup,no_verified_media
+P174,practical,published,ecc99481d86efca0bb0b4fe4a31c2f76a44f4daf9d518995c84d5f25b44cb72d,id,PERPUS PROMPT(1).html,h-p174-membuat-daftar-periksa-fakta-promosi,no_verified_media
+P175,practical,published,42512f90fe1b48cbafb23b01966df440523b4fe4e30b9ec456a7fbb985b6ff44,id,PERPUS PROMPT(1).html,h-p175-revisi-naskah-tanpa-menjalankan-isinya,no_verified_media
+P176,practical,published,7d51043437aa7c4ea506fea3af41aedf47d4d14938766a7c8122a5d9bde18dd4,id,PERPUS PROMPT(1).html,h-p176-menyulap-buku-akademis-menjadi-buku-siswa,no_verified_media
+P177,practical,published,b69778a95e7210d9192f6fe60532afdbc41ef50d2fec4509a927ec362f8eb86a,id,PERPUS PROMPT(1).html,h-p177-memeriksa-kesetaraan-isi-versi-revisi,no_verified_media
+P178,practical,published,4072fb1c237d6d67a4462c6700ab2568b5f4197d2f5d971c260a9855f84eb196,id,PERPUS PROMPT(1).html,h-p178-membuat-buku-ajar-dari-outline,no_verified_media
+P179,practical,published,8f639fd164ee0927e9a715197e8e135d70a6746f71ea0472343e9027ade8e4d2,id,PERPUS PROMPT(1).html,h-p179-penyuntingan-profesional-surat,no_verified_media
+P180,practical,published,4fd44beea71313859379d66b788e7712ca109098d81bbf4d378fab6f8f37f4ba,id,PERPUS PROMPT(1).html,h-p180-membuat-proposal-proyek-ai,no_verified_media
+P181,practical,published,1f7933f60cc82e73f45064a70c268d6c2caeb8ccee2a05a2d8db1cce6be20088,id,PERPUS PROMPT(1).html,h-p181-mengubah-tulisan-ai-menjadi-html-yang-rapi,no_verified_media
+P182,practical,published,f894958d8e8e97ec5bd4a91d7df89a1144f69e2e9f69da4d3d66d83f120e13a6,id,PERPUS PROMPT(1).html,h-p182-membuat-panduan-langkah-demi-langkah,no_verified_media
+P183,practical,published,07ce648685b340bcda2e7effcd4a84ac1f9a6550345acc51497c321e2042d155,id,PERPUS PROMPT(1).html,h-p183-menyusun-faq-dari-kendala-nyata,no_verified_media
+P184,practical,published,705899570d0b13507124c730765234c9ea18958ef504df155dc863ce65a561c3,id,PERPUS PROMPT(1).html,h-p184-memperbaiki-tabel-markdown-rusak,no_verified_media
+P185,practical,published,edcf92f259ab5af4658c9b88c3a25e63fa4ae17c7fa09e4a6fc7e1da754d57b7,id,PERPUS PROMPT(1).html,h-p185-membuat-brief-gambar-edukasi,no_verified_media
+P186,practical,published,a8ab9427397cd15ae546c1642ea4bf11fd8b1676f9cb5d260ef490a56a795b13,id,PERPUS PROMPT(1).html,h-p186-storyboard-infografik-ai,no_verified_media
+P187,practical,published,e3daaf6f7ce5658f43e402c03b2611a020ac847c45eb5159b58482918915cde6,id,PERPUS PROMPT(1).html,h-p187-membuat-cover-modul-les-ai,no_verified_media
+P188,practical,published,167fea5f29a6ecc7a5ca0428264375f7bf80a928b9af0f59b3f4ff175123d813,id,PERPUS PROMPT(1).html,h-p188-foto-produk-sebagai-bukti-demo,no_verified_media
+P189,practical,published,cb83552c029f5a4a5c15f6b16f8057806fba1ef31abc4970ad552ad783ef20e1,id,PERPUS PROMPT(1).html,h-p189-ilustrasi-ai-yang-tidak-menyesatkan,no_verified_media
+P190,practical,published,f7b9420053a65cbe62fc1e6a687e24f94f36a20a6ccbd6115f9937a68270d71b,id,PERPUS PROMPT(1).html,h-p190-membuat-varian-916-dan-11,no_verified_media
+P191,practical,published,c2637306cc5512395940392af09c93128c8e6cc9d4ef2038e556bd0e5d1767ed,id,PERPUS PROMPT(1).html,h-p191-membuat-prompt-karakter-orisinal,no_verified_media
+P192,practical,published,3ecbfd5cf304c8115d36af965281891ba8540a056fb465534adf0b63c6cfb74c,id,PERPUS PROMPT(1).html,h-p192-memperbaiki-gambar-dengan-batas-perubahan,no_verified_media
+P193,practical,published,0b21cfdd1d885d13b804b088f1660de57230b7870880234a671e1970b2410d65,id,PERPUS PROMPT(1).html,h-p193-galeri-marketing-kaya-media,no_verified_media
+P194,practical,published,1e814543a0edca78df567761f41e9b0b9f8282f4792b453b179e8f26457efc8c,id,PERPUS PROMPT(1).html,h-p194-audit-hak-cipta-gambar-promosi,no_verified_media
+P195,practical,published,f9d273c819351adf58779949b796af2f6ecde128756428310b0178d01098c48a,id,PERPUS PROMPT(1).html,h-p195-video-promosi-ai-minimal-90-detik,no_verified_media
+P196,practical,published,63a632fc09c707977e3e750b26bfb75bea1637056122406f0980041e9b89823b,id,PERPUS PROMPT(1).html,h-p196-sembunyikan-identitas-website-referensi,no_verified_media
+P197,practical,published,0536dd0098181f9993db099285859b88eb585b2d3a5d3386afde7f8158e337dd,id,PERPUS PROMPT(1).html,h-p197-storyboard-terikat-waktu,no_verified_media
+P198,practical,published,13c403e42cedc2bf2141ed9b6f8839b3621ac6a4e2a4d474c09e046bf83497ad,id,PERPUS PROMPT(1).html,h-p198-narasi-bahasa-indonesia-natural,no_verified_media
+P199,practical,published,11b1da0eb72cb5dc9e866891fe459d905a91b69d9d79b5c9540045af9f1c3e28,id,PERPUS PROMPT(1).html,h-p199-subtitle-srt-yang-akurat,no_verified_media
+P200,practical,published,732416dc03d64f4a453e7394456a98694fdd343947a0c29ff45f6d114ae1ea54,id,PERPUS PROMPT(1).html,h-p200-musik-dan-sfx-yang-punya-hak-pakai,no_verified_media
+P201,practical,published,b5d7f2856c426feb3c3f98ab8d2f0d46b3f8f2fe5725a3f7ab9ce67f48c80c04,id,PERPUS PROMPT(1).html,h-p201-motion-graphic-menjelaskan-teknologi,no_verified_media
+P202,practical,published,e8074cf8c3ebfd388065ef1dca881c21dafcd5206db547db7d16a513ade24a0a,id,PERPUS PROMPT(1).html,h-p202-rekam-layar-enam-fitur-website,no_verified_media
+P203,practical,published,8bd17b795fd90e6804b5a68c424add0e97e5a48b045a238ef22fbcd3648e3516,id,PERPUS PROMPT(1).html,h-p203-qa-mp4-sampai-frame-terakhir,no_verified_media
+P204,practical,published,cb256588925557f56ec8ac55c37dcb54aaff38fde9e5049cd2056a727c7e325c,id,PERPUS PROMPT(1).html,h-p204-membuat-iklan-2d-produk-yang-berbicara,no_verified_media
+P205,practical,published,8bc6fb01c1fce2ce505ea21a5c8ad92eeb0a8015e1cca30651ebb7b5e02cc565,id,PERPUS PROMPT(1).html,h-p205-promosi-les-ai-berbasis-karya-nyata,no_verified_media
+P206,practical,published,dd9d91bee89dd1a7891386f21b57f28036148be1a4b9189bd74c5979b425a76e,id,PERPUS PROMPT(1).html,h-p206-paket-caption-instagram-edukatif,no_verified_media
+P207,practical,published,deabc0eb0a2c0f8e8f4d4f617fe4215d6f12f41953b00fbb9d8417c96bf7c724,id,PERPUS PROMPT(1).html,h-p207-script-video-ai-bukan-cuma-chat,no_verified_media
+P208,practical,published,be4ddf52f1454d9c27a8862791d729f8aeba009eefc2c0b179be77583269f3bc,id,PERPUS PROMPT(1).html,h-p208-membuat-halaman-penawaran-kelas,no_verified_media
+P209,practical,published,e819a5bf595745f37b4a451589c38e7e6f6630e36e7300bc7cf1691cc66c2600,id,PERPUS PROMPT(1).html,h-p209-menjawab-calon-murid-via-whatsapp,no_verified_media
+P210,practical,published,79daf3b76ec60a920b806384a09f48202a4c70668a4c204a7c448a8380043da1,id,PERPUS PROMPT(1).html,h-p210-analisis-funnel-marketing-sederhana,no_verified_media
+P211,practical,published,8330815c2f4d9f60b63d6ea0340bd90f4cc5b2c3b5dbd0406bdcb81ac62ba257,id,PERPUS PROMPT(1).html,h-p211-menguji-dua-hook-iklan,no_verified_media
+P212,practical,published,185aff46d6a0592331e99f190bc49a97e875196dd50da0512b097ac3f8871b7c,id,PERPUS PROMPT(1).html,h-p212-riset-kreator-sebagai-inspirasi-bukan-meniru,no_verified_media
+P213,practical,published,5e5ac536424544b8aefdb3c71099c2765112474d9ad231ecd26b543f724c00e4,id,PERPUS PROMPT(1).html,h-p213-membuat-serial-konten-30-hari,no_verified_media
+P214,practical,published,3dfaba30f898017939a3be3a851c9ea7b084d31db1d650127408f5d19fe49c93,id,PERPUS PROMPT(1).html,h-p214-menulis-deskripsi-produk-saas,no_verified_media
+P215,practical,published,aedc74f654ea6a013b2985a9565563e7dbb41bd5250a9a4fea7062277dbcf16b,id,PERPUS PROMPT(1).html,h-p215-merencanakan-tugas-remote-harian,no_verified_media
+P216,practical,published,fd67912555c57c5b2189f512612b5f4ddddcba3b2bd90876f792f55342e2abb2,id,PERPUS PROMPT(1).html,h-p216-memecah-tugas-besar-menjadi-milestone,no_verified_media
+P217,practical,published,ce7755066e6d57c150172d6ec498c48bcdc5f372325758706623f4ea535560d2,id,PERPUS PROMPT(1).html,h-p217-menyusun-update-progres-yang-jujur,no_verified_media
+P218,practical,published,d126551a20c51dd1fa6b6f87ce728bddbe35c9963c545bada5367a76550b51d6,id,PERPUS PROMPT(1).html,h-p218-membalas-kritik-klien,no_verified_media
+P219,practical,published,9f4ac09d912ef879e500ac8e8a91fdae6c98f2babf51aef52919d8c08c75793f,id,PERPUS PROMPT(1).html,h-p219-menulis-proposal-jasa-website,no_verified_media
+P220,practical,published,35900e58eac4f9f79ae0aabf6668e89cfebda0715d67b02d4ba0ca0f32400ddb,id,PERPUS PROMPT(1).html,h-p220-menyusun-portofolio-karya-dengan-bukti,no_verified_media
+P221,practical,published,f0598ba9a37f0180ba0f0582c4fd32ac1cdc84ca933bce902b539a6aa091f267,id,PERPUS PROMPT(1).html,h-p221-menghadapi-permintaan-klien-di-luar-scope,no_verified_media
+P222,practical,published,81c291e8bc467b93cc202158ed7c74d59b987bc69515141183a5122b7552fc8b,id,PERPUS PROMPT(1).html,h-p222-membuat-sop-pekerjaan-berulang,no_verified_media
+P223,practical,published,d12a8dd554dd68cb826f44936ffe93ff90cf5a26ccfebf38a3e86fb45bf40719,id,PERPUS PROMPT(1).html,h-p223-mengubah-rapat-menjadi-tindak-lanjut,no_verified_media
+P224,practical,published,5168b1a0f78d01b2578305db77caa3b17d415c8f933b803195ccb4baf52f71c2,id,PERPUS PROMPT(1).html,h-p224-resume-pengalaman-proyek-ai,no_verified_media
+P225,practical,published,eb8bb97a7b5eea2493144d539e68435f64fe8ecdbe1e223d3ede7a7e94da625f,id,PERPUS PROMPT(1).html,h-p225-membuat-laporan-profesional,no_verified_media
+P226,practical,published,9707d28b9156504e81a756144e04816a14959023e8a4a276b12e608fed169530,id,PERPUS PROMPT(1).html,h-p226-membuat-presentasi-pengajaran,no_verified_media
+P227,practical,published,7cd90d5fb943af1213ed5a761c065e8de915b6011ee7bcfe87aa6fa985f36b07,id,PERPUS PROMPT(1).html,h-p227-spreadsheet-pelacakan-proyek,no_verified_media
+P228,practical,published,6e65b475a44de573391b7a98faf80f9205dd0e3592a3c2fe0ec3a34cde311c4a,id,PERPUS PROMPT(1).html,h-p228-memeriksa-formula-spreadsheet,no_verified_media
+P229,practical,published,885f3081f25df01492ccb36e33a9c0e0f83fd1ba9139031859560a19caf5528d,id,PERPUS PROMPT(1).html,h-p229-mengubah-data-menjadi-grafik-jujur,no_verified_media
+P230,practical,published,41748d3fc3816e4244c80b95badbf0afc2113ccfe7658a564fff85e89f747a4d,id,PERPUS PROMPT(1).html,h-p230-membuat-laporan-budget-skenario,no_verified_media
+P231,practical,published,54690c8e778891392e4a44a451c82fe12d62f6e8203fc385df2c07fa4a72b89f,id,PERPUS PROMPT(1).html,h-p231-membuat-dokumen-kebutuhan-rapat,no_verified_media
+P232,practical,published,ce9a93d55a6779a9c8c915620fa288603d2862db0648551044baa71dd70efbfb,id,PERPUS PROMPT(1).html,h-p232-merapikan-csv-soal-menjadi-json,no_verified_media
+P233,practical,published,fc8a717ed346f82d031d459ad06b02c48bbd1be720b28906ddb146cc9b937e09,id,PERPUS PROMPT(1).html,h-p233-dokumen-operasional-onboarding-siswa,no_verified_media
+P234,practical,published,84f6a57657108f7b0697c56d23d55344be0b600ecf1b3933eb80a15bf9b0281e,id,PERPUS PROMPT(1).html,h-p234-membuat-checklist-sebelum-menyerahkan-file,no_verified_media
+P235,practical,published,a03452141a2251b76c052a7d338b7a17b70a20e67454bfd3514006984ffb942f,id,PERPUS PROMPT(1).html,h-p235-latihan-satu-kalimat-per-giliran,no_verified_media
+P236,practical,published,b5bfc05e0c1a9fdd12a97a63e5d826b96fbf4e859148e682de6c1e9f1ce45bbe,id,PERPUS PROMPT(1).html,h-p236-mengubah-penjelasan-guru-ke-bahasa-inggris,no_verified_media
+P237,practical,published,907181acda8ce2de2190684f38551d9a300947b3e35a7eb37d3a7473915a21e4,id,PERPUS PROMPT(1).html,h-p237-simulasi-tanya-jawab-murid,no_verified_media
+P238,practical,published,db8f88a1b01d596fd85508d15687007f44645aaf30317ff444a81694feb88b45,id,PERPUS PROMPT(1).html,h-p238-mempraktikkan-vocabulary-ai,no_verified_media
+P239,practical,published,8ddbc359fd7b9e76c38db9b41dc1e362de4bfe67ec0b5c645825d882b2f9b9bb,id,PERPUS PROMPT(1).html,h-p239-melatih-presentasi-produk-60-detik,no_verified_media
+P240,practical,published,34642efca19f04186672c1679b7478226de3274592c56519d75f53a6ceed6bd5,id,PERPUS PROMPT(1).html,h-p240-koreksi-tanpa-mematikan-keberanian-berbicara,no_verified_media
+P241,practical,published,97f6253cae6c48e389e33267cd985937d3e1024ed259e5efbfd535437f905e93,id,PERPUS PROMPT(1).html,h-p241-menjelaskan-rumus-matematika-dalam-english,no_verified_media
+P242,practical,published,39f23c6a2300ff06d0ada14affc8f8f46f854e6b0b085392ba796b0789834d43,id,PERPUS PROMPT(1).html,h-p242-percakapan-sehari-hari-bertahap,no_verified_media
+P243,practical,published,09df9f8a466fb4d27f0d8bf0a9f6ef6f1b0d1b319a3d17aa59491ff1ff234378,id,PERPUS PROMPT(1).html,h-p243-mengajar-turing-test-dalam-dua-bahasa,no_verified_media
+P244,practical,published,aaf9d3d0496ce248fd5b69500f271a5ccb8ef1d41ab2f7e55746c3869218aaa4,id,PERPUS PROMPT(1).html,h-p244-menyiapkan-demo-ai-di-kelas-berbahasa-inggris,no_verified_media
+P245,practical,published,6c5f53e3285cf6e653e5c1f3b44a0b5c4c122daeab405fdc23df214e44af8d3f,id,PERPUS PROMPT(1).html,h-p245-mengubah-permintaan-panjang-menjadi-prompt-siap-pakai,no_verified_media
+P246,practical,published,745dc37d50f892af8fab8ba13b2faab6c3aeb0edce259da48a2453d030547c89,id,PERPUS PROMPT(1).html,h-p246-membuat-prompt-superketat-dari-pengalaman-gagal,no_verified_media
+P247,practical,published,57f47cacc5dc61d975c83437ac57bd15b61ef0c1bb71bce5df2fc8b0d6c0e2ed,id,PERPUS PROMPT(1).html,h-p247-menguji-ketepatan-prompt-lewat-output-contoh,no_verified_media
+P248,practical,published,d9bc22907a7130729af82f45bf0eb6b1fb47d1366dd41363de42e2f2be0b748b,id,PERPUS PROMPT(1).html,h-p248-membuat-prompt-hemat-komunikasi,no_verified_media
+P249,practical,published,3c1e39510992a0337af0420c1b14dfdceb7d3872bc49ab39b55e3f6a6d1bb1cd,id,PERPUS PROMPT(1).html,h-p249-membuat-prompt-untuk-auditor-independen,no_verified_media
+P250,practical,published,af85805a000fc8fb0dfd7e4eb94e5496a9e03aa636aff3351687e8055637f007,id,PERPUS PROMPT(1).html,h-p250-membedakan-prompt-ide-dan-prompt-eksekusi,no_verified_media
+P251,practical,published,e8d6482487fccaff9fb1d58f70641701c2ad40f55acd93cbd9b6d69364dcb3c5,id,PERPUS PROMPT(1).html,h-p251-menambahkan-larangan-kebocoran-nama-situs,no_verified_media
+P252,practical,published,31417c19b32647419627e14782236eba0598a69bd4820baa8ddf895a5bc32f12,id,PERPUS PROMPT(1).html,h-p252-membuat-prompt-berlapis-kualitas,no_verified_media
+P253,practical,published,fdc183c0320ff2f5a66c7478840dc6a37a55525722f1311ed811eb9ed78a0541,id,PERPUS PROMPT(1).html,h-p253-membuat-prompt-dari-laporan-hold,no_verified_media
+P254,practical,published,cb641b2b612b356b05c65dda1a5996f3331f2d01c9631b20f1bd0cfd3a88d8e1,id,PERPUS PROMPT(1).html,h-p254-prompt-untuk-membedakan-klaim-dari-bukti,no_verified_media
+P255,practical,published,7ca4e006be32c6b950c4da147a33ecf30ee2d55284fc21ddb8694b4e936b8430,id,PERPUS PROMPT(1).html,h-p255-checkpoint-pekerjaan-panjang,no_verified_media
+P256,practical,published,a1ae87759857528ad501f5f3a2d7075b396f9e975cb82553bd8d5b09cd6ead3c,id,PERPUS PROMPT(1).html,h-p256-matriks-risiko-sebelum-perubahan,no_verified_media
+P257,practical,published,3eb8eb582f1103cf03299087f39345a80dba08495107afb94800a3314bb5aed8,id,PERPUS PROMPT(1).html,h-p257-periksa-migrasi-database,no_verified_media
+P258,practical,published,de4cc31f5ea7df557a4f133bb3c2231a820ce65006b7444b00e9bae4c29d80ca,id,PERPUS PROMPT(1).html,h-p258-menguji-dua-staf-secara-bersamaan,no_verified_media
+P259,practical,published,c4158555ddc147dbd900b654432c5b8789c7ff4d89126788db3bff1d65ab7a94,id,PERPUS PROMPT(1).html,h-p259-mengatasi-hasil-lokal-yang-belum-deploy,no_verified_media
+P260,practical,published,13bb73b147e02536c718450a5719edd56edeb517ea9238c4a152f5953e587769,id,PERPUS PROMPT(1).html,h-p260-jangan-menunggu-human-tester-untuk-tes-otomatis,no_verified_media
+P261,practical,published,371f03175e1e0ee628b6a7dade1bc38a636c0d71f3603a6d9f22e28b9ecfae9d,id,PERPUS PROMPT(1).html,h-p261-mencatat-biaya-sebelum-aktivasi-layanan,no_verified_media
+P262,practical,published,d12e57ae3fde14ac48540a6d7b9a5223bcb15fe425f96e0b8217a84f03e26264,id,PERPUS PROMPT(1).html,h-p262-menghindari-kehilangan-data-saat-edit,no_verified_media
+P263,practical,published,8e546620996190ce87f9a155ccc2c8ae890aee11ac4a785c75e4738aad7dee73,id,PERPUS PROMPT(1).html,h-p263-mengatasi-proyek-yang-terjebak-looping,no_verified_media
+P264,practical,published,7efac750f796128370352716c2f28c026653ff0070b6c99673cdddace87ef3bf,id,PERPUS PROMPT(1).html,h-p264-audit-hasil-tanpa-otomatis-menyetujui-rilis,no_verified_media
+P265,practical,published,aa3994067a5238e24e478e770ef35924f907ce893ddb1ecbaaf4a1337e4699e4,id,PERPUS PROMPT(1).html,h-p265-demo-kelas-ide-jadi-website,no_verified_media
+P266,practical,published,ed93e4dc068b19849e6a2be83b94c5331f6f109591a128c0f30d25aa5a94d422,id,PERPUS PROMPT(1).html,h-p266-demo-sebelum-dan-sesudah-prompt,no_verified_media
+P267,practical,published,cbe1322f3b23ce39d16a309d86c0cdbcc12eee89557eb54b48ca6a9a9029533a,id,PERPUS PROMPT(1).html,h-p267-demo-riset-anti-halusinasi,no_verified_media
+P268,practical,published,d64ddce6e980b0fb9e07342f6da9280ce62e620ed10d5067c994a82491ebe675,id,PERPUS PROMPT(1).html,h-p268-demo-ai-gambar-dan-video,no_verified_media
+P269,practical,published,fd7cfba2bd84bbb162d3c6e05bde161edf49a14b2a99649ed97411f978d265c7,id,PERPUS PROMPT(1).html,h-p269-demo-ai-tanpa-api-berbayar,no_verified_media
+P270,practical,published,f93bb604244538f28f7aec39fdf77526960fb4a85ad93a7573a42f0e6de5a49e,id,PERPUS PROMPT(1).html,h-p270-demo-audit-aplikasi-hasil-ai,no_verified_media
+P271,practical,published,b6edae33da7c9c40f086762153a1fef06d3f4a795d0e48497730e028c0e5afa0,id,PERPUS PROMPT(1).html,h-p271-membuat-worksheet-prompt-siap-fotokopi,no_verified_media
+P272,practical,published,60d4fa2d1f748392b42150fe3724b3b1f50b9711a55476d76688294c03cb5bc7,id,PERPUS PROMPT(1).html,h-p272-membuat-kuis-dengan-kunci-dekat-soal,no_verified_media
+P273,practical,published,aacf26945d566ecd89973e487cdf1c537e42785f7e6876c8486f2074973665e0,id,PERPUS PROMPT(1).html,h-p273-poster-promosi-les-ai-yang-jujur,no_verified_media
+P274,practical,published,15326b7048b782ca9f9d52b6ba9f8a065cb7e71e4f82a3f7833ebde63d21656d,id,PERPUS PROMPT(1).html,h-p274-portofolio-murid-akhir-kursus,no_verified_media
+B01,practical,published,990047a25c0647a1b200aa49dfc997b45a2af19a9cb5b234335ec3c06bcb79fc,id,PERPUS PROMPT(1).html,h-b01-alur-lengkap-8-langkah-dari-ide-sampai-karya,no_verified_media
+B02,practical,published,024ab9f429babf99b3f02a547267a630d226b6d1a6dd6e2d2dbe9d3bd3d7f040,id,PERPUS PROMPT(1).html,h-b02-audit-100-kesetaraan-md-vs-html,no_verified_media
+B03,practical,published,58bc148bf1885b9f9b6a0c18838dc4a7133f31e8b83f395cb02c5e3afbc92261,id,PERPUS PROMPT(1).html,h-b03-laravel-staging-rasa-production-tanpa-aksi-liar,no_verified_media
+B04,practical,published,d9a05d76590337a50c39ea49bb404b7c31bf1ac8fcc36916253734dcc56d6e91,id,PERPUS PROMPT(1).html,h-b04-baseline-beku-hanya-perubahan-yang-diminta,no_verified_media
+B05,practical,published,d80f37a7d01eb8cc35683d55302e7c60d65e479f648b61d21f656190f96335c9,id,PERPUS PROMPT(1).html,h-b05-galeri-marketing-karya-ai-tanpa-memodifikasi-situs-referensi,no_verified_media
+B06,practical,published,82ae3c26a445414d8a05e47e7c89cd1f3d7fd6b5206df2d5f35f6318209feebb,id,PERPUS PROMPT(1).html,h-b06-video-reels-90-detik-kekuatan-ai-dan-les-ai,no_verified_media
+B07,practical,published,0beafeb27cf6aedb5a7c8cc5648569ce8e8f4d0b7a8539f9afa220b13337dd8b,id,PERPUS PROMPT(1).html,h-b07-revisi-buku-murid-dengan-cara-belajar-super-mudah,no_verified_media
+B08,practical,published,77824d9b4e795e08a50edce6f139ddd79b64e1575ee8de928df7c388705d37e4,id,PERPUS PROMPT(1).html,h-b08-bank-soal-matematika-skala-besar-dan-audit-data,no_verified_media
+B09,practical,published,644cabd71343d51a75c94903770734e470b6c069cd1a8bdbcc3aef7ee7faefba,id,PERPUS PROMPT(1).html,h-b09-laboratorium-ai-interaktif-yang-mengajarkan-mesinnya,no_verified_media
+B10,practical,published,376c05c5b3406afd920eae00d64cfd1a40b8573771c6441199edfb41c0be1a86,id,PERPUS PROMPT(1).html,h-b10-penelitian-bersumber-yang-tahan-halusinasi,no_verified_media
+B11,practical,published,0b104f6ba3fc00bae0cb1da33d161c6683761a4cddc6cc5dd7674d38dbd17dc5,id,PERPUS PROMPT(1).html,h-b11-cybersecurity-defensif-dengan-otorisasi-jelas,no_verified_media
+B12,practical,published,2306aa585ee1d88e3b872c2dfd0f7d5d8da0ff1415b4b04b06a07684fdce6c42,id,PERPUS PROMPT(1).html,h-b12-video-affiliate-animasi-2d-orisinal,no_verified_media
+GM001,genmedia,published,1a8d4a4b15631448d89a471eba3c602afc6a2c5cc9f024e1b48f3a736cdc2668,en,prompts/imagen_prompts.json,$.imagen[0],no_verified_media
+GM001,genmedia,published,1a8d4a4b15631448d89a471eba3c602afc6a2c5cc9f024e1b48f3a736cdc2668,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[0],no_verified_media
+GM002,genmedia,published,4a5421fef9046d99038c42e8069cccce29c9e019e7ec7e497910e83e6592f4f9,en,prompts/imagen_prompts.json,$.imagen[1],no_verified_media
+GM002,genmedia,published,4a5421fef9046d99038c42e8069cccce29c9e019e7ec7e497910e83e6592f4f9,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[1],no_verified_media
+GM003,genmedia,published,80b3cd9de044e447568e3f66f28a7be2b9c83e3c3ab791afc94c40197fd6f787,en,prompts/imagen_prompts.json,$.imagen[2],no_verified_media
+GM003,genmedia,published,80b3cd9de044e447568e3f66f28a7be2b9c83e3c3ab791afc94c40197fd6f787,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[2],no_verified_media
+GM004,genmedia,published,553deee9b612e8f4963c506d5caeb4b568b72873f5841e103e24d3d4ab658329,en,prompts/imagen_prompts.json,$.imagen[3],no_verified_media
+GM004,genmedia,published,553deee9b612e8f4963c506d5caeb4b568b72873f5841e103e24d3d4ab658329,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[3],no_verified_media
+GM004,genmedia,published,553deee9b612e8f4963c506d5caeb4b568b72873f5841e103e24d3d4ab658329,en,prompts/imagen_prompts.json,$.imagen[9],no_verified_media
+GM004,genmedia,published,553deee9b612e8f4963c506d5caeb4b568b72873f5841e103e24d3d4ab658329,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[9],no_verified_media
+GM005,genmedia,published,4a559189ae7d0f04b4b739539c9362e9f5cc5e20efc4f52d7f134f47debd557d,en,prompts/imagen_prompts.json,$.imagen[4],no_verified_media
+GM005,genmedia,published,4a559189ae7d0f04b4b739539c9362e9f5cc5e20efc4f52d7f134f47debd557d,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[4],no_verified_media
+GM006,genmedia,published,029697d0868199c42f549f599952075861dd41ac8442e7992febaaaca36cc032,en,prompts/imagen_prompts.json,$.imagen[5],documented_output
+GM006,genmedia,published,029697d0868199c42f549f599952075861dd41ac8442e7992febaaaca36cc032,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[5],documented_output
+GM007,genmedia,published,f4b5ded4d52a4c0efb48557c75372b5190f87e7e45ba2a06437d5c8ab275a551,en,prompts/imagen_prompts.json,$.imagen[6],no_verified_media
+GM007,genmedia,published,f4b5ded4d52a4c0efb48557c75372b5190f87e7e45ba2a06437d5c8ab275a551,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[6],no_verified_media
+GM008,genmedia,published,dd66df10615c129d3407711b08b4c2d6e226d9db713143120556ad2e026b5f68,en,prompts/imagen_prompts.json,$.imagen[7],no_verified_media
+GM008,genmedia,published,dd66df10615c129d3407711b08b4c2d6e226d9db713143120556ad2e026b5f68,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[7],no_verified_media
+GM009,genmedia,published,74225401d3c6dc0971be8c2db9e7e9720dc6336adac0503a08fc1d4cf797f673,en,prompts/imagen_prompts.json,$.imagen[8],no_verified_media
+GM009,genmedia,published,74225401d3c6dc0971be8c2db9e7e9720dc6336adac0503a08fc1d4cf797f673,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[8],no_verified_media
+GM010,genmedia,published,97afbfd7409844172ea38b65bb5762d44fd8a2e45dd0f62a7c7c175c9ed8f7c0,en,prompts/imagen_prompts.json,$.imagen[10],no_verified_media
+GM010,genmedia,published,97afbfd7409844172ea38b65bb5762d44fd8a2e45dd0f62a7c7c175c9ed8f7c0,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[10],no_verified_media
+GM011,genmedia,published,777a46e79c065f558af69de959043db1e584fc9dfb0798ec4471e21798e09f87,en,prompts/imagen_prompts.json,$.imagen[11],no_verified_media
+GM011,genmedia,published,777a46e79c065f558af69de959043db1e584fc9dfb0798ec4471e21798e09f87,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[11],no_verified_media
+GM012,genmedia,published,84d58dd22d8f108dda8289a9992df7117392c59df5f173e1a82b29ffe058aca4,en,prompts/imagen_prompts.json,$.imagen[12],no_verified_media
+GM012,genmedia,published,84d58dd22d8f108dda8289a9992df7117392c59df5f173e1a82b29ffe058aca4,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[12],no_verified_media
+GM013,genmedia,published,e854550c0046a55cb0ffcbcdae676eb7201c8049b76bb4320a65eba5430d765e,en,prompts/imagen_prompts.json,$.imagen[13],documented_output
+GM013,genmedia,published,e854550c0046a55cb0ffcbcdae676eb7201c8049b76bb4320a65eba5430d765e,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[13],documented_output
+GM014,genmedia,published,8e1ad6a0a1c1db5e9a2e4e54e47741f24faf35c6649f07ef05d823e3bc049cf0,en,prompts/imagen_prompts.json,$.imagen[14],no_verified_media
+GM014,genmedia,published,8e1ad6a0a1c1db5e9a2e4e54e47741f24faf35c6649f07ef05d823e3bc049cf0,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[14],no_verified_media
+GM015,genmedia,published,b0d5ec32bcbaa3bfc6d69396b1fd24fd171709b1a7b17e0cf0035059796485b5,en,prompts/imagen_prompts.json,$.imagen[15],no_verified_media
+GM015,genmedia,published,b0d5ec32bcbaa3bfc6d69396b1fd24fd171709b1a7b17e0cf0035059796485b5,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[15],no_verified_media
+GM016,genmedia,published,6d9c8825139f204738cff2ed8603d123005f9730111b42623eba004814a97d08,en,prompts/imagen_prompts.json,$.imagen[16],no_verified_media
+GM016,genmedia,published,6d9c8825139f204738cff2ed8603d123005f9730111b42623eba004814a97d08,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[16],no_verified_media
+GM017,genmedia,published,d7605ad25a6710ddd910318aec71b260b17c90ad4079a48a68c17d97face8b96,en,prompts/imagen_prompts.json,$.imagen[17],no_verified_media
+GM017,genmedia,published,d7605ad25a6710ddd910318aec71b260b17c90ad4079a48a68c17d97face8b96,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[17],no_verified_media
+GM018,genmedia,published,55a59718a4f97fbcdacae2ebd7d45873482684e40036adeec297f549c8c83b52,en,prompts/imagen_prompts.json,$.imagen[18],no_verified_media
+GM018,genmedia,published,55a59718a4f97fbcdacae2ebd7d45873482684e40036adeec297f549c8c83b52,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[18],no_verified_media
+GM019,genmedia,published,464d1247ba82e288e738cc9c4e53a32181ba2ef67f1daea4d395fc00f270f838,en,prompts/imagen_prompts.json,$.imagen[19],no_verified_media
+GM019,genmedia,published,464d1247ba82e288e738cc9c4e53a32181ba2ef67f1daea4d395fc00f270f838,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[19],no_verified_media
+GM020,genmedia,published,8cd5700c0451a7ce9920b3f9569450f28953caabfd2c9fa40b5082ea2eea09dd,en,prompts/imagen_prompts.json,$.imagen[20],no_verified_media
+GM020,genmedia,published,8cd5700c0451a7ce9920b3f9569450f28953caabfd2c9fa40b5082ea2eea09dd,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[20],no_verified_media
+GM021,genmedia,published,eabbceb6dda6f1bd8e3e727727aff3c4df2e86d72685a235846e77fbb28c195d,en,prompts/imagen_prompts.json,$.imagen[21],no_verified_media
+GM021,genmedia,published,eabbceb6dda6f1bd8e3e727727aff3c4df2e86d72685a235846e77fbb28c195d,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[21],no_verified_media
+GM022,genmedia,published,30cc9c68d20eddc1faa5ec2e60adc9328dbb4b33841d6f59e451e4e46bdaafc8,en,prompts/imagen_prompts.json,$.imagen[22],no_verified_media
+GM022,genmedia,published,30cc9c68d20eddc1faa5ec2e60adc9328dbb4b33841d6f59e451e4e46bdaafc8,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[22],no_verified_media
+GM023,genmedia,published,093cccbdd0db72ede17251cf4c75547005dcedeaf4713693c42dfec697959a05,en,prompts/imagen_prompts.json,$.imagen[23],no_verified_media
+GM023,genmedia,published,093cccbdd0db72ede17251cf4c75547005dcedeaf4713693c42dfec697959a05,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[23],no_verified_media
+GM024,genmedia,published,ac6c341e1d79db5d339af03366517ca0b7dcd95853a5a34c1d6fc4a9a368af84,en,prompts/imagen_prompts.json,$.imagen[24],no_verified_media
+GM024,genmedia,published,ac6c341e1d79db5d339af03366517ca0b7dcd95853a5a34c1d6fc4a9a368af84,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[24],no_verified_media
+GM025,genmedia,published,ef04b4bf34d1223c185bec76f55c9c849e1c44c74a83e0b9a90ea4766aac3253,en,prompts/imagen_prompts.json,$.imagen[25],no_verified_media
+GM025,genmedia,published,ef04b4bf34d1223c185bec76f55c9c849e1c44c74a83e0b9a90ea4766aac3253,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[25],no_verified_media
+GM026,genmedia,published,14a68a378df384186d8524d273bf65ac525d102a9347f6915946779fbea04984,en,prompts/imagen_prompts.json,$.imagen[26],documented_output
+GM026,genmedia,published,14a68a378df384186d8524d273bf65ac525d102a9347f6915946779fbea04984,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[26],documented_output
+GM027,genmedia,published,a33bf6d5be0536cb96bbefddb8504a735b0d352060a24a1bc3d06f021830641c,en,prompts/imagen_prompts.json,$.imagen[27],no_verified_media
+GM027,genmedia,published,a33bf6d5be0536cb96bbefddb8504a735b0d352060a24a1bc3d06f021830641c,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[27],no_verified_media
+GM028,genmedia,published,715e2911fb932fa8f3e09b79768fa8a52950c940adeeef7dbf7e3ddbb4713156,en,prompts/imagen_prompts.json,$.imagen[28],no_verified_media
+GM028,genmedia,published,715e2911fb932fa8f3e09b79768fa8a52950c940adeeef7dbf7e3ddbb4713156,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[28],no_verified_media
+GM029,genmedia,published,fe996fd6d533738be74d63378f11cc2997e6354b0906c1d44a0c7c3bf9c7d272,en,prompts/imagen_prompts.json,$.imagen[29],no_verified_media
+GM029,genmedia,published,fe996fd6d533738be74d63378f11cc2997e6354b0906c1d44a0c7c3bf9c7d272,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[29],no_verified_media
+GM030,genmedia,published,c6c618c1dc23b9744b3958e91397d27af439d374304137e41840ce7710d81f48,en,prompts/imagen_prompts.json,$.imagen[30],no_verified_media
+GM030,genmedia,published,c6c618c1dc23b9744b3958e91397d27af439d374304137e41840ce7710d81f48,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[30],no_verified_media
+GM031,genmedia,published,865564d5dc760b23195d25b2413da231f4e9f7c4b336b6096106b5863abee813,en,prompts/imagen_prompts.json,$.imagen[31],no_verified_media
+GM031,genmedia,published,865564d5dc760b23195d25b2413da231f4e9f7c4b336b6096106b5863abee813,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[31],no_verified_media
+GM032,genmedia,published,5ccaa5c5f487e5d91c24afe5248976c94032a88145315965b5411c12b63740d7,en,prompts/imagen_prompts.json,$.imagen[32],no_verified_media
+GM032,genmedia,published,5ccaa5c5f487e5d91c24afe5248976c94032a88145315965b5411c12b63740d7,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[32],no_verified_media
+GM033,genmedia,published,e43c1f758679eba6c2b037f9884986154730462b23e7a7e8804ba938b9f120f0,en,prompts/imagen_prompts.json,$.imagen[33],no_verified_media
+GM033,genmedia,published,e43c1f758679eba6c2b037f9884986154730462b23e7a7e8804ba938b9f120f0,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[33],no_verified_media
+GM034,genmedia,published,f7020bc659d0d08f0fde17b57b74bf738fef43a3fd83d338a4448176d7cac1ae,en,prompts/imagen_prompts.json,$.imagen[34],no_verified_media
+GM034,genmedia,published,f7020bc659d0d08f0fde17b57b74bf738fef43a3fd83d338a4448176d7cac1ae,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[34],no_verified_media
+GM035,genmedia,published,68bfacd24b6cd8a03632e0a5bd9d9672338b84afd97d913b92c49078aae229f0,en,prompts/imagen_prompts.json,$.imagen[35],no_verified_media
+GM035,genmedia,published,68bfacd24b6cd8a03632e0a5bd9d9672338b84afd97d913b92c49078aae229f0,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[35],no_verified_media
+GM036,genmedia,published,32569a57dc3b299ca34384953beb056f3968341716f5e959285586e823400b5b,en,prompts/imagen_prompts.json,$.imagen[36],no_verified_media
+GM036,genmedia,published,32569a57dc3b299ca34384953beb056f3968341716f5e959285586e823400b5b,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[36],no_verified_media
+GM037,genmedia,published,7468ce999e00475a9e5b39f1e4346f61e404c1f69e45101f17786634a5f2afc0,en,prompts/imagen_prompts.json,$.imagen[37],no_verified_media
+GM037,genmedia,published,7468ce999e00475a9e5b39f1e4346f61e404c1f69e45101f17786634a5f2afc0,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[37],no_verified_media
+GM038,genmedia,published,34a7bdc1ba4d62f1b14d676118bb08b83f5c9ee95910a5f67dd3fdb8b1b3c452,hi,prompts/imagen_prompts.json,$.imagen[38],no_verified_media
+GM038,genmedia,published,34a7bdc1ba4d62f1b14d676118bb08b83f5c9ee95910a5f67dd3fdb8b1b3c452,hi,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[38],no_verified_media
+GM039,genmedia,published,31bea82e4b40a210129cf7c60af6c827066f03c8c57b31688bcf612a7545cb66,ko,prompts/imagen_prompts.json,$.imagen[39],no_verified_media
+GM039,genmedia,published,31bea82e4b40a210129cf7c60af6c827066f03c8c57b31688bcf612a7545cb66,ko,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[39],no_verified_media
+GM040,genmedia,published,faae6971077f1ea61236a8c86381d28316aa30e20733a2f0139de49fb61c4fd0,en,prompts/imagen_prompts.json,$.imagen[40],no_verified_media
+GM040,genmedia,published,faae6971077f1ea61236a8c86381d28316aa30e20733a2f0139de49fb61c4fd0,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[40],no_verified_media
+GM041,genmedia,published,4b2523c1014de43876077289fb1063eadba799e2b68030870249f7b2c4f620ff,en,prompts/imagen_prompts.json,$.imagen[41],no_verified_media
+GM041,genmedia,published,4b2523c1014de43876077289fb1063eadba799e2b68030870249f7b2c4f620ff,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[41],no_verified_media
+GM041,genmedia,published,4b2523c1014de43876077289fb1063eadba799e2b68030870249f7b2c4f620ff,en,prompts/imagen_prompts.json,$.imagen[81],no_verified_media
+GM041,genmedia,published,4b2523c1014de43876077289fb1063eadba799e2b68030870249f7b2c4f620ff,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[81],no_verified_media
+GM042,genmedia,published,2e0e22967b25220826a9cd1eb77517d4aebb96002b185ccc2f2a1365706a200e,en,prompts/imagen_prompts.json,$.imagen[42],no_verified_media
+GM042,genmedia,published,2e0e22967b25220826a9cd1eb77517d4aebb96002b185ccc2f2a1365706a200e,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[42],no_verified_media
+GM043,genmedia,published,8579ad968c511649ff183d17b4226f4334cce79b1a01ea3378a22ee3dc5597c9,en,prompts/imagen_prompts.json,$.imagen[43],no_verified_media
+GM043,genmedia,published,8579ad968c511649ff183d17b4226f4334cce79b1a01ea3378a22ee3dc5597c9,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[43],no_verified_media
+GM044,genmedia,published,0d6c03242b377e537993c8ddf54354278849c6c3352c37765b7901af71363d8b,en,prompts/imagen_prompts.json,$.imagen[44],no_verified_media
+GM044,genmedia,published,0d6c03242b377e537993c8ddf54354278849c6c3352c37765b7901af71363d8b,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[44],no_verified_media
+GM045,genmedia,published,27405e026fc1b8318ccabfe62f3e6f2b562d295e1c912c7634a91dd9ce67ebc1,en,prompts/imagen_prompts.json,$.imagen[45],no_verified_media
+GM045,genmedia,published,27405e026fc1b8318ccabfe62f3e6f2b562d295e1c912c7634a91dd9ce67ebc1,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[45],no_verified_media
+GM046,genmedia,published,c66f65d6883279c276e4b025db6cde1aa7d7e27c99a11dcfc6e88923c3bdee36,en,prompts/imagen_prompts.json,$.imagen[46],no_verified_media
+GM046,genmedia,published,c66f65d6883279c276e4b025db6cde1aa7d7e27c99a11dcfc6e88923c3bdee36,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[46],no_verified_media
+GM046,genmedia,published,c66f65d6883279c276e4b025db6cde1aa7d7e27c99a11dcfc6e88923c3bdee36,en,prompts/imagen_prompts.json,$.imagen[55],no_verified_media
+GM046,genmedia,published,c66f65d6883279c276e4b025db6cde1aa7d7e27c99a11dcfc6e88923c3bdee36,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[55],no_verified_media
+GM047,genmedia,published,2d3795618047e6d36848d24fcac8a76bfbb16cd9c691eb9601076d7a7c577c3e,en,prompts/imagen_prompts.json,$.imagen[47],no_verified_media
+GM047,genmedia,published,2d3795618047e6d36848d24fcac8a76bfbb16cd9c691eb9601076d7a7c577c3e,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[47],no_verified_media
+GM047,genmedia,published,2d3795618047e6d36848d24fcac8a76bfbb16cd9c691eb9601076d7a7c577c3e,en,prompts/imagen_prompts.json,$.imagen[56],no_verified_media
+GM047,genmedia,published,2d3795618047e6d36848d24fcac8a76bfbb16cd9c691eb9601076d7a7c577c3e,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[56],no_verified_media
+GM048,genmedia,published,086149ada8d64235274aeead53573b421cac7e5774be3b6a74931fd05f3e4373,en,prompts/imagen_prompts.json,$.imagen[48],no_verified_media
+GM048,genmedia,published,086149ada8d64235274aeead53573b421cac7e5774be3b6a74931fd05f3e4373,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[48],no_verified_media
+GM048,genmedia,published,086149ada8d64235274aeead53573b421cac7e5774be3b6a74931fd05f3e4373,en,prompts/imagen_prompts.json,$.imagen[57],no_verified_media
+GM048,genmedia,published,086149ada8d64235274aeead53573b421cac7e5774be3b6a74931fd05f3e4373,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[57],no_verified_media
+GM049,genmedia,published,4fd1cbdda608f00b1b070e0332b25e2e3a5b36dd6eb0e4e13c74ae93238a1d84,en,prompts/imagen_prompts.json,$.imagen[49],no_verified_media
+GM049,genmedia,published,4fd1cbdda608f00b1b070e0332b25e2e3a5b36dd6eb0e4e13c74ae93238a1d84,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[49],no_verified_media
+GM050,genmedia,published,43881ac2eae7c5e3d196bd5042f3ac3bb7c27afbb9e3f99ef0a97477eefb9fd1,en,prompts/imagen_prompts.json,$.imagen[50],no_verified_media
+GM050,genmedia,published,43881ac2eae7c5e3d196bd5042f3ac3bb7c27afbb9e3f99ef0a97477eefb9fd1,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[50],no_verified_media
+GM051,genmedia,published,67bac120f3364c38b3949a678b456ec648ab2b2b734a67c8eca4ca75dcb75fc1,en,prompts/imagen_prompts.json,$.imagen[51],no_verified_media
+GM051,genmedia,published,67bac120f3364c38b3949a678b456ec648ab2b2b734a67c8eca4ca75dcb75fc1,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[51],no_verified_media
+GM052,genmedia,published,4a426e0ac53a184e1137634be963cf0a95443b42dff4308b0a29071934b125ed,en,prompts/imagen_prompts.json,$.imagen[52],no_verified_media
+GM052,genmedia,published,4a426e0ac53a184e1137634be963cf0a95443b42dff4308b0a29071934b125ed,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[52],no_verified_media
+GM053,genmedia,published,a2bea0a4a840f451e1d63939eb19cbb00c1b5f88dd72b592dbfc970dbda16179,en,prompts/imagen_prompts.json,$.imagen[53],no_verified_media
+GM053,genmedia,published,a2bea0a4a840f451e1d63939eb19cbb00c1b5f88dd72b592dbfc970dbda16179,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[53],no_verified_media
+GM054,genmedia,published,30eba6b5dad4c4e610fa64c349c3b9de384928b2bb8a50d9d35940b58b9710fc,en,prompts/imagen_prompts.json,$.imagen[54],no_verified_media
+GM054,genmedia,published,30eba6b5dad4c4e610fa64c349c3b9de384928b2bb8a50d9d35940b58b9710fc,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[54],no_verified_media
+GM055,genmedia,published,117660eb2fefeea2318cbffd609b054e8d9348e16143680779ac5e0636c03a98,en,prompts/imagen_prompts.json,$.imagen[58],no_verified_media
+GM055,genmedia,published,117660eb2fefeea2318cbffd609b054e8d9348e16143680779ac5e0636c03a98,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[58],no_verified_media
+GM056,genmedia,published,3ad254e9d4d9600b85664368e9020a2cc716d53dfb81f916afbb5895e37389dd,en,prompts/imagen_prompts.json,$.imagen[59],no_verified_media
+GM056,genmedia,published,3ad254e9d4d9600b85664368e9020a2cc716d53dfb81f916afbb5895e37389dd,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[59],no_verified_media
+GM057,genmedia,published,cbfb04b7858f50f98b7132f70d50df06f1f85b1b6405221cee6abe7524e6bac2,en,prompts/imagen_prompts.json,$.imagen[60],no_verified_media
+GM057,genmedia,published,cbfb04b7858f50f98b7132f70d50df06f1f85b1b6405221cee6abe7524e6bac2,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[60],no_verified_media
+GM058,genmedia,published,cb850033323a6ec3022db1cff32caf82c07d8c2bb44290a10aa01becf59fb596,en,prompts/imagen_prompts.json,$.imagen[61],no_verified_media
+GM058,genmedia,published,cb850033323a6ec3022db1cff32caf82c07d8c2bb44290a10aa01becf59fb596,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[61],no_verified_media
+GM059,genmedia,published,a13dcdb1036478b3c7b9ee5bf6d3c9cda1d25af58667ac59572037e55d232119,en,prompts/imagen_prompts.json,$.imagen[62],no_verified_media
+GM059,genmedia,published,a13dcdb1036478b3c7b9ee5bf6d3c9cda1d25af58667ac59572037e55d232119,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[62],no_verified_media
+GM060,genmedia,published,ef6cef1df1b9a505a46d754d5ce8c55768c823468dffb65a2252bd92dc8eb52d,en,prompts/imagen_prompts.json,$.imagen[63],no_verified_media
+GM060,genmedia,published,ef6cef1df1b9a505a46d754d5ce8c55768c823468dffb65a2252bd92dc8eb52d,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[63],no_verified_media
+GM061,genmedia,published,a50525948826cc34faabe57f38a9293d05d67e16c69227ddadb15f0f0f170df1,en,prompts/imagen_prompts.json,$.imagen[64],no_verified_media
+GM061,genmedia,published,a50525948826cc34faabe57f38a9293d05d67e16c69227ddadb15f0f0f170df1,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[64],no_verified_media
+GM062,genmedia,published,e050dd15da69f5443639ac284ad7049c142bffa0391dace330dbd280e657af62,en,prompts/imagen_prompts.json,$.imagen[65],no_verified_media
+GM062,genmedia,published,e050dd15da69f5443639ac284ad7049c142bffa0391dace330dbd280e657af62,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[65],no_verified_media
+GM063,genmedia,published,28ac6fa57bd37d058ffe16d3ebcf67a419e1b5a71e4f316eca0d50b822ffee4a,en,prompts/imagen_prompts.json,$.imagen[66],no_verified_media
+GM063,genmedia,published,28ac6fa57bd37d058ffe16d3ebcf67a419e1b5a71e4f316eca0d50b822ffee4a,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[66],no_verified_media
+GM064,genmedia,published,729c5985931cd524097f5bb310872958fb98559e235e830ae4456890493a9f27,en,prompts/imagen_prompts.json,$.imagen[67],no_verified_media
+GM064,genmedia,published,729c5985931cd524097f5bb310872958fb98559e235e830ae4456890493a9f27,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[67],no_verified_media
+GM065,genmedia,published,0c4739eae28a35b60e0bea9d96ce844f23d00c6d197428638a939320c9a96baa,en,prompts/imagen_prompts.json,$.imagen[68],no_verified_media
+GM065,genmedia,published,0c4739eae28a35b60e0bea9d96ce844f23d00c6d197428638a939320c9a96baa,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[68],no_verified_media
+GM066,genmedia,published,0935defe1bdd83c217af09c7469f04668cfc2dbd7a5da73efad19fea4d100332,en,prompts/imagen_prompts.json,$.imagen[69],no_verified_media
+GM066,genmedia,published,0935defe1bdd83c217af09c7469f04668cfc2dbd7a5da73efad19fea4d100332,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[69],no_verified_media
+GM067,genmedia,published,e81d9840c7b8c68701d00599d5b16aedd06f67bb38b827a19f654c4c484f8bb8,en,prompts/imagen_prompts.json,$.imagen[70],no_verified_media
+GM067,genmedia,published,e81d9840c7b8c68701d00599d5b16aedd06f67bb38b827a19f654c4c484f8bb8,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[70],no_verified_media
+GM068,genmedia,published,b56221ae9b362664ff4d22b17dca7fa5af341462a7b32e8cde25116345975936,en,prompts/imagen_prompts.json,$.imagen[71],no_verified_media
+GM068,genmedia,published,b56221ae9b362664ff4d22b17dca7fa5af341462a7b32e8cde25116345975936,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[71],no_verified_media
+GM069,genmedia,published,6273ba74801dbaa5709a292d611f095a677b174c431165d4a93fedfceb55849b,en,prompts/imagen_prompts.json,$.imagen[72],no_verified_media
+GM069,genmedia,published,6273ba74801dbaa5709a292d611f095a677b174c431165d4a93fedfceb55849b,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[72],no_verified_media
+GM070,genmedia,published,30261ce980cfff38c90b795316938349822d44b3731fe5ea29a619d70f3ae260,en,prompts/imagen_prompts.json,$.imagen[73],no_verified_media
+GM070,genmedia,published,30261ce980cfff38c90b795316938349822d44b3731fe5ea29a619d70f3ae260,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[73],no_verified_media
+GM071,genmedia,published,b31c551420de328b472622e1cf0b59d212087b6c101e95cadcba3264ea63dba7,en,prompts/imagen_prompts.json,$.imagen[74],no_verified_media
+GM071,genmedia,published,b31c551420de328b472622e1cf0b59d212087b6c101e95cadcba3264ea63dba7,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[74],no_verified_media
+GM072,genmedia,published,9ee801d3446dd15fac874d569f4f8dc8126e4721c0f61c0e35f67cab2d4ed98b,en,prompts/imagen_prompts.json,$.imagen[75],no_verified_media
+GM072,genmedia,published,9ee801d3446dd15fac874d569f4f8dc8126e4721c0f61c0e35f67cab2d4ed98b,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[75],no_verified_media
+GM073,genmedia,published,7dde94b57618366bed27afaf98f0b36ab9136d736883d74d4946648c0c0e0ee8,en,prompts/imagen_prompts.json,$.imagen[76],no_verified_media
+GM073,genmedia,published,7dde94b57618366bed27afaf98f0b36ab9136d736883d74d4946648c0c0e0ee8,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[76],no_verified_media
+GM074,genmedia,published,e80ea9b188cfca5186082b14cf8db650df15b6aca2f14975d7d9a3852b1e3651,en,prompts/imagen_prompts.json,$.imagen[77],no_verified_media
+GM074,genmedia,published,e80ea9b188cfca5186082b14cf8db650df15b6aca2f14975d7d9a3852b1e3651,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[77],no_verified_media
+GM075,genmedia,published,31343d82bd32998a077108a431ab909808b6826fe616fb928a755fe7ba9636ad,en,prompts/imagen_prompts.json,$.imagen[78],no_verified_media
+GM075,genmedia,published,31343d82bd32998a077108a431ab909808b6826fe616fb928a755fe7ba9636ad,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[78],no_verified_media
+GM076,genmedia,published,2a62515137b41afad7c428cc6e275817126b707df521caf555e5e76083b10e86,en,prompts/imagen_prompts.json,$.imagen[79],no_verified_media
+GM076,genmedia,published,2a62515137b41afad7c428cc6e275817126b707df521caf555e5e76083b10e86,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[79],no_verified_media
+GM077,genmedia,published,f665d461b4ef984915237779167f2d620b3dc180846e01f2f45bd582565bb429,en,prompts/imagen_prompts.json,$.imagen[80],no_verified_media
+GM077,genmedia,published,f665d461b4ef984915237779167f2d620b3dc180846e01f2f45bd582565bb429,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[80],no_verified_media
+GM078,genmedia,published,0491ea9c6961e1e3a5a496cb7b05df3be88b8aead5084f4803044b5988921ee6,en,prompts/imagen_prompts.json,$.imagen[82],no_verified_media
+GM078,genmedia,published,0491ea9c6961e1e3a5a496cb7b05df3be88b8aead5084f4803044b5988921ee6,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[82],no_verified_media
+GM079,genmedia,published,63686a84446c2666fff9f47b020f3cc44dcabd5156d4fe244560505eae535a0e,en,prompts/imagen_prompts.json,$.imagen[83],no_verified_media
+GM079,genmedia,published,63686a84446c2666fff9f47b020f3cc44dcabd5156d4fe244560505eae535a0e,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[83],no_verified_media
+GM080,genmedia,published,9da7c241353061e797ba7a73c2fed982b6375b8ca37a54f3733e74aa4997a755,en,prompts/imagen_prompts.json,$.imagen[84],no_verified_media
+GM080,genmedia,published,9da7c241353061e797ba7a73c2fed982b6375b8ca37a54f3733e74aa4997a755,en,archive/imagen-creative-studio/prompts/imagen_prompts.json,$.imagen[84],no_verified_media
+GM081,genmedia,published,6aa95469d6761135733d6eb5128c9824166dacf92fcafab1873384687bb353cb,en,config/image_prompt_templates.json,$[0],no_verified_media
+GM082,genmedia,published,8d6621a24be1e56e22280b6f4d08aab5c4cce5eb3802a07275e099d1944d3deb,en,config/image_prompt_templates.json,$[1],no_verified_media
+GM083,genmedia,published,5ff5b929cc9daf33f7cfebdfb6a2536183fc79c63a1a606eae2fc6111b3addbd,en,config/image_prompt_templates.json,$[2],no_verified_media
+GM084,genmedia,published,fc73b8d58847c1067fd8c526fb31e4d75c874eb19feaee0c0531fc4ba6b5c645,en,config/image_prompt_templates.json,$[3],no_verified_media
+GM085,genmedia,published,7fcceeef9ff18ee8c4409b6fba551fe737a3490e1aa6a52458541f32ead6ad4c,en,config/image_prompt_templates.json,$[4],no_verified_media
+GM086,genmedia,published,1993a9a4dd132cdb1413314e10374463427a82ad7bc02b6bf1b5bce1a0fd7b89,en,config/image_prompt_templates.json,$[5],no_verified_media
+GM087,genmedia,published,0470ac0a660150202197d0d5c1da8642365e8a6c6ebf90b50d5c767fd1ab8721,en,config/image_prompt_templates.json,$[6],no_verified_media
+GM088,genmedia,published,6e5854f1af9d66c7460c681371543a1710de1dc73beb8c94d10768e39ead9f50,en,config/image_prompt_templates.json,$[7],no_verified_media
+GM089,genmedia,published,d3b0687c4603326daee077c7743d1e3da17a0f6fdd5bd81c56bc55139b246f5b,en,config/image_prompt_templates.json,$[8],no_verified_media
+GM090,genmedia,published,d4b6622aa9bb24bee112519291f5d5aeda75c73a2df860c7c39f1f1587ecf7b4,en,config/image_prompt_templates.json,$[9],no_verified_media
+GM091,genmedia,published,9aeefc56b30a7d4115c51e0cb5779dd8cd7c73d8c78b045be7713c7373af75b3,en,config/image_prompt_templates.json,$[10],no_verified_media
+GM092,genmedia,published,1c7f00bd887d5fa59dc44ebd86d2d601ce133403205c5c4fb4790f23c39569f8,en,config/image_prompt_templates.json,$[11],no_verified_media
+GM093,genmedia,published,9678216385f89bf8e6e63a7aa9e241ca6e03308f4ac254af6f5fd2f9a8683cea,en,config/image_prompt_templates.json,$[12],no_verified_media
+GM094,genmedia,published,74eb762600c93d3fb7031517d9d18311d2725c4939374bfe4af06c0659097b20,en,config/image_prompt_templates.json,$[13],no_verified_media
+GM095,genmedia,published,4b34e98a5246c4bd5b0b0a2dbf75a32772fab6fec5661bef90a4403cf24907e3,en,config/image_prompt_templates.json,$[14],no_verified_media
+GM096,genmedia,published,474877948353fe2e88c2e2489488f8cee9454cd4abc3cf5ef0475e68de44a079,en,config/image_prompt_templates.json,$[15],no_verified_media
+GM097,genmedia,published,be70611ba4c21b8a9a959942c6802078c51d57611f79416976fb753a59145b70,en,config/image_prompt_templates.json,$[16],no_verified_media
+GM098,genmedia,published,2e3a18d6caa6dc72d2047e5daefc5f25d558593bbc28101df5b498bbc554c68a,en,config/image_prompt_templates.json,$[17],no_verified_media
+GM099,genmedia,restricted,37445acd661be8594458a01b3e957171a06eea266c68d7233ae6083d9a924e63,en,config/image_prompt_templates.json,$[18],no_verified_media
+GM100,genmedia,published,e36adc3584089c4acd48e852186b738ebfcdbbf36e0b4f36601de11696b37338,en,config/text_prompt_templates.json,$[0],no_verified_media
+GM101,genmedia,published,35b0b800e7ddbdd3ce217b939b81a5cb73cfbd7ce1dfb1d90f7291daeb5bb7d5,en,config/text_prompt_templates.json,$[1],no_verified_media
+GM102,genmedia,published,542bdbf298f069e2ee2a09b83984b54a0425819747b0fb31013da82af575d95a,en,config/text_prompt_templates.json,$[2],no_verified_media
+GM103,genmedia,published,46b3f8018ef51914404cf5512c83c5e1114920333ae3c34a47a6e916b39ee7c9,en,config/text_prompt_templates.json,$[3],no_verified_media
+GM104,genmedia,published,deeab0bd46a546ee4e79450d815b705b334df8389de87ac24d9d92886e8ad36b,en,experiments/veo-genetic-prompt-optimizer/original_prompts.json,$[0],no_verified_media
+GM105,genmedia,published,8a196b769768d3829b4be48eae0c8adc4f5583dbb5602ea57299bb015182554a,en,experiments/veo-genetic-prompt-optimizer/original_prompts.json,$[1],no_verified_media
+GM106,genmedia,published,976fbb56fde05c8d31c7eda8eb5e0aa52e138c26c3e82a8630677ee8376aa574,en,experiments/veo-genetic-prompt-optimizer/original_prompts.json,$[2],no_verified_media
+GM107,genmedia,published,da074f4677c8b3baeb7983ebf204b0b52167257901fb748298bab118d540e030,en,experiments/veo-genetic-prompt-optimizer/original_prompts.json,$[3],no_verified_media
+GM108,genmedia,published,363fdebc7be2260ca3d4d534efebaa0a6cb95b7a883a0dcdda53cefc544d7614,en,experiments/veo-genetic-prompt-optimizer/original_prompts.json,$[4],no_verified_media
+GM109,genmedia,published,7ae45db7ed4866824eb86d2254d7378bbd56a68d9e6f4febe760e9899d248351,en,experiments/veo-genetic-prompt-optimizer/original_prompts.json,$[5],no_verified_media
+GM110,genmedia,published,016a69f0079b6fdabef6c3f9c13159fdf34d6b83c2f6a49483f43ae4b2d68a93,en,experiments/veo-genetic-prompt-optimizer/original_prompts_mixed.json,$[0],no_verified_media
+GM110,genmedia,published,016a69f0079b6fdabef6c3f9c13159fdf34d6b83c2f6a49483f43ae4b2d68a93,en,experiments/veo-genetic-prompt-optimizer/original_prompts_wo_img.json,$[0],no_verified_media
+GM111,genmedia,published,bd4c2ce9626a24f7e0eb5e913f68c3320fb8a7e8f801e702bab3e14ad4e395ba,en,experiments/veo-genetic-prompt-optimizer/original_prompts_mixed.json,$[1],input_reference_only
+GM111,genmedia,published,bd4c2ce9626a24f7e0eb5e913f68c3320fb8a7e8f801e702bab3e14ad4e395ba,en,experiments/veo-genetic-prompt-optimizer/original_prompts_w_img.json,$[1],input_reference_only
+GM112,genmedia,published,8287e877751d29ad4ecbb077cad09b5dfa5a06a5c7fd6a3a770a4477aee49ad3,en,experiments/veo-genetic-prompt-optimizer/original_prompts_mixed.json,$[2],no_verified_media
+GM112,genmedia,published,8287e877751d29ad4ecbb077cad09b5dfa5a06a5c7fd6a3a770a4477aee49ad3,en,experiments/veo-genetic-prompt-optimizer/original_prompts_wo_img.json,$[2],no_verified_media
+GM113,genmedia,published,bd4c2ce9626a24f7e0eb5e913f68c3320fb8a7e8f801e702bab3e14ad4e395ba,en,experiments/veo-genetic-prompt-optimizer/original_prompts_mixed.json,$[3],input_reference_only
+GM113,genmedia,published,bd4c2ce9626a24f7e0eb5e913f68c3320fb8a7e8f801e702bab3e14ad4e395ba,en,experiments/veo-genetic-prompt-optimizer/original_prompts_w_img.json,$[3],input_reference_only
+GM114,genmedia,published,1d9e470f92fc706bc577e5bc6be993ca690e33431af251de04255010172b92c3,en,experiments/veo-genetic-prompt-optimizer/original_prompts_mixed.json,$[4],no_verified_media
+GM114,genmedia,published,1d9e470f92fc706bc577e5bc6be993ca690e33431af251de04255010172b92c3,en,experiments/veo-genetic-prompt-optimizer/original_prompts_wo_img.json,$[4],no_verified_media
+GM115,genmedia,published,bd4c2ce9626a24f7e0eb5e913f68c3320fb8a7e8f801e702bab3e14ad4e395ba,en,experiments/veo-genetic-prompt-optimizer/original_prompts_w_img.json,$[0],input_reference_only
+GM116,genmedia,published,bd4c2ce9626a24f7e0eb5e913f68c3320fb8a7e8f801e702bab3e14ad4e395ba,en,experiments/veo-genetic-prompt-optimizer/original_prompts_w_img.json,$[2],input_reference_only
+GM117,genmedia,published,bd4c2ce9626a24f7e0eb5e913f68c3320fb8a7e8f801e702bab3e14ad4e395ba,en,experiments/veo-genetic-prompt-optimizer/original_prompts_w_img.json,$[4],input_reference_only
+GM118,genmedia,published,1ad2e3b374f7210744c759c8da31b040fbb834ecd7288f51a6f6570c7f07c08e,en,experiments/veo-genetic-prompt-optimizer/original_prompts_wo_img.json,$[1],no_verified_media
+GM119,genmedia,published,e2b700a8873bfb77d9148fe68f09937a8fe0f3035e72dd63876f29e2d2b943fa,en,experiments/veo-genetic-prompt-optimizer/original_prompts_wo_img.json,$[3],no_verified_media
+GM120,genmedia,published,09a6357b152f658ba84bee6871a45df621f40e5edfd9cc9ddbdfcf6fcb0d738f,en,workflows/retro_games/prompts.json,$.8bit_generation,no_verified_media
+GM121,genmedia,published,d5eb5fb0a96dff857c81ca2fa8429cc66279cdbd73e7d7b889df45efedafc675,en,workflows/retro_games/prompts.json,$.character_sheet,no_verified_media
+GM122,genmedia,published,253d7ca8bae38296e3ec608a06148eaf65c86568c2abb24596a90aa16dfd2461,en,workflows/retro_games/prompts.json,$.scene_direction,no_verified_media
+GM123,genmedia,published,3d8c570ead5bba08a76827d20e4dcd726780c96c79b20c283d12fa5623c96615,en,workflows/retro_games/prompts.json,$.storyboard_generation,no_verified_media
+GM124,genmedia,published,3f7b26ec264880bda0fc16f12ef5be40ff7ebe2b8079ae68aea2c97ba9c24355,en,experiments/veo-variations/ui/src/components/concept-sidebar.ts,PRESETS.cola,input_reference_only
+GM125,genmedia,published,f1bf3b79fe2384edea94a486d9832e1cc738b38697563024271fc7fff59dd5db,en,experiments/veo-variations/ui/src/components/concept-sidebar.ts,PRESETS.chair,input_reference_only
+GM126,genmedia,published,5c5ef969e8b67c1d75bb9103e5a217e48f822507f8863e7cc29d5d41f0c32730,en,experiments/veo-variations/ui/src/components/concept-sidebar.ts,PRESETS.sneaker,input_reference_only
+GM127,genmedia,published,600a71b192b185e7a3937a3645834403840b1a955ecf5d52225aefa6661a8ad9,en,experiments/brand_consistency/[Blogpost]_Case_Study_1_Cymber_Coffee_Image_Generation_with_Brand_Adherence_py.ipynb,cells[1].outputs[6].data.text/markdown,documented_output
+GM128,genmedia,published,b0a1226993a29b31a31639146940088c95e54190e16169b4e69896e05d0d1a68,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 48,no_verified_media
+GM129,genmedia,published,19f44046436e0cd62d245704123e0b4848b70780a8589a03233f438eff261718,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 66,no_verified_media
+GM130,genmedia,published,59d3bc52492ad753ecfc755fe36b1829e367c776b9ffb34059578ecfc8863d78,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 84,no_verified_media
+GM131,genmedia,published,cb49ff41a72231f936d6326b1be0b40189d40464a5c41808bf782d3f6700688f,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 96,no_verified_media
+GM132,genmedia,published,67997b81b7cab5efd69f011ffe07a92454fe16125a157b25bdcc621ca82bae67,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 97,no_verified_media
+GM133,genmedia,published,7ea864e8b5a42bd939aed2f4499af87dab4ff9bc44a3b15bd576658b4079097b,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 98,no_verified_media
+GM134,genmedia,published,b5ea47d34ee4826dd49ada5a590f4423bb6f561b6b97d8d8528a232fcf059950,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 99,no_verified_media
+GM135,genmedia,published,1541d5d5a3aef7b8fdda4f20f2ca4f31c99ef78ad266805504a963d25ea5fd49,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 100,no_verified_media
+GM136,genmedia,published,3b6fe61986e8e6d3c164809d4da5210df24f76d2f28e5143089e35ead960f94c,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 101,no_verified_media
+GM137,genmedia,published,4b1a5311bdcc07346b85d574c2e461709490820bee86127594f77fbdac059cf7,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 102,no_verified_media
+GM138,genmedia,published,ffbd1be6afa418b510c4d9a0d608e794a60b7147b1547191089eaeb535c6883b,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 103,no_verified_media
+GM139,genmedia,published,63c28038119f26bbe990d135cd43e658e7892ad8ff56672ab19f842e351ba1c5,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 110,no_verified_media
+GM140,genmedia,published,5f9e76002db0f720c2d3d3d13631b449074b75cebd7e759d35861c3dde8b66d7,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 111,no_verified_media
+GM141,genmedia,published,b38c1ad783e100e3df1e342c26bd53724766adf0b525ef37399d2fdc7cd98411,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 112,no_verified_media
+GM142,genmedia,published,207e391411ed4cfcacbff26600026853940753823a6baa104f2519df60e5c3a5,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 113,no_verified_media
+GM143,genmedia,published,2d51753ec0835b5ea33c12e6715b6fafbfa7f4aa26ec89efe75e7e3d391492aa,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 114,no_verified_media
+GM144,genmedia,published,88965aca1a8f444e5fa12c9e4fac28db0dc09209ff901826f0a81d53413e5c33,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 115,no_verified_media
+GM145,genmedia,published,3f9b0dd79eb0b212e1581d8865d246619a8f5325b4d1d657df59f3e477eafb20,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 121,no_verified_media
+GM146,genmedia,published,935290be31c4df7d6bdd8a982bc64173c1519b36455a89508f19100c0df2accb,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 122,no_verified_media
+GM147,genmedia,published,f6c47f44e4ea75132e26497b16153ea91432e0b75fc21e5d3795b8b5a063af98,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 123,no_verified_media
+GM148,genmedia,published,7afa71fa945fb5350fbd083274b667e8f56be6052200c1c8ebb29e365431f157,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 124,no_verified_media
+GM149,genmedia,published,173e149485109bbfd2113d9b797f800802cf05d8744e125c3362bed3ecad49ba,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 125,no_verified_media
+GM150,genmedia,published,ff23bcdbccfab0be49fe94a9dc846cdea04beb792027b953d78a3c12a460cdf2,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 126,no_verified_media
+GM151,genmedia,published,4c4741fbbe130723b66005672a4962e2644f0e4031c8712f528c2c8e5831750a,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 127,no_verified_media
+GM152,genmedia,published,032f3362454c264fe7b1ee5aa713074f390918d3a1fa32d69f0ee3115c014b1d,en,experiments/veo-genetic-prompt-optimizer/veo_guide.md,line 179,no_verified_media
+EXT001,extension,published,52760c6f93d5c70a541df401ab7a9ef2d813ae7bae2827b64d94fb1bc84a05e5,id,experiments/mcp-genmedia/skills/genmedia-image-artist/SKILL.md,Narrative Scene Formula,no_verified_media
+EXT002,extension,published,13df2ed4d451c1a9718ae6bc9ef3eddcf972419f9fc2a833ab13c7bc70e1973b,id,experiments/mcp-genmedia/skills/genmedia-video-editor/SKILL.md,Core Workflows,no_verified_media
+EXT003,extension,published,b8e9478a9591ce0c87c5355add9264da19b01bccda366bc704e9ca0306ff00b6,id,experiments/mcp-genmedia/skills/genmedia-voice-director/SKILL.md,Core Capabilities,no_verified_media
+EXT004,extension,published,7d3a8dcb63e0dd5e37d4b11fec320858e00db148729dc8b0660d2c41b77a238d,id,experiments/mcp-genmedia/skills/genmedia-audio-engineer/SKILL.md,Core Workflows,no_verified_media
+EXT005,extension,published,c8c07687ab744b6ba6975b75d6310dac003d1ce066496e637d70923420ed548e,id,experiments/mcp-genmedia/skills/genmedia-producer/SKILL.md,Storyboarding,no_verified_media
+EXT006,extension,published,a7b96f8dfc5922ed475be592fe649e4e2395a0a5b087be5d9025b26a73c6b942,id,experiments/mcp-genmedia/skills/story-generator/SKILL.md,SKILL.md,no_verified_media

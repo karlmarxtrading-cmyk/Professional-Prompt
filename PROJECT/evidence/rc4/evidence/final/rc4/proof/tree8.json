@@ -1,0 +1,74 @@
+[
+ {
+  "type": "file",
+  "oid": "28df5f900b358436f0267334b3e3e9af33f917ba",
+  "size": 2307,
+  "path": ".gitattributes"
+ },
+ {
+  "type": "file",
+  "oid": "448b226b970cb3a06cefadb4ac3735231a22bcff",
+  "size": 1876086310,
+  "lfs": {
+   "oid": "b98b33a15ed1ec6a73ae2e94ff99574a176e120afe336b13c59737adde48a794",
+   "size": 1876086310,
+   "pointerSize": 135
+  },
+  "xetHash": "cf3c5dd37ced13da54a7b3cd9c4c2484e87f0862fde244acd2f4081548769dad",
+  "path": "Floor33.zip"
+ },
+ {
+  "type": "file",
+  "oid": "03798e70feb94c81400a0dbe1d5dea36f1b66a3e",
+  "size": 2134968876,
+  "lfs": {
+   "oid": "0c812569e4ef6b44945167a53d1d0300a89559fb0206ecb4eb2c18e8951e097a",
+   "size": 2134968876,
+   "pointerSize": 135
+  },
+  "xetHash": "2a90c8e8f0985637ebdf043e87d936d9484c0548e0d7051ed52d875df4d6541c",
+  "path": "Gen2.zip"
+ },
+ {
+  "type": "file",
+  "oid": "2b4348c8a102ef9a18acad798ec921b2130bdc3b",
+  "size": 90261108,
+  "lfs": {
+   "oid": "919c20663047ab82c7a586247a9961139bdee587f337421f2ad0ab3a70eaf118",
+   "size": 90261108,
+   "pointerSize": 133
+  },
+  "xetHash": "82df8cb28cc1d810f5ffcc0c8692638112f21c5c0de780dab52adcce5c5b30a1",
+  "path": "Modelscope.zip"
+ },
+ {
+  "type": "file",
+  "oid": "7c8abae2f11ec568c8cbe3c1a5ea82dcf664477b",
+  "size": 391938577,
+  "lfs": {
+   "oid": "57220ef013bfce82f00d31d516256577283fd5d0c84e00ae87b82474a8f6c84d",
+   "size": 391938577,
+   "pointerSize": 134
+  },
+  "xetHash": "ad5703d076c247ddc1b0bec7760516a681ecf59d3f4eb5d5e33f62e9385851e1",
+  "path": "Pika_v1.zip"
+ },
+ {
+  "type": "file",
+  "oid": "32897cd3e640101ba184f8c4ccd896981de3804a",
+  "size": 21,
+  "path": "README.md"
+ },
+ {
+  "type": "file",
+  "oid": "12277b0e6718b511da9d3dd381d9ea3c29a33f07",
+  "size": 30281,
+  "path": "genai_skills.json"
+ },
+ {
+  "type": "file",
+  "oid": "611378f30e306036c78fdec7ba91bc258ea8f3c0",
+  "size": 512527,
+  "path": "genai_video.json"
+ }
+]

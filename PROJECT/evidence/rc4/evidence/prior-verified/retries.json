@@ -1,0 +1,15 @@
+{
+ "website_sha256": "83f20ad2c6225811501e90265da959d1cef23c64b26901f30bfe98281dd2f5e4",
+ "previous_iteration": "836823efc3e26fb8bc433ce520aa22cbbc59832f19731f2b0dc93ffeb949166d",
+ "time": "2026-12-13T12:48:31.474866+00:00",
+ "notes": [
+  "First iteration displayed inert filters when JavaScript was disabled. Confirmed in both languages. Scoped filter layout to .js. Removed redundant open marker and corrected the library count and feedback label. Fresh build and all 55 logged command groups succeeded after revision.",
+  "Two no-script page transitions and an earlier studio journey were observed before their navigation had settled. Wait for the exact expected URL and load event before asserting 24 cards beginning with P025 and the destination work area. All 132 browser journeys and 8 studio checks passed again.",
+  "Content Security Policy refused Playwright wait_for_function evaluation. The keyboard trace now polls with the DevTools evaluation API. Toast and focus tests wait on actual locators. The site CSP was unchanged. All 15,526 Tab targets were reached.",
+  "The first two print probes in a tab reused for a failed-fetch simulation reported a visible select. An independent page measured a display:none ancestor with zero width. The final test isolates print in a fresh context, confirms print media, visible content and hidden controls. All 14 print states passed.",
+  "The first reference resolver did not connect 24 WebP derivatives to eight pilot PNGs because receipts used original execution identifiers. The revised resolver checks original SHA and local path for each. All 763 asset entries now resolve locally. No public approval inferred.",
+  "In the earlier iteration playback under concurrent load reported drops, including in a repeat. Retained under recovery/pre-fix. The final accelerated run reported four clips with high frame counts. Both members of each affected pair were replayed at normal speed with exactly 41 frames per clip and no drops.",
+  "Fontconfig reported an unwritable cache in the isolated environment. The image boards were successfully rendered. No website font request failed because of this warning.",
+  "Snapshot assembly initially requested a non-existent PA34 screenshot. The reviewed sheet uses PA28 and identifies it as such. No PA34 screenshot claimed."
+ ]
+}

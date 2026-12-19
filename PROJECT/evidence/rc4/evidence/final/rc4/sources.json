@@ -1,0 +1,1228 @@
+{
+ "IMG007": {
+  "container": {
+   "dataset": "BaiqiL/GenAI-Bench",
+   "revision": "94e543b0801feade1419873335191de90b68d164",
+   "commit_utc": "2026-01-30T20:41:50.000Z",
+   "member": "data/train-00008-of-00012.parquet",
+   "container_bytes": 415969741,
+   "git_oid": "074f2f131384242449f71beb7877d943dec78d7e",
+   "container_lfs_sha256": "aff312018ab4560bbd04cc97aad8cb1d14fc35203c79fede97c544091e0595ab",
+   "url": "https://huggingface.co/datasets/BaiqiL/GenAI-Bench/resolve/94e543b0801feade1419873335191de90b68d164/data/train-00008-of-00012.parquet"
+  },
+  "row": 79,
+  "column": "DALLE_3",
+  "source_index": 1147,
+  "prompt": "A smartphone wallpaper saying 'Capture Moments, Not Things.'",
+  "prompt_ratings": [
+   5,
+   5,
+   5
+  ],
+  "scale": "1–5, source ratings of prompt alignment",
+  "column_range": [
+   9132,
+   258438544
+  ],
+  "footer": 10820,
+  "saved_as": "IMG007.png",
+  "sha256": "09cb3f70af50b6b2b4340df45a986f3c81a8e720fc06215d225b3aafef8d50d8",
+  "selector": "G9"
+ },
+ "IMG009": {
+  "row": {
+   "image_name": "1c07e43d-2725-4576-a24e-dae84b8b664e.png",
+   "prompt": "1 9 5 0 s halloween display window ",
+   "part_id": 1841,
+   "seed": 2829799163,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660800000
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001841.zip",
+  "range_bytes": [
+   85681710,
+   86135460
+  ],
+  "entry": {
+   "name": "1c07e43d-2725-4576-a24e-dae84b8b664e.png",
+   "offset": 85681710,
+   "crc": 109961276,
+   "size": 453239,
+   "bytes": 453099,
+   "method": 8
+  },
+  "sha256": "36e924ec33014949785f8cacbb115b35972537328eeaf04168f083b64bad2407",
+  "acquired": "2026-12-13T18:39:08.827561+00:00",
+  "saved_as": "IMG009.png",
+  "selector": "s9-6"
+ },
+ "IMG016": {
+  "row": {
+   "image_name": "2d6ff0ac-279d-4fbc-9f7b-be357c54507a.png",
+   "prompt": "Liminal space in outer space, fabric pattern",
+   "part_id": 1430,
+   "seed": 3822627839,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659935760
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001430.zip",
+  "range_bytes": [
+   156680748,
+   157246565
+  ],
+  "entry": {
+   "name": "2d6ff0ac-279d-4fbc-9f7b-be357c54507a.png",
+   "offset": 156680748,
+   "crc": 1350985833,
+   "size": 565306,
+   "bytes": 565131,
+   "method": 8
+  },
+  "sha256": "7c2745aa80eb69dcbb9a5c267871dff208a5d85d988a2abc8873f44f07223c6a",
+  "acquired": "2026-12-13T18:33:41.556014+00:00",
+  "saved_as": "IMG016.png",
+  "selector": "c16-0B"
+ },
+ "IMG018": {
+  "row": {
+   "image_name": "d758b8f0-5757-4fb9-a3e5-319f7604fb20.png",
+   "prompt": "product photography of red longdrink with straw, vintage airbrush art, simple, centered, desaturated, features on pixiv, trending on artstation ",
+   "part_id": 958,
+   "seed": 3259164384,
+   "step": 50,
+   "cfg": 6.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660748340
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000958.zip",
+  "range_bytes": [
+   606815646,
+   607254622
+  ],
+  "entry": {
+   "name": "d758b8f0-5757-4fb9-a3e5-319f7604fb20.png",
+   "offset": 606815646,
+   "crc": 3240773667,
+   "size": 438465,
+   "bytes": 440063,
+   "method": 8
+  },
+  "sha256": "b1325acf565e0b5d2a066f40e1be56a298368077d38e5a86f1e5bfbc5c487edf",
+  "acquired": "2026-12-13T18:33:44.313575+00:00",
+  "saved_as": "IMG018.png",
+  "selector": "c18-11B"
+ },
+ "IMG023": {
+  "row": {
+   "image_name": "aa72f3bd-c072-42dc-84b3-fc87f0be1683.png",
+   "prompt": "a forest of alien plants and fungi, award winning concept art, colorful, vibrant, from a science fiction book cover, trending on artstation ",
+   "part_id": 100,
+   "seed": 1,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 704,
+   "height": 512,
+   "unix_s": 1660777200
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000100.zip",
+  "range_bytes": [
+   347855193,
+   348552045
+  ],
+  "entry": {
+   "name": "aa72f3bd-c072-42dc-84b3-fc87f0be1683.png",
+   "offset": 347855193,
+   "crc": 4032645872,
+   "size": 696341,
+   "bytes": 696131,
+   "method": 8
+  },
+  "sha256": "a4b669711b59c0d4d31b8568f5a9d112ba1694408b8f55dc3448d49dbe1c6b2f",
+  "acquired": "2026-12-13T18:37:05.873796+00:00",
+  "saved_as": "IMG023.png",
+  "selector": "sc23-0B"
+ },
+ "IMG026": {
+  "row": {
+   "image_name": "9a0a836a-0b01-46df-b961-aa96cb272b79.png",
+   "prompt": "full frontal portrait of a post modern hybrid fashion model with an exuberant organic helmet, colorful, octane render, vray, detailed, halftoned, editorial illustration, matte print, grainy light, ( ( dither ) ), risograph, high contrast, screen print, grainy texture ",
+   "part_id": 1880,
+   "seed": 1546852,
+   "step": 50,
+   "cfg": 15.0,
+   "sampler": 8,
+   "width": 832,
+   "height": 832,
+   "unix_s": 1660809180
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001880.zip",
+  "range_bytes": [
+   129187717,
+   130417311
+  ],
+  "entry": {
+   "name": "9a0a836a-0b01-46df-b961-aa96cb272b79.png",
+   "offset": 129187717,
+   "crc": 4134925795,
+   "size": 1229083,
+   "bytes": 1228777,
+   "method": 8
+  },
+  "sha256": "579b211ce2e6295079eef8ed5e0f43c14b310143376778d79d556bc7283f60ad",
+  "acquired": "2026-12-13T18:37:07.398095+00:00",
+  "saved_as": "IMG026.png",
+  "selector": "sc26-0B"
+ },
+ "IMG027": {
+  "row": {
+   "image_name": "11536289-f2ad-40f9-949c-76a61fc4482d.png",
+   "prompt": "portrait of woman made of organic matter, character design, octane render, volumetric lighting, cinematic, detailed, ornate, intricate detail ",
+   "part_id": 102,
+   "seed": 649607986,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660739340
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000102.zip",
+  "range_bytes": [
+   371429267,
+   371926938
+  ],
+  "entry": {
+   "name": "11536289-f2ad-40f9-949c-76a61fc4482d.png",
+   "offset": 371429267,
+   "crc": 1184058927,
+   "size": 497160,
+   "bytes": 497696,
+   "method": 8
+  },
+  "sha256": "910765f8007c7d0df08e716744b0836438fd6e284fa6dbece34800ef16fe8857",
+  "acquired": "2026-12-13T18:37:07.566212+00:00",
+  "saved_as": "IMG027.png",
+  "selector": "sc27-1B"
+ },
+ "IMG030": {
+  "container": {
+   "dataset": "BaiqiL/GenAI-Bench",
+   "revision": "94e543b0801feade1419873335191de90b68d164",
+   "commit_utc": "2026-01-30T20:41:50.000Z",
+   "member": "data/train-00008-of-00012.parquet",
+   "container_bytes": 415969741,
+   "git_oid": "074f2f131384242449f71beb7877d943dec78d7e",
+   "container_lfs_sha256": "aff312018ab4560bbd04cc97aad8cb1d14fc35203c79fede97c544091e0595ab",
+   "url": "https://huggingface.co/datasets/BaiqiL/GenAI-Bench/resolve/94e543b0801feade1419873335191de90b68d164/data/train-00008-of-00012.parquet"
+  },
+  "row": 76,
+  "column": "SDXL_Base",
+  "source_index": 1144,
+  "prompt": "A book cover with 'Untold Stories' embossed in gold lettering.",
+  "prompt_ratings": [
+   5,
+   5,
+   5
+  ],
+  "scale": "1–5, source ratings of prompt alignment",
+  "column_range": [
+   286002209,
+   299372846
+  ],
+  "footer": 10820,
+  "saved_as": "IMG030.jpg",
+  "sha256": "c09364773f6ff7b9695cbc396a224439559fdb6988ab9452e6c5050770f7df76",
+  "selector": "G14"
+ },
+ "IMG037": {
+  "row": {
+   "image_name": "78c3c5bf-5c62-4c92-8876-9abcec76fbcb.png",
+   "prompt": "Black and white coloring book page of a bunny rabbit and wildflowers",
+   "part_id": 521,
+   "seed": 104644314,
+   "step": 148,
+   "cfg": 10.0,
+   "sampler": 8,
+   "width": 1024,
+   "height": 512,
+   "unix_s": 1660175040
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000521.zip",
+  "range_bytes": [
+   316788621,
+   318021003
+  ],
+  "entry": {
+   "name": "78c3c5bf-5c62-4c92-8876-9abcec76fbcb.png",
+   "offset": 316788621,
+   "crc": 1135476272,
+   "size": 1231871,
+   "bytes": 1231496,
+   "method": 8
+  },
+  "sha256": "c2ec0685a386f8403b78819dbe6ecec674df09a206559415705b7d2ba6a68e67",
+  "acquired": "2026-12-13T18:40:58.720127+00:00",
+  "saved_as": "IMG037.png",
+  "selector": "s37-68"
+ },
+ "IMG064": {
+  "row": {
+   "image_name": "f9730185-3b56-48a4-92fe-d65a594e79de.png",
+   "prompt": "cute clay cartoon face expressions ",
+   "part_id": 1083,
+   "seed": 1914026446,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660595640
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001083.zip",
+  "range_bytes": [
+   636735487,
+   637125043
+  ],
+  "entry": {
+   "name": "f9730185-3b56-48a4-92fe-d65a594e79de.png",
+   "offset": 636735487,
+   "crc": 893967304,
+   "size": 389045,
+   "bytes": 389083,
+   "method": 8
+  },
+  "sha256": "eaa8db52ef332ab5b432c85b1428e5437078f00fd07e08e6baf4b36e82c509f7",
+  "acquired": "2026-12-13T18:33:47.921344+00:00",
+  "saved_as": "IMG064.png",
+  "selector": "64-7"
+ },
+ "IMG084": {
+  "row": {
+   "image_name": "6c02c922-0146-41ed-857d-12ee83c85654.png",
+   "prompt": "woman with porcelain skin, pale eyes, pale pink lips. portrait, high key, 4 k, photography, ",
+   "part_id": 274,
+   "seed": 3131490210,
+   "step": 100,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660368120
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000274.zip",
+  "range_bytes": [
+   400358236,
+   400717781
+  ],
+  "entry": {
+   "name": "6c02c922-0146-41ed-857d-12ee83c85654.png",
+   "offset": 400358236,
+   "crc": 2894983190,
+   "size": 359034,
+   "bytes": 359026,
+   "method": 8
+  },
+  "sha256": "e569e1d2b914cf02c4846215a9eb45c66639f94f0b908f87d2fd7e031baa5795",
+  "acquired": "2026-12-13T18:41:00.550470+00:00",
+  "saved_as": "IMG084.png",
+  "selector": "s84-33"
+ },
+ "IMG094": {
+  "container": {
+   "dataset": "BaiqiL/GenAI-Bench",
+   "revision": "94e543b0801feade1419873335191de90b68d164",
+   "commit_utc": "2026-01-30T20:41:50.000Z",
+   "member": "data/train-00000-of-00012.parquet",
+   "container_bytes": 404212507,
+   "git_oid": "014cddcf335cd35350f46521457f84b24bf5bc56",
+   "container_lfs_sha256": "7dc64a313e493fa0d5bce6888c4fe408297cbd39a930cc99e35653963c88221d",
+   "url": "https://huggingface.co/datasets/BaiqiL/GenAI-Bench/resolve/94e543b0801feade1419873335191de90b68d164/data/train-00000-of-00012.parquet"
+  },
+  "row": 30,
+  "column": "SDXL_Base",
+  "source_index": 30,
+  "prompt": "A man kneads dough on a table.",
+  "prompt_ratings": [
+   3,
+   5,
+   5
+  ],
+  "scale": "1–5, source ratings of prompt alignment",
+  "column_range": [
+   287458528,
+   299695407
+  ],
+  "footer": 10896,
+  "saved_as": "IMG094.jpg",
+  "sha256": "0c3ab511fed8d5968b820903dddc2fccd554b4969040fa52335928e1045174ac",
+  "selector": "G20"
+ },
+ "IMG095": {
+  "container": {
+   "dataset": "BaiqiL/GenAI-Bench",
+   "revision": "94e543b0801feade1419873335191de90b68d164",
+   "commit_utc": "2026-01-30T20:41:50.000Z",
+   "member": "data/train-00008-of-00012.parquet",
+   "container_bytes": 415969741,
+   "git_oid": "074f2f131384242449f71beb7877d943dec78d7e",
+   "container_lfs_sha256": "aff312018ab4560bbd04cc97aad8cb1d14fc35203c79fede97c544091e0595ab",
+   "url": "https://huggingface.co/datasets/BaiqiL/GenAI-Bench/resolve/94e543b0801feade1419873335191de90b68d164/data/train-00008-of-00012.parquet"
+  },
+  "row": 49,
+  "column": "SDXL_Base",
+  "source_index": 1117,
+  "prompt": "A bakery window displaying a cake with 'SWEETER DAYS AHEAD' piped in elegant frosting.",
+  "prompt_ratings": [
+   4,
+   3,
+   3
+  ],
+  "scale": "1–5, source ratings of prompt alignment",
+  "column_range": [
+   286002209,
+   299372846
+  ],
+  "footer": 10820,
+  "saved_as": "IMG095.jpg",
+  "sha256": "7df2cd528df244b7fd2ec87f5a4812c1e7a91a56b4abc042b06861e683602aec",
+  "selector": "G10"
+ },
+ "IMG098": {
+  "container": {
+   "dataset": "BaiqiL/GenAI-Bench",
+   "revision": "94e543b0801feade1419873335191de90b68d164",
+   "commit_utc": "2026-01-30T20:41:50.000Z",
+   "member": "data/train-00008-of-00012.parquet",
+   "container_bytes": 415969741,
+   "git_oid": "074f2f131384242449f71beb7877d943dec78d7e",
+   "container_lfs_sha256": "aff312018ab4560bbd04cc97aad8cb1d14fc35203c79fede97c544091e0595ab",
+   "url": "https://huggingface.co/datasets/BaiqiL/GenAI-Bench/resolve/94e543b0801feade1419873335191de90b68d164/data/train-00008-of-00012.parquet"
+  },
+  "row": 77,
+  "column": "DALLE_3",
+  "source_index": 1145,
+  "prompt": "A homemade jam jar with 'Spread the Love' on its label.",
+  "prompt_ratings": [
+   5,
+   5,
+   5
+  ],
+  "scale": "1–5, source ratings of prompt alignment",
+  "column_range": [
+   9132,
+   258438544
+  ],
+  "footer": 10820,
+  "saved_as": "IMG098.png",
+  "sha256": "611cf48f7aae51433a5005447fb3ff3fc6bd8342d24a3209b4620e07055cf15f",
+  "selector": "G8"
+ },
+ "IMG107": {
+  "row": {
+   "image_name": "4a6f99e7-ff76-4f8c-b807-91c37840567c.png",
+   "prompt": "My large collection of evening-wear shoes",
+   "part_id": 855,
+   "seed": 3222857215,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660007220
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000855.zip",
+  "range_bytes": [
+   131774346,
+   132020358
+  ],
+  "entry": {
+   "name": "4a6f99e7-ff76-4f8c-b807-91c37840567c.png",
+   "offset": 131774346,
+   "crc": 52144419,
+   "size": 245501,
+   "bytes": 245426,
+   "method": 8
+  },
+  "sha256": "aa709c55936a0326da5891f212578a1572a7b4349d322b0c08ddf7b4fc370f16",
+  "acquired": "2026-12-13T18:37:11.826735+00:00",
+  "saved_as": "IMG107.png",
+  "selector": "s107-1"
+ },
+ "IMG108": {
+  "row": {
+   "image_name": "35763388-e145-4fa0-8f18-a334528daa34.png",
+   "prompt": "futuristic menswear street fashion ",
+   "part_id": 1683,
+   "seed": 3820944283,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660420500
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001683.zip",
+  "range_bytes": [
+   80133345,
+   80503894
+  ],
+  "entry": {
+   "name": "35763388-e145-4fa0-8f18-a334528daa34.png",
+   "offset": 80133345,
+   "crc": 1618696144,
+   "size": 370038,
+   "bytes": 369945,
+   "method": 8
+  },
+  "sha256": "01b00b1a5c4c0887e1ebe4f0a7deb119a9aa6ed63c9ad7dd44eaabf765997f70",
+  "acquired": "2026-12-13T18:33:52.531002+00:00",
+  "saved_as": "IMG108.png",
+  "selector": "108-12"
+ },
+ "IMG119": {
+  "row": {
+   "image_name": "097425b9-f232-4764-ac24-fb5072b6ffb3.png",
+   "prompt": "mobile app to count calories",
+   "part_id": 210,
+   "seed": 3990983388,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 1024,
+   "unix_s": 1660134000
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000210.zip",
+  "range_bytes": [
+   60271651,
+   61290604
+  ],
+  "entry": {
+   "name": "097425b9-f232-4764-ac24-fb5072b6ffb3.png",
+   "offset": 60271651,
+   "crc": 3028153211,
+   "size": 1018442,
+   "bytes": 1018562,
+   "method": 8
+  },
+  "sha256": "a7b034686d6bd2878ac7c9fae539813513299f6dba99385a846499d2e12e1b9e",
+  "acquired": "2026-12-13T18:37:13.469380+00:00",
+  "saved_as": "IMG119.png",
+  "selector": "s119-2"
+ },
+ "IMG126": {
+  "row": {
+   "image_name": "c48cd720-59e6-40a0-a47c-53c6495b3eb2.png",
+   "prompt": "photograph of cat running through the shallow waves at the beach, high quality, hd, flickr, sharp focus, cinematic lighting, rim lighting, enhanced colors",
+   "part_id": 1066,
+   "seed": 2974052351,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659960000
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001066.zip",
+  "range_bytes": [
+   303247509,
+   303718403
+  ],
+  "entry": {
+   "name": "c48cd720-59e6-40a0-a47c-53c6495b3eb2.png",
+   "offset": 303247509,
+   "crc": 2670595762,
+   "size": 470383,
+   "bytes": 470272,
+   "method": 8
+  },
+  "sha256": "62073990b63ae65d43d8b8806faeac8a66f2d91a763461c842d2a97fb31d366f",
+  "acquired": "2026-12-13T18:39:13.548467+00:00",
+  "saved_as": "IMG126.png",
+  "selector": "s126-127"
+ },
+ "IMG144": {
+  "container": {
+   "dataset": "BaiqiL/GenAI-Bench",
+   "revision": "94e543b0801feade1419873335191de90b68d164",
+   "commit_utc": "2026-01-30T20:41:50.000Z",
+   "member": "data/train-00008-of-00012.parquet",
+   "container_bytes": 415969741,
+   "git_oid": "074f2f131384242449f71beb7877d943dec78d7e",
+   "container_lfs_sha256": "aff312018ab4560bbd04cc97aad8cb1d14fc35203c79fede97c544091e0595ab",
+   "url": "https://huggingface.co/datasets/BaiqiL/GenAI-Bench/resolve/94e543b0801feade1419873335191de90b68d164/data/train-00008-of-00012.parquet"
+  },
+  "row": 57,
+  "column": "DALLE_3",
+  "source_index": 1125,
+  "prompt": "A hand-drawn map in an old book, marking a trail labeled 'Path to Hidden Treasures.'",
+  "prompt_ratings": [
+   5,
+   5,
+   5
+  ],
+  "scale": "1–5, source ratings of prompt alignment",
+  "column_range": [
+   9132,
+   258438544
+  ],
+  "footer": 10820,
+  "saved_as": "IMG144.png",
+  "sha256": "b3e8b3e361999bb9311a7f22f39b0e070519f09b48f0dc4cf31305c04b85e366",
+  "selector": "G3"
+ },
+ "IMG171": {
+  "row": {
+   "image_name": "ffdd47fa-bed6-4ce0-a562-4e4416c06010.png",
+   "prompt": "metallic surface, brushed metal, reflections, scratches, industrial, polished, waxed, satin, shiny, textures, ultra realistic, extreme detail, repeating pattern ",
+   "part_id": 272,
+   "seed": 427523756,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660396140
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000272.zip",
+  "range_bytes": [
+   172559396,
+   173027212
+  ],
+  "entry": {
+   "name": "ffdd47fa-bed6-4ce0-a562-4e4416c06010.png",
+   "offset": 172559396,
+   "crc": 1117202427,
+   "size": 467305,
+   "bytes": 467265,
+   "method": 8
+  },
+  "sha256": "cc9c47f4f576bbe7689545e76b41f39b827ae4b066e69a40e98a670dd8340deb",
+  "acquired": "2026-12-13T18:39:15.059766+00:00",
+  "saved_as": "IMG171.png",
+  "selector": "s171-17"
+ },
+ "IMG174": {
+  "container": {
+   "dataset": "BaiqiL/GenAI-Bench",
+   "revision": "94e543b0801feade1419873335191de90b68d164",
+   "commit_utc": "2026-01-30T20:41:50.000Z",
+   "member": "data/train-00007-of-00012.parquet",
+   "container_bytes": 397213458,
+   "git_oid": "8ab89349ddaf17fae65113cb7c46bc85c2bb562a",
+   "container_lfs_sha256": "50cf042a7c494630200fcfc376c6ae70c83505282d01d80d0841b2fea63b0980",
+   "url": "https://huggingface.co/datasets/BaiqiL/GenAI-Bench/resolve/94e543b0801feade1419873335191de90b68d164/data/train-00007-of-00012.parquet"
+  },
+  "row": 75,
+  "column": "SDXL_2_1",
+  "source_index": 1010,
+  "prompt": "Sunlight filtering through the linen curtains, casting a warm glow on the ceramic coffee mug.",
+  "prompt_ratings": [
+   4,
+   3,
+   5
+  ],
+  "scale": "1–5, source ratings of prompt alignment",
+  "column_range": [
+   273604414,
+   283182653
+  ],
+  "footer": 10845,
+  "saved_as": "IMG174.jpg",
+  "sha256": "b28d76ea796759b73df8e5beda7f163d8303a51251e290e6db2578d7966e406e",
+  "selector": "G16"
+ },
+ "VID004": {
+  "meta": {
+   "prompt": "A man picks up his phone, answers the call, and begins talking with a smile.",
+   "scores": [
+    4,
+    4,
+    5
+   ],
+   "model": [
+    "wanx21_1_3b"
+   ],
+   "file": "vf2n.part"
+  },
+  "zip": "videos_27k_1.zip",
+  "member": "000155_v.mp4",
+  "central_entry": [
+   0,
+   8,
+   8439518,
+   8438078,
+   3256205821
+  ],
+  "sha256": "ab02b19efaffc69102e09c6630e6dd7f6d22db25880e2e1529da05d16801e7ee",
+  "url": "https://huggingface.co/datasets/TIGER-Lab/VideoFeedback2/resolve/99b9935b00a205756c25b0555f2dcdc071281327/videos_27k_1.zip",
+  "bytes": 8438078,
+  "utc": "2026-12-13T18:28:48.939651+00:00",
+  "container": {
+   "dataset": "TIGER-Lab/VideoFeedback2",
+   "revision": "99b9935b00a205756c25b0555f2dcdc071281327",
+   "commit_utc": "2025-12-08T08:06:54.000Z",
+   "member": "videos_27k_1.zip",
+   "container_bytes": 6679784978,
+   "git_oid": "003285f37d531b97a5e7378d37818c2daa62fedf",
+   "container_lfs_sha256": "91de7514cf070447962ed493116bf84c696ef1f526b04091678f9dbfb99e1c1a",
+   "url": "https://huggingface.co/datasets/TIGER-Lab/VideoFeedback2/resolve/99b9935b00a205756c25b0555f2dcdc071281327/videos_27k_1.zip"
+  },
+  "annotation": {
+   "dataset": "TIGER-Lab/VideoFeedback2",
+   "revision": "99b9935b00a205756c25b0555f2dcdc071281327",
+   "commit_utc": "2025-12-08T08:06:54.000Z",
+   "member": "data_27k_train_SFT_no_CoT.json",
+   "container_bytes": 62042838,
+   "git_oid": "b73e36f0600efe13e2d6eadeee8b72f3d67db7ed",
+   "container_lfs_sha256": "16ca73bbc463057fa90d2fcc7ffd8c008bc2aa6c4c97135789eb22980ac65ae9",
+   "url": "https://huggingface.co/datasets/TIGER-Lab/VideoFeedback2/resolve/99b9935b00a205756c25b0555f2dcdc071281327/data_27k_train_SFT_no_CoT.json"
+  },
+  "model_key": {
+   "id": "003887_v",
+   "url": "https://molar-public.oss-cn-hangzhou.aliyuncs.com/VideoScore/3500_3999/wanx21_1_3b/003887_v.mp4"
+  },
+  "screen": {
+   "sha256": "5b3a21d51d789500add321383ea1afd3a00453e44294dac3adebd150436037c7",
+   "shared": 0,
+   "index_size": 1672243
+  },
+  "saved_as": "VID004.mp4",
+  "selector": "000155_v"
+ },
+ "VID013": {
+  "meta": {
+   "prompt": "Two men are having a friendly conversation in a spacious, well-lit room. One man, wearing glasses and a red sweater, is explaining something to the other, dressed in a black leather jacket and jeans. They stand near a large red amplifier, which is the focal point of the scene. The background features industrial-style shelves, hinting at a music or audio-related environment. The camera captures both men and the amplifier in a clear, medium shot, emphasizing their interaction and the setting.",
+   "scores": [
+    5,
+    5,
+    5
+   ],
+   "model": [
+    "stepvideo_t2v",
+    "stepvideo_t2v_low_vram"
+   ],
+   "file": "vf2b.part"
+  },
+  "zip": "videos_27k_2.zip",
+  "member": "004758_y.mp4",
+  "central_entry": [
+   2746608549,
+   8,
+   4737699,
+   4737318,
+   941708293
+  ],
+  "sha256": "81c85cfa11998680d5d0fcdcb5750c73c2c3425de4f9c40b82ea292539ea0250",
+  "url": "https://huggingface.co/datasets/TIGER-Lab/VideoFeedback2/resolve/99b9935b00a205756c25b0555f2dcdc071281327/videos_27k_2.zip",
+  "bytes": 4737318,
+  "utc": "2026-12-13T18:29:44.591765+00:00",
+  "container": {
+   "dataset": "TIGER-Lab/VideoFeedback2",
+   "revision": "99b9935b00a205756c25b0555f2dcdc071281327",
+   "commit_utc": "2025-12-08T08:06:54.000Z",
+   "member": "videos_27k_2.zip",
+   "container_bytes": 6643987180,
+   "git_oid": "7306036b7b28bc5eea042d8113083d27c9a48662",
+   "container_lfs_sha256": "9d9f5be77a395eb31eeb61afef55d06aea393fc79ca74cd2f0018d753f65dda5",
+   "url": "https://huggingface.co/datasets/TIGER-Lab/VideoFeedback2/resolve/99b9935b00a205756c25b0555f2dcdc071281327/videos_27k_2.zip"
+  },
+  "annotation": {
+   "dataset": "TIGER-Lab/VideoFeedback2",
+   "revision": "99b9935b00a205756c25b0555f2dcdc071281327",
+   "commit_utc": "2025-12-08T08:06:54.000Z",
+   "member": "data_27k_train_SFT_no_CoT.json",
+   "container_bytes": 62042838,
+   "git_oid": "b73e36f0600efe13e2d6eadeee8b72f3d67db7ed",
+   "container_lfs_sha256": "16ca73bbc463057fa90d2fcc7ffd8c008bc2aa6c4c97135789eb22980ac65ae9",
+   "url": "https://huggingface.co/datasets/TIGER-Lab/VideoFeedback2/resolve/99b9935b00a205756c25b0555f2dcdc071281327/data_27k_train_SFT_no_CoT.json"
+  },
+  "model_key": {
+   "id": "004597_y",
+   "url": "https://molar-public.oss-cn-hangzhou.aliyuncs.com/VideoScore/4500_4999/stepvideo_t2v_low_vram/004597_y.mp4"
+  },
+  "phrase_review": {
+   "index": 693745,
+   "longest": 8,
+   "similarity": 0.151,
+   "source_tokens": 89,
+   "candidate_tokens": 83
+  },
+  "screen": {
+   "sha256": "4b92e79dbb0364e8e07bfa56142d4be87d0dc9927237de6fc7785eab55908dda",
+   "identical": false,
+   "original_hash": "fd398c6c5bfa503203d686ffd92411c99890dc0e19c4bd86b181187e3e214205",
+   "row": 693745,
+   "shared": 4,
+   "from_count": 79,
+   "index_size": 1672243
+  },
+  "saved_as": "VID013.mp4",
+  "selector": "004758_y"
+ },
+ "VID014": {
+  "meta": {
+   "prompt": "A woman carefully wraps a colorful gift, ties a neat bow on top, and then smiles as she hands it to her friend.",
+   "scores": [
+    5,
+    3,
+    4
+   ],
+   "model": [
+    "stepvideo_t2v",
+    "stepvideo_t2v_low_vram"
+   ],
+   "file": "vf2n.part"
+  },
+  "zip": "videos_27k_1.zip",
+  "member": "004098_y.mp4",
+  "central_entry": [
+   1133941598,
+   8,
+   5169780,
+   5169315,
+   1761642205
+  ],
+  "sha256": "f02b86a247187c16284894748425b3802eca457c7aa64e778286985eed602c4e",
+  "url": "https://huggingface.co/datasets/TIGER-Lab/VideoFeedback2/resolve/99b9935b00a205756c25b0555f2dcdc071281327/videos_27k_1.zip",
+  "bytes": 5169315,
+  "utc": "2026-12-13T18:29:43.853082+00:00",
+  "container": {
+   "dataset": "TIGER-Lab/VideoFeedback2",
+   "revision": "99b9935b00a205756c25b0555f2dcdc071281327",
+   "commit_utc": "2025-12-08T08:06:54.000Z",
+   "member": "videos_27k_1.zip",
+   "container_bytes": 6679784978,
+   "git_oid": "003285f37d531b97a5e7378d37818c2daa62fedf",
+   "container_lfs_sha256": "91de7514cf070447962ed493116bf84c696ef1f526b04091678f9dbfb99e1c1a",
+   "url": "https://huggingface.co/datasets/TIGER-Lab/VideoFeedback2/resolve/99b9935b00a205756c25b0555f2dcdc071281327/videos_27k_1.zip"
+  },
+  "annotation": {
+   "dataset": "TIGER-Lab/VideoFeedback2",
+   "revision": "99b9935b00a205756c25b0555f2dcdc071281327",
+   "commit_utc": "2025-12-08T08:06:54.000Z",
+   "member": "data_27k_train_SFT_no_CoT.json",
+   "container_bytes": 62042838,
+   "git_oid": "b73e36f0600efe13e2d6eadeee8b72f3d67db7ed",
+   "container_lfs_sha256": "16ca73bbc463057fa90d2fcc7ffd8c008bc2aa6c4c97135789eb22980ac65ae9",
+   "url": "https://huggingface.co/datasets/TIGER-Lab/VideoFeedback2/resolve/99b9935b00a205756c25b0555f2dcdc071281327/data_27k_train_SFT_no_CoT.json"
+  },
+  "model_key": {
+   "id": "004597_y",
+   "url": "https://molar-public.oss-cn-hangzhou.aliyuncs.com/VideoScore/4500_4999/stepvideo_t2v_low_vram/004597_y.mp4"
+  },
+  "screen": {
+   "sha256": "0b56a03c1680c7746d02773a37d73aa7e4537372b28cc31ef6e364841bd28350",
+   "shared": 0,
+   "index_size": 1672243
+  },
+  "saved_as": "VID014.mp4",
+  "selector": "004098_y"
+ },
+ "VID021": {
+  "meta": {
+   "prompt": "A robot dancing in a futuristic cityscape.",
+   "model": "Gen2",
+   "scores": [
+    3,
+    5,
+    5
+   ],
+   "file": "genai_video.json",
+   "id": "00342"
+  },
+  "zip": "Gen2.zip",
+  "member": "Gen2/00342.mp4",
+  "central_entry": [
+   1339809097,
+   8,
+   2710244,
+   2710899,
+   4223379644
+  ],
+  "sha256": "45f0983c6e011edc0fd7baa5ed820617607bdbced03673687a05463f46e397c4",
+  "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/Gen2.zip",
+  "bytes": 2710899,
+  "utc": "2026-12-13T18:46:46.349503+00:00",
+  "container": {
+   "dataset": "zhiqiulin/GenAI-Bench-800",
+   "revision": "22bb97341224f58e0b080111b9c2f775999ffdaa",
+   "commit_utc": "2024-04-14T07:59:02.000Z",
+   "member": "Gen2.zip",
+   "container_bytes": 2134968876,
+   "git_oid": "03798e70feb94c81400a0dbe1d5dea36f1b66a3e",
+   "container_lfs_sha256": "0c812569e4ef6b44945167a53d1d0300a89559fb0206ecb4eb2c18e8951e097a",
+   "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/Gen2.zip"
+  },
+  "annotation": {
+   "dataset": "zhiqiulin/GenAI-Bench-800",
+   "revision": "22bb97341224f58e0b080111b9c2f775999ffdaa",
+   "commit_utc": "2024-04-14T07:59:02.000Z",
+   "member": "genai_video.json",
+   "container_bytes": 512527,
+   "git_oid": "611378f30e306036c78fdec7ba91bc258ea8f3c0",
+   "container_lfs_sha256": null,
+   "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/genai_video.json"
+  },
+  "saved_as": "VID021.mp4",
+  "selector": "B1_342"
+ },
+ "VID022": {
+  "meta": {
+   "prompt": "A butterfly perched on a wildflower in a meadow.",
+   "model": "Gen2",
+   "scores": [
+    5,
+    5,
+    5
+   ],
+   "file": "genai_video.json",
+   "id": "00060"
+  },
+  "zip": "Gen2.zip",
+  "member": "Gen2/00060.mp4",
+  "central_entry": [
+   517951370,
+   8,
+   2033170,
+   2033869,
+   2323622959
+  ],
+  "sha256": "31bedad73b79317dd45df9d24bc6fd86cbde9cde5ea0b75c9e4b1f1bf7d38032",
+  "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/Gen2.zip",
+  "bytes": 2033869,
+  "utc": "2026-12-13T18:46:42.603007+00:00",
+  "container": {
+   "dataset": "zhiqiulin/GenAI-Bench-800",
+   "revision": "22bb97341224f58e0b080111b9c2f775999ffdaa",
+   "commit_utc": "2024-04-14T07:59:02.000Z",
+   "member": "Gen2.zip",
+   "container_bytes": 2134968876,
+   "git_oid": "03798e70feb94c81400a0dbe1d5dea36f1b66a3e",
+   "container_lfs_sha256": "0c812569e4ef6b44945167a53d1d0300a89559fb0206ecb4eb2c18e8951e097a",
+   "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/Gen2.zip"
+  },
+  "annotation": {
+   "dataset": "zhiqiulin/GenAI-Bench-800",
+   "revision": "22bb97341224f58e0b080111b9c2f775999ffdaa",
+   "commit_utc": "2024-04-14T07:59:02.000Z",
+   "member": "genai_video.json",
+   "container_bytes": 512527,
+   "git_oid": "611378f30e306036c78fdec7ba91bc258ea8f3c0",
+   "container_lfs_sha256": null,
+   "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/genai_video.json"
+  },
+  "saved_as": "VID022.mp4",
+  "selector": "B1_60"
+ },
+ "VID024": {
+  "meta": {
+   "prompt": "A man kneads dough on a table.",
+   "model": "Floor33",
+   "scores": [
+    3,
+    5,
+    5
+   ],
+   "file": "genai_video.json",
+   "id": "00031"
+  },
+  "zip": "Floor33.zip",
+  "member": "Floor33/00031.mp4",
+  "central_entry": [
+   1030270172,
+   8,
+   1930796,
+   1931022,
+   3650657327
+  ],
+  "sha256": "8edd06160c49e3c7a6def5fbe8fca4088e73aea9f86bac569e2d32cd29e53323",
+  "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/Floor33.zip",
+  "bytes": 1931022,
+  "utc": "2026-12-13T18:50:06.048476+00:00",
+  "container": {
+   "dataset": "zhiqiulin/GenAI-Bench-800",
+   "revision": "22bb97341224f58e0b080111b9c2f775999ffdaa",
+   "commit_utc": "2024-04-14T07:59:02.000Z",
+   "member": "Floor33.zip",
+   "container_bytes": 1876086310,
+   "git_oid": "448b226b970cb3a06cefadb4ac3735231a22bcff",
+   "container_lfs_sha256": "b98b33a15ed1ec6a73ae2e94ff99574a176e120afe336b13c59737adde48a794",
+   "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/Floor33.zip"
+  },
+  "annotation": {
+   "dataset": "zhiqiulin/GenAI-Bench-800",
+   "revision": "22bb97341224f58e0b080111b9c2f775999ffdaa",
+   "commit_utc": "2024-04-14T07:59:02.000Z",
+   "member": "genai_video.json",
+   "container_bytes": 512527,
+   "git_oid": "611378f30e306036c78fdec7ba91bc258ea8f3c0",
+   "container_lfs_sha256": null,
+   "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/genai_video.json"
+  },
+  "saved_as": "VID024.mp4",
+  "selector": "B0_31"
+ },
+ "VID027": {
+  "meta": {
+   "prompt": "A village covered in snow, illuminated by the northern lights.",
+   "model": "Gen2",
+   "scores": [
+    3,
+    5,
+    5
+   ],
+   "file": "genai_video.json",
+   "id": "00053"
+  },
+  "zip": "Gen2.zip",
+  "member": "Gen2/00053.mp4",
+  "central_entry": [
+   1811610506,
+   8,
+   3244055,
+   3244646,
+   178091252
+  ],
+  "sha256": "1d40d88e524528a8a792156dfdf0f7975ee6c426141d5a21bf502df540c68487",
+  "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/Gen2.zip",
+  "bytes": 3244646,
+  "utc": "2026-12-13T18:46:42.040928+00:00",
+  "container": {
+   "dataset": "zhiqiulin/GenAI-Bench-800",
+   "revision": "22bb97341224f58e0b080111b9c2f775999ffdaa",
+   "commit_utc": "2024-04-14T07:59:02.000Z",
+   "member": "Gen2.zip",
+   "container_bytes": 2134968876,
+   "git_oid": "03798e70feb94c81400a0dbe1d5dea36f1b66a3e",
+   "container_lfs_sha256": "0c812569e4ef6b44945167a53d1d0300a89559fb0206ecb4eb2c18e8951e097a",
+   "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/Gen2.zip"
+  },
+  "annotation": {
+   "dataset": "zhiqiulin/GenAI-Bench-800",
+   "revision": "22bb97341224f58e0b080111b9c2f775999ffdaa",
+   "commit_utc": "2024-04-14T07:59:02.000Z",
+   "member": "genai_video.json",
+   "container_bytes": 512527,
+   "git_oid": "611378f30e306036c78fdec7ba91bc258ea8f3c0",
+   "container_lfs_sha256": null,
+   "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/genai_video.json"
+  },
+  "saved_as": "VID027.mp4",
+  "selector": "B1_53"
+ },
+ "VID032": {
+  "meta": {
+   "prompt": "A dancer in a flowing dress spinning in a spotlight.",
+   "model": "Floor33",
+   "scores": [
+    5,
+    5,
+    4
+   ],
+   "file": "genai_video.json",
+   "id": "00313"
+  },
+  "zip": "Floor33.zip",
+  "member": "Floor33/00313.mp4",
+  "central_entry": [
+   61904581,
+   8,
+   2743522,
+   2743636,
+   3839810187
+  ],
+  "sha256": "d51f4b99ac0d01143340e002bfdc06f87cc97873c35fbdb0447696eb3ceaf257",
+  "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/Floor33.zip",
+  "bytes": 2743636,
+  "utc": "2026-12-13T18:50:07.230099+00:00",
+  "container": {
+   "dataset": "zhiqiulin/GenAI-Bench-800",
+   "revision": "22bb97341224f58e0b080111b9c2f775999ffdaa",
+   "commit_utc": "2024-04-14T07:59:02.000Z",
+   "member": "Floor33.zip",
+   "container_bytes": 1876086310,
+   "git_oid": "448b226b970cb3a06cefadb4ac3735231a22bcff",
+   "container_lfs_sha256": "b98b33a15ed1ec6a73ae2e94ff99574a176e120afe336b13c59737adde48a794",
+   "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/Floor33.zip"
+  },
+  "annotation": {
+   "dataset": "zhiqiulin/GenAI-Bench-800",
+   "revision": "22bb97341224f58e0b080111b9c2f775999ffdaa",
+   "commit_utc": "2024-04-14T07:59:02.000Z",
+   "member": "genai_video.json",
+   "container_bytes": 512527,
+   "git_oid": "611378f30e306036c78fdec7ba91bc258ea8f3c0",
+   "container_lfs_sha256": null,
+   "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/resolve/22bb97341224f58e0b080111b9c2f775999ffdaa/genai_video.json"
+  },
+  "saved_as": "VID032.mp4",
+  "selector": "B0_313"
+ },
+ "CMP16A": {
+  "row": {
+   "image_name": "66ce3487-4c99-4353-8f79-aca1238f4a79.png",
+   "prompt": "Liminal space in outer space, pattern",
+   "part_id": 1430,
+   "seed": 3822627839,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659935700
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001430.zip",
+  "range_bytes": [
+   528278032,
+   528931486
+  ],
+  "entry": {
+   "name": "66ce3487-4c99-4353-8f79-aca1238f4a79.png",
+   "offset": 528278032,
+   "crc": 4118057640,
+   "size": 652943,
+   "bytes": 652743,
+   "method": 8
+  },
+  "sha256": "d4be577e00b923ef6aae22f4730c6ae399ec19241e0abac10920f33f355c09e9",
+  "acquired": "2026-12-13T18:33:40.026758+00:00",
+  "saved_as": "CMP16A.png",
+  "selector": "c16-0A"
+ },
+ "CMP18A": {
+  "row": {
+   "image_name": "d79c573e-1fd9-4b70-b5b9-5494190d1828.png",
+   "prompt": "product photography of red longdrink with straw, vintage airbrush art, centered, desaturated, features on pixiv, trending on artstation ",
+   "part_id": 1444,
+   "seed": 3259164384,
+   "step": 50,
+   "cfg": 6.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660748280
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001444.zip",
+  "range_bytes": [
+   691686366,
+   692123332
+  ],
+  "entry": {
+   "name": "d79c573e-1fd9-4b70-b5b9-5494190d1828.png",
+   "offset": 691686366,
+   "crc": 454521914,
+   "size": 436455,
+   "bytes": 437674,
+   "method": 8
+  },
+  "sha256": "a9e3757f76ffefd4ca555fcac1ed628c1baefb75eab0ff036f239a368a3b8084",
+  "acquired": "2026-12-13T18:33:43.457831+00:00",
+  "saved_as": "CMP18A.png",
+  "selector": "c18-11A"
+ },
+ "CMP23A": {
+  "row": {
+   "image_name": "dd5006aa-624a-4a30-b10f-008455b6b71b.png",
+   "prompt": "a forest of alien plants, award winning concept art, colorful, vibrant, from a science fiction book cover, trending on artstation ",
+   "part_id": 188,
+   "seed": 1,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 704,
+   "height": 512,
+   "unix_s": 1660777140
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000188.zip",
+  "range_bytes": [
+   342453896,
+   343144134
+  ],
+  "entry": {
+   "name": "dd5006aa-624a-4a30-b10f-008455b6b71b.png",
+   "offset": 342453896,
+   "crc": 801388002,
+   "size": 689727,
+   "bytes": 689512,
+   "method": 8
+  },
+  "sha256": "03b4df2b10bd2cfc4a45c9a396c2ff4d3fadf6b075661c6572ac7896bb470ab8",
+  "acquired": "2026-12-13T18:37:05.964730+00:00",
+  "saved_as": "CMP23A.png",
+  "selector": "sc23-0A"
+ },
+ "CMP26A": {
+  "row": {
+   "image_name": "231265fe-6aac-4663-85e7-d908322550c2.png",
+   "prompt": "full portrait of a post modern hybrid fashion model with an exuberant organic helmet, colorful, octane render, vray, detailed, halftoned, editorial illustration, matte print, grainy light, ( ( dither ) ), risograph, high contrast, screen print, grainy texture ",
+   "part_id": 1880,
+   "seed": 1546852,
+   "step": 50,
+   "cfg": 15.0,
+   "sampler": 8,
+   "width": 832,
+   "height": 832,
+   "unix_s": 1660809120
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001880.zip",
+  "range_bytes": [
+   189093480,
+   190299245
+  ],
+  "entry": {
+   "name": "231265fe-6aac-4663-85e7-d908322550c2.png",
+   "offset": 189093480,
+   "crc": 2338122729,
+   "size": 1205254,
+   "bytes": 1205240,
+   "method": 8
+  },
+  "sha256": "df4d28be065dcd3a0564c94e7241a168e59b8ccbd256fc298508025c9e278126",
+  "acquired": "2026-12-13T18:37:05.955060+00:00",
+  "saved_as": "CMP26A.png",
+  "selector": "sc26-0A"
+ },
+ "CMP27A": {
+  "row": {
+   "image_name": "4c5bb5af-2a24-4f5b-a13f-d6270f2a721f.png",
+   "prompt": "woman made of organic matter, character design, octane render, volumetric lighting, cinematic, detailed, ornate, intricate detail ",
+   "part_id": 102,
+   "seed": 649607986,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660739280
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000102.zip",
+  "range_bytes": [
+   212243234,
+   212775316
+  ],
+  "entry": {
+   "name": "4c5bb5af-2a24-4f5b-a13f-d6270f2a721f.png",
+   "offset": 212243234,
+   "crc": 2854512005,
+   "size": 531571,
+   "bytes": 531430,
+   "method": 8
+  },
+  "sha256": "d1de41d81e0aec6d32770cc345ee8d7a01ee2c5029483d13fc5f691e2f7a77b3",
+  "acquired": "2026-12-13T18:37:07.531119+00:00",
+  "saved_as": "CMP27A.png",
+  "selector": "sc27-1A"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "session_utc": [
+  "2026-12-14T06:51:33.409258+00:00",
+  "2026-12-14T06:54:46.378944+00:00"
+ ],
+ "review_saved_utc": "2026-12-14T07:00:13.934311+00:00",
+ "reviewer": "Codex AI",
+ "method": "Individually chosen UI actions and direct listening by Codex AI to a single real Windows Narrator system output sample. Browser events corroborate focus and state. No independent human observer.",
+ "route": "en/academy/pa08/index.html#fieldwork-B13",
+ "browser": "Microsoft Edge 159.0.4402.55 · temporary profile, loopback",
+ "assistive_technology": "Windows Narrator 10.0.19041.1 (file version) · Windows 10 build 19045",
+ "observed_speech_language": "en",
+ "trace_sha256": "22e97c3cff01b1bbf57c91df6205f0148732acfce160da0889086584a9604180",
+ "script": "qa/reader_live.py edge",
+ "trace": "evidence/release8/reader-live-events.json",
+ "privacy": "One short system-output session approved by the owner. No microphone. No change to volume or mute. Narrator closed at the end. No loopback WAV in the package.",
+ "sample": {
+  "channels": 2,
+  "rate": 24000,
+  "bits": 16,
+  "wav_bytes": 1595440,
+  "pcm_duration_seconds": 16.618708333333334,
+  "wav_crc32": "2a02b132",
+  "notes": "PCM duration differs from elapsed desktop time. Match by sequence and spoken content, not by sample-accurate timing. Excerpts are listening notes."
+ },
+ "initial": "B13 was opened with the pointer. Its answer disclosure started closed.",
+ "input_offsets_ms": [
+  [
+   "Tab",
+   0
+  ],
+  [
+   "Enter",
+   6213
+  ],
+  [
+   "Shift+Tab",
+   11021
+  ],
+  [
+   "Enter",
+   17445
+  ]
+ ],
+ "observations": [
+  {
+   "event_index": 3,
+   "dom_utc": "2026-12-14T06:53:12.561957+00:00",
+   "input": "Tab",
+   "expected": "Region name and answer disclosure with context",
+   "heard": "Test your judgment … plus compare your answer … check the boundary before …",
+   "dom_event": "focusin",
+   "dom_state": null,
+   "assessment": "MATCH"
+  },
+  {
+   "event_index": 4,
+   "dom_utc": "2026-12-14T06:53:18.695986+00:00",
+   "input": "Enter",
+   "expected": "Contextual name of the activated answer",
+   "heard": "Compare your answer check the boundary before asking for a proof",
+   "dom_event": "toggle",
+   "dom_state": true,
+   "assessment": "MATCH"
+  },
+  {
+   "event_index": 7,
+   "dom_utc": "2026-12-14T06:53:23.630228+00:00",
+   "input": "Shift+Tab",
+   "expected": "Parent disclosure name, role and expanded state",
+   "heard": "Check the boundary before asking for a proof … disclosure triangle … expanded",
+   "dom_event": "focusin",
+   "dom_state": null,
+   "assessment": "MATCH"
+  },
+  {
+   "event_index": 8,
+   "dom_utc": "2026-12-14T06:53:29.891462+00:00",
+   "input": "Enter",
+   "expected": "Parent closes. Check any spoken ending separately.",
+   "heard": "Plus check the boundary before asking for a … [cut off]",
+   "dom_event": "toggle",
+   "dom_state": false,
+   "assessment": "INCONCLUSIVE_SPEECH_END"
+  }
+ ],
+ "limits": "English PA08 sample only. No confirmation of the final collapsed word, Indonesian speech, voice switching, every live region, human usability or WCAG certification. The plus sign is spoken before part of a label. It does not replace the descriptive name.",
+ "scope": "NEW-A11Y01 · manual screen reader spot tests. Separate from a human editorial review."
+}

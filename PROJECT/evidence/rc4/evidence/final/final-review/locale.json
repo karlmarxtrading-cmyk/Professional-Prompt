@@ -1,0 +1,20 @@
+{
+ "website_sha256": "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b",
+ "utc": "2026-12-13T19:05:12.409248+00:00",
+ "before": 11613,
+ "after": 10467,
+ "resolved": 1146,
+ "counts": {
+  "OPEN": 10467,
+  "LABEL_ONLY": 55,
+  "EXAMPLE_MARKER": 49,
+  "UNFINISHED_SOURCE": 14,
+  "MAPPED_LABEL": 67,
+  "NAV_ONLY": 83,
+  "MODULE_IMPORT": 73,
+  "LAYOUT_ONLY": 4,
+  "SAME_CITATION": 905,
+  "BIBLIOGRAPHY_HEADING": 40
+ },
+ "scope": "Narrow semantic and reference decisions only. No automatic acceptance of translations, code, examples, model claims or referenced studies."
+}

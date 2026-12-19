@@ -1,0 +1,602 @@
+{
+ "website_sha256": "28224e71dc96e326d95b8285cdb69b81caeb3c3edd4938b995d4f3a1704d94cd",
+ "time": "2026-12-13T20:18:22.613477+00:00",
+ "engine": "159.0.8154.6",
+ "opened": [
+  {
+   "locale": "id",
+   "method": "techniques/zeroshot",
+   "route": "PA02",
+   "text_sha": "31927de5ef73b0c70dbcbf3d8ea6edb9743050eafcce176b6c2a84a561eb4bec"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/fewshot",
+   "route": "PA06",
+   "text_sha": "c9771adbb03c6847e5fcb4289f68dbaf0d05866c6b6e7cf18d2d39b5c094fa46"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/activeprompt",
+   "route": "PA06",
+   "text_sha": "a6074a40f4770a5194dda7756b5225ae5096755a46e1f066f9dc7abe50d930bf"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/meta-prompting",
+   "route": "PA10",
+   "text_sha": "125607dc6cfd4039e5faf165213f89863b3a123867f7d6bbc78990a58b56da93"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/dsp",
+   "route": "PA11",
+   "text_sha": "99f255d52601bfcdacb5ef0d8fd6c42a5bdd79207329b7e3b7cae5af3eade4c4"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/ape",
+   "route": "PA10",
+   "text_sha": "76e2cd7dfcfe2954b74e46d2125a4e93109aef16ff2281c7100c5e4eaabfeb50"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/cot",
+   "route": "PA08",
+   "text_sha": "b696594843624236dca2220ef39575c3c462266cbc614fab220b4d1398a73e34"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/consistency",
+   "route": "PA15",
+   "text_sha": "b9ef4476637616f50c48c911315fc24efadbe7d6844a5200cf3b51b7ab05bc8c"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/pal",
+   "route": "PA08",
+   "text_sha": "d646e98f66489c95e3a674953dfb1c0da4d2b108083a9143aa7ab3f76da9be9b"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/tot",
+   "route": "PA08",
+   "text_sha": "0bded191786c4302afe46b59d5979fe49423bc9e14ac67da2575e61f3a27be63"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/graph",
+   "route": "PA13",
+   "text_sha": "91e115c11832a5e1a7d215e798c0a3bb4e7c811122b9ae84c58742ce8f8be7a6"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/knowledge",
+   "route": "PA07",
+   "text_sha": "f5f6e320c63f2ae083308f5353ce0d367f8d4dcab134e8213dda66d251851158"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/prompt_chaining",
+   "route": "PA11",
+   "text_sha": "f9feab5a71919477dd1fc72dccf2f010deb60dcc5653c33379f8508e28b18752"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/react",
+   "route": "PA12",
+   "text_sha": "fe0e3d13e49b45d0437db1ed20db4b61652e59b5a01802552d5f8f45c7599144"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/art",
+   "route": "PA12",
+   "text_sha": "b4134c271303de07220e54e1c2b4baeb9e208cdba5ef07c36d30a93fdedb9073"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/reflexion",
+   "route": "PA10",
+   "text_sha": "d7c6269d66f446640e7f9ee379ce7d49315ee06cfd12a646fd96801d56d20a5a"
+  },
+  {
+   "locale": "id",
+   "method": "agents/ai-workflows-vs-ai-agents",
+   "route": "PA12",
+   "text_sha": "8e49f4e24a47d4dbe4a90b086cbfc7bb248bfbbc3d30d2e8d5337b272e2d1c3b"
+  },
+  {
+   "locale": "id",
+   "method": "agents/function-calling",
+   "route": "PA05",
+   "text_sha": "12625b05906c6f3acbb12a9f6e374edfed9c03d120e98508459b679967c564c7"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/rag",
+   "route": "PA13",
+   "text_sha": "388f6ed315ea9056f74f8405b2b3f8087d8b40b7ade82ec8c02b744b2bb1c2ea"
+  },
+  {
+   "locale": "id",
+   "method": "research/rag-faithfulness",
+   "route": "PA07",
+   "text_sha": "c1f43e22c8c74fa5c2bb8431ac1d68f4107f805eba76c170cbb59c057df5a935"
+  },
+  {
+   "locale": "id",
+   "method": "research/llm-recall",
+   "route": "PA13",
+   "text_sha": "138746325b3fec9554b6fb1f162b14c15a17e305ba7a1d108e65c20122c02ca4"
+  },
+  {
+   "locale": "id",
+   "method": "applications/context-caching",
+   "route": "PA11",
+   "text_sha": "18973c3a62662e555d0dfc45d3956968d43d1a323c1ab68eb04e8ace4677baf4"
+  },
+  {
+   "locale": "id",
+   "method": "agents/context-engineering",
+   "route": "PA07",
+   "text_sha": "51c933ec9d90285cb0cef5b005e022c5d274168cb9262c95b15e53349c301767"
+  },
+  {
+   "locale": "id",
+   "method": "applications/synthetic_rag",
+   "route": "PA13",
+   "text_sha": "c73260cfd189562df5ffa6c46354e7e5ae9d6b89502b136e2cbec040a94dfb44"
+  },
+  {
+   "locale": "id",
+   "method": "techniques/multimodalcot",
+   "route": "PA29",
+   "text_sha": "02d6a5c0861d50e8b363ebee06adeef121f5415f02a136d50b4c196495bb404d"
+  },
+  {
+   "locale": "id",
+   "method": "guides/4o-image-generation",
+   "route": "PA25",
+   "text_sha": "4e63cdda60413b1450b59e715d7f2e81b1e31029239b556e7b50c0ae4ae9d26c"
+  },
+  {
+   "locale": "id",
+   "method": "models/sora",
+   "route": "PA33",
+   "text_sha": "15756cc09c530ad588d0a902b4683cd58319f74cefd83af23aa01106708dc1db"
+  },
+  {
+   "locale": "id",
+   "method": "applications/generating_textbooks",
+   "route": "PA28",
+   "text_sha": "00ce5e0bc8232d3a76b87c59ed6ef8a9c742a9501c90f43f6a6eccc8b65707cd"
+  },
+  {
+   "locale": "id",
+   "method": "applications/coding",
+   "route": "PA20",
+   "text_sha": "299648c8281807c52d694f708b2baf4ad4595cb4a665a63c41fe0f4b84ef4732"
+  },
+  {
+   "locale": "id",
+   "method": "applications/pf",
+   "route": "PA14",
+   "text_sha": "b6047f1556ad8deaae571b018fe7480ba56d7bf15e0dcca24fe2eed2fe2752c8"
+  },
+  {
+   "locale": "id",
+   "method": "risks/factuality",
+   "route": "PA09",
+   "text_sha": "8eb637fe0322fa7589b38f727f97cfc47adad4773540db43823edd58ace0a54f"
+  },
+  {
+   "locale": "id",
+   "method": "risks/biases",
+   "route": "PA15",
+   "text_sha": "b5102964e18ba382283a76df519b99a9b547278f683b4534466369c7395feff7"
+  },
+  {
+   "locale": "id",
+   "method": "risks/adversarial",
+   "route": "PA04",
+   "text_sha": "dbc050f190c549c1e34a2696ee34f11c0627b2715e3ddb5dc00e1e612a2e144e"
+  },
+  {
+   "locale": "id",
+   "method": "applications/workplace_casestudy",
+   "route": "PA06",
+   "text_sha": "d1b51baa012aea96491ea71a01359b8c4767455fcf58dcd11d3695d7a29d222c"
+  },
+  {
+   "locale": "id",
+   "method": "research/synthetic_data",
+   "route": "PA15",
+   "text_sha": "4460422095e54370edcc834790e6921a062b584dde020d07099f240f9fc6edfe"
+  },
+  {
+   "locale": "id",
+   "method": "guides/deep-research",
+   "route": "PA40",
+   "text_sha": "c873131a6a0fbbdee76ce52b8fa8281d72f3a76e649a9672857f0bc377e2d10c"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/zeroshot",
+   "route": "PA02",
+   "text_sha": "c432eb131658425305bf4afc8d8ee79b01c0bff8a0acb4b6d36d239749ed06a2"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/fewshot",
+   "route": "PA06",
+   "text_sha": "68ef76452e0eeca76a53dbe025aba83d4cd808bc84efa5c09f20a5916d7514a1"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/activeprompt",
+   "route": "PA06",
+   "text_sha": "a279b6bb2ee3d0a11c7d0a0d947a50e5fa35099f797d0fb26bce5a47a2b198cb"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/meta-prompting",
+   "route": "PA10",
+   "text_sha": "eb0d17559888a54afe7e7cc7e8fb394534e1dd1fd98aea21956e0cbc9b5ff58c"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/dsp",
+   "route": "PA11",
+   "text_sha": "0d00515d4d1135ce65d6d2a660f6cd5f746e6776cf21b9b927caaaceae4057c9"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/ape",
+   "route": "PA10",
+   "text_sha": "c18baa9d6fea680cf445409bd6452f7e1d7ea823bd3f05d795fc68f85d2d70a6"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/cot",
+   "route": "PA08",
+   "text_sha": "b8cd2b3ce756657fec2a89042c1b4bca99c449450a99dd0ebbd5da49eeea3731"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/consistency",
+   "route": "PA15",
+   "text_sha": "032d11dab89fe7fe11331ac0d1f663aa084ebb4878b77e011b089e9d9f545827"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/pal",
+   "route": "PA08",
+   "text_sha": "e86184a65a4e0b7f86606d1ae23c2e470fd24248837f4a62bfc6ba78e2214474"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/tot",
+   "route": "PA08",
+   "text_sha": "33796fee53401918b7ea7292a92eb0ea0aa03fca762bce566a7c6e1435808628"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/graph",
+   "route": "PA13",
+   "text_sha": "4f56ba5d6d1dd114ea347299577533308e464c39ebbbecdd5f182bad2d08cefe"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/knowledge",
+   "route": "PA07",
+   "text_sha": "03c366a4008e9173336386d68e7cebcab20017bbeb37ed67449d7c23693796b8"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/prompt_chaining",
+   "route": "PA11",
+   "text_sha": "824b0ea78130bc97c2000b0e3a0cf3010e10ff03efd4a7895b7c8e619756b741"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/react",
+   "route": "PA12",
+   "text_sha": "32f92ade0994d07ecd72e8d93ccad7f81c7408e99722478fe320b145d2466872"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/art",
+   "route": "PA12",
+   "text_sha": "78177d1c3bc4b6355c259591f1cab7abd6f1e9b472a86555af27ea7325ed1420"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/reflexion",
+   "route": "PA10",
+   "text_sha": "356e6b53ac820ded6bfcdd08c6da598a252411de2f32f7dd82c766a9e666d45b"
+  },
+  {
+   "locale": "en",
+   "method": "agents/ai-workflows-vs-ai-agents",
+   "route": "PA12",
+   "text_sha": "67463348209ca6b96e41dff1df503d2b10ef5bb652790d1da009d0ef1be4a12f"
+  },
+  {
+   "locale": "en",
+   "method": "agents/function-calling",
+   "route": "PA05",
+   "text_sha": "00143f9cc0a3f95962d379421a90398052fc262096a2b4db4553fce95519fe5a"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/rag",
+   "route": "PA13",
+   "text_sha": "be6d991b539f12595d73b27e5043b8e22561cf337a1c0114fcf4b971646a9ef5"
+  },
+  {
+   "locale": "en",
+   "method": "research/rag-faithfulness",
+   "route": "PA07",
+   "text_sha": "eda3d37b6856084414deb56fa76fc45ee05b7f583aa180763ca57bb72a830c9a"
+  },
+  {
+   "locale": "en",
+   "method": "research/llm-recall",
+   "route": "PA13",
+   "text_sha": "d96fe504b912d90df8dc0e8070f2fe0f4f40f43522f203746dbf186b56f11812"
+  },
+  {
+   "locale": "en",
+   "method": "applications/context-caching",
+   "route": "PA11",
+   "text_sha": "a0fbba341fef3827028700f5e92bdb8d5bae1001a0d74bce8ab2c369c113b981"
+  },
+  {
+   "locale": "en",
+   "method": "agents/context-engineering",
+   "route": "PA07",
+   "text_sha": "c1463cdb2cc427ed59e7bdb1deb081a300075ce21f8654e0a88331429c4ee8b6"
+  },
+  {
+   "locale": "en",
+   "method": "applications/synthetic_rag",
+   "route": "PA13",
+   "text_sha": "d8f6ee4a5cdf2ead2dca2bc5f83d2030f571e205c4ddde22fe690e4a16120318"
+  },
+  {
+   "locale": "en",
+   "method": "techniques/multimodalcot",
+   "route": "PA29",
+   "text_sha": "588b896b9d5f1ea4266de513f6fcf8dc58cfa08eac92050165c1c4ef1e353ee7"
+  },
+  {
+   "locale": "en",
+   "method": "guides/4o-image-generation",
+   "route": "PA25",
+   "text_sha": "30cb463b84f951f013c7e89738ee6395c452e880edd7b3732626c7bbeb84791c"
+  },
+  {
+   "locale": "en",
+   "method": "models/sora",
+   "route": "PA33",
+   "text_sha": "aa1e90488cfc291bdac2a9f8eb25c708ed796ba7e7e59d939059d5b1a6ce6dbb"
+  },
+  {
+   "locale": "en",
+   "method": "applications/generating_textbooks",
+   "route": "PA28",
+   "text_sha": "ccb344b9f22721ceb071a29126ef1c552482ba474490376371e8b52b37f7ceea"
+  },
+  {
+   "locale": "en",
+   "method": "applications/coding",
+   "route": "PA20",
+   "text_sha": "3101491a846e0fbdf3993740f98ae8e07e8e46a18fc83f6bd29d3baa96483651"
+  },
+  {
+   "locale": "en",
+   "method": "applications/pf",
+   "route": "PA14",
+   "text_sha": "b8b9b03c1abe143710587c2b6efd0c5e3e6acbb6c8d5015ab574eeb745d9d470"
+  },
+  {
+   "locale": "en",
+   "method": "risks/factuality",
+   "route": "PA09",
+   "text_sha": "3c8fe1b0ba4b31cc933c1fd630b4352c7ba31b5c90fdf4001955f74b25e267d1"
+  },
+  {
+   "locale": "en",
+   "method": "risks/biases",
+   "route": "PA15",
+   "text_sha": "67db180dc62d7e3c6a505cbae6b1f73e6faf295734a3f1115c59d0db5cfbdf19"
+  },
+  {
+   "locale": "en",
+   "method": "risks/adversarial",
+   "route": "PA04",
+   "text_sha": "eaf56bae7b7d85277ac2e86aeb09a235c35afe6163d0e1fe3bea0f4516db92d0"
+  },
+  {
+   "locale": "en",
+   "method": "applications/workplace_casestudy",
+   "route": "PA06",
+   "text_sha": "263b4e5724e49fb238a3dcc8238bcd93ddf91626c20a0bf591272ef46f29b44f"
+  },
+  {
+   "locale": "en",
+   "method": "research/synthetic_data",
+   "route": "PA15",
+   "text_sha": "bf4ab6a151ab7abbdf97e5d0341a5859f9a14cc3b26b01bd5209bb9e1b709b1a"
+  },
+  {
+   "locale": "en",
+   "method": "guides/deep-research",
+   "route": "PA40",
+   "text_sha": "45224baf726e0dd9e5e96717f60e831267ca27319db69b9b60919617bcd2e948"
+  }
+ ],
+ "states": [
+  {
+   "name": "Topik\n[TOPIK]",
+   "width": 320,
+   "lang": "id",
+   "theme": "light",
+   "topic_switch": true,
+   "literal_value_switch": true,
+   "violations": []
+  },
+  {
+   "name": "Topic\n[TOPIK]",
+   "width": 1280,
+   "lang": "en",
+   "theme": "dark",
+   "topic_switch": true,
+   "literal_value_switch": true,
+   "violations": []
+  },
+  {
+   "name": "Topic\n[TOPIK]",
+   "width": 390,
+   "lang": "en",
+   "theme": "light",
+   "topic_switch": true,
+   "literal_value_switch": true,
+   "violations": []
+  },
+  {
+   "name": "Topik\n[TOPIK]",
+   "width": 1024,
+   "lang": "id",
+   "theme": "dark",
+   "topic_switch": true,
+   "literal_value_switch": true,
+   "violations": []
+  }
+ ],
+ "empty_result": [
+  {
+   "lang": "id",
+   "theme": "light",
+   "text": "Tidak ada hasil. Hapus kata kunci atau pilih semua tujuan."
+  },
+  {
+   "lang": "en",
+   "theme": "dark",
+   "text": "No matches. Clear the search or select all goals."
+  },
+  {
+   "lang": "en",
+   "theme": "light",
+   "text": "No matches. Clear the search or select all goals."
+  },
+  {
+   "lang": "id",
+   "theme": "dark",
+   "text": "Tidak ada hasil. Hapus kata kunci atau pilih semua tujuan."
+  }
+ ],
+ "errors": [],
+ "external": [],
+ "no_js_locales": 2,
+ "snapshots": [
+  {
+   "view": "methods-id-light",
+   "hash": "4a472b72153e79d6f6e32be2394c1d6c5daa755c5913678939110f5f9272aaca"
+  },
+  {
+   "view": "fields-id-light",
+   "hash": "6305c12b781e096163bd3271799d8a52a95bc6de707145f4ed8feb87cbf4f49f"
+  },
+  {
+   "view": "404-id-light",
+   "hash": "1c8c1e00de20a7e1906008a5f8390c0d22e2adbf7614e4f8ae76c4300f467544"
+  },
+  {
+   "view": "methods-en-dark",
+   "hash": "6f79501c7106d813866773cc2a35ff1ad592508d9155ef8a9a8dd01797f0e934"
+  },
+  {
+   "view": "fields-en-dark",
+   "hash": "b3b58569b0cede98701695ff45b24c495343397c48af970eaeef6daf9fbfb3ea"
+  },
+  {
+   "view": "404-en-dark",
+   "hash": "7c2b39fa8fec57f7fea970e8875999ffc4a56af6d3380dcf0b828df745574201"
+  },
+  {
+   "view": "methods-en-light",
+   "hash": "f5791310e810f8744a657a2609fa842f3bd93d96d4b92362563b2f26835b7587"
+  },
+  {
+   "view": "fields-en-light",
+   "hash": "e7b5f63c2204ea5d2c65d97104e94f84f8aa32988d93f9f7913be918aeadbfa4"
+  },
+  {
+   "view": "404-en-light",
+   "hash": "81894e1c6a31f05174816018ed6e6eae6b2051d00b97a8248a9481b75d2d27f3"
+  },
+  {
+   "view": "methods-id-dark",
+   "hash": "984b8b6e09f01b48277ffa0073cf611fdd69c174ca68bffe49c53696dbdfe595"
+  },
+  {
+   "view": "fields-id-dark",
+   "hash": "a61c688f0496176b1a60a1b499b6257aaa0069bc388139963c0bb8a338958976"
+  },
+  {
+   "view": "404-id-dark",
+   "hash": "4b569e18edb69447fb70d2afa3cc640f4b23a04da6557a2e50d5850050c8c283"
+  }
+ ],
+ "ax": [
+  {
+   "k": "methods",
+   "lang": "id",
+   "theme": "light",
+   "sha": "ed28c93eee8a34bcef6a561393761d886de97902b6da550c8f1f6163fd6dc656"
+  },
+  {
+   "k": "404",
+   "lang": "id",
+   "theme": "light",
+   "sha": "86420232a6f10d2ef4ca0a57ac7b96ce8bca05bfd96f1d8ef6720f6d57f55a47"
+  },
+  {
+   "k": "methods",
+   "lang": "en",
+   "theme": "dark",
+   "sha": "09952db3547207d9f481b4404ef2abcef59956bba5f3fc100b7fa4d3ca745895"
+  },
+  {
+   "k": "404",
+   "lang": "en",
+   "theme": "dark",
+   "sha": "766d06da719da58b987348db1c6086f08bfe3601e38133ec44b404f8bcf3570b"
+  },
+  {
+   "k": "methods",
+   "lang": "en",
+   "theme": "light",
+   "sha": "09952db3547207d9f481b4404ef2abcef59956bba5f3fc100b7fa4d3ca745895"
+  },
+  {
+   "k": "404",
+   "lang": "en",
+   "theme": "light",
+   "sha": "766d06da719da58b987348db1c6086f08bfe3601e38133ec44b404f8bcf3570b"
+  },
+  {
+   "k": "methods",
+   "lang": "id",
+   "theme": "dark",
+   "sha": "ed28c93eee8a34bcef6a561393761d886de97902b6da550c8f1f6163fd6dc656"
+  },
+  {
+   "k": "404",
+   "lang": "id",
+   "theme": "dark",
+   "sha": "86420232a6f10d2ef4ca0a57ac7b96ce8bca05bfd96f1d8ef6720f6d57f55a47"
+  }
+ ]
+}

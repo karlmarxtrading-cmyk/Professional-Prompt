@@ -1,0 +1,61 @@
+﻿id,priority,criterion,evidence
+SRC01,P0,All 4 source SHA match,verify input log
+SRC02,P0,"All P001–P274 and B01–B12 present or documented restricted, original hashes preserved",reconciliation CSV
+SRC03,P0,All 25 chapters and seven stages source mapped,coverage JSON
+SRC04,P0,All 69 book pre blocks and 286 library pre blocks mapped,coverage JSON
+SRC05,P0,"All original headings, exercises/answers, tables, math and appendix mapped",block ledger + manual review
+SRC06,P0,All 127 GM seeds and duplicate aliases reconciled,GM coverage
+SRC07,P0,186 candidate paths plus other relevant prompt-bearing paths dispositioned,survey ledger
+SRC08,P0,Exact original text retained; no duplicate count inflation,hash and ID tests
+SRC09,P0,Errata distinct and explained,errata ledger
+VIS01,P0,"Logo, fonts, light tokens and shared component hierarchy match Jago",token diff + screenshots
+VIS02,P0,"Desktop, laptop, tablet, small mobile baseline side-by-side",screenshots
+VIS03,P0,Global dark palette derived and every archetype themed,screenshots + contrast
+VIS04,P0,Header and footer consistent all routes,browser tests
+VIS05,P0,"No clipping/overflow at 320,360,390,430,768,1024,1440,1920",layout metrics
+VIS06,P0,Manual design rubric signed; no generic redesign,design review with evidence
+LOC01,P0,All route pairs reachable and locale state preserved,route map and browser test
+LOC02,P0,All original lesson blocks have EN counterpart,localization inventory
+LOC03,P0,All published prompt metadata and translations localized,schema and review
+LOC04,P0,No untranslated UI/errors/alt/ARIA/print/404,key coverage + manual
+LOC05,P0,Copy original independent of selected locale,clipboard assertions
+LOC06,P0,Translation preserves code/math/placeholders and explicit output intent,parity checks
+FUN01,P0,"Global nav, active links, keyboard mobile menu",browser results
+FUN02,P0,Search exact ID and bilingual synonyms,query cases
+FUN03,P0,"Filters intersect, counts correct, pagination and reset",browser tests
+FUN04,P0,Copy multiline exact including non-ASCII; denied clipboard fallback honest,clipboard test
+FUN05,P0,Builder required fields and safe substitution,unit/browser tests
+FUN06,P0,"Favorites persist, remove/reset, storage unavailable fallback",browser tests
+FUN07,P0,"Lesson completion persists locally, next/prev correct",browser tests
+FUN08,P0,"Theme toggles persists, system preference honored",browser tests
+FUN09,P0,Language switch preserves corresponding route/query/hash,browser tests
+FUN10,P0,Detail displays accurate provenance and visual roles,data/browser tests
+FUN11,P0,Empty/no-media/error states useful,screenshots
+FUN12,P0,All labs deterministic known cases and edge cases,unit tests
+FUN13,P0,Practice workflow/capstone export and copy works,browser tests
+FUN14,P0,"No JS reading, navigation and manual copy",browser tests
+FUN15,P0,"No fake generation/registration, all CTAs work",manual + browser
+A11Y01,P0,No severe axe violations; investigate all,axe report
+A11Y02,P0,"Keyboard-only all controls, visible focus, no traps",manual log
+A11Y03,P0,Text contrast AA incl both themes and controls,contrast report
+A11Y04,P0,"Zoom 200%, 400% reflow, text size",screenshots
+A11Y05,P0,"Touch targets, alt text, reduced motion, accessible dialogs/live region",manual + tests
+A11Y06,P0,Print readable lesson/prompt no original anti-inspect restriction,print preview
+ENG01,P0,Build reproducible static without backend,commands + hash
+ENG02,P0,All local links/assets resolve case-sensitive,crawler
+ENG03,P0,No console/CSP/network errors normal flows,browser log
+ENG04,P0,"No external runtime requests, no secrets, no unsafe eval",network + scan
+ENG05,P0,LCP/CLS/transfer budget measured or documented actual failures,3-run lab report
+ENG06,P0,Chromium representative matrix,browser results
+ENG07,P0,Firefox representative matrix,browser results
+ENG08,P0,WebKit representative matrix or actual iOS verification,browser results
+ENG09,P0,"404 returns 404, nested route asset paths work",HTTP test
+ENG10,P0,No raw input archives in website root,tree scan
+ENG11,P0,ZIP CRC and full SHA manifest verify,packaging log
+MED01,P0,Each output/reference matched to exact source and hash,media ledger
+MED02,P0,"Missing output explicitly labeled, no invented asset",manual review
+MED03,P0,All media in public build rights cleared or excluded,rights ledger
+MED04,P0,Caption/claims/likeness review if videos retained,review or exclusion evidence
+PUB01,PUBLIC_LAUNCH,Verified host/domain and deployment authorized,owner and HTTP evidence
+PUB02,PUBLIC_LAUNCH,Rights/brand/caption approval and indexing decision,owner signoff
+PUB03,PUBLIC_LAUNCH,"Production MIME, HTTPS, 404 and Range where applicable",live host check

@@ -1,0 +1,18 @@
+{
+ "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+ "started": "2026-12-14T05:36:21.962802+00:00",
+ "ended": "2026-12-14T05:42:29.473647+00:00",
+ "application": "Microsoft Edge, temporary test profile",
+ "reader": "Windows Narrator",
+ "route": "PA08/en#fieldwork-B13",
+ "events": 3,
+ "observed": [
+  "The desktop accessibility tree exposed a disclosure named Check the boundary before asking for a proof. Opening registered in the browser before Narrator startup.",
+  "Narrator process started, keyboard changes dialog and Narrator Home observed. The test browser session ended before a speech and action pair could be confirmed.",
+  "The test Narrator window was closed. No microphone or unrelated desktop audio was collected."
+ ],
+ "spoken_output": null,
+ "manual_confirmation": false,
+ "status": "BLOCKED",
+ "trace": "evidence/release8/reader-events.json"
+}

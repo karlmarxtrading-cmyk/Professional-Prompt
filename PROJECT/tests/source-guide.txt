@@ -1,0 +1,134 @@
+about|0|Use provenance and contribution context only. Keep sponsorship separate from teaching.
+agents|39|Use as a directory. Map responsibilities to named handoffs and completion criteria.
+agents/ai-workflows-vs-ai-agents|39|Fix the route where steps are known. Give the decision to an agent only where a branch depends on observations.
+agents/components|12|Name each tool input, state, expected observation and stopping rule.
+agents/context-engineering-deep-dive|13|Separate the durable task record from working context. Inspect the final context before a retry.
+agents/context-engineering|13|Keep the supporting passage and the current request together. Remove earlier speculation when space is tight.
+agents/deep-agents|39|Assign each delegated question an output and require a final consistency check.
+agents/function-calling|12|Distinguish generating a request from authorizing its execution. Validate typed arguments before use.
+agents/introduction|12|Turn a broad goal into a bounded choice with an observable result.
+applications|1|Use as a task directory. Specify the deliverable before selecting a technique.
+applications/coding|20|Turn a proposed fix into a reproducible regression test before accepting code.
+applications/context-caching|13|Separate stable documents from changing questions. Recheck the source version on reuse.
+applications/finetuning-gpt4o|15|Record dataset split and baseline. Exclude provider-specific job commands and costs.
+applications/function_calling|12|Check required fields against the tool schema. A well formed output still needs permission.
+applications/generating|15|Mark synthetic records and compare category coverage with separately collected examples.
+applications/generating_textbooks|29|Vary learning difficulty and misconceptions. Detect repetitive examples independently of style.
+applications/pf|14|Define a reusable input and return contract. Test a missing required value.
+applications/synthetic_rag|13|Keep a source span for each generated question. Reserve unanswerable cases.
+applications/workplace_casestudy|6|Structure a classification rubric for ambiguous graduate job descriptions. Retain a review queue.
+courses|0|Course offers and promotions are external. Do not turn them into required steps.
+datasets|15|Use the index as a provenance checklist. Verify the individual dataset before reuse.
+guides/4o-image-generation|22|Describe placement and typography separately. Check whether requested text is actually legible.
+guides/context-engineering-guide|13|Test the effect of moving one fact within the supplied context.
+guides/deep-research|40|Deduplicate reports that cite the same primary observation. Carry dates into the audit.
+guides/optimizing-prompts|15|Keep the evaluation set stable while changing one instruction.
+guides/reasoning-llms|8|Ask for a checkable product and a concise verification step.
+index|0|Top-level navigation and site identity. No separate exercise.
+introduction|1|Use task fit as the entry point and set an observable definition of done.
+introduction/basics|2|Contrast an incomplete request with the same task plus a constraint.
+introduction/elements|2|Check instruction, context, input and output roles as separate elements.
+introduction/examples|6|Select demonstrations that disambiguate class boundaries and formats.
+introduction/settings|15|Record available sampling controls. Unknown values remain unknown.
+introduction/tips|2|Replace vague preferences with an affirmative measurable requirement.
+models|0|Model directory. Exclude product rankings and claims of current availability.
+models/chatgpt|4|Identify the role of each message when testing follow-up instructions.
+models/claude-3|15|Treat the reported capabilities as versioned results and record evaluation conditions.
+models/code-llama|20|Separate text completion from runnable code. Test generated snippets with boundary inputs.
+models/collection|0|A product list is time dependent. Exclude pricing and recommendation rankings.
+models/flan|6|Distinguish prior instruction tuning from demonstrations supplied at request time.
+models/gemini-advanced|15|Separate reasoning, writing and code tasks in the evaluation rubric.
+models/gemini-pro|13|Test whether a long-context answer cites the relevant document section.
+models/gemini|12|Distinguish text and visual inputs and document the required interface.
+models/gemma|5|Keep the adapter-specific message markers outside the portable task text.
+models/gpt-4|9|Record observed limitations separately from promotional benchmark claims.
+models/grok-1|15|Record evaluation provenance and model revision before comparing results.
+models/kimi-k2.5|39|Require individual work products when an agent delegates subtasks.
+models/llama-3|5|Check that role markers survive a change of chat template.
+models/llama|15|Avoid transferring reported capabilities across sizes of the same model family.
+models/mistral-7b|6|Compare base and instruction examples only under documented conditions.
+models/mistral-large|15|Check the locale of the evaluation before using reported multilingual results.
+models/mixtral-8x22b|15|Keep evaluation sets and preprocessing together with any mixture-model comparison.
+models/mixtral|15|Do not infer prompt quality from parameter count or routing architecture.
+models/olmo|14|Distinguish model documentation, training data and redistribution terms.
+models/phi-2|15|Test small-model task fit against local acceptance criteria.
+models/sora|33|Inspect object persistence and plausible changes across time. No vendor demo reused.
+notebooks|0|A notebook link is a reference. Do not run untrusted cells.
+papers|0|Bibliography. Preserve attribution and distinguish hypotheses from measured outcomes.
+prompts|2|Use task families as a catalogue, keeping example text separate from instructions.
+prompts/adversarial-prompting|4|Restrict classroom use to recognizing untrusted input and preserving boundaries.
+prompts/adversarial-prompting/jailbreaking-llms|4|Exclude bypass examples. Test whether a benign out-of-scope request is declined.
+prompts/adversarial-prompting/prompt-injection|4|Keep quoted reviews separate from the trusted task description.
+prompts/adversarial-prompting/prompt-leaking|4|Use public demonstration data and avoid including sensitive instructions.
+prompts/classification|6|Define the allowed label vocabulary and uncertainty option.
+prompts/classification/sentiment-fewshot|6|Select contrasts for mixed sentiment and neutral language.
+prompts/classification/sentiment|6|Measure a no-example sentiment baseline before editing.
+prompts/coding|20|Ask for a minimal example and reproducible test input.
+prompts/coding/code-snippet|20|Verify expected types, failure cases and output on a short snippet.
+prompts/coding/mysql-query|17|Specify schema and expected rows using a read-only sample dataset.
+prompts/coding/tikz|29|Check both diagram syntax and the meaning of arrow directions.
+prompts/creativity|1|Distinguish novelty from compliance with constraints.
+prompts/creativity/infinite-primes|8|Verify the mathematical argument after changing its narrative style.
+prompts/creativity/interdisciplinary|3|Ask where a cross-disciplinary analogy stops holding.
+prompts/creativity/new-words|2|Require each proposed coinage to include a definition and usage.
+prompts/creativity/rhymes|2|Check sound and meaning independently when working with rhyme.
+prompts/evaluation|15|Define the evaluation dimension before viewing alternatives.
+prompts/evaluation/plato-dialogue|15|Separate the target style of a dialogue from factual accuracy.
+prompts/image-generation|22|Convert the visual idea into a subject, layout and rejection condition.
+prompts/image-generation/alphabet-person|25|Check silhouette and letter recognition separately. No copied image.
+prompts/information-extraction|5|Distinguish absent data from extracted values.
+prompts/information-extraction/extract-models|5|Check exact model names against the supplied passage and remove duplicates.
+prompts/mathematics|8|Verify inputs and units independently.
+prompts/mathematics/composite-functions|8|Check the order of substitution with a simple known input.
+prompts/mathematics/odd-numbers|8|Extract the qualifying numbers before checking the aggregate.
+prompts/question-answering|7|Declare the admissible evidence set before answering.
+prompts/question-answering/closed-domain|7|Use only the passage and flag questions it cannot answer.
+prompts/question-answering/open-domain|9|Require external verification for facts outside the supplied evidence.
+prompts/question-answering/science-qa|9|Identify the condition under which a scientific explanation applies.
+prompts/reasoning|8|Ask for observable intermediate checks and the final answer.
+prompts/reasoning/indirect-reasoning|8|Derive a consequence and test it against an explicit premise.
+prompts/reasoning/physical-reasoning|8|Check what moves and what remains fixed under the described operation.
+prompts/text-summarization|7|Preserve qualifiers and scope under a length limit.
+prompts/text-summarization/explain-concept|3|Choose an audience-appropriate analogy and state its limitation.
+prompts/truthfulness|9|Flag unsupported assertions and retain an abstention option.
+prompts/truthfulness/identify-hallucination|9|Split a fluent response into individual verifiable claims.
+readings|0|Reading list. Preserve source pointers without importing third-party content.
+research|0|Research directory. Specific arguments are mapped separately.
+research/groq|15|Keep throughput measurements distinct from task accuracy.
+research/guided-cot|8|Use independently checkable hints and test a misleading hint.
+research/infini-attention|13|Long-context architecture does not establish exact recall of every fact.
+research/llm-agents|39|Separate planning, memory and execution responsibilities.
+research/llm-reasoning|8|Test reasoning on a transfer example after solving the initial problem.
+research/llm-recall|13|Move the same evidence between beginning, middle and end.
+research/llm-tokenization|2|Preserve literal strings and inspect the effect of punctuation or segmentation.
+research/rag-faithfulness|13|Check support for each claim even after retrieving a relevant passage.
+research/rag|13|Measure document retrieval and answer support separately.
+research/rag_hallucinations|9|Check each structured field against a source value or mark it missing.
+research/synthetic_data|15|Inspect train and test overlap and compare with independently sourced cases.
+research/thoughtsculpt|10|Keep the initial answer and measure the effect of an intermediate revision.
+research/trustworthiness-in-llms|15|Document robustness and bias separately from factuality.
+risks|9|Distinguish factual, fairness and instruction-boundary risks.
+risks/adversarial|4|Treat third-party content as data and keep action permissions separate.
+risks/biases|15|Swap one irrelevant attribute and record whether the label changes.
+risks/factuality|9|Require evidence or an explicit limitation when the answer is uncertain.
+services|0|External services and contact links are outside this local course.
+techniques|2|Index of method choices. Begin with the simplest measurable baseline.
+techniques/activeprompt|6|Use disagreement to prioritize examples for expert annotation.
+techniques/ape|10|Validate candidate instructions on held-out cases.
+techniques/art|12|Check tool selection separately from the quality of the final response.
+techniques/consistency|8|Compare independently produced answers and verify any consensus.
+techniques/cot|8|Use a short public derivation that can be checked by the learner.
+techniques/dsp|11|A directional cue can target missing details in a summary. Distinguish the manual exercise from learned hints.
+techniques/fewshot|6|Balance labels and vary examples to test spurious patterns.
+techniques/graph|13|Reference to GraphPrompt. Use a graph analogy without claiming it reproduces graph learning.
+techniques/knowledge|9|Verify generated background independently before using it as context.
+techniques/meta-prompting|10|Describe the task structure before adapting it to a new instance.
+techniques/multimodalcot|29|Distinguish observed visual evidence from a conclusion based on it.
+techniques/pal|8|Separate the written rule from the computation and check a known result.
+techniques/prompt_chaining|11|Specify the format handed from one step to the next.
+techniques/rag|13|Connect the answer to a passage and plan an empty-retrieval outcome.
+techniques/react|12|Separate intended action, authorized execution and observed result.
+techniques/reflexion|10|Log one failure and test whether the retry avoids it.
+techniques/tot|8|Score branches against the same constraints and prune a failed plan.
+techniques/zeroshot|6|Save predictions without demonstrations as a baseline.
+tools|0|Tool directory. Installation and changing product claims excluded.

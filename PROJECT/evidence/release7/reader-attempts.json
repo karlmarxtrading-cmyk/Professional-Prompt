@@ -1,0 +1,20 @@
+{
+ "website_sha256": "fa30417d4153f482fa63db3e1ee80915efd4e21e0cf0d205a607b5526009ac78",
+ "review_utc": "2026-12-13T23:56:36.154198+00:00",
+ "pilot_website": "ef35adf54592aed2977e5854748cf7c79ba7ab5bedff5c2fa393106bbd81d915",
+ "pilot_start": "2026-12-13T22:42:38.717633+00:00",
+ "pilot_end": "2026-12-13T22:51:45.455426+00:00",
+ "pilot_events": 195,
+ "source": "release7/reader-events.json",
+ "available": "Windows Narrator installed. NVDA not found in checked locations.",
+ "attempts": [
+  "Chrome control lost the window binding. No announcement recorded.",
+  "Native application control for Edge timed out. No reading session was established.",
+  "Native Narrator launch returned an expired continuation. No running reader or speech evidence was confirmed.",
+  "A headed local browser recorded control and focus events in the pilot. Those are browser events, not spoken output."
+ ],
+ "speech_capture": null,
+ "actual_reader_test": false,
+ "status": "BLOCKED",
+ "required": "Manual keyboard and screen-reader session, device and versions, actual heard output and retest on this build. See HUMAN_VALIDATION.md."
+}

@@ -1,0 +1,15 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "utc": "2026-12-14T07:22:24.317750+00:00",
+ "base_axe": 136,
+ "fieldwork_axe": 108,
+ "targeted_axe": 22,
+ "reported_serious_critical": 0,
+ "incomplete_base_rules": 4,
+ "keyboard_states": 324,
+ "manual_screen_reader": "SPOT TESTS OBSERVED",
+ "spoken_sample": "evidence/release8/reader-listening.json",
+ "trace": "evidence/release8/reader-live-events.json",
+ "matrix": "evidence/release8/accessibility-matrix.csv",
+ "limitations": "Codex AI observed a real English Narrator sample. Partial final utterance. No human certification or Indonesian speech test."
+}

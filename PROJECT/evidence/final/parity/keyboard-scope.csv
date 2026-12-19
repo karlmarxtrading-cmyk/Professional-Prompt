@@ -1,0 +1,81 @@
+tag,type,role,attrs,css,count,example,represented
+a,,,,skip-link,1772,404.html,vibe-coding/index.html
+a,,,,brand,3544,404.html,vibe-coding/index.html
+a,,,,nav-link,8920,404.html,vibe-coding/index.html
+a,,,,icon-link,1772,404.html,vibe-coding/index.html
+a,,,data-locale,,3544,404.html,vibe-coding/index.html
+select,,,,js-only,1772,404.html,vibe-coding/index.html
+button,,,,menu-toggle,1772,404.html,vibe-coding/index.html
+a,,,,,27424,404.html,vibe-coding/index.html
+a,,,,btn btn-primary,142,404.html,studio/write/index.html
+a,,,,btn btn-ghost,846,404.html,vibe-coding/index.html
+a,,,,is-active nav-link,1712,academy/index.html,vibe-coding/index.html
+a,,,,text-link,6376,academy/index.html,vibe-coding/20/index.html
+a,,,,btn btn-ghost btn-sm,80,academy/pa01/index.html,en/academy/pa40/index.html
+button,button,,data-copy,btn btn-ghost btn-sm js-only,3372,academy/pa01/index.html,studio/web/vc20/index.html
+button,button,,data-fav,btn btn-ghost btn-sm js-only,2526,academy/pa01/index.html,studio/web/vc20/index.html
+summary,,,,,6634,academy/pa01/index.html,vibe-coding/index.html
+textarea,,,,,2382,academy/pa01/index.html,studio/web/vc20/index.html
+button,button,,data-dup,btn btn-ghost,130,academy/pa01/index.html,studio/web/vc20/index.html
+button,button,,data-save,btn btn-ghost js-only,360,academy/pa01/index.html,studio/web/vc20/index.html
+button,button,,,btn btn-ghost,138,academy/pa01/index.html,studio/web/vc20/index.html
+pre,,,,,1996,academy/pa01/index.html,vibe-coding/16/index.html
+input,text,,,,162,academy/pa01/index.html,en/academy/pa40/index.html
+button,button,,data-try,btn btn-primary,160,academy/pa01/index.html,en/academy/pa40/index.html
+button,button,,data-clear,btn btn-ghost,160,academy/pa01/index.html,en/academy/pa40/index.html
+select,,,,,1670,academy/pa01/index.html,vibe-coding/18/index.html
+button,button,,,btn btn-primary,80,academy/pa01/index.html,en/academy/pa40/index.html
+button,,,data-complete,btn btn-ghost js-only,80,academy/pa01/index.html,en/academy/pa40/index.html
+a,,,,jp-photo,12,academy/pa22/index.html,en/academy/pa28/index.html
+button,button,,,btn btn-ghost js-only,18,academy/pa27/index.html,en/academy/pa38/index.html
+input,range,,,,90,academy/pa29/index.html,vibe-coding/index.html
+video,,,data-file,,18,academy/pa30/index.html,studio/video/index.html
+button,button,,,btn btn-primary js-only play,18,academy/pa30/index.html,studio/video/index.html
+audio,,,,,6,academy/pa36/index.html,en/academy/pa37/index.html
+pre,,,data-lang,,138,belajar/01/index.html,en/learn/start/index.html
+div,,region,,table-wrap,188,belajar/01/index.html,en/learn/terms/index.html
+button,,,data-complete,btn btn-primary js-only,50,belajar/01/index.html,en/learn/23/index.html
+input,search,,,,64,cari/index.html,vibe-coding/20/index.html
+input,checkbox,,,,14,collection/index.html,vibe-coding/13/index.html
+button,,,,btn btn-ghost,114,collection/index.html,tentang/index.html
+a,,,data-lightbox,visual-button,6,en/case-studies/index.html,studi-kasus/index.html
+a,,,,simplelink,194,en/glossary/index.html,glosarium/index.html
+a,,,,jp-tile,24,en/index.html,studio/index.html
+button,button,,data-cardcopy data-raw,btn btn-ghost btn-sm js-only,894,en/index.html,prompt/index.html
+textarea,,,data-builder-field,,108,en/practice/builder/index.html,praktik/builder/index.html
+button,button,,data-format,btn btn-ghost,6,en/practice/builder/index.html,praktik/builder/index.html
+input,number,,data-input,,26,en/practice/lab/attention/index.html,praktik/lab/statistics/index.html
+button,,,,btn btn-primary,584,en/practice/lab/attention/index.html,studio/gallery/s002/index.html
+textarea,,,data-input,,12,en/practice/lab/audit/index.html,praktik/lab/rag/index.html
+input,checkbox,,data-step,js-only,16,en/practice/lab/capstone/index.html,praktik/lab/capstone/index.html
+input,,,,,2,en/practice/lab/capstone/index.html,praktik/lab/capstone/index.html
+button,,,,btn btn-primary js-only,2,en/practice/lab/capstone/index.html,praktik/lab/capstone/index.html
+input,range,,data-input,,10,en/practice/lab/expert/index.html,praktik/lab/statistics/index.html
+select,,,data-input,,8,en/practice/lab/expert/index.html,praktik/lab/search/index.html
+a,,,,jp-inspect,42,en/prolabs/labp14/index.html,studio/image/img002/index.html
+a,,,,jump,888,en/prompts/b01/index.html,prompt/p098/index.html
+input,text,,data-token,,618,en/prompts/b01/index.html,prompt/p098/index.html
+button,,,data-copy,btn btn-primary,888,en/prompts/b01/index.html,prompt/p098/index.html
+select,,,data-filter,,228,en/prompts/index.html,prompt/index.html
+input,checkbox,,data-filter,,38,en/prompts/index.html,prompt/index.html
+button,,,,btn btn-ghost btn-sm,46,en/prompts/index.html,studio/gallery/index.html
+a,,,data-query data-study data-topic,jf-card,484,en/studio/cinema/index.html,studio/gallery/index.html
+video,,,,,148,en/studio/cinema/v01/index.html,studio/cinema/v01/index.html
+button,button,,data-select-set,btn btn-ghost btn-sm,10,en/studio/image/index.html,studio/video/index.html
+button,button,,data-src,btn js-only pf-play,38,en/studio/video/index.html,studio/video/index.html
+div,,region,,mc-scroll,42,en/vibe-coding/01/index.html,vibe-coding/index.html
+button,button,,data-mc-copy,js-only,48,en/vibe-coding/01/index.html,vibe-coding/16/index.html
+button,button,,data-file,js-only,48,en/vibe-coding/01/index.html,vibe-coding/16/index.html
+button,button,,data-answer,,80,en/vibe-coding/01/index.html,vibe-coding/20/index.html
+button,button,,data-complete,btn btn-primary js-only,40,en/vibe-coding/01/index.html,vibe-coding/20/index.html
+input,number,,,,2,en/vibe-coding/07/index.html,vibe-coding/07/index.html
+button,button,,data-clear-mc,btn btn-ghost,4,en/vibe-coding/10/index.html,vibe-coding/20/index.html
+button,button,,data-export-gates,btn btn-ghost btn-sm,2,en/vibe-coding/10/index.html,vibe-coding/10/index.html
+select,,,data-gate,,100,en/vibe-coding/10/index.html,vibe-coding/10/index.html
+input,text,,data-proof,,100,en/vibe-coding/10/index.html,vibe-coding/10/index.html
+button,button,,data-restart,mc-restart,6,en/vibe-coding/12/index.html,vibe-coding/index.html
+button,button,,data-step,btn btn-ghost btn-sm,4,en/vibe-coding/18/index.html,vibe-coding/18/index.html
+button,button,,,btn btn-ghost btn-sm,2,en/vibe-coding/18/index.html,vibe-coding/18/index.html
+input,number,,data-score,,12,en/vibe-coding/18/index.html,vibe-coding/18/index.html
+input,checkbox,,data-check,,40,en/vibe-coding/19/index.html,vibe-coding/19/index.html
+a,,,data-resume,btn btn-primary,2,en/vibe-coding/index.html,vibe-coding/index.html

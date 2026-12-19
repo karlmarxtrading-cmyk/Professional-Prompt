@@ -1,0 +1,420 @@
+role,value,pairs
+a.caption,Prompt Academy,865
+a.aria-label,ID · Bahasa Indonesia,865
+a.aria-label,EN · English,865
+img.alt,Jago Prompt,865
+option.caption,Bahasa Indonesia,444
+option.caption,English,444
+figcaption.caption,Stable Diffusion · 512 × 512,129
+button.caption,Reset,66
+figcaption.caption,A · Stable Diffusion · 512 × 512,29
+figcaption.caption,B · Stable Diffusion · 512 × 512,29
+option.caption,GenMedia,19
+p.caption,444 prompt,19
+label.caption,[FILE],15
+a.caption,Prompt Builder,10
+label.caption,[PRODUK],10
+label.caption,[PROYEK],10
+label.caption,[TOPIK],8
+label.caption,[TEKS],8
+label.caption,[NAMA],8
+label.caption,[SAAS],8
+h2.caption,Prompt Academy,7
+figcaption.caption,Stable Diffusion · 1024 × 512,7
+label.caption,[FITUR],6
+label.caption,[TUGAS],5
+label.caption,[IDE],5
+label.caption,[APLIKASI],5
+figcaption.caption,Sora · 1024 × 1024,5
+label.caption,[PERTANYAAN],4
+label.caption,[FILE.md],4
+label.caption,[NASKAH],4
+figcaption.caption,Stable Diffusion · 768 × 512,4
+label.caption,[KONSEP],3
+label.caption,[MATERI],3
+label.caption,[MASALAH],3
+label.caption,[DAFTAR],3
+label.caption,[VERSI],3
+label.caption,[DOKUMEN],3
+label.caption,[TUJUAN],3
+label.caption,[DATA],3
+label.caption,[REPO],3
+figcaption.caption,A · Stable Diffusion · 768 × 512,3
+figcaption.caption,B · Stable Diffusion · 768 × 512,3
+dt.caption,brainstorming.md,2
+dt.caption,NOT TESTED,2
+dt.caption,PASS,2
+dt.caption,Codex,2
+dt.caption,Baseline,2
+dt.caption,FAIL,2
+dt.caption,RAG,2
+dt.caption,SRT,2
+dt.caption,Bilingual ID/EN,2
+dt.caption,TTS / ASR,2
+dt.caption,Lazy loading,2
+dt.caption,AI Agent Work,2
+dt.caption,API,2
+dt.caption,Brainstorming,2
+dt.caption,Quality Control / QA,2
+dt.caption,Source code,2
+dt.caption,Deploy,2
+dt.caption,Build / dist,2
+dt.caption,Commit,2
+dt.caption,Rollback,2
+dt.caption,But full production,2
+dt.caption,Audit,2
+dt.caption,Scope,2
+dt.caption,PRD.md,2
+dt.caption,Acceptance criteria,2
+dt.caption,HASIL.zip,2
+dt.caption,Benchmark,2
+dt.caption,Regression test,2
+dt.caption,BLOCKED,2
+dt.caption,Lazy interaction,2
+dt.caption,Prompt,2
+dt.caption,GO / HOLD,2
+dt.caption,SHA-256,2
+th.caption,Status,2
+label.caption,[MAPEL],2
+label.caption,[AUDIENS],2
+label.caption,[FILE_A.md],2
+label.caption,[FILE_B.md],2
+label.caption,[JENIS],2
+label.caption,[NAMA.zip],2
+label.caption,[SOURCE UTAMA],2
+label.caption,[ZIP/REPO],2
+label.caption,[HASIL.html],2
+label.caption,[JUMLAH],2
+label.caption,[LOKASI],2
+label.caption,[GEJALA],2
+label.caption,[SCOPE],2
+label.caption,[BUKU.md],2
+label.caption,[KASUS],2
+label.caption,[HTML],2
+label.caption,[BENCHMARK],2
+label.caption,[FILE KANON],2
+label.caption,[TARGET],2
+label.caption,[URL],2
+label.caption,[SOAL],2
+label.caption,[MODEL],2
+label.caption,[ASET],2
+label.caption,[KANON.md],2
+label.caption,[SOURCE.zip],2
+label.caption,{theme_context},2
+label.caption,{duration},2
+label.caption,[ADEGAN],2
+h2.caption,Video,2
+a.caption,Jakarta-wikipedia.ogg,2
+a.caption,WebVTT · ID,2
+a.caption,WebVTT · EN,2
+figcaption.caption,IMG001,2
+figcaption.caption,Stable Diffusion · 768 × 768,2
+figcaption.caption,Sora · 933 × 1400,2
+title.caption,AI Learning Masterclass · Jago Prompt,1
+h1.caption,AI Learning Masterclass,1
+a.caption,Cymber Coffee,1
+h2.caption,Storyboard,1
+h3.caption,Cymber Coffee,1
+dt.caption,Brief,1
+dt.caption,Backpropagation,1
+dt.caption,Embedding,1
+dt.caption,ASR,1
+dt.caption,Seed,1
+dt.caption,Softmax,1
+dt.caption,Bias (data),1
+dt.caption,Parameter,1
+dt.caption,GMV,1
+dt.caption,Overfitting,1
+dt.caption,NLP,1
+dt.caption,Recall / Precision,1
+dt.caption,LLM,1
+dt.caption,Transformer,1
+dt.caption,A/B testing,1
+dt.caption,Fitness,1
+dt.caption,BFS / DFS / A*,1
+dt.caption,Chunk,1
+dt.caption,Token,1
+dt.caption,CTA,1
+dt.caption,Reward,1
+dt.caption,Loss,1
+dt.caption,CTR / CVR,1
+dt.caption,WER,1
+dt.caption,Gradient descent,1
+dt.caption,Inference,1
+dt.caption,Bias (neuron),1
+dt.caption,Open-weight,1
+dt.caption,Epsilon-greedy,1
+dt.caption,Confusion matrix,1
+dt.caption,Prompt injection,1
+dt.caption,Vibe coding,1
+dt.caption,Crossover,1
+dt.caption,Training,1
+dt.caption,TTS,1
+dt.caption,Fine-tuning,1
+dt.caption,Attention,1
+dt.caption,LUFS,1
+dt.caption,Temperature,1
+dt.caption,Supervised learning,1
+dt.caption,Agent,1
+dt.caption,Learning rate,1
+a.caption,SIL Open Font License · Plus Jakarta Sans,1
+a.caption,Apache License 2.0 · GenMedia,1
+th.caption,Python,1
+th.caption,JavaScript,1
+th.caption,Input,1
+th.caption,Fuzzy,1
+a.caption,Exploration vs Exploitation,1
+a.caption,🔍 Reward hacking,1
+h4.caption,Exploration vs Exploitation,1
+h4.caption,🔍 Reward hacking,1
+a.caption,Overfitting vs underfitting,1
+h4.caption,Overfitting vs underfitting,1
+a.caption,Confusion matrix,1
+h4.caption,Confusion matrix,1
+th.caption,output,1
+a.caption,Intuisi attention,1
+h4.caption,Intuisi attention,1
+th.caption,LLM?,1
+a.caption,📋 Checklist GO / HOLD,1
+h4.caption,📋 Checklist GO / HOLD,1
+a.caption,Video,1
+a.caption,@iqissyy___,1
+a.caption,Video Scarlett,1
+a.caption,@mikysetiawan99,1
+a.caption,@budisetia952,1
+a.caption,TikTok,1
+a.caption,Video ADVAN,1
+a.caption,Video MOSSÈRU,1
+a.caption,Animation vs. Math,1
+a.caption,@akuiviii,1
+a.caption,@dealswithty,1
+a.caption,@arifsetiawansss,1
+th.caption,Views,1
+th.caption,Followers,1
+th.caption,Lab,1
+a.caption,Google Machine Learning Crash Course,1
+a.caption,Cornell Optimization Wiki,1
+a.caption,CLIPS,1
+label.caption,[BIDANG],1
+label.caption,[JAWABAN],1
+label.caption,[CATATAN KELAS],1
+label.caption,[DESKRIPSI PRODUK],1
+label.caption,[HASIL DISKUSI],1
+label.caption,[DAFTAR KEBUTUHAN],1
+label.caption,[ISI/FILE],1
+label.caption,[DAFTAR PERUBAHAN],1
+label.caption,[GITHUB/CLOUD BROWSER],1
+label.caption,[ZIP],1
+label.caption,[HTML/MP4/PDF/ZIP],1
+label.caption,[HTML/URL],1
+label.caption,[SUMBER.md],1
+label.caption,[ALUR],1
+label.caption,[HALAMAN],1
+label.caption,[URL/HTML],1
+label.caption,[URL STAGING],1
+label.caption,[LAPORAN],1
+label.caption,[HALAMAN/APLIKASI],1
+label.caption,[DAFTAR ELEMEN],1
+label.caption,[WEBSITE_TARGET],1
+label.caption,[DAFTAR_REFERENSI],1
+label.caption,[FILE.html],1
+label.caption,[VERSI_ASLI],1
+label.caption,[VERSI_BARU],1
+label.caption,[BUKU.html],1
+label.caption,[DOKUMEN.md],1
+label.caption,[HASIL.pdf],1
+label.caption,[HTML/PDF],1
+label.caption,[PAPERFORMA],1
+label.caption,[VERSI_KANON],1
+label.caption,[RINGKASAN TOKOH],1
+label.caption,[BERKAS],1
+label.caption,[BAB],1
+label.caption,[SINOPSIS],1
+label.caption,[LEVEL],1
+label.caption,"[MATERI, KELAS]",1
+label.caption,[TAHUN],1
+label.caption,[JSON/CSV],1
+label.caption,[URL/ZIP],1
+label.caption,[REPO/ZIP],1
+label.caption,[KELAS],1
+label.caption,[TOPIK MATEMATIKA],1
+label.caption,[SOAL OLIMPIADE],1
+label.caption,[SOLUSI],1
+label.caption,[FUNGSI],1
+label.caption,[TEOREMA],1
+label.caption,[DAFTAR TOPIK],1
+label.caption,[WAKTU TERSEDIA],1
+label.caption,[DESKRIPSI],1
+label.caption,[CSV/XLSX],1
+label.caption,[NAMA MODEL],1
+label.caption,[STACK],1
+label.caption,[LOG],1
+label.caption,[DETAIL],1
+label.caption,[PACKAGE FILE],1
+label.caption,[INSIDEN],1
+label.caption,[JAWABAN BESERTA SUMBER],1
+label.caption,[ISU],1
+label.caption,[PDF],1
+label.caption,[FITUR AI],1
+label.caption,[REVISI.md],1
+label.caption,[SOURCE.md],1
+label.caption,[OUTLINE],1
+label.caption,[USIA],1
+label.caption,[KONSEP AI],1
+label.caption,[JUDUL MODUL],1
+label.caption,[AI/ML/LLM],1
+label.caption,[PERUBAHAN],1
+label.caption,[DAFTAR DOMAIN INTERNAL],1
+label.caption,[BRIEF],1
+label.caption,[DURASI],1
+label.caption,[VIDEO],1
+label.caption,[AUDIO],1
+label.caption,[JUDUL],1
+label.caption,"[VIEWS, KLIK, CHAT, ORDER, BIAYA]",1
+label.caption,[LINK],1
+label.caption,[TASK],1
+label.caption,[PESAN],1
+label.caption,[WEBSITE],1
+label.caption,[JENIS USAHA],1
+label.caption,[KARYA],1
+label.caption,[PERMINTAAN],1
+label.caption,[PROSES],1
+label.caption,[DESKRIPSI + BUKTI],1
+label.caption,[DATA/DOKUMEN],1
+label.caption,[FILE.xlsx],1
+label.caption,[BIAYA/PENDAPATAN],1
+label.caption,[CSV],1
+label.caption,[ATURAN KELAS],1
+label.caption,[JENIS FILE],1
+label.caption,[TEKS INDONESIA],1
+label.caption,[KALIMAT],1
+label.caption,[RUMUS],1
+label.caption,[LAB AI],1
+label.caption,[TEKS PANJANG],1
+label.caption,[PROMPT],1
+label.caption,[LAPORAN HOLD],1
+label.caption,[RESPONS],1
+label.caption,[KOMPONEN],1
+label.caption,[ORDER],1
+label.caption,[LAYANAN],1
+label.caption,[NOMOR],1
+label.caption,[KANDIDAT.html],1
+label.caption,[NAMA SAAS],1
+label.caption,[DAFTAR TERBATAS],1
+label.caption,[DAFTAR REPO/URL/FOLDER REFERENSI],1
+label.caption,[DAFTAR REFERENSI],1
+label.caption,[PRODUK BARU],1
+label.caption,[REFERENSI.zip],1
+label.caption,[SITUS B],1
+label.caption,[SITUS A],1
+label.caption,[BUKU_MURID.md],1
+label.caption,"[ASSET, OWNER, BATAS PENGUJIAN]",1
+label.caption,[SUMBER RESMI],1
+label.caption,[PLATFORM],1
+option.caption,हिन्दी · Hindi,1
+label.caption,{theme_prompt},1
+label.caption,{scene_count},1
+label.caption,{character_desc},1
+label.caption,[SUBJEK],1
+label.caption,[STORYBOARD],1
+label.caption,[CERITA],1
+option.caption,DFS,1
+option.caption,BFS,1
+label.caption,Bias,1
+a.caption,PRD.md ↓,1
+a.caption,brainstorming.md ↓,1
+title.caption,Prompt Builder · Jago Prompt,1
+option.caption,Video,1
+option.caption,Audit,1
+h1.caption,Prompt Builder,1
+h2.caption,Audit,1
+button.caption,JSON ↓,1
+button.caption,TXT ↓,1
+title.caption,Prompt Academy · Jago Prompt,1
+h1.caption,Prompt Academy,1
+h2.caption,Audio,1
+h2.caption,Vibe coding,1
+label.caption,Studio,1
+label.caption,Model,1
+option.caption,OpenAI ImageGen,1
+h2.caption,Agent Skills,1
+summary.caption,frontend-design,1
+summary.caption,brand-guidelines,1
+summary.caption,academy-guide,1
+summary.caption,xlsx,1
+summary.caption,web-artifacts-builder,1
+summary.caption,theme-factory,1
+summary.caption,discernment-nudge,1
+summary.caption,canvas-design,1
+summary.caption,claude-api,1
+summary.caption,pptx,1
+summary.caption,slack-gif-creator,1
+summary.caption,doc-coauthoring,1
+summary.caption,webapp-testing,1
+summary.caption,algorithmic-art,1
+summary.caption,docx,1
+summary.caption,internal-comms,1
+summary.caption,pdf,1
+summary.caption,mcp-builder,1
+summary.caption,template,1
+summary.caption,skill-creator,1
+h3.caption,ReAct · ART,1
+h3.caption,Character sheet,1
+h3.caption,Decomposition · PAL,1
+h3.caption,RAG,1
+h3.caption,Factuality,1
+h3.caption,DSP,1
+h3.caption,Video prompt health,1
+h3.caption,Anthropic 1P · Bedrock,1
+h3.caption,Interior design,1
+h3.caption,Active prompting,1
+h3.caption,Storyboarder,1
+h3.caption,Ad director,1
+h3.caption,Zero-shot → few-shot,1
+h3.caption,Generated knowledge,1
+h3.caption,Extend video,1
+h3.caption,Tree of Thoughts · Graph,1
+h3.caption,Data boundaries,1
+h3.caption,Multimodal,1
+h3.caption,Realization quality,1
+h3.caption,Structured output,1
+h3.caption,Nano Banana · framing,1
+h3.caption,Self-consistency,1
+h3.caption,Pairwise metaprompt,1
+h3.caption,Critic · deconstructor · rewriter,1
+h3.caption,APE · Reflexion,1
+label.caption,Visual 25%,1
+a.caption,"J. S. Bach · Aria, BWV 988",1
+figcaption.caption,IMG002-before,1
+figcaption.caption,IMG002,1
+figcaption.caption,IMG134,1
+figcaption.caption,IMG133,1
+figcaption.caption,Stable Diffusion · 1400 × 487,1
+figcaption.caption,Stable Diffusion · 576 × 768,1
+figcaption.caption,Stable Diffusion · 896 × 512,1
+figcaption.caption,Stable Diffusion · 960 × 640,1
+figcaption.caption,Stable Diffusion · 1280 × 512,1
+figcaption.caption,Stable Diffusion · 768 × 1344,1
+figcaption.caption,Stable Diffusion · 1088 × 640,1
+figcaption.caption,Stable Diffusion · 1024 × 768,1
+figcaption.caption,Stable Diffusion · 1400 × 350,1
+figcaption.caption,Stable Diffusion · 704 × 704,1
+figcaption.caption,Stable Diffusion · 512 × 1024,1
+figcaption.caption,Stable Diffusion · 512 × 832,1
+figcaption.caption,Stable Diffusion · 1024 × 576,1
+figcaption.caption,Stable Diffusion · 512 × 704,1
+figcaption.caption,Stable Diffusion · 1024 × 1024,1
+figcaption.caption,Stable Diffusion · 1088 × 512,1
+figcaption.caption,A · Stable Diffusion · 512 × 704,1
+figcaption.caption,B · Stable Diffusion · 512 × 704,1
+figcaption.caption,B · Stable Diffusion · 960 × 512,1
+figcaption.caption,A · Stable Diffusion · 960 × 512,1
+figcaption.caption,A · Stable Diffusion · 1024 × 640,1
+figcaption.caption,B · Stable Diffusion · 1024 × 640,1
+figcaption.caption,B · Stable Diffusion · 896 × 512,1
+figcaption.caption,A · Stable Diffusion · 896 × 512,1
+figcaption.caption,A · Stable Diffusion · 640 × 768,1
+figcaption.caption,B · Stable Diffusion · 640 × 768,1
+figcaption.caption,Sora · 1400 × 933,1
+figcaption.caption,GPT-4o · 1024 × 1024,1
+figcaption.caption,GPT-4o · 933 × 1400,1

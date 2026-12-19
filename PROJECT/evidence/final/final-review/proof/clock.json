@@ -1,0 +1,110 @@
+{
+ "description": {
+  "pageid": 165582105,
+  "ns": 6,
+  "title": "File:Clock by Veo 2.webm",
+  "revisions": [
+   {
+    "slots": {
+     "main": {
+      "contentmodel": "wikitext",
+      "contentformat": "text/x-wiki",
+      "content": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Short video created with the prompt \"create a video of a working clock\" in Gemini Advanced}}\n|date=2025-05-18\n|source=Gemini\n|author=Veo 2; prompted by FallingGravity\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{PD-algorithm}}\n{{Cc-zero}}\n\n[[Category:Clocks in art]]\n[[Category:Videos of clocks]]\n[[Category:Videos by Veo (text-to-video model)]]"
+     }
+    }
+   }
+  ]
+ },
+ "metadata": {
+  "pageid": 165582105,
+  "ns": 6,
+  "title": "File:Clock by Veo 2.webm",
+  "imagerepository": "local",
+  "imageinfo": [
+   {
+    "timestamp": "2025-05-19T06:33:31Z",
+    "size": 938048,
+    "width": 1280,
+    "height": 720,
+    "duration": 8,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Clock_by_Veo_2.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:Clock_by_Veo_2.webm",
+    "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/165582105",
+    "sha1": "5bd71ff245cda6b29e61d55c8145005e4a9bd06b",
+    "extmetadata": {
+     "DateTime": {
+      "value": "2025-05-19 06:33:31",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+     },
+     "ObjectName": {
+      "value": "Clock by Veo 2",
+      "source": "mediawiki-metadata"
+     },
+     "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+     },
+     "Categories": {
+      "value": "CC-Zero|PD-algorithm|Clocks in art|Videos of clocks|Videos by Veo (text-to-video model)",
+      "source": "commons-categories",
+      "hidden": ""
+     },
+     "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+     },
+     "ImageDescription": {
+      "value": "Short video created with the prompt \"create a video of a working clock\" in Gemini Advanced",
+      "source": "commons-desc-page"
+     },
+     "DateTimeOriginal": {
+      "value": "2025-05-18",
+      "source": "commons-desc-page"
+     },
+     "Credit": {
+      "value": "Gemini",
+      "source": "commons-desc-page"
+     },
+     "Artist": {
+      "value": "Veo 2; prompted by FallingGravity",
+      "source": "commons-desc-page"
+     },
+     "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+     },
+     "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+     },
+     "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+     },
+     "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+     },
+     "Restrictions": {
+      "value": "ai",
+      "source": "commons-desc-page",
+      "hidden": ""
+     },
+     "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+     }
+    }
+   }
+  ]
+ },
+ "source": "https://upload.wikimedia.org/wikipedia/commons/0/03/Clock_by_Veo_2.webm",
+ "verified_at": "2026-12-13T17:28:22.159503+00:00"
+}

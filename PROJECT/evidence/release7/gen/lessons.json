@@ -1,0 +1,276 @@
+[
+ {
+  "target": "PA10",
+  "id": [
+   "Kata boleh berubah, kredit tetap",
+   "Editor mengubah nada templat dari formal menjadi akrab. Pembaruan itu juga mengganti nama pembuat dengan nama editor. Apa yang layak disimpan?",
+   "Terima perubahan nada setelah memeriksa maknanya. Tolak pembaruan yang menimpa atribusi, ID, atau waktu pembuatan. Catat editor pada riwayat revisi dan pastikan kredit lama masih terbaca setelah dimuat ulang."
+  ],
+  "en": [
+   "New wording, same credit",
+   "An editor changes the tone of a template from formal to friendly. The update also replaces the creator’s name with the editor’s. What should you save?",
+   "Accept the tone change after checking its meaning. Reject updates that overwrite attribution, the ID or the creation time. Record the editor in the revision history and reload to verify the original credit."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/common/prompt_template_service.py",
+   "genmedia-creative-studio-main/components/prompt_template_form_dialog/prompt_template_form_dialog.py"
+  ]
+ },
+ {
+  "target": "PA11",
+  "id": [
+   "Ada alamat, belum ada gambar",
+   "Tiga panel bernomor siap dirangkai. Panel kedua hanya memiliki alamat berkas yang belum bisa dibuka. Apa isi serah terimanya?",
+   "Kirim daftar bernomor yang memasangkan setiap panel dengan berkas dan statusnya. Tahan panel 2 hingga isinya dapat dibaca dan cocok dengan adegan. Pertahankan nomor 3 agar gambar terakhir tidak bergeser ke posisi kedua."
+  ],
+  "en": [
+   "A path without a picture",
+   "Three numbered panels are ready for assembly. Panel two has a file path that you cannot open. What belongs in the handoff?",
+   "Pair each numbered panel with its file and status. Hold panel 2 until you can read the file and match it to the scene. Keep panel 3 in its original slot so the last picture never moves into second place."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/experiments/mcp-genmedia/sample-agents/adk-genmedia-series/scriptwriter-storyboarder/scriptwriter_storyboarder/agent.py",
+   "genmedia-creative-studio-main/experiments/mcp-genmedia/sample-agents/adk-genmedia-series/ad-creative-director/ad_creative_director/agent.py"
+  ]
+ },
+ {
+  "target": "PA15",
+  "id": [
+   "Empat baris, berapa variasi?",
+   "Sistem meminta empat variasi pencahayaan. Setelah format jawaban gagal dibaca, keempat kolom berisi kalimat awal yang sama. Berapa variasi baru yang bisa dinilai?",
+   "Nol. Catat kegagalan pembacaan dan tandai keempat isian sebagai salinan acuan. Untuk uji berikutnya, kunci subjek dan kamera, ubah cahaya saja, lalu hitung rumusan unik yang lolos pemeriksaan format."
+  ],
+  "en": [
+   "Four rows, how many variants?",
+   "A tool requests four lighting variations. After a parsing failure, all four fields contain the same original sentence. How many new variants can you assess?",
+   "Zero. Log the parsing failure and label all four entries as copies of the baseline. For the next test, fix the subject and camera, vary only the lighting and count distinct prompts that pass the format check."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/experiments/veo-variations/core/variations.py",
+   "genmedia-creative-studio-main/experiments/veo-genetic-prompt-optimizer/veo_genetic_prompt_optimizer/config.py"
+  ]
+ },
+ {
+  "target": "PA17",
+  "id": [
+   "Satu bingkai diganti",
+   "Dari tiga adegan, hanya gambar acuan adegan kedua yang berubah. Klip lama masih muncul di pratinjau. Status apa yang perlu diperbarui?",
+   "Tandai klip kedua dan hasil gabungan yang memakainya sebagai kedaluwarsa. Simpan dua klip lain. Periksa kedua sambungan setelah penggantian selesai. Jangan aktifkan ekspor akhir selama pratinjau masih memakai versi lama."
+  ],
+  "en": [
+   "One frame changed",
+   "Only the reference frame for scene two of three has changed. The preview still shows the old clip. Which states need updating?",
+   "Mark clip two and the assembly that uses it as stale. Retain the other two clips. Check both cuts once the replacement is ready. Keep final export unavailable while the preview still uses the old version."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/pages/storyboarder.py",
+   "genmedia-creative-studio-main/pages/banana_studio.py"
+  ]
+ },
+ {
+  "target": "PA20",
+  "id": [
+   "Menguji penilai tanpa panggilan AI",
+   "Sebuah alat menandai instruksi kabur tetapi tidak menemukan salah ketik. Bagaimana menguji tampilan dua hasil tersebut ketika layanan AI tidak tersedia?",
+   "Berikan dua respons uji tetap pada batas klien. Tampilkan lokasi dan dampak instruksi kabur, lalu tampilkan status bersih untuk ejaan. Tambahkan respons ketiga yang rusak. Kesalahan baca harus tetap terlihat agar tidak disangka hasil bersih."
+  ],
+  "en": [
+   "Testing a reviewer offline",
+   "A tool flags a vague instruction but finds no spelling errors. How can you test both outcomes while the AI service is unavailable?",
+   "Supply two fixed test responses at the client boundary. Show the location and impact of the vague instruction and mark spelling as clear. Add a third, malformed response. Keep its parsing error visible so it cannot be mistaken for a clean result."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/tests/conftest.py",
+   "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/skill/mesop-to-lit/references/assist-testing.md",
+   "genmedia-creative-studio-main/experiments/mesop-to-lit-skill/examples/promptlandia-checklist-slice-webawesome/models/prompts.py"
+  ]
+ },
+ {
+  "target": "PA24",
+  "id": [
+   "Lembar tampak atau daftar bidikan?",
+   "Ilustrator ingin memeriksa posisi emblem pada punggung jaket. Sutradara ingin melihat apakah emblem terbaca di layar. Apakah satu foto dekat cukup?",
+   "Gunakan tampak depan, samping dan belakang untuk mengunci letak emblem pada jaket. Uji keterbacaannya dengan membandingkan bidikan lebar dan dekat dari belakang. Pertahankan posisi emblem saat ukuran subjek di layar berubah."
+  ],
+  "en": [
+   "Views or shot sizes?",
+   "An illustrator wants to check the position of a jacket emblem. A director wants to see whether viewers can read it. Is a single close-up sufficient?",
+   "Use front, side and rear views to fix the emblem’s position on the jacket. Compare a wide shot and a close-up from behind to check readability. Keep the emblem in place as the subject changes size on screen."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/config/character_sheet_prompts.py",
+   "genmedia-creative-studio-main/experiments/veo3-character-consistency/prompts.py"
+  ]
+ },
+ {
+  "target": "PA25",
+  "id": [
+   "Satu syarat per pertanyaan",
+   "Pedoman meminta judul ungu dan suara yang tenang. Penilai menerima satu poster tanpa suara. Bagaimana memisahkan hasil penilaian?",
+   "Buat dua pertanyaan. Cocokkan warna judul dengan acuan. Tandai nada suara tidak berlaku jika keluarannya memang poster diam. Bila kontrak justru meminta video bersuara, catat keluaran yang hilang dan tahan persetujuan."
+  ],
+  "en": [
+   "One requirement per question",
+   "The guide calls for a purple headline and a calm voice. A reviewer receives a single silent poster. How should the reviewer separate the findings?",
+   "Ask two questions. Compare the headline colour with the reference. Mark vocal tone as inapplicable if a still poster was the requested output. If the contract required a narrated video, record the missing deliverable and withhold approval."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/models/guideline_analysis.py",
+   "genmedia-creative-studio-main/test/brandguard/samples.py",
+   "genmedia-creative-studio-main/experiments/creative-genmedia-workflow/main.py"
+  ]
+ },
+ {
+  "target": "PA26",
+  "id": [
+   "Jaket yang tampak pas",
+   "Gambar katalog menampilkan jaket dengan lipatan yang wajar. Pada acuan produk, saku ada dua. Di gambar katalog hanya satu terlihat. Apa yang perlu diperiksa?",
+   "Nilai jatuhnya kain dan kesetiaan terhadap produk secara terpisah. Periksa apakah lengan menutupi saku kedua. Jika masih tertutup, minta tampak yang relevan sebelum menyimpulkan jumlah saku. Jangan menyatakan ukuran fisik dari gambar saja."
+  ],
+  "en": [
+   "A jacket that seems to fit",
+   "A catalogue image shows natural folds in a jacket. The reference has two pockets, but only one is visible in the catalogue. What should you check?",
+   "Assess fabric drape and product fidelity separately. Check whether the sleeve obscures the second pocket. If it still does, request a relevant view before concluding how many pockets there are. A picture alone cannot establish physical fit."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/config/rewriters.py",
+   "genmedia-creative-studio-main/docs-site/src/content/docs/core/workflows/virtual-try-on.md",
+   "genmedia-creative-studio-main/models/virtual_model_generator.py"
+  ]
+ },
+ {
+  "target": "PA27",
+  "id": [
+   "Denah baru, tampilan lama",
+   "Pemilik mengganti denah dua kamar dengan denah satu kamar. Daftar pilihan masih berisi kamar kedua. Apa langkah pertama sebelum mengubah dekorasi?",
+   "Putuskan hubungan tampilan lama dengan denah aktif. Perbarui daftar ruangan dari denah baru, lalu cocokkan posisi pintu dan jendela. Hentikan langkah desain bila daftar kosong atau pilihan ruangan tidak lagi sah."
+  ],
+  "en": [
+   "New plan, old view",
+   "An owner replaces a two-bedroom plan with a one-bedroom plan. The selector still lists the second bedroom. What comes before redecorating?",
+   "Detach the old views from the active plan. Refresh the room list from the new plan and check door and window positions. Stop the design step if the list is empty or the selected room is no longer valid."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/pages/interior_design_v2.py"
+  ]
+ },
+ {
+  "target": "PA30",
+  "id": [
+   "Batas jumlah bidikan",
+   "Latihan ini menyediakan tiga slot bidikan. Setiap slot menerima 4, 6, atau 8 detik. Klien meminta 26 detik gambar tanpa jeda. Bisakah seluruh permintaan dipenuhi?",
+   "Tiga slot masing-masing 8 detik hanya menghasilkan 24 detik. Laporkan selisih 2 detik dan minta keputusan tentang panjang atau kapasitas. Jangan menyisipkan bidikan keempat ke daftar yang hanya memproses tiga slot."
+  ],
+  "en": [
+   "A shot limit",
+   "This exercise has three shot slots. Each accepts 4, 6 or 8 seconds. A client requests 26 seconds of uninterrupted footage. Can you meet the entire request?",
+   "Three slots of 8 seconds yield at most 24 seconds. Report the 2-second gap and request a decision on duration or capacity. Do not add a fourth shot to a list that only processes three slots."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/experiments/mcp-genmedia/sample-agents/adk-genmedia-series/ad-creative-director/ad_creative_director/agent.py",
+   "genmedia-creative-studio-main/experiments/mcp-genmedia/sample-agents/adk-genmedia-series/scriptwriter-storyboarder/scriptwriter_storyboarder/agent.py"
+  ]
+ },
+ {
+  "target": "PA33",
+  "id": [
+   "Acuan mana yang berwenang?",
+   "Potret acuan memperlihatkan kurir berdiri. Pada akhir klip ia sudah membungkuk dan mengangkat kotak. Adegan berikutnya meminta ia melangkah. Apa posisi awalnya?",
+   "Gunakan potret untuk identitas. Baca beberapa bingkai terakhir untuk posisi tangan, tinggi kotak dan arah gerak. Mulai dari keadaan terakhir itu, lalu lanjutkan langkahnya. Kembali berdiri dengan tangan kosong akan memutus kontinuitas."
+  ],
+  "en": [
+   "Which reference decides?",
+   "A portrait shows an upright courier. By the end of the clip the courier is bent over, lifting a box. The next shot calls for a step forward. Where does it begin?",
+   "Use the portrait for identity. Inspect the last few frames for hand position, box height and direction of motion. Start from that state and continue into the step. Returning upright and empty-handed would break continuity."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/experiments/veo3-item-consistency/prompts.py",
+   "genmedia-creative-studio-main/experiments/veo3-item-consistency/extend_video/extract_frame.py"
+  ]
+ },
+ {
+  "target": "PA35",
+  "id": [
+   "Lima bingkai bersih",
+   "Lima bingkai sampel dari klip enam detik tampak bersih. Saat diputar, huruf pada label berkedip di antara dua sampel. Bukti mana yang menentukan keputusan?",
+   "Catat waktu kedipan dan periksa bingkai tepat sebelum serta sesudahnya. Skor teknis gambar sampel hanya mencakup gambar yang diukur. Tahan persetujuan kontinuitas label sampai pemutaran ulang melewati interval itu tanpa cacat."
+  ],
+  "en": [
+   "Five clean frames",
+   "Five sampled frames from a six-second clip look clean. During playback, label lettering flickers between two samples. What evidence determines the decision?",
+   "Record the time of the flicker and inspect the frames immediately before and after it. The technical score describes only the sampled images. Withhold approval for label continuity until a replay passes through that interval without the defect."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/experiments/veo-variations/core/metrics.py",
+   "genmedia-creative-studio-main/experiments/veo-variations/ui/src/components/niqe-modal.ts",
+   "genmedia-creative-studio-main/experiments/veo-genetic-prompt-optimizer/veo_genetic_prompt_optimizer/veo_video_eval_templates.py"
+  ]
+ },
+ {
+  "target": "PA36",
+  "id": [
+   "Arahan yang ikut terbaca",
+   "Naskah hanya berisi “Pintu dibuka.” Pada rekaman terdengar “Pelan, pintu dibuka.” Bagaimana memisahkan kesalahan naskah dari perubahan gaya?",
+   "Tulis semua kata yang terdengar sebelum melihat naskah. Tandai “pelan” sebagai kata tambahan dan pindahkan arahan tempo ke kolom terpisah. Bandingkan dua pembacaan dengan teks dan suara yang sama. Periksa kata, jeda dan penekanan secara terpisah."
+  ],
+  "en": [
+   "When a direction gets spoken",
+   "The script says only “The door opens.” The recording says “Slowly, the door opens.” How do you distinguish a script error from a style change?",
+   "Transcribe every spoken word before reading the script. Flag “slowly” as an extra word and move the pacing direction to a separate field. Compare two readings with identical text and voice. Check words, pauses and emphasis separately."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/experiments/mcp-genmedia/evals/gemini-tts/run_eval.py",
+   "genmedia-creative-studio-main/experiments/mcp-genmedia/skills/genmedia-voice-director/references/audio-tags.md",
+   "genmedia-creative-studio-main/experiments/mcp-genmedia/skills/genmedia-voice-director/references/take-3-strategies.md"
+  ]
+ },
+ {
+  "target": "PA37",
+  "id": [
+   "Sunyi bukan angka nol",
+   "Pengukuran tingkat kenyaringan pada campuran yang hening menghasilkan nilai tak hingga negatif. Bolehkah editor memasukkan nol lalu melanjutkan normalisasi?",
+   "Hentikan koreksi. Pastikan trek yang dipilih benar dan sinyalnya dapat didengar. Ukur ulang kenyaringan serta puncak sinyal. Terapkan penyesuaian hanya dengan nilai yang sah, lalu dengarkan kembali bagian yang paling padat."
+  ],
+  "en": [
+   "Silence is not zero",
+   "A loudness measurement on a silent mix returns negative infinity. Can the editor enter zero and continue normalizing?",
+   "Stop the correction. Check that the selected track is correct and contains audible signal. Measure loudness and true peak again. Apply adjustments only with valid readings and listen again to the busiest section."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/experiments/mcp-genmedia/mcp-genmedia-go/mcp-avtool-go/loudnorm_commands.go"
+  ]
+ },
+ {
+  "target": "PA38",
+  "id": [
+   "Salinan baca dan salinan waktu",
+   "Editor menghapus pengulangan dari transkrip wawancara. Kini takarir pembicara kedua masuk terlalu awal. Bagaimana menjaga versi baca dan versi tayang?",
+   "Simpan transkrip bertanda waktu dan pergantian pembicara sebagai acuan. Buat salinan terpisah untuk teks yang dirapikan. Kaitkan setiap takarir dengan ucapan asal, lalu putar kembali batas antarpenutur untuk memeriksa waktunya."
+  ],
+  "en": [
+   "Reading copy and timing copy",
+   "An editor removes repetitions from an interview transcript. The second speaker’s captions now appear too early. How do you maintain both the reading and playback versions?",
+   "Keep the timed transcript and speaker changes as the reference. Prepare a separate edited reading copy. Tie each caption to its original utterance and replay speaker transitions to check timing."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/experiments/mcp-genmedia/mcp-genmedia-go/mcp-common/transcribe.go",
+   "genmedia-creative-studio-main/experiments/mcp-genmedia/mcp-genmedia-go/mcp-gemini-transcribe-go/README.md"
+  ]
+ },
+ {
+  "target": "PA40",
+  "id": [
+   "Riwayat berkas dan izin tayang",
+   "Sebuah klip memiliki catatan asal yang tanda tangannya valid. Tidak ada bukti izin musik untuk kampanye. Apa yang masuk ke portofolio publik?",
+   "Tahan klip dari portofolio publik. Catat hasil verifikasi asal dengan identitas berkasnya, lalu periksa lisensi musik untuk media, wilayah dan masa kampanye. Verifikasi tanda tangan tidak menjawab pertanyaan tersebut."
+  ],
+  "en": [
+   "File history and permission",
+   "A clip has a provenance record with a valid signature. There is no evidence of music permission for the campaign. What belongs in the public portfolio?",
+   "Keep the clip out of the public portfolio. Record the provenance check against the file identity and check the music licence for the campaign’s medium, territory and term. Signature verification cannot answer those questions."
+  ],
+  "refs": [
+   "genmedia-creative-studio-main/experiments/veo-variations/core/c2pa.py"
+  ]
+ }
+]

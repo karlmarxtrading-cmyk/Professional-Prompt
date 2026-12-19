@@ -1,0 +1,65 @@
+{
+ "tested": "2026-12-13 19:08:29.912622+00:00",
+ "engine": {
+  "chromium": "159.0.8154.6"
+ },
+ "checks": [
+  {
+   "key": "studio",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": 6
+  },
+  {
+   "key": "filters",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": "bookmark, empty, reset, progress, feedback, locale"
+  },
+  {
+   "key": "studio",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": 6
+  },
+  {
+   "key": "filters",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": "bookmark, empty, reset, progress, feedback, locale"
+  },
+  {
+   "key": "studio",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": 6
+  },
+  {
+   "key": "filters",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": "bookmark, empty, reset, progress, feedback, locale"
+  },
+  {
+   "key": "studio",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": 6
+  },
+  {
+   "key": "filters",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": "bookmark, empty, reset, progress, feedback, locale"
+  }
+ ],
+ "errors": []
+}

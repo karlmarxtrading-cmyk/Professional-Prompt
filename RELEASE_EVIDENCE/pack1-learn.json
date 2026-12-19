@@ -1,0 +1,76 @@
+{
+ "browser": "150.0.7871.129",
+ "events": [
+  {
+   "at": "2026-12-17T02:47:21+07:00",
+   "lang": "id",
+   "step": "home → map → 75/50 → switch/reload",
+   "path": "vibe-coding/systems/index.html?case=right",
+   "width": 390
+  },
+  {
+   "at": "2026-12-17T02:47:22+07:00",
+   "lang": "id",
+   "step": "orientation → prerequisite → example → answer → feedback persists → progress → next/back/forward",
+   "path": "vibe-coding/systems/systems/index.html",
+   "width": 390
+  },
+  {
+   "at": "2026-12-17T02:47:24+07:00",
+   "lang": "id",
+   "step": "resume, empty result recovery, V01, A25",
+   "path": "vibe-coding/systems/m23/index.html",
+   "width": 390
+  },
+  {
+   "at": "2026-12-17T02:47:26+07:00",
+   "lang": "id",
+   "step": "A25 ranks first alongside PA25 → deep link → switch/reload → terms & references",
+   "path": "vibe-coding/systems/sources/index.html",
+   "width": 390
+  },
+  {
+   "at": "2026-12-17T02:47:27+07:00",
+   "lang": "id",
+   "step": "G33 → legacy gate, exact Python copy to fake sink",
+   "path": "vibe-coding/systems/examples/index.html#s2179",
+   "width": 390
+  },
+  {
+   "at": "2026-12-17T02:47:29+07:00",
+   "lang": "en",
+   "step": "home → map → 75/50 → switch/reload",
+   "path": "en/vibe-coding/systems/index.html?case=right",
+   "width": 1440
+  },
+  {
+   "at": "2026-12-17T02:47:30+07:00",
+   "lang": "en",
+   "step": "orientation → prerequisite → example → answer → feedback persists → progress → next/back/forward",
+   "path": "en/vibe-coding/systems/systems/index.html",
+   "width": 1440
+  },
+  {
+   "at": "2026-12-17T02:47:32+07:00",
+   "lang": "en",
+   "step": "resume, empty result recovery, V01, A25",
+   "path": "en/vibe-coding/systems/m23/index.html",
+   "width": 1440
+  },
+  {
+   "at": "2026-12-17T02:47:35+07:00",
+   "lang": "en",
+   "step": "A25 ranks first alongside PA25 → deep link → switch/reload → terms & references",
+   "path": "en/vibe-coding/systems/sources/index.html",
+   "width": 1440
+  },
+  {
+   "at": "2026-12-17T02:47:36+07:00",
+   "lang": "en",
+   "step": "G33 → legacy gate, exact Python copy to fake sink",
+   "path": "en/vibe-coding/systems/examples/index.html#s2179",
+   "width": 1440
+  }
+ ],
+ "errors": []
+}

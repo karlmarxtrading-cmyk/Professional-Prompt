@@ -1,0 +1,348 @@
+{
+ "checks": [
+  {
+   "gate": "FUN08",
+   "case": "chromium/id/390 follows live system theme",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN01",
+   "case": "chromiumid keyboard mobile menu",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y05",
+   "case": "chromiumid390 dialog dismissal and focus restoration",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG06",
+   "case": "chromium id 390px navigation/filter/lab/lightbox/reflow",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "chromium id styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "chromium/id/1280 follows live system theme",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y05",
+   "case": "chromiumid1280 dialog dismissal and focus restoration",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG06",
+   "case": "chromium id 1280px navigation/filter/lab/lightbox/reflow",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "chromium id styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "chromium/en/390 follows live system theme",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN01",
+   "case": "chromiumen keyboard mobile menu",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y05",
+   "case": "chromiumen390 dialog dismissal and focus restoration",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG06",
+   "case": "chromium en 390px navigation/filter/lab/lightbox/reflow",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "chromium en styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "chromium/en/1280 follows live system theme",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y05",
+   "case": "chromiumen1280 dialog dismissal and focus restoration",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG06",
+   "case": "chromium en 1280px navigation/filter/lab/lightbox/reflow",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "chromium en styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "firefox/id/390 follows live system theme",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN01",
+   "case": "firefoxid keyboard mobile menu",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y05",
+   "case": "firefoxid390 dialog dismissal and focus restoration",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG07",
+   "case": "firefox id 390px navigation/filter/lab/lightbox/reflow",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "firefox id styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "firefox/id/1280 follows live system theme",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y05",
+   "case": "firefoxid1280 dialog dismissal and focus restoration",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG07",
+   "case": "firefox id 1280px navigation/filter/lab/lightbox/reflow",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "firefox id styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "firefox/en/390 follows live system theme",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN01",
+   "case": "firefoxen keyboard mobile menu",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y05",
+   "case": "firefoxen390 dialog dismissal and focus restoration",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG07",
+   "case": "firefox en 390px navigation/filter/lab/lightbox/reflow",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "firefox en styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "firefox/en/1280 follows live system theme",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y05",
+   "case": "firefoxen1280 dialog dismissal and focus restoration",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG07",
+   "case": "firefox en 1280px navigation/filter/lab/lightbox/reflow",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "firefox en styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "webkit/id/390 follows live system theme",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN01",
+   "case": "webkitid keyboard mobile menu",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y05",
+   "case": "webkitid390 dialog dismissal and focus restoration",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG08",
+   "case": "webkit id 390px navigation/filter/lab/lightbox/reflow",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "webkit id styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "webkit/id/1280 follows live system theme",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y05",
+   "case": "webkitid1280 dialog dismissal and focus restoration",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG08",
+   "case": "webkit id 1280px navigation/filter/lab/lightbox/reflow",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "webkit id styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "webkit/en/390 follows live system theme",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN01",
+   "case": "webkiten keyboard mobile menu",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y05",
+   "case": "webkiten390 dialog dismissal and focus restoration",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG08",
+   "case": "webkit en 390px navigation/filter/lab/lightbox/reflow",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "webkit en styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "webkit/en/1280 follows live system theme",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y05",
+   "case": "webkiten1280 dialog dismissal and focus restoration",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG08",
+   "case": "webkit en 1280px navigation/filter/lab/lightbox/reflow",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "webkit en styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG03",
+   "case": "Browser console / page exception log",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "gate": "ENG04",
+   "case": "No external runtime request on normal flows",
+   "pass": true,
+   "detail": []
+  }
+ ],
+ "browser_versions": {
+  "chromium": "159.0.8154.6",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "normal_console_errors": [],
+ "external_requests": [],
+ "measurements": {}
+}

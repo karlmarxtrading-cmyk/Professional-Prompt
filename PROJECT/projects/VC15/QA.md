@@ -1,0 +1,2 @@
+# 07–08 · HASIL.ZIP · Audit GO/HOLD
+Run python test.py. Require a passing revised probe and inspect keyboard focus and narrow view. Hold on any unexpected result. Measured results from the delivered build are outside this source archive in evidence/final/tests/projects.json.

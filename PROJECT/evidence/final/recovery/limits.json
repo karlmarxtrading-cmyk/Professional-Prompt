@@ -1,0 +1,2285 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "timestamp": "2026-12-14T07:08:33.616648+00:00",
+ "scope": "website/ only, local output size comparison and loopback, no selected host. No TLS, live MIME, rewrite, bandwidth, billing or domain claim.",
+ "profiles": [
+  {
+   "profile": "Cloudflare Pages Free, build output",
+   "url": "https://developers.cloudflare.com/pages/platform/limits/",
+   "test": "file count <= 20000, individual file <= 25 MiB",
+   "passed": true
+  },
+  {
+   "profile": "GitHub Pages published site",
+   "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+   "test": "published files total <= 1000000000 bytes (conservative for 1 GB)",
+   "passed": true
+  }
+ ],
+ "files": 3180,
+ "total_bytes": 149013097,
+ "largest": {
+  "path": "field/VID017.mp4",
+  "bytes": 6551222,
+  "sha256": "823dab53452296124b8a15dc1c92cf05467e6cc2d32adbeb7ffefad7dcdd3f5f"
+ },
+ "mp4": [
+  {
+   "path": "archive/V01A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/254148",
+     "e96372972678f37ea09df00b07173bf049b6fcba85f6a38274b56a8f4d6a6a11"
+    ],
+    [
+     206,
+     "bytes 254021-254147/254148",
+     "4ef44207234a84a3dd82c6ba84c9011ade77a1d96679897c70cdb6a6081f17df"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V01B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/297461",
+     "c08f7a6a07da7e282297da258f740b0121c04026b13af798dc98e1cb8924bf17"
+    ],
+    [
+     206,
+     "bytes 297334-297460/297461",
+     "98433e89d706c7276692ba36f6a1bf07b68530c9af7416d38053146280919be4"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V02A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/395802",
+     "05e81b33c9eba5602ab5088c4514bdfe1b30a1cd8ba99d60e7b1b64f1a778fd3"
+    ],
+    [
+     206,
+     "bytes 395675-395801/395802",
+     "5eb081e563e8ffa3fd589237eeffa881dab47996c38da55abdfb33aa2f7e3b09"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V02B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/360380",
+     "388b8772eca51fdbac1cbdf9c41c24750788b4879a2b05acfba73c0d0764987e"
+    ],
+    [
+     206,
+     "bytes 360253-360379/360380",
+     "210eefa9a5849fa96e73a3f6ef44897c76c701e233f369b6802a326c9dc1d5e5"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V03A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/342427",
+     "e47f84a8a4890771851953b04a03149231e36903ad81b8693eed71407ad9ec98"
+    ],
+    [
+     206,
+     "bytes 342300-342426/342427",
+     "c0e2d815d32f5ee5daba2871156577f5ed1b3ef6668c148d3bc8570956cf9c01"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V03B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/426589",
+     "f53b31e56f8e612e1bdc1dce37cc0ac86257d615f7b6db865488185b30d99b80"
+    ],
+    [
+     206,
+     "bytes 426462-426588/426589",
+     "1861945e497be8ae7539ac4d12f71bd380826af0e92ab96497f8989e077f4add"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V04A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/447061",
+     "ae07f9354bac2fbc4b31374ae30196970a9978c171cf086709b05a3167c4271e"
+    ],
+    [
+     206,
+     "bytes 446934-447060/447061",
+     "bd39ad880906953a9c23fbe71bfeba920b039e223e038ef4a30b8694ea663747"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V04B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/225120",
+     "3420474f9ff3b226755cf73d324fd962fee93b45f862ebb7dd11bdea9a6de236"
+    ],
+    [
+     206,
+     "bytes 224993-225119/225120",
+     "0c608699dd771a225e433e610aaf2a25528e67f471fbe2eb0023c0414a67b84f"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V05A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/364356",
+     "9285a0ec06c89e801f7295b96f06283bace63c47707adaf5323d20d9d5e6bc45"
+    ],
+    [
+     206,
+     "bytes 364229-364355/364356",
+     "57fc3ea3afc497360e41d73601ab34a69c446ac05e9be5400e5d99f1729fb091"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V05B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/321163",
+     "16c38a93d9d3436f28576fea1248f881872b67a3851188f66e19e1111ba37eb3"
+    ],
+    [
+     206,
+     "bytes 321036-321162/321163",
+     "88759d696af61c1a9f6ddee672a5441e47287dfc2b288935ba505c8a263988cb"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V06A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/253746",
+     "0f426a73592ee8ae0b946eaf7800c7f5dc95aa0550346f14ad7b6cf1159c073e"
+    ],
+    [
+     206,
+     "bytes 253619-253745/253746",
+     "1910d7fa5b3a29dc9a84064c018e3bcc2aff1d047307eb7535d9d7cc2f4037e4"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V06B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/445211",
+     "07f08c42d80c6bd1523b3425134e885d4c9fc0194d048ce53008b0b8463f527c"
+    ],
+    [
+     206,
+     "bytes 445084-445210/445211",
+     "98483219687e1677c30fe1ff1c0894af4965bb1d9aad901555c10dcc39a28506"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V07A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/568974",
+     "5fdf26446a25c66b27dcada2b89d13fa8171afe13e644423512f3f30d9cf621e"
+    ],
+    [
+     206,
+     "bytes 568847-568973/568974",
+     "65ce84d074b7e4c5a92db38218b7b1a6d58ccf1db6f3a067f8c25718f248ef63"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V07B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/310830",
+     "4a27b5973c964a1810deb08a6a3bcdf03fc5150900912ca348a675bc67df28be"
+    ],
+    [
+     206,
+     "bytes 310703-310829/310830",
+     "878f86d1d9178e8837f3174409a30a545b695b8150850106607b9a0b1dd2ed38"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V08A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/858260",
+     "5f3c5b750b75385743da58d462cd55af1b19af5fa3b9271721ccc6007d345e57"
+    ],
+    [
+     206,
+     "bytes 858133-858259/858260",
+     "74bef7e9ce5e4f246cacf568f237d0a290fdfcfcc4a30644ee5076286082ae73"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V08B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/592920",
+     "1290a71a31104098a524d7159f2bc7021e45572be89fb0ba917d4bd694054797"
+    ],
+    [
+     206,
+     "bytes 592793-592919/592920",
+     "78261faf23de528fc96aa53cc2046ac58844ffe8ffdde35444b17de69756baac"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V09A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/294151",
+     "fe9d6ed1b962ffd6823a81ffb45a62db68bc104269e6881f0f7e15feb2db6832"
+    ],
+    [
+     206,
+     "bytes 294024-294150/294151",
+     "5ee5584b0b1152ad7f91ba0e82edb9e88a910550da3aa5c551eb6cc70a6ec32a"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V09B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/386243",
+     "fa43abc242b742e2b9b90f4d6f68ad54da0e0e1a8773061b7f3fb4f026556c31"
+    ],
+    [
+     206,
+     "bytes 386116-386242/386243",
+     "38ecbb4216c91b6cf63095f34c3bcb61a147a74d7e6db35e8116faba5aa84797"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V10A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/213244",
+     "2e9008e1377a94b4ac805e98db71d270e4fb12742d6e1d3ce50987a163123c2b"
+    ],
+    [
+     206,
+     "bytes 213117-213243/213244",
+     "c0f889a2ca521d0acc3f04433dc4c761e3b6276b3b974939d51addc89774de4e"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V10B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/191558",
+     "b60adfc92000ebf0272e9cd535f7d901ca8f0bd3251fc2180465550b158e792c"
+    ],
+    [
+     206,
+     "bytes 191431-191557/191558",
+     "3b18a43d05131e4de9a45c43f79447ccce563a2959229a34ea23fc74cda74450"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V11A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/138859",
+     "3b1d16c11571a7e823b943fae6eb2507cad3219e54fa72125128e9744f807320"
+    ],
+    [
+     206,
+     "bytes 138732-138858/138859",
+     "6ee029e670f32ae801cb51a47bb46c68162f5ce7f1fc4575c029392a1381d6e7"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V11B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/346078",
+     "50dd668fdf0190eb258bbc89c6e7a84d2614e2d6146ebba33ea528626c2e8ae8"
+    ],
+    [
+     206,
+     "bytes 345951-346077/346078",
+     "0061e54337535229db722f14cb37ee3dffab04d8f3d265ff0c25954bb15c1dae"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V12A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/140375",
+     "ae0ef5f67d4d74e3540cd09209af8309f22634bec15ea8da10411c6b780906d8"
+    ],
+    [
+     206,
+     "bytes 140248-140374/140375",
+     "ad7b8ecad650cf382d780c51cfb088be9e0908b4222c6d45177c5e26d0c54d74"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V12B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/288402",
+     "ecad239f5508373087051f9c09b1a9e05d24a6f46454e65f994b6da4a9aea624"
+    ],
+    [
+     206,
+     "bytes 288275-288401/288402",
+     "2111c71f6048e726afc1ce97dc9840fc0da09163484418475ea00650d0b5d361"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V13A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/409495",
+     "93abf8664229e4b1b7afe6d284fcede773e2ba6512a07e26cff387289e9dcd9a"
+    ],
+    [
+     206,
+     "bytes 409368-409494/409495",
+     "942508e3214a221226eefca86f3d399e7ca20ea4acb9f2944ff3a86b3ad70acf"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V13B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/236469",
+     "eeb48e370a4236be1facc9997303ca5dc31b8da0a8be3cc88dfe254427eed43f"
+    ],
+    [
+     206,
+     "bytes 236342-236468/236469",
+     "61d02837a55ecd1617e002db80662983fedb405a66b28ea10335224dfd19bfd7"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V14A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/341693",
+     "c63c058826920d33ddc69d91a4154198e54e97edaf5352f3dc5d7d41578b838a"
+    ],
+    [
+     206,
+     "bytes 341566-341692/341693",
+     "4fc5b2c95d0620db5385235a68c2536e0f4baabc91e39bd7b6737ba472bdf2ca"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V14B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/254717",
+     "28f7b5d013a7f279e1dbba8bf4a1f0d39d549b9275496c2513cd25cc2f2f2a6c"
+    ],
+    [
+     206,
+     "bytes 254590-254716/254717",
+     "1d6d3b313818760f910e5fcff9fca8a7178ddb94cc0bfb628fb8bab798d118ed"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V15A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/191836",
+     "10563d8cbc3f9679c01558ae3562fa9587f11910c3e0aa1a4b3dcf4fcc364ac1"
+    ],
+    [
+     206,
+     "bytes 191709-191835/191836",
+     "10e742b34fec4e47bca11b0ba8ccb79aa068b91738aab4b2974241284fe9818e"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V15B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/165928",
+     "154c7d957badc0e32b0b32709529e4b97fe9edc619e6807c2e44a2b549270461"
+    ],
+    [
+     206,
+     "bytes 165801-165927/165928",
+     "bb748c7cde32bf67f33affbb973e54bb3820c203bb4cb1a0bfaed52b2d39c3a0"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V16A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/603357",
+     "81cf9110dc7f3ea76bcc9058fe0477eb280b0f974ff323c4cf0c3aa67a71e0f2"
+    ],
+    [
+     206,
+     "bytes 603230-603356/603357",
+     "e6ff619bfdd8a0a3671ff9e882ba63c9f3b7d09cbc4f9b2f9b0fec213ba968e2"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V16B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/453236",
+     "a241ab4fe00b1b4604cff1f7e2f62b00891cd9fdc0c4566c76539bd4bf1a24a5"
+    ],
+    [
+     206,
+     "bytes 453109-453235/453236",
+     "6ab385040249c4aeaf612f954141e5cd2c495be29c60bab71acccf82504a1490"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V17A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/133030",
+     "6413a89061138ef20b7f43b047efb4bc10bb0e65f2d2d048ab0973a80c8e73c6"
+    ],
+    [
+     206,
+     "bytes 132903-133029/133030",
+     "2a11fecaa57c829031ba12d813245abd587c405b0f2d9a9194444142993b8fe8"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V17B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/406170",
+     "6ed0a867ca23329dfac711b419f78d51de747edb64e1112cbbb57d90a68dcee7"
+    ],
+    [
+     206,
+     "bytes 406043-406169/406170",
+     "0ff2426a9742766404dbd93803a2a457a94b84aeb94e5e1aaebd6320063a7e9d"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V18A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/163962",
+     "73e1427321ba8c0c62657bc762320532644cf30c83104bd269bb96cdcd8efba3"
+    ],
+    [
+     206,
+     "bytes 163835-163961/163962",
+     "66863e9cc6d9d14fac2f66183ca43c27462c8073f9d140386a73d01fa0dcd61a"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V18B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/403811",
+     "49ef78c248857bf89f3e141a15e6bb359e5d71181909f940acfe3f6f9cadc885"
+    ],
+    [
+     206,
+     "bytes 403684-403810/403811",
+     "b1b9575fab06d813065df722127152adbdb1df5c1c7fe98b23d35a56c85aed34"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V19A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/271566",
+     "a0fe1c790673bf618b0b00fdeab060ef22346052449a4abae9f4f1733b1084ff"
+    ],
+    [
+     206,
+     "bytes 271439-271565/271566",
+     "35aad680d811d5b7c6d4369892738666a7cfbe3965d044511f0cd9bf7889d46b"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V19B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/246354",
+     "09e0d65d44c94017d322c524dea99b8cbc763119a9972b12f8cd10a810d71c70"
+    ],
+    [
+     206,
+     "bytes 246227-246353/246354",
+     "7a2e15a5b42abef7cd53da9d7a83621189db5b206f770a2865deccc75baede4d"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V20A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/255901",
+     "7e0cb6ec25b9107fc07aeab5a27bfa07a03da4b2afb5ea6c1a9152be9d2891ff"
+    ],
+    [
+     206,
+     "bytes 255774-255900/255901",
+     "3018cefa5ef0edaf55051efe305829dc6687f2f973029764d5662528ebf5dfc8"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V20B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/169365",
+     "87e38412c4969c954fd0e6f1dcd5fbcdeac988d7ccf923b72fd3a920088f6a47"
+    ],
+    [
+     206,
+     "bytes 169238-169364/169365",
+     "3ec51af8ba455452585f53e66dd78e1b7acd018e84e585f937f5e4817ec7c796"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V21A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/258098",
+     "b7d7aab9c325b88c68cbb2ca59c88f2d27db4807ed9528c0ec120ade51632518"
+    ],
+    [
+     206,
+     "bytes 257971-258097/258098",
+     "3465e562f3550c40ad43974eabe282cdba30ee4d70430c805ed8522ea916860f"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V21B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/264450",
+     "37459d132b560a5e0b292b25658b50c72d297b983bdabea6403c4dbf2eb7eea7"
+    ],
+    [
+     206,
+     "bytes 264323-264449/264450",
+     "b8c9c78ec0d7774039a7f896c8c2bc7f8505221ce42728ec8e3bfcbb62b49826"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V22A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/239844",
+     "2ac81f0be48eddcdfa18564cca0cc73ad84fa774c1c3aa8473f3b67274407494"
+    ],
+    [
+     206,
+     "bytes 239717-239843/239844",
+     "7922956c2456355b9699d6b21f8ab00f6cbdaf5570136e70b29e628ac3ea98ab"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V22B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/249618",
+     "8301eeb7c18337e3184ab01d67faf5345b3c28891877f79203ca50c8876ac4c5"
+    ],
+    [
+     206,
+     "bytes 249491-249617/249618",
+     "d3a75b3fb7e63c36484c7f781d75b3d711a0594dee97d50026c9d06f83e0ab28"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V23A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/318043",
+     "0a53481c7b7f18634a149d8a732a2c1d291db9e05af7500cdfdc6813ac8c6904"
+    ],
+    [
+     206,
+     "bytes 317916-318042/318043",
+     "e0907f5a18d17381dc39b3e2e68e75a03bf2372d4e8d1a137925eca97fdb09db"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V23B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/266768",
+     "94bbb8833fdd8e399a6c82fd59ee95b8575fc6c995feba7901a0da62b6acd6a0"
+    ],
+    [
+     206,
+     "bytes 266641-266767/266768",
+     "e8fa3ede1a3df1e351e9e5dd8e5ffc84498c73c29919b08cae0737c64ca6c63c"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V24A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/251418",
+     "f45d7514526f9246d607b3b3d714d8aade5cdc33994389599e92f16819671ac7"
+    ],
+    [
+     206,
+     "bytes 251291-251417/251418",
+     "c2aa7db15a4f281e4fd1c32fdcf7e8ea85f2ca1111dfa8bccf3472b7b7d8be1a"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V24B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/288468",
+     "2ee3a650ac57315795056c329538da2f9a0225b7d5414021d3199beed323bd10"
+    ],
+    [
+     206,
+     "bytes 288341-288467/288468",
+     "018e130534c4e319afd9e8884cef350fefcfc32930e199075eb7d9ef67e75ecc"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V25A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/542110",
+     "fb4b40354610a890ddf3b62dfa7c71928cb0528935e6fc56c7aec0fce5d30161"
+    ],
+    [
+     206,
+     "bytes 541983-542109/542110",
+     "1c2d208f8d2cf6d6af55b57d6244118b90fbde20fb222d5106fe59ccf7c118bf"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V25B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/340941",
+     "84d38afa6ca74f17fe94c9bab69348d0e45b6663372295d870d9095778e4d84f"
+    ],
+    [
+     206,
+     "bytes 340814-340940/340941",
+     "5d196e5b9aeea332f60b40ddeec24a81dfd7daed47fd61e1e50154a2d4d7c92f"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V26A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/443526",
+     "152d76fb3acafac1541b723b794db3ccb2ed5db3b5a58e7a081fff540f90cdf5"
+    ],
+    [
+     206,
+     "bytes 443399-443525/443526",
+     "adee3f5bc43c76727e91a2a4f7eed0976460113157aa332ae2df16a42d24ecb1"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V26B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/453867",
+     "20581dc605751d24899146e31b8b902f3f9e038bff35a5679694483b2979acea"
+    ],
+    [
+     206,
+     "bytes 453740-453866/453867",
+     "9d86adb46cde3d24e915f03b5c578408430d792461f183c1ab72bc70909e19bc"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V27A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/563389",
+     "4fff613524689b57a7dae975e9f83545d3cdf3262a7bb1d1481e983fc1642fc5"
+    ],
+    [
+     206,
+     "bytes 563262-563388/563389",
+     "ee26b352a0daaa399435329a33f8b18af6d8cd52ffb2a7f3a770b0f306130c5c"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V27B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/505276",
+     "c6410614ef5ae616f6fbe5c1d663f8da4bb048e7f26709e5136c843b8ee9a66a"
+    ],
+    [
+     206,
+     "bytes 505149-505275/505276",
+     "bed4eb618322b431630ca6f3b592b1e9b3bbd06db70cbb01a846caa5a7b86304"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V28A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/290241",
+     "233f8a2278a6178610534c993a7736cb3808f0ef5588261da744b5ccb03132df"
+    ],
+    [
+     206,
+     "bytes 290114-290240/290241",
+     "9bb029d33c7f5aa6d698f791dd1fbaea64895ce15b9fbd35579f78fa1e93c543"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V28B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/165383",
+     "31ad40cbe6891331b8506700d52c4e806532b4a08c3df62f7f6363f9e18bf3f8"
+    ],
+    [
+     206,
+     "bytes 165256-165382/165383",
+     "ac88afc445f5e66546642ecbe77fa8cc1ca2b4a5fcbf351284e6beaffea37cbc"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V29A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/494951",
+     "a6be16b5560a838cedfc4ccc4e7ef219749997fc72ee841be6044d1245ccc493"
+    ],
+    [
+     206,
+     "bytes 494824-494950/494951",
+     "9b4db5310694839938f20df19b25c1f0123a88a8c9054536f6233b9b1436c7b7"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V29B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/509006",
+     "7128fd3a610d8c214c45b757208f90dd101c13505693af34a70a3057f396558e"
+    ],
+    [
+     206,
+     "bytes 508879-509005/509006",
+     "c49fcc3ee45bacb6247d1ad944ab64bae90971710660b2fda469ca9b3838f3b2"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V30A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/185133",
+     "57d691d9310b339f80cb0fe38bf334bf17512360318a9248205f969b70dc2939"
+    ],
+    [
+     206,
+     "bytes 185006-185132/185133",
+     "278b7801d02ded03e4c4e8dcf4598ad1f6a9c7cf4d7fe8288298ae001993d09a"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V30B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/167461",
+     "2da75122e4ff75102de7aaf7f4388af326dbaa590ddd1249140278668230409f"
+    ],
+    [
+     206,
+     "bytes 167334-167460/167461",
+     "2fc75e12d62e496923f304ef09dc3af591f48fa967dd61ab3c8a3a20847f4f64"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V31A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/239504",
+     "60bd9ab7318aa79d268b51ae41c0eec9a5abeaf10817570d1234fdac79102697"
+    ],
+    [
+     206,
+     "bytes 239377-239503/239504",
+     "649af1fcc9d01c67fdb1e2e71f87ca4ded883e714d7383d3c9740883522bdc86"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V31B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/318127",
+     "21dccf64212104626b7f41470499cf7b19dfa6b088e2dfc8139eb0ca7687194c"
+    ],
+    [
+     206,
+     "bytes 318000-318126/318127",
+     "e34fd2cd06f0fbdb87920552f7423d7e9dbc3a2805cc29a3fb832fa2cbfa685d"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V32A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/415215",
+     "391ac033a5f7042610e6a9fa9b2a0bf1bb2d882d864ae84f234cb66e48b80987"
+    ],
+    [
+     206,
+     "bytes 415088-415214/415215",
+     "ff4846aea68a1720580efe1fc9b9a09f7474c5cc70df0784256afa65a2b8c1cb"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V32B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/259972",
+     "24bd9c17baaa68767d6c77fae51d13ba11d3c21128bff361ce489ec18c575211"
+    ],
+    [
+     206,
+     "bytes 259845-259971/259972",
+     "ee70787e58ea74777488cc5ca1ad1b756a8eb7c6d01c0320ff99308d64a9631a"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V33A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/180537",
+     "c5b6bbf02b9f6898eae70320afca5df4665cd18881d14c29a08be3cbe15f65ef"
+    ],
+    [
+     206,
+     "bytes 180410-180536/180537",
+     "c5c2f4108812636eac321f9b6e9ea65aea153cdeba2e5493a6316e5d15784b75"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V33B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/245634",
+     "b05069c5184c23431b9ab912ad487e0f2ac1d2ed6ab47992537385bc44e08108"
+    ],
+    [
+     206,
+     "bytes 245507-245633/245634",
+     "40606c44bf778a5e9b8b40b81963b186b7a1412032af1a409688f2fcd38f8cfe"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V34A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/442810",
+     "11c15fa11024d06a0aa2217385153badee876afc928494e33898c1f5a04bf390"
+    ],
+    [
+     206,
+     "bytes 442683-442809/442810",
+     "2d750a9e2b1d0f20343afa022ab480b12d55639224ec0625d6727e6edefd9ed1"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V34B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/589717",
+     "06e7199ff9f52bad45e80f79f8b2bc374adda9cc4fcc6748a5e4c7ced6b7fdd2"
+    ],
+    [
+     206,
+     "bytes 589590-589716/589717",
+     "e536254078f97c3d80d94425d2f287fc8dba4c552f5a6e096f0f0d65b43653f0"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V35A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/344526",
+     "f45668a76d020f24e4d8f139956a87d79bacbf92a5da5f2970c66fcd52e28fd9"
+    ],
+    [
+     206,
+     "bytes 344399-344525/344526",
+     "d31094e7a69862d9edd5ea1184a777c4453d8c17c98046082720c5d7d9e1209e"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V35B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/247745",
+     "f5d121a9c104e0e44cba4f939bcdf6049f6d7194c02225e299b41cb093c86a73"
+    ],
+    [
+     206,
+     "bytes 247618-247744/247745",
+     "777a3aa5886c1ed7e16d347b0eaefa8dc57a91caf03c84e60fdd28dee596e970"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V36A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/431689",
+     "ebad863b624be4616a8e16c70dc683e35d9053a9959023956a17f29b281226a7"
+    ],
+    [
+     206,
+     "bytes 431562-431688/431689",
+     "fa1ae004ba798e3306213e67e4a0b7c56fe2b99f06141b66c517050679c88721"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V36B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/339790",
+     "0944c5877042f569970a48d6436212785929afb441154c9e60ab92cc1fc4f24d"
+    ],
+    [
+     206,
+     "bytes 339663-339789/339790",
+     "8379c6fa611858d83908d7610d4a8993e6d558af5ca0ddaea2de11d846aa7686"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V37A.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/487943",
+     "9327fcd988b601e7e59a0dbc361546a009306c44667f2ca443295c5dbdddd555"
+    ],
+    [
+     206,
+     "bytes 487816-487942/487943",
+     "730a525dad292fad14a746bb7b649a2f06a66abcabb4add7c4d5404e3843d565"
+    ]
+   ]
+  },
+  {
+   "path": "archive/V37B.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/607189",
+     "0c08ab0f15398b8fc9f81d7c235b37382f44b24e78f99e15d0840fb620b04778"
+    ],
+    [
+     206,
+     "bytes 607062-607188/607189",
+     "45412fd54cad73be8b33346c6a576b9465fa878516c855e5ab8d58afec928a11"
+    ]
+   ]
+  },
+  {
+   "path": "assets/media/screen-en.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/77252",
+     "f20ce5991c92adf785d314a0c8e01f1179dff64bff1965b477f85b4e5f4719d3"
+    ],
+    [
+     206,
+     "bytes 77125-77251/77252",
+     "8f5c6666a19d1364f9ee66a7f91b9144bca283d0213a0d8d95e853a8540d9e3d"
+    ]
+   ]
+  },
+  {
+   "path": "assets/media/screen-id.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/85337",
+     "d4159bc604dcc54a1ebb326317191fc90eeeef8073efc78ab5e9324698adc638"
+    ],
+    [
+     206,
+     "bytes 85210-85336/85337",
+     "4988335e257e2e792f7f8eca9c1030d2a8e94efd4436a5803189183ff6487773"
+    ]
+   ]
+  },
+  {
+   "path": "edition4/VID004.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/2414036",
+     "35084a7dbd3cf306ec0074457e8aaf55e4e5b35def34f56bfb4393e322b2054c"
+    ],
+    [
+     206,
+     "bytes 2413909-2414035/2414036",
+     "06bb7807e726fec9271e681fcfa05f5790c3aac7da1f57804267d6c83c5dfc5f"
+    ]
+   ]
+  },
+  {
+   "path": "edition4/VID013.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/730974",
+     "31d5d5ac046d0da92de48397e2a675bd345da8dd9da3df2838afeeac912607c2"
+    ],
+    [
+     206,
+     "bytes 730847-730973/730974",
+     "a48534d9ee2ad8e5ebc9d2f0ecd5e4bca614216bc50fa6522bca4951d44c8509"
+    ]
+   ]
+  },
+  {
+   "path": "edition4/VID014.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/734164",
+     "31d5d5ac046d0da92de48397e2a675bd345da8dd9da3df2838afeeac912607c2"
+    ],
+    [
+     206,
+     "bytes 734037-734163/734164",
+     "52c3e4495f3a1cfef680b3898ebdf5973df8d4fe6ff5fa498b17cc2670449ae6"
+    ]
+   ]
+  },
+  {
+   "path": "edition4/VID021.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/2091031",
+     "ccc4a3040ec824cd8efaad41eaf946011e63dccd3c9bac647a339f483f22faec"
+    ],
+    [
+     206,
+     "bytes 2090904-2091030/2091031",
+     "ce48cedd6cf325e147ec4bbdce2584e5f9ccb29ee1a33f7565ca2a9d101d5311"
+    ]
+   ]
+  },
+  {
+   "path": "edition4/VID022.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/1631501",
+     "bf03f77fb0bcb32992fb248b0769a58f9f72b2bab88e8feea7c252d2078f707d"
+    ],
+    [
+     206,
+     "bytes 1631374-1631500/1631501",
+     "bb2a57a0a444d9d2728b407bb3475cf20f1d449ee1080070c2dd0813c408b816"
+    ]
+   ]
+  },
+  {
+   "path": "edition4/VID024.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/497860",
+     "e872bbc33230031b07aca29886838f9d24c1325ceb8824d944c78a904b68748f"
+    ],
+    [
+     206,
+     "bytes 497733-497859/497860",
+     "a47efdd3a451b750c82157b490273bad3c0e9614d99940f44c6aef64ae3e7b8f"
+    ]
+   ]
+  },
+  {
+   "path": "edition4/VID027.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/2502540",
+     "509815221ca9201469b8375709ca2e39265f3ad94f0463d340c89a7867bcf60f"
+    ],
+    [
+     206,
+     "bytes 2502413-2502539/2502540",
+     "c4d97a54d3a482c5b84bddd8ad72d44b0ab49e56bdf5e5ea3faf2ba822b2b8f8"
+    ]
+   ]
+  },
+  {
+   "path": "edition4/VID032.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/1056600",
+     "2ddc55fd057066fa308fe2e3d68a93bf80817ddb565c177597dc0b0a42e1453c"
+    ],
+    [
+     206,
+     "bytes 1056473-1056599/1056600",
+     "fabf5d96fa6ff88e44b68b548bf246e52c22774783ec3bb952428266ceb1e267"
+    ]
+   ]
+  },
+  {
+   "path": "field/VID003.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/1753466",
+     "0d0efec0346571ec15033650d828380281f702205be95d92f764fa7efa20da59"
+    ],
+    [
+     206,
+     "bytes 1753339-1753465/1753466",
+     "5b8090dce686f6ca0e208fdfc8d7c054cbf014b2f9b0dc2d5690df6f51a206b1"
+    ]
+   ]
+  },
+  {
+   "path": "field/VID006.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/5711465",
+     "dd7beb4da3c8c17b9934a4e69212924abcf23b3e49ac6b8f4ee52725c3303fb6"
+    ],
+    [
+     206,
+     "bytes 5711338-5711464/5711465",
+     "0fbb093c6da94928490fe9e7f290439faf07e78e1df74e30ac57d11c1792bf65"
+    ]
+   ]
+  },
+  {
+   "path": "field/VID011.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/381344",
+     "5b44e810182dd39f7ddf2f8db07a1989a79e2811bd98c75280d15641142f9d64"
+    ],
+    [
+     206,
+     "bytes 381217-381343/381344",
+     "b52f1091d8a9a4b8cb1af0bb17791338d489cfd8577d4e91e9ea7e791a17b1ff"
+    ]
+   ]
+  },
+  {
+   "path": "field/VID017.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/6551222",
+     "cc7489a82226ad924767e55d4e2e9199bfb307586172b5c447ed19459402f0d5"
+    ],
+    [
+     206,
+     "bytes 6551095-6551221/6551222",
+     "1e8301382a1a755553c0faf7218f2b48360bcfb34eb14a6eceba6d84527c2096"
+    ]
+   ]
+  },
+  {
+   "path": "field/VID018.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/2149225",
+     "6bf8ceea33bc71c5704be5a398332a5fc2f24a0cc3db50659a6da7623ece8704"
+    ],
+    [
+     206,
+     "bytes 2149098-2149224/2149225",
+     "69cb81a43deab8d4ab629891de73eae3456590f44af014303848ad1d8ae0c473"
+    ]
+   ]
+  },
+  {
+   "path": "field/VID020.mp4",
+   "complete": 200,
+   "ranges": [
+    [
+     206,
+     "bytes 0-126/1728606",
+     "0ccb3e4435f9f817143fd3fc54aa52d4a27922c86392e245a74cdd3f910a1709"
+    ],
+    [
+     206,
+     "bytes 1728479-1728605/1728606",
+     "ee3700ca2f47c1f08213214aa23f4ea75c9a887fef8c6edcf0f8234aeb54fd9b"
+    ]
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "locale": "id",
+   "route": "gallery",
+   "theme": "light",
+   "width": 390,
+   "resources": [
+    "studio/gallery/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/S002-s.webp",
+    "archive/S090-s.webp",
+    "archive/S155-s.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+    "archive/S023-s.webp",
+    "archive/S188-s.webp",
+    "archive/S056-s.webp",
+    "archive/S111-s.webp",
+    "archive/S012-s.webp",
+    "archive/S078-s.webp",
+    "archive/S210-s.webp",
+    "archive/S133-s.webp",
+    "archive/S144-s.webp"
+   ],
+   "preplay_mp4": 0,
+   "videos": [],
+   "lazy": 155,
+   "images": 160
+  },
+  {
+   "locale": "id",
+   "route": "experiments",
+   "theme": "light",
+   "width": 390,
+   "resources": [
+    "studio/experiments/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/D01A-s.webp",
+    "archive/D01B-s.webp",
+    "archive/D02A-s.webp",
+    "archive/D02B-s.webp",
+    "archive/D04A-s.webp",
+    "archive/D04B-s.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+    "archive/D05A-s.webp",
+    "archive/D05B-s.webp",
+    "archive/D06A-s.webp",
+    "archive/D06B-s.webp",
+    "archive/D07A-s.webp",
+    "archive/D07B-s.webp",
+    "archive/D08A-s.webp",
+    "archive/D08B-s.webp",
+    "archive/D10A-s.webp",
+    "archive/D10B-s.webp",
+    "archive/D11A-s.webp",
+    "archive/D11B-s.webp",
+    "archive/D13A-s.webp",
+    "archive/D13B-s.webp",
+    "archive/D14A-s.webp",
+    "archive/D14B-s.webp",
+    "archive/D15A-s.webp",
+    "archive/D15B-s.webp"
+   ],
+   "preplay_mp4": 0,
+   "videos": [],
+   "lazy": 68,
+   "images": 76
+  },
+  {
+   "locale": "id",
+   "route": "cinema",
+   "theme": "light",
+   "width": 390,
+   "resources": [
+    "studio/cinema/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/V01A.webp",
+    "archive/V01B.webp",
+    "archive/V02A.webp",
+    "archive/V02B.webp",
+    "archive/V03A.webp",
+    "archive/V03B.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+    "archive/V04A.webp",
+    "archive/V04B.webp",
+    "archive/V05A.webp",
+    "archive/V05B.webp",
+    "archive/V06A.webp",
+    "archive/V06B.webp",
+    "archive/V07A.webp",
+    "archive/V07B.webp",
+    "archive/V08A.webp",
+    "archive/V08B.webp",
+    "archive/V09A.webp",
+    "archive/V09B.webp",
+    "archive/V10A.webp",
+    "archive/V10B.webp",
+    "archive/V11A.webp",
+    "archive/V11B.webp",
+    "archive/V12A.webp",
+    "archive/V12B.webp"
+   ],
+   "preplay_mp4": 0,
+   "videos": [],
+   "lazy": 68,
+   "images": 76
+  },
+  {
+   "locale": "id",
+   "route": "studio",
+   "theme": "light",
+   "width": 390,
+   "resources": [
+    "studio/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "assets/media/images/IMG001-480.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+    "assets/media/demo/VC01-id-dark.webp",
+    "assets/media/screen-id.webp",
+    "assets/media/images/IMG002-480.webp"
+   ],
+   "preplay_mp4": 0,
+   "videos": [],
+   "lazy": 3,
+   "images": 6
+  },
+  {
+   "locale": "id",
+   "route": "video",
+   "theme": "light",
+   "width": 390,
+   "resources": [
+    "studio/video/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/portfolio.js?v=bea9cedf0689",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "assets/media/screen-id.webp",
+    "assets/media/screen-id.id.vtt",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+    "archive/V36A.webp",
+    "archive/V26B.webp",
+    "archive/V28B.webp",
+    "archive/V34B.webp",
+    "archive/V17B.webp",
+    "field/VID003-poster.webp",
+    "field/VID006-poster.webp",
+    "field/VID011-poster.webp",
+    "field/VID017-poster.webp",
+    "field/VID018-poster.webp",
+    "field/VID020-poster.webp",
+    "edition4/VID004-poster.webp",
+    "edition4/VID013-poster.webp",
+    "edition4/VID014-poster.webp"
+   ],
+   "preplay_mp4": 0,
+   "videos": [
+    [
+     "/assets/media/screen-id.webp",
+     960,
+     "none",
+     0
+    ]
+   ],
+   "lazy": 24,
+   "images": 26
+  },
+  {
+   "locale": "id",
+   "route": "V01",
+   "theme": "light",
+   "width": 390,
+   "resources": [
+    "studio/cinema/v01/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/V01A.webp",
+    "archive/V01B.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2"
+   ],
+   "preplay_mp4": 0,
+   "videos": [
+    [
+     "/archive/V01A.webp",
+     480,
+     "none",
+     0
+    ],
+    [
+     "/archive/V01B.webp",
+     480,
+     "none",
+     0
+    ]
+   ],
+   "lazy": 0,
+   "images": 2
+  },
+  {
+   "locale": "id",
+   "route": "V37",
+   "theme": "light",
+   "width": 390,
+   "resources": [
+    "studio/cinema/v37/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/V37A.webp",
+    "archive/V37B.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2"
+   ],
+   "preplay_mp4": 0,
+   "videos": [
+    [
+     "/archive/V37A.webp",
+     480,
+     "none",
+     0
+    ],
+    [
+     "/archive/V37B.webp",
+     480,
+     "none",
+     0
+    ]
+   ],
+   "lazy": 0,
+   "images": 2
+  },
+  {
+   "locale": "id",
+   "route": "D01",
+   "theme": "light",
+   "width": 390,
+   "resources": [
+    "studio/experiments/d01/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/D01A.webp",
+    "archive/D01B.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2"
+   ],
+   "preplay_mp4": 0,
+   "videos": [],
+   "lazy": 0,
+   "images": 4
+  },
+  {
+   "locale": "id",
+   "route": "S002",
+   "theme": "light",
+   "width": 390,
+   "resources": [
+    "studio/gallery/s002/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/S002.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2"
+   ],
+   "preplay_mp4": 0,
+   "videos": [],
+   "lazy": 0,
+   "images": 3
+  },
+  {
+   "locale": "en",
+   "route": "gallery",
+   "theme": "dark",
+   "width": 1280,
+   "resources": [
+    "en/studio/gallery/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/S002-s.webp",
+    "archive/S090-s.webp",
+    "archive/S155-s.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+    "archive/S023-s.webp",
+    "archive/S188-s.webp",
+    "archive/S056-s.webp",
+    "archive/S111-s.webp",
+    "archive/S012-s.webp",
+    "archive/S078-s.webp",
+    "archive/S210-s.webp",
+    "archive/S133-s.webp",
+    "archive/S144-s.webp",
+    "archive/S199-s.webp",
+    "archive/S068-s.webp",
+    "archive/S045-s.webp",
+    "archive/S100-s.webp",
+    "archive/S178-s.webp",
+    "archive/S034-s.webp",
+    "archive/S123-s.webp",
+    "archive/S166-s.webp",
+    "archive/S003-s.webp",
+    "archive/S091-s.webp",
+    "archive/S156-s.webp",
+    "archive/S024-s.webp",
+    "archive/S189-s.webp",
+    "archive/S057-s.webp",
+    "archive/S112-s.webp",
+    "archive/S013-s.webp",
+    "archive/S081-s.webp",
+    "archive/S211-s.webp"
+   ],
+   "preplay_mp4": 0,
+   "videos": [],
+   "lazy": 155,
+   "images": 160
+  },
+  {
+   "locale": "en",
+   "route": "experiments",
+   "theme": "dark",
+   "width": 1280,
+   "resources": [
+    "en/studio/experiments/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/D01A-s.webp",
+    "archive/D01B-s.webp",
+    "archive/D02A-s.webp",
+    "archive/D02B-s.webp",
+    "archive/D04A-s.webp",
+    "archive/D04B-s.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+    "archive/D05A-s.webp",
+    "archive/D05B-s.webp",
+    "archive/D06A-s.webp",
+    "archive/D06B-s.webp",
+    "archive/D07A-s.webp",
+    "archive/D07B-s.webp",
+    "archive/D08A-s.webp",
+    "archive/D08B-s.webp",
+    "archive/D10A-s.webp",
+    "archive/D10B-s.webp",
+    "archive/D11A-s.webp",
+    "archive/D11B-s.webp",
+    "archive/D13A-s.webp",
+    "archive/D13B-s.webp",
+    "archive/D14A-s.webp",
+    "archive/D14B-s.webp",
+    "archive/D15A-s.webp",
+    "archive/D15B-s.webp",
+    "archive/D16A-s.webp",
+    "archive/D16B-s.webp",
+    "archive/D17A-s.webp",
+    "archive/D17B-s.webp",
+    "archive/D18A-s.webp",
+    "archive/D18B-s.webp",
+    "archive/D19A-s.webp",
+    "archive/D19B-s.webp",
+    "archive/D20A-s.webp",
+    "archive/D20B-s.webp",
+    "archive/D21A-s.webp",
+    "archive/D21B-s.webp",
+    "archive/D24A-s.webp",
+    "archive/D24B-s.webp",
+    "archive/D26A-s.webp",
+    "archive/D26B-s.webp",
+    "archive/D27A-s.webp",
+    "archive/D27B-s.webp",
+    "archive/D28A-s.webp",
+    "archive/D28B-s.webp",
+    "archive/D29A-s.webp",
+    "archive/D29B-s.webp",
+    "archive/D30A-s.webp",
+    "archive/D30B-s.webp",
+    "archive/D31A-s.webp",
+    "archive/D31B-s.webp",
+    "archive/D32A-s.webp",
+    "archive/D32B-s.webp",
+    "archive/D33A-s.webp",
+    "archive/D33B-s.webp",
+    "archive/D34A-s.webp",
+    "archive/D34B-s.webp",
+    "archive/D35A-s.webp",
+    "archive/D35B-s.webp",
+    "archive/D36A-s.webp",
+    "archive/D36B-s.webp",
+    "archive/D38A-s.webp",
+    "archive/D38B-s.webp",
+    "archive/D39A-s.webp",
+    "archive/D39B-s.webp",
+    "archive/D40A-s.webp",
+    "archive/D40B-s.webp"
+   ],
+   "preplay_mp4": 0,
+   "videos": [],
+   "lazy": 68,
+   "images": 76
+  },
+  {
+   "locale": "en",
+   "route": "cinema",
+   "theme": "dark",
+   "width": 1280,
+   "resources": [
+    "en/studio/cinema/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/V01A.webp",
+    "archive/V01B.webp",
+    "archive/V02A.webp",
+    "archive/V02B.webp",
+    "archive/V03A.webp",
+    "archive/V03B.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+    "archive/V04A.webp",
+    "archive/V04B.webp",
+    "archive/V05A.webp",
+    "archive/V05B.webp",
+    "archive/V06A.webp",
+    "archive/V06B.webp",
+    "archive/V07A.webp",
+    "archive/V07B.webp",
+    "archive/V08A.webp",
+    "archive/V08B.webp",
+    "archive/V09A.webp",
+    "archive/V09B.webp",
+    "archive/V10A.webp",
+    "archive/V10B.webp",
+    "archive/V11A.webp",
+    "archive/V11B.webp",
+    "archive/V12A.webp",
+    "archive/V12B.webp",
+    "archive/V13A.webp",
+    "archive/V13B.webp",
+    "archive/V14A.webp",
+    "archive/V14B.webp",
+    "archive/V15A.webp",
+    "archive/V15B.webp",
+    "archive/V16A.webp",
+    "archive/V16B.webp",
+    "archive/V17A.webp",
+    "archive/V17B.webp",
+    "archive/V18A.webp",
+    "archive/V18B.webp",
+    "archive/V19A.webp",
+    "archive/V19B.webp",
+    "archive/V20A.webp",
+    "archive/V20B.webp",
+    "archive/V21A.webp",
+    "archive/V21B.webp",
+    "archive/V22A.webp",
+    "archive/V22B.webp",
+    "archive/V23A.webp",
+    "archive/V23B.webp",
+    "archive/V24A.webp",
+    "archive/V24B.webp",
+    "archive/V25A.webp",
+    "archive/V25B.webp",
+    "archive/V26A.webp",
+    "archive/V26B.webp",
+    "archive/V27A.webp",
+    "archive/V27B.webp",
+    "archive/V28A.webp",
+    "archive/V28B.webp",
+    "archive/V29A.webp",
+    "archive/V29B.webp",
+    "archive/V30A.webp",
+    "archive/V30B.webp",
+    "archive/V31A.webp",
+    "archive/V31B.webp",
+    "archive/V32A.webp",
+    "archive/V32B.webp",
+    "archive/V33A.webp",
+    "archive/V33B.webp"
+   ],
+   "preplay_mp4": 0,
+   "videos": [],
+   "lazy": 68,
+   "images": 76
+  },
+  {
+   "locale": "en",
+   "route": "studio",
+   "theme": "dark",
+   "width": 1280,
+   "resources": [
+    "en/studio/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "assets/media/images/IMG001-480.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+    "assets/media/demo/VC01-en-dark.webp",
+    "assets/media/screen-en.webp",
+    "assets/media/images/IMG002-480.webp"
+   ],
+   "preplay_mp4": 0,
+   "videos": [],
+   "lazy": 3,
+   "images": 6
+  },
+  {
+   "locale": "en",
+   "route": "video",
+   "theme": "dark",
+   "width": 1280,
+   "resources": [
+    "en/studio/video/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/portfolio.js?v=bea9cedf0689",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "assets/media/screen-en.webp",
+    "assets/media/screen-en.en.vtt",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+    "archive/V36A.webp",
+    "archive/V26B.webp",
+    "archive/V28B.webp",
+    "archive/V34B.webp",
+    "archive/V17B.webp",
+    "field/VID003-poster.webp",
+    "field/VID006-poster.webp",
+    "field/VID011-poster.webp",
+    "field/VID017-poster.webp",
+    "field/VID018-poster.webp",
+    "field/VID020-poster.webp",
+    "edition4/VID004-poster.webp",
+    "edition4/VID013-poster.webp",
+    "edition4/VID014-poster.webp",
+    "edition4/VID021-poster.webp",
+    "edition4/VID022-poster.webp",
+    "edition4/VID024-poster.webp",
+    "edition4/VID027-poster.webp",
+    "edition4/VID032-poster.webp"
+   ],
+   "preplay_mp4": 0,
+   "videos": [
+    [
+     "/assets/media/screen-en.webp",
+     960,
+     "none",
+     0
+    ]
+   ],
+   "lazy": 24,
+   "images": 26
+  },
+  {
+   "locale": "en",
+   "route": "V01",
+   "theme": "dark",
+   "width": 1280,
+   "resources": [
+    "en/studio/cinema/v01/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/V01A.webp",
+    "archive/V01B.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2"
+   ],
+   "preplay_mp4": 0,
+   "videos": [
+    [
+     "/archive/V01A.webp",
+     480,
+     "none",
+     0
+    ],
+    [
+     "/archive/V01B.webp",
+     480,
+     "none",
+     0
+    ]
+   ],
+   "lazy": 0,
+   "images": 2
+  },
+  {
+   "locale": "en",
+   "route": "V37",
+   "theme": "dark",
+   "width": 1280,
+   "resources": [
+    "en/studio/cinema/v37/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/V37A.webp",
+    "archive/V37B.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2"
+   ],
+   "preplay_mp4": 0,
+   "videos": [
+    [
+     "/archive/V37A.webp",
+     480,
+     "none",
+     0
+    ],
+    [
+     "/archive/V37B.webp",
+     480,
+     "none",
+     0
+    ]
+   ],
+   "lazy": 0,
+   "images": 2
+  },
+  {
+   "locale": "en",
+   "route": "D01",
+   "theme": "dark",
+   "width": 1280,
+   "resources": [
+    "en/studio/experiments/d01/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/D01A.webp",
+    "archive/D01B.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2"
+   ],
+   "preplay_mp4": 0,
+   "videos": [],
+   "lazy": 0,
+   "images": 4
+  },
+  {
+   "locale": "en",
+   "route": "S002",
+   "theme": "dark",
+   "width": 1280,
+   "resources": [
+    "en/studio/gallery/s002/index.html",
+    "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+    "js/theme.js?v=b6ed7bd1949c",
+    "css/styles.css?v=6b9d0c1b057b",
+    "css/education.css?v=6feb077b44b6",
+    "css/academy.css?v=8ee16fc62e07",
+    "css/demos.css?v=3cd3a168bd72",
+    "js/app.js?v=9b7a1d718396",
+    "js/field.js?v=2c3a8cda75f6",
+    "js/academy.js?v=cf528175afcb",
+    "assets/brand/logo-jago-prompt-96.png",
+    "archive/S002.webp",
+    "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+    "assets/fonts/plus-jakarta-sans-latin-600-normal.woff2"
+   ],
+   "preplay_mp4": 0,
+   "videos": [],
+   "lazy": 0,
+   "images": 3
+  }
+ ]
+}

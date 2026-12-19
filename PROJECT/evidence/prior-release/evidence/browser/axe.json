@@ -1,0 +1,1393 @@
+{
+ "checks": [
+  {
+   "gate": "A11Y01",
+   "case": "Axe across all representative pages, locales and themes",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "gate": "A11Y03",
+   "case": "Axe text contrast checks across all representative pages",
+   "pass": true,
+   "detail": 0
+  }
+ ],
+ "browser_versions": {
+  "chromium": "159.0.8154.6"
+ },
+ "normal_console_errors": [],
+ "external_requests": [],
+ "measurements": {
+  "axe": [
+   [
+    "id",
+    "light",
+    "home",
+    {
+     "passes": 25,
+     "incomplete": [
+      "color-contrast"
+     ],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "learn",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "lesson:06",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "lesson:exercises",
+    {
+     "passes": 26,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "library",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "rec:P001",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "rec:GM124",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "practice",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "builder",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "lab:fuzzy",
+    {
+     "passes": 32,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "lab:capstone",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "case",
+    {
+     "passes": 26,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "glossary",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "find",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "about",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "404",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "academy",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "web",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "image",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "collection",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "methods",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "PA01",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "PA23",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "PA34",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "compare",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "IMG001",
+    {
+     "passes": 26,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "VC01",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "VC08",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "VC19",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "LABP03",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "LABP12",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "LABP14",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "LABP19",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "light",
+    "prolabs",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "home",
+    {
+     "passes": 25,
+     "incomplete": [
+      "color-contrast"
+     ],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "learn",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "lesson:06",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "lesson:exercises",
+    {
+     "passes": 26,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "library",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "rec:P001",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "rec:GM124",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "practice",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "builder",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "lab:fuzzy",
+    {
+     "passes": 32,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "lab:capstone",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "case",
+    {
+     "passes": 26,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "glossary",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "find",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "about",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "404",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "academy",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "web",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "image",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "collection",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "methods",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "PA01",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "PA23",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "PA34",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "compare",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "IMG001",
+    {
+     "passes": 26,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "VC01",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "VC08",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "VC19",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "LABP03",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "LABP12",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "LABP14",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "LABP19",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "id",
+    "dark",
+    "prolabs",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "home",
+    {
+     "passes": 25,
+     "incomplete": [
+      "color-contrast"
+     ],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "learn",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "lesson:06",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "lesson:exercises",
+    {
+     "passes": 26,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "library",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "rec:P001",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "rec:GM124",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "practice",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "builder",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "lab:fuzzy",
+    {
+     "passes": 32,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "lab:capstone",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "case",
+    {
+     "passes": 26,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "glossary",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "find",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "about",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "404",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "academy",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "web",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "image",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "collection",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "methods",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "PA01",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "PA23",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "PA34",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "compare",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "IMG001",
+    {
+     "passes": 26,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "VC01",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "VC08",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "VC19",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "LABP03",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "LABP12",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "LABP14",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "LABP19",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "light",
+    "prolabs",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "home",
+    {
+     "passes": 25,
+     "incomplete": [
+      "color-contrast"
+     ],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "learn",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "lesson:06",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "lesson:exercises",
+    {
+     "passes": 26,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "library",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "rec:P001",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "rec:GM124",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "practice",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "builder",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "lab:fuzzy",
+    {
+     "passes": 32,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "lab:capstone",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "case",
+    {
+     "passes": 26,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "glossary",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "find",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "about",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "404",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "academy",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "web",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "image",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "collection",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "methods",
+    {
+     "passes": 31,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "PA01",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "PA23",
+    {
+     "passes": 28,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "PA34",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "compare",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "IMG001",
+    {
+     "passes": 26,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "VC01",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "VC08",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "VC19",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "LABP03",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "LABP12",
+    {
+     "passes": 30,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "LABP14",
+    {
+     "passes": 27,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "LABP19",
+    {
+     "passes": 29,
+     "incomplete": [],
+     "violations": []
+    }
+   ],
+   [
+    "en",
+    "dark",
+    "prolabs",
+    {
+     "passes": 25,
+     "incomplete": [],
+     "violations": []
+    }
+   ]
+  ]
+ }
+}

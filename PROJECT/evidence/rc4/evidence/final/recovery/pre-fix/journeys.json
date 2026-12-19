@@ -1,0 +1,802 @@
+{
+ "checks": [
+  {
+   "gate": "FUN02",
+   "case": "id-light exact ID ranked first",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN03",
+   "case": "id-light intersecting filters",
+   "pass": true,
+   "detail": 1
+  },
+  {
+   "gate": "LOC05",
+   "case": "id-light exact original copied from result",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN04",
+   "case": "id-light translated multiline clipboard",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC05",
+   "case": "id-light original on detail in either locale",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-light exact literal substitution and missing-field validation",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN06",
+   "case": "id-light bookmark survives reload",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN09",
+   "case": "id-light route/query/fragment preserved",
+   "pass": true,
+   "detail": "/en/prompts/p001/index.html?q=fuzzy#custom"
+  },
+  {
+   "gate": "LOC01",
+   "case": "id-light same record across languages",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "id-light explicit theme persisted",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN06",
+   "case": "id-light saved filter",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN11",
+   "case": "id-light empty saved state",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN03",
+   "case": "id-light second page has next 24 items",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN02",
+   "case": "id-light bilingual camera synonym",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN11",
+   "case": "id-light empty search",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN07",
+   "case": "id-light exercise explanation opens",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN07",
+   "case": "id-light next lesson and persisted progress",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-light fuzzy known overlap",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN13",
+   "case": "id-light 8-step journal Markdown clipboard and export",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN13",
+   "case": "id-light brainstorming and PRD templates available",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-light text builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-light image builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-light video builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-light audit builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-light workflow builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-light coding builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-light agent builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN10",
+   "case": "id-light input status and source location",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN10",
+   "case": "id-light documented output with rights hold",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN02",
+   "case": "id-light global search includes course content",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN06",
+   "case": "id-light cancel and confirm clear",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN02",
+   "case": "id-dark exact ID ranked first",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN03",
+   "case": "id-dark intersecting filters",
+   "pass": true,
+   "detail": 1
+  },
+  {
+   "gate": "LOC05",
+   "case": "id-dark exact original copied from result",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN04",
+   "case": "id-dark translated multiline clipboard",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC05",
+   "case": "id-dark original on detail in either locale",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-dark exact literal substitution and missing-field validation",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN06",
+   "case": "id-dark bookmark survives reload",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN09",
+   "case": "id-dark route/query/fragment preserved",
+   "pass": true,
+   "detail": "/en/prompts/p001/index.html?q=fuzzy#custom"
+  },
+  {
+   "gate": "LOC01",
+   "case": "id-dark same record across languages",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "id-dark explicit theme persisted",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN06",
+   "case": "id-dark saved filter",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN11",
+   "case": "id-dark empty saved state",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN03",
+   "case": "id-dark second page has next 24 items",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN02",
+   "case": "id-dark bilingual camera synonym",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN11",
+   "case": "id-dark empty search",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN07",
+   "case": "id-dark exercise explanation opens",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN07",
+   "case": "id-dark next lesson and persisted progress",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "id-dark fuzzy known overlap",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN13",
+   "case": "id-dark 8-step journal Markdown clipboard and export",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN13",
+   "case": "id-dark brainstorming and PRD templates available",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-dark text builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-dark image builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-dark video builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-dark audit builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-dark workflow builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-dark coding builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "id-dark agent builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN10",
+   "case": "id-dark input status and source location",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN10",
+   "case": "id-dark documented output with rights hold",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN02",
+   "case": "id-dark global search includes course content",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN06",
+   "case": "id-dark cancel and confirm clear",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN02",
+   "case": "en-light exact ID ranked first",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN03",
+   "case": "en-light intersecting filters",
+   "pass": true,
+   "detail": 1
+  },
+  {
+   "gate": "LOC05",
+   "case": "en-light exact original copied from result",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN04",
+   "case": "en-light translated multiline clipboard",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC05",
+   "case": "en-light original on detail in either locale",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-light exact literal substitution and missing-field validation",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN06",
+   "case": "en-light bookmark survives reload",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN09",
+   "case": "en-light route/query/fragment preserved",
+   "pass": true,
+   "detail": "/prompt/p001/index.html?q=fuzzy#custom"
+  },
+  {
+   "gate": "LOC01",
+   "case": "en-light same record across languages",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "en-light explicit theme persisted",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN06",
+   "case": "en-light saved filter",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN11",
+   "case": "en-light empty saved state",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN03",
+   "case": "en-light second page has next 24 items",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN02",
+   "case": "en-light bilingual camera synonym",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN11",
+   "case": "en-light empty search",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN07",
+   "case": "en-light exercise explanation opens",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN07",
+   "case": "en-light next lesson and persisted progress",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-light fuzzy known overlap",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN13",
+   "case": "en-light 8-step journal Markdown clipboard and export",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN13",
+   "case": "en-light brainstorming and PRD templates available",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-light text builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-light image builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-light video builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-light audit builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-light workflow builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-light coding builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-light agent builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN10",
+   "case": "en-light input status and source location",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN10",
+   "case": "en-light documented output with rights hold",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN02",
+   "case": "en-light global search includes course content",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN06",
+   "case": "en-light cancel and confirm clear",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN02",
+   "case": "en-dark exact ID ranked first",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN03",
+   "case": "en-dark intersecting filters",
+   "pass": true,
+   "detail": 1
+  },
+  {
+   "gate": "LOC05",
+   "case": "en-dark exact original copied from result",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN04",
+   "case": "en-dark translated multiline clipboard",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "LOC05",
+   "case": "en-dark original on detail in either locale",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-dark exact literal substitution and missing-field validation",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN06",
+   "case": "en-dark bookmark survives reload",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN09",
+   "case": "en-dark route/query/fragment preserved",
+   "pass": true,
+   "detail": "/prompt/p001/index.html?q=fuzzy#custom"
+  },
+  {
+   "gate": "LOC01",
+   "case": "en-dark same record across languages",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN08",
+   "case": "en-dark explicit theme persisted",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN06",
+   "case": "en-dark saved filter",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN11",
+   "case": "en-dark empty saved state",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN03",
+   "case": "en-dark second page has next 24 items",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN02",
+   "case": "en-dark bilingual camera synonym",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN11",
+   "case": "en-dark empty search",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN07",
+   "case": "en-dark exercise explanation opens",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN07",
+   "case": "en-dark next lesson and persisted progress",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN12",
+   "case": "en-dark fuzzy known overlap",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN13",
+   "case": "en-dark 8-step journal Markdown clipboard and export",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN13",
+   "case": "en-dark brainstorming and PRD templates available",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-dark text builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-dark image builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-dark video builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-dark audit builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-dark workflow builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-dark coding builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN05",
+   "case": "en-dark agent builder",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN10",
+   "case": "en-dark input status and source location",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN10",
+   "case": "en-dark documented output with rights hold",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN02",
+   "case": "en-dark global search includes course content",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN06",
+   "case": "en-dark cancel and confirm clear",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN04",
+   "case": "Denied both clipboard mechanisms selects exact multiline text in manual dialog",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN06",
+   "case": "Denied storage allows in-memory bookmark with notice",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN14",
+   "case": "id no-JS lesson, code and manual prompt selection",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN14",
+   "case": "id no-JS static pagination",
+   "pass": false,
+   "detail": null
+  },
+  {
+   "gate": "FUN14",
+   "case": "en no-JS lesson, code and manual prompt selection",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "FUN14",
+   "case": "en no-JS static pagination",
+   "pass": false,
+   "detail": null
+  },
+  {
+   "gate": "ENG03",
+   "case": "Browser console / page exception log",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "gate": "ENG04",
+   "case": "No external runtime request on normal flows",
+   "pass": true,
+   "detail": []
+  }
+ ],
+ "browser_versions": {
+  "chromium": "159.0.8154.6"
+ },
+ "normal_console_errors": [],
+ "external_requests": [],
+ "measurements": {}
+}

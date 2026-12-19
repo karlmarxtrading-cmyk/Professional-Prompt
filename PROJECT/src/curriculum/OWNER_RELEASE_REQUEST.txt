@@ -1,0 +1,411 @@
+# EXECUTE DIRECTLY — JAGO PROMPT PROFESSIONAL ACADEMY FINAL PRODUCTION RELEASE
+
+**ABSOLUTE TARGET: PREMIUM PROFESSIONAL EDUCATION WEBSITE — US$10,000 QUALITY STANDARD.**
+
+Lanjutkan pekerjaan dari:
+
+**HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RC4.zip**
+
+Gunakan RC4 sebagai source utama, baseline engineering, baseline konten, dan baseline non-regression.
+
+Saya juga melampirkan materi pengayaan baru:
+
+**JAGO_PROMPT_PROFESSIONAL_VIBE_CODING_MASTERCLASS.md**
+
+Baca, pahami, dan implementasikan seluruh instruksi berikut secara menyeluruh.
+
+**EXECUTE DIRECTLY — NOT BRAINSTORMING, NOT PLANNING ONLY.**
+
+## 1. OFFICIAL PRODUCT OWNER DECISION — MEDIA SCOPE FREEZE
+
+Sebagai pemilik proyek, saya secara resmi mengubah ruang lingkup persyaratan produksi.
+
+**JANGAN MENAMBAHKAN MEDIA BARU APA PUN.**
+
+- Jangan mencari repository media tambahan.
+- Jangan mengunduh gambar atau video baru.
+- Jangan menghasilkan gambar, video, maupun audio baru.
+- Jangan menggunakan Ollama.
+- Jangan melakukan local generative inference.
+- Jangan menggunakan API berbayar.
+- Jangan menghabiskan sumber daya untuk mengejar kuota media sebelumnya.
+
+Gunakan seluruh media RC4 yang sudah layak digunakan dan memiliki hak penggunaan yang sesuai.
+
+Pertahankan 122 work order gambar, 16 work order video, 21 studi kasus yang sudah diselesaikan, serta materi visual lain yang sah dan telah terintegrasi.
+
+Optimasi, kompresi, dan perbaikan penyajian media yang sudah tersedia diperbolehkan selama kualitasnya tetap terjaga.
+
+Bukti screenshot pengujian diperbolehkan sebagai artefak QA, bukan sebagai penambahan media pembelajaran.
+
+## 2. OFFICIAL REVISION OF ACCEPTANCE CRITERIA
+
+Target kuantitas sebelumnya:
+
+- 200 gambar.
+- 50 video.
+- 50 studi kasus berbasis kontrak lama.
+
+Target kuantitas tersebut tidak lagi menjadi gerbang wajib dalam ruang lingkup final yang baru.
+
+Dokumentasikan keputusan resmi ini dalam PRODUCT_OWNER_SCOPE_CHANGE.md dan perbarui PRD beserta acceptance criteria secara transparan.
+
+Pertahankan seluruh laporan RC4 dan status historisnya. Jangan mengubah laporan historis FAIL menjadi PASS.
+
+Tiga gerbang kuantitas lama harus dicatat sebagai SUPERSEDED BY PRODUCT OWNER DECISION, bukan diklaim telah memenuhi kuota sebelumnya.
+
+Gantikan persyaratan kuantitatif tersebut dengan persyaratan kualitatif:
+
+- Seluruh media yang diterbitkan relevan dengan pembelajaran.
+- Seluruh media dapat ditampilkan atau diputar dengan benar.
+- Seluruh media memiliki sumber dan hak penggunaan yang dapat dipertanggungjawabkan.
+- Seluruh contoh memiliki analisis pedagogi yang bermakna.
+- Tidak ada media palsu, placeholder, atau duplikasi pengisi.
+- Tidak ada bagian pembelajaran yang menjanjikan contoh media yang sebenarnya tidak tersedia.
+
+Perkuat studi kasus menggunakan media yang sudah tersedia, contoh tekstual, kode program, analisis, latihan interaktif, dan simulasi edukatif yang diberi label secara tepat.
+
+Jangan menyatakan simulasi sebagai eksperimen generatif yang benar-benar dilakukan.
+
+**QUALITY OVER QUANTITY.**
+
+## 3. MANDATORY CURRICULUM INTEGRATION
+
+Integrasikan seluruh materi:
+
+JAGO_PROMPT_PROFESSIONAL_VIBE_CODING_MASTERCLASS.md
+
+Jadikan materi tersebut sebagai salah satu program pendidikan utama Jago Prompt Professional Academy.
+
+Judul:
+
+**PROFESSIONAL VIBE CODING — FROM IDEA TO PRODUCTION**
+
+Pertahankan secara lengkap:
+
+- Seluruh 20 bab pembelajaran.
+- Filosofi AI itu jenius, manusia itu ahli.
+- Kanon Mursofi — Delapan Langkah Vibe Coding.
+- Seluruh 16 standar software engineering.
+- Seluruh 50 Production Readiness Gates.
+- Prinsip SOLID, KISS, DRY, YAGNI, dan Separation of Concerns.
+- Studi kasus Dynanca.
+- Siklus pengujian dan perbaikan.
+- Metode GO/HOLD.
+- Template brainstorming.md.
+- Template PRD.md.
+- Template paket pengarahan.
+- Template acceptance gate register.
+- Template defect register.
+- Seluruh prompt profesional.
+- Proyek latihan terpadu.
+- Rubrik penilaian.
+- Seluruh 20 pertanyaan beserta jawaban.
+- Kamus terminologi dan referensi.
+
+Jangan hanya menempatkan file Markdown sebagai halaman teks panjang.
+
+Transformasikan seluruh substansinya menjadi pengalaman pembelajaran profesional menggunakan sistem komponen website yang sudah tersedia.
+
+Sediakan navigasi per bab, daftar isi, tabel responsif, diagram berbasis HTML/CSS bila diperlukan, fitur copy prompt, latihan interaktif, pencarian terminologi, dan checklist pembelajaran.
+
+Pertahankan kesetaraan semantik Indonesia–English.
+
+Jangan mengurangi substansi materi dan jangan mengganti materi lama yang sudah berkualitas.
+
+## 4. ABSOLUTE EDUCATIONAL OBJECTIVES
+
+Jago Prompt bukan sekadar prompt library.
+
+Jago Prompt harus menjadi akademi profesional yang mengajarkan manusia bagaimana:
+
+- Memahami kecerdasan buatan.
+- Mengurangi skill gap melalui AI.
+- Menguasai prompting sebagai disiplin keahlian.
+- Menguasai context engineering.
+- Mengarahkan AI Agent secara profesional.
+- Mengembangkan software melalui vibe coding.
+- Mengarahkan produksi gambar dan video.
+- Mengevaluasi hasil AI.
+- Meningkatkan kualitas pekerjaan.
+- Menciptakan nilai ekonomi.
+- Menghasilkan produk yang benar-benar production ready.
+
+Bangun kesinambungan pedagogi dari pemula hingga profesional.
+
+Setiap materi harus mempunyai tujuan belajar, penjelasan, contoh, penerapan, evaluasi, dan kesimpulan yang relevan.
+
+Lakukan audit semantik terhadap materi lama dan baru. Hilangkan kontradiksi, kesalahan konsep, kesalahan penerjemahan, dan pengulangan yang tidak memberikan nilai pendidikan.
+
+## 5. ABSOLUTE UI/UX BENCHMARK
+
+Anggap Anda adalah senior professional UI/UX designer dan software engineer yang dibayar **US$10,000** untuk menyempurnakan website ini.
+
+Website harus terasa seperti produk pendidikan komersial kelas internasional.
+
+Pertahankan identitas visual Jago Prompt:
+
+- Logo.
+- Plus Jakarta Sans.
+- Identitas warna.
+- Karakter premium editorial.
+- Light mode.
+- Dark mode.
+- Bilingual Indonesia–English.
+
+Sempurnakan:
+
+- Visual hierarchy.
+- Typography.
+- Spacing.
+- Alignment.
+- Layout consistency.
+- Navigation architecture.
+- Information architecture.
+- Readability.
+- Responsive design.
+- Accessibility.
+- Search experience.
+- Filtering experience.
+- Learning experience.
+- Prompt Library experience.
+- Creative Studio experience.
+- Professional Labs experience.
+- Mobile experience.
+- Loading, empty, error, dan recovery states.
+
+Hindari desain yang berisik, komponen berlebihan, dashboard yang membingungkan, paragraf yang terlalu padat, dan tampilan menyerupai dokumentasi mentah.
+
+Gunakan desain yang elegan, tenang, intuitif, komersial, dan profesional.
+
+Jangan membangun ulang seluruh website apabila penyempurnaan dapat dilakukan dengan mempertahankan arsitektur yang sudah baik.
+
+## 6. LAZY INTERACTION & LAZY LOADED WITH FULL PRODUCTION
+
+Ini merupakan prinsip pengalaman pengguna yang wajib diwujudkan.
+
+**Simple on the outside. Solid on the inside. Scalable for the future.**
+
+Pengguna harus dapat menikmati seluruh kemampuan website tanpa menghadapi kompleksitas yang tidak diperlukan.
+
+Terapkan:
+
+- Progressive disclosure.
+- Contextual navigation.
+- On-demand content loading.
+- Lazy loading untuk gambar dan video di luar area tampilan awal.
+- Pemuatan JavaScript sesuai kebutuhan.
+- Pagination atau progressive rendering untuk koleksi besar.
+- Pencarian dan filter yang responsif.
+- Navigasi langsung menuju materi yang dibutuhkan.
+- Penyimpanan state dan progres sesuai fitur yang sudah ditetapkan.
+- Pengelolaan resource yang efisien.
+
+Jangan melakukan lazy loading pada resource kritis apabila justru memperlambat tampilan pertama.
+
+Jangan memuat seluruh media sekaligus saat halaman pertama dibuka.
+
+Jangan menggunakan lazy loading sebagai alasan menghilangkan fitur.
+
+Seluruh tombol, kontrol, interaksi, navigasi, latihan, editor, dan fitur wajib harus benar-benar berfungsi.
+
+**LAZY INTERACTION DOES NOT MEAN LAZY ENGINEERING.**
+
+## 7. ABSOLUTE SOFTWARE ENGINEERING STANDARDS
+
+Terapkan seluruh standar berikut pada website Jago Prompt itu sendiri:
+
+1. Clean Code.
+2. Solid Architecture.
+3. Scalability.
+4. Maintainability.
+5. Modularity.
+6. Extensibility.
+7. Security by Design.
+8. Fault Tolerance.
+9. High Reliability.
+10. Performance Optimization.
+11. Resource Efficiency.
+12. Comprehensive Testability.
+13. Zero Known Bugs.
+14. Zero Known Regressions.
+15. Lazy Interaction with Full Production.
+16. Production Readiness.
+
+Audit seluruh source code dan perbaiki masalah engineering yang ditemukan.
+
+Hindari unnecessary complexity, overengineering, duplicated logic, dead code, unnecessary dependencies, hardcoded business logic, dan unnecessary operational costs.
+
+Pertahankan arsitektur statis yang efisien selama masih memenuhi seluruh kebutuhan produk.
+
+Jangan menambahkan backend, database, API, layanan berbayar, atau dependensi kompleks tanpa kebutuhan yang terbukti.
+
+## 8. COMPLETE RECOVERY OF REMAINING BLOCKERS
+
+Audit ulang seluruh 12 BLOCKED dari RC4.
+
+Jangan hanya menyalin status sebelumnya.
+
+Selesaikan semaksimal mungkin:
+
+- Source semantic review.
+- Curriculum completeness.
+- Bilingual semantic parity.
+- Editorial correctness.
+- Media rights reconciliation.
+- Accessibility.
+- Keyboard navigation.
+- Screen reader compatibility.
+- Browser compatibility.
+- Human validation requirements.
+- Deployment compatibility.
+- Release documentation.
+
+Gunakan metode lokal yang sah dan sumber daya yang tersedia.
+
+Untuk hak publikasi yang tidak dapat dibuktikan, pisahkan aset tersebut dari distribusi publik dan dokumentasikan alasannya. Jangan mengarang izin.
+
+Lakukan peninjauan otomatis dan manual sejauh kemampuan lingkungan memungkinkan.
+
+Apabila validasi tertentu benar-benar memerlukan manusia independen, perangkat fisik, screen reader yang tidak tersedia, atau akses deployment yang belum diizinkan, siapkan prosedur validasi yang siap dijalankan dan laporkan status sebenarnya.
+
+Jangan menyamakan pemeriksaan AI dengan persetujuan manusia.
+
+## 9. COMPREHENSIVE PRODUCTION READINESS TESTING
+
+Pertahankan seluruh 100 acceptance gates proyek sebagai inventaris historis dan operasional.
+
+Rekonsiliasi gerbang tersebut dengan PRD final yang telah direvisi.
+
+Tambahkan pemetaan terhadap 50 Production Readiness Gates dari materi Professional Vibe Coding sebagai kerangka audit engineering.
+
+Jangan mengganti 100 gerbang lama dengan 50 gerbang hanya untuk mengurangi cakupan pengujian.
+
+Laksanakan seluruh pengujian yang relevan dan berlaku:
+
+- Requirements compliance.
+- Source code audit.
+- Architecture audit.
+- Code quality.
+- Dependency audit.
+- Functional testing.
+- Unit testing.
+- Integration testing.
+- System testing.
+- End-to-end testing.
+- Regression testing.
+- UI/UX testing.
+- Responsive testing.
+- Cross-browser testing.
+- Accessibility testing.
+- Visual regression testing.
+- Content integrity.
+- Data integrity.
+- Bilingual semantic validation.
+- Security testing.
+- Performance testing.
+- Resource usage testing.
+- Clean installation.
+- Production build.
+- Deployment compatibility.
+- Final release acceptance.
+
+Uji seluruh perjalanan pengguna utama pada desktop, tablet, dan mobile, dalam kedua bahasa dan kedua tema.
+
+Ukur performa aktual sebelum dan sesudah optimasi. Dokumentasikan lingkungan, metode, dan hasil pengujian.
+
+Pertahankan seluruh 85 gerbang RC4 yang sebelumnya PASS melalui pengujian regresi nyata.
+
+## 10. MANDATORY EXECUTION LOOP
+
+Jalankan siklus:
+
+IMPLEMENT → BUILD → TEST → AUDIT → IDENTIFY DEFECTS → FIX → REBUILD → RETEST → VERIFY → PACKAGE
+
+Ulangi perbaikan sampai seluruh pekerjaan yang dapat diselesaikan secara lokal benar-benar selesai.
+
+Jangan berhenti hanya karena build berhasil.
+
+Jangan berhenti pada laporan audit.
+
+Jangan meninggalkan bug yang dapat diperbaiki.
+
+Jangan menurunkan standar kualitas untuk mempercepat pekerjaan.
+
+Jangan menghasilkan versi RC berikutnya yang hanya memperbarui dokumentasi tanpa memperbaiki produk.
+
+## 11. RELEASE ACCEPTANCE RULES
+
+Target akhir:
+
+- Zero Known Bugs dalam cakupan release.
+- Zero Known Regressions.
+- Zero broken internal links.
+- Zero non-functional controls.
+- Zero placeholder.
+- Zero unsupported media claims.
+- Zero unauthorized media publication.
+- Zero unresolved mandatory gates yang dapat diselesaikan dalam lingkungan lokal.
+
+Target **100% PRODUCTION READY** berarti seluruh gerbang wajib yang berlaku dalam PRD final telah terbukti PASS.
+
+Gerbang historis yang digantikan melalui keputusan resmi pemilik harus tetap tercatat dan tidak dihitung sebagai PASS palsu.
+
+Pisahkan secara jelas:
+
+- LOCAL PRODUCTION BUILD VERIFIED.
+- PRE-DEPLOYMENT READINESS.
+- LIVE PRODUCTION VERIFICATION.
+
+Jangan melakukan deployment live, push repository, publikasi website, atau pengeluaran biaya tanpa persetujuan saya.
+
+Jika gerbang wajib masih benar-benar terblokir, laporkan HOLD secara jujur. Jangan mengklaim 100% kesiapan live berdasarkan pengujian lokal saja.
+
+## 12. FINAL DELIVERABLE
+
+Serahkan tepat satu ZIP hasil akhir:
+
+**HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_FINAL.zip**
+
+Wajib berisi:
+
+- Website lengkap.
+- Source code lengkap.
+- Production build.
+- Seluruh kurikulum lama.
+- Professional Vibe Coding Masterclass terintegrasi.
+- Seluruh media RC4 yang sah untuk distribusi.
+- Dokumentasi instalasi dan deployment.
+- PRD final.
+- Product Owner Scope Change.
+- Acceptance Gates Register.
+- Pemetaan 50 Production Readiness Gates.
+- Requirement Traceability Matrix.
+- Defect Register.
+- Laporan QA sebelum dan sesudah revisi.
+- Laporan UI/UX.
+- Laporan performa.
+- Media Rights Register.
+- Evidence Index.
+- SHA-256 manifest.
+- Final GO/HOLD Decision.
+
+Ekstrak ZIP final pada lingkungan bersih, lakukan build ulang, jalankan smoke test dan pengujian regresi penting, lalu verifikasi integritas CRC dan SHA-256.
+
+**THIS IS THE FINAL PRODUCT COMPLETION PHASE, NOT ANOTHER MEDIA ACQUISITION PHASE.**
+
+**NO NEW MEDIA.**
+
+**NO OLLAMA.**
+
+**NO PAID API.**
+
+**NO PLACEHOLDER.**
+
+**NO FAKE PASS.**
+
+**NO REGRESSION.**
+
+**NO UNNECESSARY COMPLEXITY.**
+
+**EXECUTE DIRECTLY — MAXIMUM QUALITY — FULL PRODUCTION.**

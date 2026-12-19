@@ -1,0 +1,74 @@
+{
+ "sources": [
+  {
+   "name": "Jakarta-wikipedia.ogg",
+   "sha256": "688647fd6628401539c31cbbb1ca4bceda6f12caf054782aff763b33ddd7451c",
+   "bytes": 4250805,
+   "holder": "Gibransyah at Indonesian Wikipedia",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Jakarta-wikipedia.ogg",
+   "file": "https://upload.wikimedia.org/wikipedia/commons/8/83/Jakarta-wikipedia.ogg",
+   "accessed": "2026-12-13",
+   "scope": "Excerpt for listening test, timing and mixing. No impersonation, cloning or endorsement.",
+   "reviewer": "Codex"
+  },
+  {
+   "name": "Goldberg_Variations_01_Aria.ogg",
+   "sha256": "70e465253efee94dada9e0f545b7eda68966d8744ba6d1bf64a2d081fc65a1f3",
+   "bytes": 9064070,
+   "holder": "Johann Sebastian Bach, Aria BWV 988, performance by Kimiko Ishizaka, Open Goldberg Variations",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Goldberg_Variations_01_Aria.ogg",
+   "file": "https://upload.wikimedia.org/wikipedia/commons/4/42/Goldberg_Variations_01_Aria.ogg",
+   "accessed": "2026-12-13",
+   "scope": "Excerpt for listening test, timing and mixing. No impersonation, cloning or endorsement.",
+   "reviewer": "Codex"
+  }
+ ],
+ "editor": "FFmpeg",
+ "access": "Licensed pre-recorded sources, excerpts and source hashes only. First work is an Indonesian article reading. Intro music excluded.",
+ "speech_span": [
+  18.2,
+  22.4
+ ],
+ "piano_span": [
+  1.75,
+  5.75
+ ],
+ "atempo": 1.06,
+ "mix_piano_lufs": [
+  -17,
+  -31
+ ],
+ "output_gain_db": -4,
+ "voice_db": -4,
+ "original_segments": [
+  {
+   "file": "piano.wav",
+   "sha256": "7c932a2309a40f70664fb734688fb84ad351be04aa90bbb4edc5c3776067a613",
+   "levels": {
+    "lufs": -34.6,
+    "peak_dbTP": -19.0
+   }
+  },
+  {
+   "file": "reading.wav",
+   "sha256": "214f02cb9c501fecfcdf70e2681f1fb29df08527c76b70000b7959eae3f731b3",
+   "levels": {
+    "lufs": -18.0,
+    "peak_dbTP": 0.0
+   }
+  }
+ ],
+ "public_sha": {
+  "mix-a.wav": "9c660b79aec53cf68cf5560976c494ba05966fb6ef3b9a4a6bad077563819a22",
+  "mix-b.wav": "7fd67337fa3edf18ecdcb721acaeb6733f0db6af6e7517844caf314c04a3ecfe",
+  "mix.en.vtt": "d6979c66faeb3e5d8201de244d2eabdf1fcd1000d163a67d61983b8ce99c7d6c",
+  "mix.id.vtt": "95a03cd9c7abe43fa8bd08eece10c3b8f72700668cb1b27e84c434c89e4b59b1",
+  "voice.en.vtt": "fb10c9dea35d1225bb10195110291f58e68285cf698532ad5dcdef0d19178005",
+  "voice.id.vtt": "d2493a9069d153e935db0f65cadf8d766611f60de40c4f899e8d37b7c531a2d3",
+  "voice.wav": "7bb40331f082d6abb40673ce75c02a8278920878162797d7aa6ccd2d4e7ea1bf"
+ }
+}

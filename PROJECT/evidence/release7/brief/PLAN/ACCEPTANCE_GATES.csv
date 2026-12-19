@@ -1,0 +1,41 @@
+﻿gate_id,mandatory_criterion,required_evidence,class,initial_status
+NEW-SRC01,"All 6 original archives verified SHA, all member hashes/CRC, paths safe",tools/verify.py + final inventory,technical,NOT_RUN
+NEW-SRC02,"5,560 source members dispositioned with reason; no unreviewed/unmapped eligible concepts",member + semantic-unit ledgers + reviewer,product,NOT_RUN
+NEW-SRC03,All high-priority GenMedia symbols/concepts mapped and tested,named source locators + module/lab/case links,product,NOT_RUN
+NEW-SRC04,DAIR 134 EN pages + all localized unique content reviewed,semantic ledger; duplicates explicit,product,NOT_RUN
+NEW-SRC05,All 41 Anthropic notebooks and cells evaluated; variants deduped,notebook ledger,product,NOT_RUN
+NEW-SRC06,All 20 skill definitions and references reviewed,skill and license ledger,product,NOT_RUN
+NEW-SRC07,All 141 Nano headings and image role/rights resolved or held with alternative,case ledger and rights evidence,product,NOT_RUN
+NEW-BASE01,"25 legacy chapters, 444 original record IDs/hashes, 14 labs, 5 builders, 97 glossary retained",baseline lock diff + original block ledger,technical,NOT_RUN
+NEW-BASE02,1040 legacy HTML routes (520 pairs) and anchors remain accessible or tested equivalent,route lock + redirects/anchors,technical,NOT_RUN
+NEW-BASE03,Private exceptions incl GM099 not exposed; exact original retained privately,"crawl, source and copy checks",technical,NOT_RUN
+NEW-DES01,Brand/font/logo/CSS lock; editorial light/dark identity,hashes + manual visual review,technical,NOT_RUN
+NEW-DES02,All new archetypes responsive and coherent ID/EN both themes,"screenshot matrix, manual review",product,NOT_RUN
+NEW-UX01,Homepage outcome-first six studio paths; <=2 navigational actions to actual example gallery,Playwright journeys ID/EN mobile/desktop,product,NOT_RUN
+NEW-UX02,"Case actual output, inspect, copy/adjust/export and back navigation",journeys and clipboard exact tests,technical,NOT_RUN
+NEW-UX03,Search/filter/empty/fallback/bookmark/progress persistence and corrupt storage,interaction tests,technical,NOT_RUN
+NEW-UX04,Prompt builder real field validation and task-specific controls; no fake AI scores,all modes + failure tests,product,NOT_RUN
+NEW-PED01,"40 additional distinct complete modules; guided+transfer exercises, feedback, evidence",module ledger + manual rubric review,product,NOT_RUN
+NEW-PED02,"20 additional functioning labs with controls, reset, error, both locales/themes",per-lab Playwright tests + results,product,NOT_RUN
+NEW-PED03,50 before/after cases with real distinct artifacts and controlled comparisons,case manifest + pair hashes + reviewer,product,NOT_RUN
+NEW-MED01,200+ distinct rights-cleared published actual generated image outputs,"unique ID/SHA, provenance + image decode + review",product,NOT_RUN
+NEW-MED02,50+ distinct rights-cleared published actual generated video outputs,"unique ID/SHA, ffprobe/decode/playback + provenance + review",product,NOT_RUN
+NEW-MED03,Input vs output vs illustration vs poster distinguished; no placeholders counted,asset roles and public metadata inspection,product,NOT_RUN
+NEW-MED04,"All published media rights and attribution verified, voice/music/likeness checked",rights ledger with evidence and reviewer,product,NOT_RUN
+NEW-MED05,"Video controls/poster/captions where speech, synchronized, no autoplay",play every clip + captions and audio QA,technical,NOT_RUN
+NEW-CODE01,"20 functional demos + source ZIP, README, PRD, execution prompt, QA","run each demo, download, tests and hashes",product,NOT_RUN
+NEW-CODE02,"All demos test happy/edge/error and keyboard, isolation and no secrets",per-project automated and manual logs,technical,NOT_RUN
+NEW-I18N01,"All new ID/EN content, localized strings, switch same ID, hreflang",route/schema and human semantic review,product,NOT_RUN
+NEW-I18N02,Original executable prompt separate from translation; exact copy,clipboard digest every prompt,technical,NOT_RUN
+NEW-A11Y01,Keyboard/focus/contrast/zoom/reflow/reduced motion + axe 0 serious/critical,browser + manual screen reader spot tests,technical,NOT_RUN
+NEW-A11Y02,"Accessible media alt, captions/transcript, tables and meaningful labels",manual and automated,product,NOT_RUN
+NEW-PERF01,"Cold homepage median LCP <=2.5s, CLS <=0.1, <=600 KB first load",3 mobile throttled visits + raw metrics,technical,NOT_RUN
+NEW-PERF02,"Gallery posters/lazy load, no video bytes until click; package host limits",network trace + size manifest,technical,NOT_RUN
+NEW-SEC01,"XSS injection, CSP, safe URL, no credentials/external auto action",security checks + code review,technical,NOT_RUN
+NEW-TECH01,"Clean deterministic build, zero missing local href/src/poster/anchors, duplicate IDs",build + static crawler,technical,NOT_RUN
+NEW-TECH02,Chromium Firefox WebKit browser tests on actual final local build,Playwright logs engines/screenshots,technical,NOT_RUN
+NEW-TECH03,"Static deployment root website only, no private source/evidence in it",build tree review and secret scan,technical,NOT_RUN
+NEW-TECH04,"Final ZIP CRC/hash, all evidence build-bound, no stale PASS",reopen final ZIP and validate manifest,technical,NOT_RUN
+NEW-PUB01,Owner authorized domain/host/deployment,written authorization,publication,NOT_RUN
+NEW-PUB02,Owner approves brand publication/indexing,written authorization,publication,NOT_RUN
+NEW-PUB03,Public HTTPS/MIME/404/video Range smoke tests after authorized deploy,actual public HTTP evidence,publication,NOT_RUN

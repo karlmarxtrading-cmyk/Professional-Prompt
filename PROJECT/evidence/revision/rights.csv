@@ -1,0 +1,51 @@
+﻿group,condition,items,authorization,scope,website_sha256
+role,baseline_comparison,7,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,brand,4,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,brief_output,99,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,caption,8,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,card,242,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,conditioning_image,5,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,font,5,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,full,242,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,generated_output,8,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,generated_video,74,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,illustrative_new,3,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,listening_mix,2,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,narration_excerpt,1,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,poster,76,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,screen_recording,2,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,screenshot,80,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,study_poster,14,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,study_video,14,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+role,thumbnail,16,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+mime,audio/wav,3,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+mime,font/woff2,5,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+mime,image/png,4,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+mime,image/webp,792,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+mime,text/vtt,8,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+mime,video/mp4,90,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+publication_review,"CC0 or CC BY as individually registered. Preserve creator, prompt, input panel, source and licence. Synthetic faces are not identity releases. No approval for publicity.",51,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+publication_review,"Check named styles, trademarks and recognizability per use. Dataset terms do not clear other interests.",464,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+publication_review,"First-party demo or text derivative. Keep capture, project and audio cue provenance.",88,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+publication_review,Keep font licence with redistributed files. Do not infer permission for the Jago name.,5,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+publication_review,Keep individual prompt and output attribution and derivative notice with CC BY material.,20,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+publication_review,Owner-supplied identity. Request an express brand and publishing decision.,4,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+publication_review,"Preserve source credit, licence, file identity and change notice. Dataset grants do not clear marks, consent, generated people or publicity. See rc4/rights-review.csv.",42,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+publication_review,"Retain source, licence, derivative and attribution notes. Check voice-use context with the owner.",7,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+publication_review,Review the specific image and its brief before using it as an endorsement or advertisement.,73,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+publication_review,"Synthetic characters. Check likeness, cultural context and poster use before external distribution.",148,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+voice_check,"Gibransyah, recorded narration, CC BY 3.0. No endorsement or voice-cloning rights inferred.",7,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+voice_check,"Interface only, no narration",2,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+voice_check,No audio component,805,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+voice_check,No audio stream as checked in final-review/derivatives.json,6,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+voice_check,"No audio stream in source, see acquisition/video-probe.json and tests/verify_selection.py",74,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+voice_check,No audio stream. Both source and released derivative checked in rc4/derivatives.json.,8,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+music_check,No audio component,805,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+music_check,No audio stream as checked in final-review/derivatives.json,6,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+music_check,"No audio stream in source, see acquisition/video-probe.json and tests/verify_selection.py",74,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+music_check,No audio stream. Both source and released derivative checked in rc4/derivatives.json.,8,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+music_check,No separate musical work in narration or text track,5,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+music_check,See sound/sources.json for recording and composition,2,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+music_check,Two original cue tones,2,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+likeness_check,No individual release inferred,754,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0
+likeness_check,No individual releases. Dataset declaration does not establish likeness consent.,148,WITHHELD,"Separate cross-section of 902 files, do not add across groups",92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0

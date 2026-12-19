@@ -1,0 +1,64 @@
+{
+ "timestamp": "2026-12-13T19:13:03.108600+00:00",
+ "engine": "Chromium",
+ "throttle": "4x CPU",
+ "measurement": "Local Enter keydown to first target DOM mutation and second frame callback. Single samples. Not field INP.",
+ "runs": [
+  {
+   "route": "VC01",
+   "lang": "id",
+   "width": 390,
+   "dom_ms": 3,
+   "two_frames_ms": 33.40000057220459
+  },
+  {
+   "route": "LABP03",
+   "lang": "id",
+   "width": 390,
+   "dom_ms": 4.100000381469727,
+   "two_frames_ms": 18.399999618530273
+  },
+  {
+   "route": "VC01",
+   "lang": "id",
+   "width": 1280,
+   "dom_ms": 38.19999980926514,
+   "two_frames_ms": 77.10000038146973
+  },
+  {
+   "route": "LABP03",
+   "lang": "id",
+   "width": 1280,
+   "dom_ms": 4.199999809265137,
+   "two_frames_ms": 22.699999809265137
+  },
+  {
+   "route": "VC01",
+   "lang": "en",
+   "width": 390,
+   "dom_ms": 6.199999809265137,
+   "two_frames_ms": 24.600000381469727
+  },
+  {
+   "route": "LABP03",
+   "lang": "en",
+   "width": 390,
+   "dom_ms": 5.800000190734863,
+   "two_frames_ms": 66.5
+  },
+  {
+   "route": "VC01",
+   "lang": "en",
+   "width": 1280,
+   "dom_ms": 12.800000190734863,
+   "two_frames_ms": 30.699999809265137
+  },
+  {
+   "route": "LABP03",
+   "lang": "en",
+   "width": 1280,
+   "dom_ms": 4.699999809265137,
+   "two_frames_ms": 27.199999809265137
+  }
+ ]
+}

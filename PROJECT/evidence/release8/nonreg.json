@@ -1,0 +1,33 @@
+{
+ "started": "2026-12-14T06:42:24.557576+00:00",
+ "completed": "2026-12-14T06:42:52.778042+00:00",
+ "baseline": "20247d7b54060a35d03de3ff03f4bdccea2bc0b3a7880d02775b4a98fdfa2419",
+ "before": "fa30417d4153f482fa63db3e1ee80915efd4e21e0cf0d205a607b5526009ac78",
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "files": 3180,
+ "unchanged": 1403,
+ "non_html_changes": [
+  "css/education.css",
+  "js/app.js",
+  "js/decisions.js",
+  "js/portfolio.js",
+  "js/search.js"
+ ],
+ "html": 1772,
+ "retained_text_except_new_accessible_headings": 1772,
+ "retained_exercise_pages": 56,
+ "preserved_ids": 27600,
+ "routes": 886,
+ "regression": "same path set, source data, project tree, assets, controls and text comparison",
+ "headings": 1772,
+ "validated_toggles": {
+  "id": 886,
+  "en": 886
+ },
+ "other_language_anchors": [],
+ "public_originals": 443,
+ "private_original": "GM099",
+ "media_unchanged": 902,
+ "media_mp4": 90,
+ "scope": "Verifies technical parity and previous text. Independent editorial and screen-reader sessions are not provided by this test."
+}

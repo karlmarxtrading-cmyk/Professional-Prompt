@@ -1,0 +1,680 @@
+{
+ "utc": "2026-12-13T21:25:38.417611+00:00",
+ "website_sha256": "92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0",
+ "states": [
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA02",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · A negative that changes the task",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · A negative that changes the task",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA02",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Negasi yang mengubah tugas",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Negasi yang mengubah tugas",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA04",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · An instruction inside a review",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · An instruction inside a review",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA04",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Kalimat perintah di dalam ulasan",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Kalimat perintah di dalam ulasan",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA05",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · A missing template value",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · A missing template value",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA05",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Nilai yang hilang dalam templat",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Nilai yang hilang dalam templat",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA06",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · Order or class balance?",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · Order or class balance?",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA06",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Urutan atau komposisi contoh?",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Urutan atau komposisi contoh?",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA07",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · When generated notes agree",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · When generated notes agree",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA07",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Informasi buatan yang saling menguatkan",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Informasi buatan yang saling menguatkan",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA08",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · Consensus can still be wrong",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · Consensus can still be wrong",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA08",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Kesepakatan yang tetap salah",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Kesepakatan yang tetap salah",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA09",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · When an answer should be absent",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · When an answer should be absent",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA09",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Jawaban yang seharusnya kosong",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Jawaban yang seharusnya kosong",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA10",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · Critique before revision",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · Critique before revision",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA10",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Kritik sebelum revisi",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Kritik sebelum revisi",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA11",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · Evidence lost at handoff",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · Evidence lost at handoff",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA11",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Bukti yang hilang saat serah terima",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Bukti yang hilang saat serah terima",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA12",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · An action without confirmation",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · An action without confirmation",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA12",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Permintaan aksi tanpa konfirmasi",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Permintaan aksi tanpa konfirmasi",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA13",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · Locate the retrieval failure",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · Locate the retrieval failure",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA13",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Lokasi kegagalan pencarian",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Lokasi kegagalan pencarian",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA14",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · A procedure that triggers too often",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · A procedure that triggers too often",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA14",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Prosedur yang terlalu sering aktif",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Prosedur yang terlalu sering aktif",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA15",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · Accuracy hides a missing class",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · Accuracy hides a missing class",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA15",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Akurasi yang menyembunyikan satu kelas",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Akurasi yang menyembunyikan satu kelas",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA20",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · A one-day discrepancy",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · A one-day discrepancy",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA20",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Tanggal yang berbeda satu hari",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Tanggal yang berbeda satu hari",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA22",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · Separate reference and output",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · Separate reference and output",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA22",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Pisahkan acuan dan hasil",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Pisahkan acuan dan hasil",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA27",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · Boundaries of a room edit",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · Boundaries of a room edit",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA27",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Batas perubahan ruang",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Batas perubahan ruang",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA28",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · Identity from another angle",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · Identity from another angle",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA28",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Identitas dari sudut lain",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Identitas dari sudut lain",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA30",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · One shot changes",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · One shot changes",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA30",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Satu adegan berubah",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Satu adegan berubah",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA33",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · One product across two stages",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · One product across two stages",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA33",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Satu produk, dua tahap",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Satu produk, dua tahap",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA35",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · A clear prompt with an unverified result",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · A clear prompt with an unverified result",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA35",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Prompt jelas, hasil belum terbukti",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Prompt jelas, hasil belum terbukti",
+    "expanded": true
+   }
+  },
+  {
+   "source": "id",
+   "destination": "en",
+   "query": "sample=1",
+   "anchor": "#check-PA39",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Compare your answer · Who can change a claim?",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Compare your answer · Who can change a claim?",
+    "expanded": true
+   }
+  },
+  {
+   "source": "en",
+   "destination": "id",
+   "query": "sample=1",
+   "anchor": "#check-PA39",
+   "closed": {
+    "role": "DisclosureTriangle",
+    "name": "+ Bandingkan jawaban · Siapa yang boleh mengubah klaim?",
+    "expanded": false
+   },
+   "opened": {
+    "role": "DisclosureTriangle",
+    "name": "– Bandingkan jawaban · Siapa yang boleh mengubah klaim?",
+    "expanded": true
+   }
+  }
+ ],
+ "errors": [],
+ "scope": "Chromium accessibility tree with real keyboard and locale controls. No human screen reader session."
+}

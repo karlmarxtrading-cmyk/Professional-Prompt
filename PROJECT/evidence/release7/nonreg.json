@@ -1,0 +1,36 @@
+{
+ "started": "2026-12-13T23:28:37.850379+00:00",
+ "completed": "2026-12-13T23:29:23.796145+00:00",
+ "baseline": "2bbb917315c9edfd059bf3c21cb4d3eb15d6c86be3320ce4812a8c92c383e702",
+ "before": "92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0",
+ "website_sha256": "fa30417d4153f482fa63db3e1ee80915efd4e21e0cf0d205a607b5526009ac78",
+ "files": 3180,
+ "unchanged": 1401,
+ "non_html_changes": [
+  "css/academy.css",
+  "downloads/VC04.zip",
+  "js/app.js",
+  "js/decisions.js",
+  "js/demos.js",
+  "js/theme.js",
+  "data/pro/projects.json"
+ ],
+ "html": 1772,
+ "retained_text_except_disclosure_and_download_hash_normalized": 1770,
+ "added_exercise_pages": 56,
+ "preserved_ids": 27450,
+ "routes": 886,
+ "regression": "same path set, source data, project tree, assets, controls and text comparison",
+ "headings": 1772,
+ "validated_toggles": {
+  "id": 886,
+  "en": 886
+ },
+ "other_language_anchors": [],
+ "public_originals": 443,
+ "private_original": "GM099",
+ "amended_demo": "projects/VC04/demo.js",
+ "media_unchanged": 902,
+ "media_mp4": 90,
+ "scope": "Verifies technical parity and previous text. Independent editorial and screen-reader sessions are not provided by this test."
+}

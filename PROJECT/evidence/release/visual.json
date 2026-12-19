@@ -1,0 +1,536 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "utc": "2026-12-14T07:15:55.346068+00:00",
+ "pairs": [
+  {
+   "k": "home",
+   "width": 390,
+   "lang": "id",
+   "theme": "light",
+   "old": [
+    "home-390-id-light-candidate.png",
+    "b9e55f6fe2ac8242edfd0c57af882134b9fa526003f12d4436f04cbd03d3e7ff"
+   ],
+   "new": [
+    "home-390-id-light-final.png",
+    "b9e55f6fe2ac8242edfd0c57af882134b9fa526003f12d4436f04cbd03d3e7ff"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "academy",
+   "width": 390,
+   "lang": "id",
+   "theme": "light",
+   "old": [
+    "academy-390-id-light-candidate.png",
+    "9a994b80e309c433b8998a7e4f1a766d09936a2d97a6b133cf35365ea8f2686f"
+   ],
+   "new": [
+    "academy-390-id-light-final.png",
+    "9a994b80e309c433b8998a7e4f1a766d09936a2d97a6b133cf35365ea8f2686f"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "library",
+   "width": 390,
+   "lang": "id",
+   "theme": "light",
+   "old": [
+    "library-390-id-light-candidate.png",
+    "dfa07678764f6acbf0b8dc58143e6141bd5f4cec180ad1dfbcdd7f853e444578"
+   ],
+   "new": [
+    "library-390-id-light-final.png",
+    "dfa07678764f6acbf0b8dc58143e6141bd5f4cec180ad1dfbcdd7f853e444578"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "find",
+   "width": 390,
+   "lang": "id",
+   "theme": "light",
+   "old": [
+    "find-390-id-light-candidate.png",
+    "1cf104e0f27d0d0801d462502eae54dd1cb836617903141f6f058f4f92069eea"
+   ],
+   "new": [
+    "find-390-id-light-final.png",
+    "1cf104e0f27d0d0801d462502eae54dd1cb836617903141f6f058f4f92069eea"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "image",
+   "width": 390,
+   "lang": "id",
+   "theme": "light",
+   "old": [
+    "image-390-id-light-candidate.png",
+    "afccb16ed06b2555b6ffee7310ceeec40e37fab5ae3a602955931eb871b1786c"
+   ],
+   "new": [
+    "image-390-id-light-final.png",
+    "afccb16ed06b2555b6ffee7310ceeec40e37fab5ae3a602955931eb871b1786c"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "lesson:01",
+   "width": 390,
+   "lang": "id",
+   "theme": "light",
+   "old": [
+    "lesson-01-390-id-light-candidate.png",
+    "b6bbf87114422862674306462751bb4cab27891fa10aa5b597b3ae24cc94d450"
+   ],
+   "new": [
+    "lesson-01-390-id-light-final.png",
+    "b6bbf87114422862674306462751bb4cab27891fa10aa5b597b3ae24cc94d450"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "VC08",
+   "width": 390,
+   "lang": "id",
+   "theme": "light",
+   "old": [
+    "VC08-390-id-light-candidate.png",
+    "2773f46f397db246a94284e1ba47fbb6a1f1a1c7618f2f25646559f569eaab13"
+   ],
+   "new": [
+    "VC08-390-id-light-final.png",
+    "2773f46f397db246a94284e1ba47fbb6a1f1a1c7618f2f25646559f569eaab13"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "home",
+   "width": 390,
+   "lang": "en",
+   "theme": "dark",
+   "old": [
+    "home-390-en-dark-candidate.png",
+    "b5698a8e32cfd7dab6d47b87b21c85621d2920a012c66183a71b4cae08d81e56"
+   ],
+   "new": [
+    "home-390-en-dark-final.png",
+    "b5698a8e32cfd7dab6d47b87b21c85621d2920a012c66183a71b4cae08d81e56"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "academy",
+   "width": 390,
+   "lang": "en",
+   "theme": "dark",
+   "old": [
+    "academy-390-en-dark-candidate.png",
+    "f8a08216cf48032bdfeaea69a27de3e7145249a5b33970798822afa4a6c2c983"
+   ],
+   "new": [
+    "academy-390-en-dark-final.png",
+    "f8a08216cf48032bdfeaea69a27de3e7145249a5b33970798822afa4a6c2c983"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "library",
+   "width": 390,
+   "lang": "en",
+   "theme": "dark",
+   "old": [
+    "library-390-en-dark-candidate.png",
+    "3a4603064a73b3e84ece7e153c4bddf2ba8dd14d2c243f85b470a2d50ef3dd34"
+   ],
+   "new": [
+    "library-390-en-dark-final.png",
+    "3a4603064a73b3e84ece7e153c4bddf2ba8dd14d2c243f85b470a2d50ef3dd34"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "find",
+   "width": 390,
+   "lang": "en",
+   "theme": "dark",
+   "old": [
+    "find-390-en-dark-candidate.png",
+    "8a47a3a0ed51a39be584db939fec1f9dba8bafbe6e830b1bdf49f30ae1cf789e"
+   ],
+   "new": [
+    "find-390-en-dark-final.png",
+    "8a47a3a0ed51a39be584db939fec1f9dba8bafbe6e830b1bdf49f30ae1cf789e"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "image",
+   "width": 390,
+   "lang": "en",
+   "theme": "dark",
+   "old": [
+    "image-390-en-dark-candidate.png",
+    "88956854f9033b63f97dfde6395738228dd326dacd14d2e7038230418e407efe"
+   ],
+   "new": [
+    "image-390-en-dark-final.png",
+    "88956854f9033b63f97dfde6395738228dd326dacd14d2e7038230418e407efe"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "lesson:01",
+   "width": 390,
+   "lang": "en",
+   "theme": "dark",
+   "old": [
+    "lesson-01-390-en-dark-candidate.png",
+    "984676c9b3fd3fcbd60cfb98646a1164cbc51b9ff45f5a46c20a1db4459d2dcb"
+   ],
+   "new": [
+    "lesson-01-390-en-dark-final.png",
+    "984676c9b3fd3fcbd60cfb98646a1164cbc51b9ff45f5a46c20a1db4459d2dcb"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "VC08",
+   "width": 390,
+   "lang": "en",
+   "theme": "dark",
+   "old": [
+    "VC08-390-en-dark-candidate.png",
+    "5c0479551807b8c7df7bf94e180b4ea63a73739730a27840250ba74b36d2ad19"
+   ],
+   "new": [
+    "VC08-390-en-dark-final.png",
+    "5c0479551807b8c7df7bf94e180b4ea63a73739730a27840250ba74b36d2ad19"
+   ],
+   "pixels": 335400,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "home",
+   "width": 768,
+   "lang": "en",
+   "theme": "light",
+   "old": [
+    "home-768-en-light-candidate.png",
+    "1d064a38ad1f4ab8f38db9cc9b215b67ae9edf7a6cee2c79a337af3642abcb36"
+   ],
+   "new": [
+    "home-768-en-light-final.png",
+    "1d064a38ad1f4ab8f38db9cc9b215b67ae9edf7a6cee2c79a337af3642abcb36"
+   ],
+   "pixels": 660480,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "academy",
+   "width": 768,
+   "lang": "en",
+   "theme": "light",
+   "old": [
+    "academy-768-en-light-candidate.png",
+    "fe17b7c7c7602a5bba5ef662cfa6c65c72d6b486f82d2c50a7c466c3ea56bc86"
+   ],
+   "new": [
+    "academy-768-en-light-final.png",
+    "fe17b7c7c7602a5bba5ef662cfa6c65c72d6b486f82d2c50a7c466c3ea56bc86"
+   ],
+   "pixels": 660480,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "library",
+   "width": 768,
+   "lang": "en",
+   "theme": "light",
+   "old": [
+    "library-768-en-light-candidate.png",
+    "13f8dab2dceb4531419029483072c68e8e7668e8246b803684dd13bd02a7f242"
+   ],
+   "new": [
+    "library-768-en-light-final.png",
+    "13f8dab2dceb4531419029483072c68e8e7668e8246b803684dd13bd02a7f242"
+   ],
+   "pixels": 660480,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "find",
+   "width": 768,
+   "lang": "en",
+   "theme": "light",
+   "old": [
+    "find-768-en-light-candidate.png",
+    "f6d6bad006e48cef398c65359f636fbd121be72dfe5c0e26633d09a02ff168ff"
+   ],
+   "new": [
+    "find-768-en-light-final.png",
+    "f6d6bad006e48cef398c65359f636fbd121be72dfe5c0e26633d09a02ff168ff"
+   ],
+   "pixels": 660480,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "image",
+   "width": 768,
+   "lang": "en",
+   "theme": "light",
+   "old": [
+    "image-768-en-light-candidate.png",
+    "458893fa43e3de5ec29ddec4ec109cdd5712ee6cc6cc4469047f62afd73399e2"
+   ],
+   "new": [
+    "image-768-en-light-final.png",
+    "458893fa43e3de5ec29ddec4ec109cdd5712ee6cc6cc4469047f62afd73399e2"
+   ],
+   "pixels": 660480,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "lesson:01",
+   "width": 768,
+   "lang": "en",
+   "theme": "light",
+   "old": [
+    "lesson-01-768-en-light-candidate.png",
+    "54f64ea3ffe936ac1749e5f28aa508def493724c2e6b9c1fe46678502fb6103a"
+   ],
+   "new": [
+    "lesson-01-768-en-light-final.png",
+    "54f64ea3ffe936ac1749e5f28aa508def493724c2e6b9c1fe46678502fb6103a"
+   ],
+   "pixels": 660480,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "VC08",
+   "width": 768,
+   "lang": "en",
+   "theme": "light",
+   "old": [
+    "VC08-768-en-light-candidate.png",
+    "68e08277dd122112c0a84d397b92060779e02a42c2098eba6912b28db24b7542"
+   ],
+   "new": [
+    "VC08-768-en-light-final.png",
+    "9100d4303df3db0286b72dd106ce1aba02d10ca0d65d960d069cbe8984a76cee"
+   ],
+   "pixels": 660480,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "home",
+   "width": 1366,
+   "lang": "id",
+   "theme": "dark",
+   "old": [
+    "home-1366-id-dark-candidate.png",
+    "0905b91c94c64eea7b843fcd30c489884b6935f32669eb4322fda68bc636020d"
+   ],
+   "new": [
+    "home-1366-id-dark-final.png",
+    "0905b91c94c64eea7b843fcd30c489884b6935f32669eb4322fda68bc636020d"
+   ],
+   "pixels": 1174760,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "academy",
+   "width": 1366,
+   "lang": "id",
+   "theme": "dark",
+   "old": [
+    "academy-1366-id-dark-candidate.png",
+    "ce6c07423fa6bbd681f97cb361479383363827e315464f58810eb4bfb31daed0"
+   ],
+   "new": [
+    "academy-1366-id-dark-final.png",
+    "ce6c07423fa6bbd681f97cb361479383363827e315464f58810eb4bfb31daed0"
+   ],
+   "pixels": 1174760,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "library",
+   "width": 1366,
+   "lang": "id",
+   "theme": "dark",
+   "old": [
+    "library-1366-id-dark-candidate.png",
+    "d1baf29aa629f60d68f5121bace406dc1ca3ccfbfaa006caf66ca10711f76a6d"
+   ],
+   "new": [
+    "library-1366-id-dark-final.png",
+    "d1baf29aa629f60d68f5121bace406dc1ca3ccfbfaa006caf66ca10711f76a6d"
+   ],
+   "pixels": 1174760,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "find",
+   "width": 1366,
+   "lang": "id",
+   "theme": "dark",
+   "old": [
+    "find-1366-id-dark-candidate.png",
+    "dcaabda76fde5698a529db5d199b8188585900a35fbbe7107a0b227efd790199"
+   ],
+   "new": [
+    "find-1366-id-dark-final.png",
+    "dcaabda76fde5698a529db5d199b8188585900a35fbbe7107a0b227efd790199"
+   ],
+   "pixels": 1174760,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "image",
+   "width": 1366,
+   "lang": "id",
+   "theme": "dark",
+   "old": [
+    "image-1366-id-dark-candidate.png",
+    "b004ca4f9e08c7acd760226e240f6f886bada63baee654325fd3b53044f31e79"
+   ],
+   "new": [
+    "image-1366-id-dark-final.png",
+    "b004ca4f9e08c7acd760226e240f6f886bada63baee654325fd3b53044f31e79"
+   ],
+   "pixels": 1174760,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "lesson:01",
+   "width": 1366,
+   "lang": "id",
+   "theme": "dark",
+   "old": [
+    "lesson-01-1366-id-dark-candidate.png",
+    "41066d23558699303f86e324d60c55f3aa8946eea61dfdf7223c104ba5d14d90"
+   ],
+   "new": [
+    "lesson-01-1366-id-dark-final.png",
+    "41066d23558699303f86e324d60c55f3aa8946eea61dfdf7223c104ba5d14d90"
+   ],
+   "pixels": 1174760,
+   "diff": 0,
+   "first": null,
+   "last": null
+  },
+  {
+   "k": "VC08",
+   "width": 1366,
+   "lang": "id",
+   "theme": "dark",
+   "old": [
+    "VC08-1366-id-dark-candidate.png",
+    "79d6e2bf482f150f6ef765b21d0beec7e32b1d09482ad46994f14a829d8823f0"
+   ],
+   "new": [
+    "VC08-1366-id-dark-final.png",
+    "2e9fb0a8b2eb526e779a589fe9f4b666456427f4c89defdea09d48b48260f001"
+   ],
+   "pixels": 1174760,
+   "diff": 167,
+   "first": 12,
+   "last": 63
+  }
+ ],
+ "additional": [
+  [
+   "MC-1366-id-light-new.png",
+   "1bc144dfb40acfa22c1fbfff13e551afee7153bc026317b2f6b0851ee82b310c"
+  ],
+  [
+   "MC-390-en-dark-new.png",
+   "707e6fdff8e2a3cf2e5763ba834d1b49e6c5423dd97b103669d93c91c2bbeb8f"
+  ],
+  [
+   "MC10-320-id-dark-new.png",
+   "56d30faa758a4c883ffc19bc363b91d56d83d4885e3cfc3d1d3d4a93b075c22a"
+  ],
+  [
+   "MC19-320-en-light-new.png",
+   "0353ed98debaae34575c66045aebb56edee8c278af8aefb7ebf20f2408d72cb5"
+  ],
+  [
+   "MC16-768-id-dark-new.png",
+   "eb2e4b6702b3842a95f0229f5c6cd3f74d15c1c6a16916d475533d2d2701fb9a"
+  ],
+  [
+   "MC18-1366-en-light-new.png",
+   "0b75ad9bc8f7893d6edd8d592594efc576cd6cefb11cc01aa2742909b8c5e19e"
+  ]
+ ]
+}

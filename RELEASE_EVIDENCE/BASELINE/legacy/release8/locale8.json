@@ -1,0 +1,63 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "started": "2026-12-16T18:33:56.632100+00:00",
+ "ended": "2026-12-16T18:34:04.966053+00:00",
+ "routes": 886,
+ "pages": 1772,
+ "variants": 1780,
+ "drafts": 130,
+ "controls": 25788,
+ "labels": 23562,
+ "review": [
+  {
+   "id": "builder",
+   "shared": [
+    "title",
+    "heading"
+   ],
+   "title": "Prompt Builder · Jago Prompt",
+   "counts": [
+    63,
+    63
+   ]
+  },
+  {
+   "id": "academy",
+   "shared": [
+    "title",
+    "heading"
+   ],
+   "title": "Prompt Academy · Jago Prompt",
+   "counts": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "MC",
+   "shared": [
+    "title",
+    "heading"
+   ],
+   "title": "PROFESSIONAL VIBE CODING — FROM IDEA TO PRODUCTION · Jago Prompt",
+   "counts": [
+    5,
+    5
+   ]
+  },
+  {
+   "id": "MC10",
+   "shared": [
+    "title",
+    "heading"
+   ],
+   "title": "50 Production Readiness Gates · Vibe Coding · Jago Prompt",
+   "counts": [
+    169,
+    169
+   ]
+  }
+ ],
+ "human_review": false,
+ "scope": "Control and metadata structure and literal code equality, not a human semantic assessment."
+}

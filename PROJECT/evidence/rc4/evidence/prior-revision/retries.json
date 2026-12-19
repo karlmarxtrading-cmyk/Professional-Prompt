@@ -1,0 +1,49 @@
+{
+ "website_sha256": "567aa4ea3e226440aebfe3ddfdf8b1f12314772868642110521cc43a5deaa467",
+ "notes": [
+  "An earlier build lacked the separator on sound links. See teaching/broken-first-run.json. URL construction was fixed before final validation.",
+  "Initial parity review detected a missing HTML qualifier in P098. The correction is pinned in tests/locked_translation.py. Identical PA05 JSON and PA11 Indonesian target are required by their prompts.",
+  "The first export audit expected only 150 routes, missing 20 personal-draft-only routes. The revised audit explicitly requires all 170 and verifies each action separately.",
+  "Caption elements in lxml can be nested. Count both descendant track elements and independently check the exact language set.",
+  "Tab traversal initially observed elements before the two asynchronous results lists finished rendering. Recheck with both results lists ready.",
+  "One harness relied on evaluation disallowed by CSP. Replaced it with direct polling in the test. CSP unchanged.",
+  "Fontconfig on Windows printed a nonwritable font cache warning while creating contact sheets. All four output JPEGs checked separately."
+ ],
+ "runs": [
+  {
+   "name": "actions.py",
+   "start": "2026-12-13 11:38:12 UTC",
+   "end": "2026-12-13 11:38:14 UTC",
+   "code": 1,
+   "output": "Traceback (most recent call last):\r\n  File \"tests\\actions.py\", line 8, in <module>\r\n    assert len(jobs)==150\r\n           ^^^^^^^^^^^^^^\r\nAssertionError\r\n"
+  },
+  {
+   "name": "content_review.py",
+   "start": "2026-12-13 11:39:23 UTC",
+   "end": "2026-12-13 11:39:31 UTC",
+   "code": 1,
+   "output": "1730 {'links': 54012, 'buttons': 11020, 'images': 4782, 'audio': 6, 'video': 166, 'svg': 1746, 'tables': 338, 'live': 3602} Counter({'check decorative': 634, 'check transcript or silent source': 154})\r\nTraceback (most recent call last):\r\n  File \"tests\\content_review.py\", line 78, in <module>\r\n    assert i.get('data-file') and {j.get('srclang') for j in i.xpath('./track[@kind=\"captions\"]')}=={'id','en'}\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError\r\n"
+  },
+  {
+   "name": "keyboard_trace.py",
+   "start": "2026-12-13 11:41:28 UTC",
+   "end": "2026-12-13 11:42:34 UTC",
+   "code": 0,
+   "output": "40\r\n80\r\n120\r\n160\r\n200\r\n240\r\n280\r\n282 [15498, 15435] [('button btn btn-ghost btn-sm js-only', 42), ('a Unpack a difficult AI answer', 1), ('a Build a glossary from a conversatio', 1), ('a Practice one question at a time', 1)] []\r\n"
+  },
+  {
+   "name": "keyboard_trace.py",
+   "start": "2026-12-13 11:43:12 UTC",
+   "end": "2026-12-13 11:44:21 UTC",
+   "code": 0,
+   "output": "40\r\n80\r\n120\r\n160\r\n200\r\n240\r\n280\r\n282 [15425, 15410] [('a btn btn-ghost', 3), ('a brand', 1), ('a Studio kreatif', 1), ('a Prompt Academy', 1)] []\r\n"
+  },
+  {
+   "name": "keyboard_work.py",
+   "start": "2026-12-13 11:47:16 UTC",
+   "end": "2026-12-13 11:47:22 UTC",
+   "code": 1,
+   "output": "Data\\Roaming\\Python\\Python315\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\r\n    return task.result()\r\n           ~~~~~~~~~~~^^\r\n  File \"%USERPROFILE%\\AppData\\Roaming\\Python\\Python315\\site-packages\\playwright\\_impl\\page.py\", line 1609, in wait_for_function\r\n    return await self._main_frame.wait_for_function(\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n        expression=expression, arg=arg, timeout=timeout, polling=polling\r\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n    )\r\n    ^\r\n  File \"%USERPROFILE%\\AppData\\Roaming\\Python\\Python315\\site-packages\\playwright\\_impl\\frame.py\", line 1209, in wait_for_function\r\n    result = await self._channel.waitForFunction(\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n    ...<8 lines>...\r\n    )\r\n    ^\r\n  File \"%USERPROFILE%\\AppData\\Roaming\\Python\\Python315\\site-packages\\playwright\\_impl\\channel_owner.py\", line 398, in _mapped\r\n    return mapper(await awaitable)\r\n                  ^^^^^^^^^^^^^^^\r\n  File \"%USERPROFILE%\\AppData\\Roaming\\Python\\Python315\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\r\n    raise e from None\r\n  File \"%USERPROFILE%\\AppData\\Roaming\\Python\\Python315\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\r\n    result = await zone.run_async(lambda: awaitable)\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"%USERPROFILE%\\AppData\\Roaming\\Python\\Python315\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\r\n    return await func()\r\n           ^^^^^^^^^^^^\r\nplaywright._impl._errors.Error: Page.wait_for_function: EvalError: Evaluating a string as JavaScript violates the following Content Security Policy directive because 'unsafe-eval' is not an allowed source of script: script-src 'self'\".\r\n\r\n    at eval (<anonymous>)\r\n    at predicate (eval at evaluate (:370:30), <anonymous>:4:60)\r\n    at next (eval at evaluate (:370:30), <anonymous>:29:33)\r\n"
+  }
+ ]
+}

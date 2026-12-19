@@ -1,0 +1,14 @@
+{
+  "unit_lookup_calls_before_final_edits": {
+    "editorial_units": 5331,
+    "translation_memory_segments": 491
+  },
+  "hand_edited_practical_records": 286,
+  "edited_genmedia_baseline_title_and_prompt_pairs": 127,
+  "worked_visual_prompts_added_and_translated": 25,
+  "class_extensions_authored_in_both_languages": 6,
+  "edited_glossary_entries": 97,
+  "targeted_final_block_edits": 129,
+  "reviewed_numeric_and_language_fragment_pairs": 3106,
+  "remaining_automated_numeric_or_language_flags": 0
+}

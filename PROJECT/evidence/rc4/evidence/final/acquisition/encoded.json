@@ -1,0 +1,6778 @@
+[
+ {
+  "key": "D01A",
+  "src": "localmedia/files/bfa96e53-3de6-4ec0-b273-39148ab0eeeb.png",
+  "original": "evidence/media/curated/D01A.png",
+  "original_sha": "a76602c822f9ac247d280127f6bfa95bdbeba1d5a9bd4444dffd0d1a0bfe30f7",
+  "width": 512,
+  "height": 512,
+  "bytes": 497041,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 88770,
+    "path": "archive/D01A.webp",
+    "sha256": "065e0cc1585ee7de61f4b4a612e2b0e6e231df9e7cd2f8d8059979a595419124"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 28958,
+    "path": "archive/D01A-s.webp",
+    "sha256": "3d8db307a3d98deef77302d8720c65b94051d88a7a2ac473f5ab1483099a6a41"
+   }
+  ],
+  "dhash": "0110111001101100011011010100110101001001001111000011111100111111"
+ },
+ {
+  "key": "D01B",
+  "src": "localmedia/files/54639671-86d7-401a-a9bd-efa5c8a42f79.png",
+  "original": "evidence/media/curated/D01B.png",
+  "original_sha": "3fdf47e16316e12f85c880a5367fa151359e8f0f4f228a96893d3555dbe91976",
+  "width": 512,
+  "height": 512,
+  "bytes": 527680,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 100908,
+    "path": "archive/D01B.webp",
+    "sha256": "d8be87647f8cfebee3fb1a58e81fd695a3d753e885b12a7e6d74be0850673892"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 35066,
+    "path": "archive/D01B-s.webp",
+    "sha256": "d930187f6cf0d9e4da468b99e0b7c5915363e21c6dd28541e1895b718f1a9818"
+   }
+  ],
+  "dhash": "0110110001101101011011010100110101001101001101000001111101001111"
+ },
+ {
+  "key": "D02A",
+  "src": "localmedia/files/ebe2229d-e131-4d1c-90f8-88eb7929c231.png",
+  "original": "evidence/media/curated/D02A.png",
+  "original_sha": "63f2c115dd639b8fde1a8b2a82c4ced0ede2cbc146d2020b3e441fbb66113f8e",
+  "width": 512,
+  "height": 512,
+  "bytes": 583159,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 122672,
+    "path": "archive/D02A.webp",
+    "sha256": "7e4d1465b85f816729631524a7d67c7a72064b29b6aba574a77dc02b74a55d94"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 44876,
+    "path": "archive/D02A-s.webp",
+    "sha256": "fc01e39ac507ee9142ead44c191c5ff803b460a4c5a109942496559e4407b918"
+   }
+  ],
+  "dhash": "0010010100011010001100000111000101100011000001110000011110001011"
+ },
+ {
+  "key": "D02B",
+  "src": "localmedia/files/4c977ae7-4c95-4732-93a0-27ce8f1afe3b.png",
+  "original": "evidence/media/curated/D02B.png",
+  "original_sha": "c9f2e0877e52cb04aa536cb3f195259117c70c894a5c5995e825273e7061626d",
+  "width": 512,
+  "height": 512,
+  "bytes": 529639,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 104252,
+    "path": "archive/D02B.webp",
+    "sha256": "ad46761f364f637abba4838c6936e176bbebfeec37560981d3cfda5130f2b076"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 34710,
+    "path": "archive/D02B-s.webp",
+    "sha256": "519b7f68d8a0f2f471cba78e8ea26a3f921ec4313f1994fc382fdd218495e0ba"
+   }
+  ],
+  "dhash": "0010010100100010001100001111000101000011000001110110001110001011"
+ },
+ {
+  "key": "D04A",
+  "src": "localmedia/files/304bbb30-014e-40ae-abb0-15af90cb78bd.png",
+  "original": "evidence/media/curated/D04A.png",
+  "original_sha": "cc520b7ae14efd74d2a94151241a787171c3ab0a04a011634fb0c28918f6f32f",
+  "width": 512,
+  "height": 512,
+  "bytes": 398681,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 64806,
+    "path": "archive/D04A.webp",
+    "sha256": "925a4cf980ab41401f8ba7d41cdbfab15eebc11537074c82c1483cf9dc2119a5"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 20338,
+    "path": "archive/D04A-s.webp",
+    "sha256": "f820ca6ae9d6045297ba85efbe94a5e10b7b54c94dc94f3cd6306670e53fc90c"
+   }
+  ],
+  "dhash": "1100000110011001001010110001111100011111000101011101110011000010"
+ },
+ {
+  "key": "D04B",
+  "src": "localmedia/files/26d19833-4e64-4ae4-86dc-29e7b426d752.png",
+  "original": "evidence/media/curated/D04B.png",
+  "original_sha": "722eeec80024b138d23ee9b15e828c693850cc2039abca216d98be8d55a35799",
+  "width": 512,
+  "height": 512,
+  "bytes": 513967,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 106122,
+    "path": "archive/D04B.webp",
+    "sha256": "2bcb1442df12c9d0d4e3c51881647832350a04f40190d126ca889a1c74b242a7"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 36122,
+    "path": "archive/D04B-s.webp",
+    "sha256": "7765821acb3a962c8f908d4838d2d99115b808c290c7351fb85059a550be7ca4"
+   }
+  ],
+  "dhash": "1010100110001001001010010001111100011111101001011101100011011100"
+ },
+ {
+  "key": "D05A",
+  "src": "localmedia/files/aac9dcf8-81be-41a4-9e5d-3ba47f3e7461.png",
+  "original": "evidence/media/curated/D05A.png",
+  "original_sha": "a0e56b21a36a92d750abfe1a4b996ad3cdd96403458fb5c50b4da4410ebfa37c",
+  "width": 512,
+  "height": 704,
+  "bytes": 659791,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 704,
+    "bytes": 125454,
+    "path": "archive/D05A.webp",
+    "sha256": "d743d72f7639786e8571c43dfb99a490f8c5fcedd763a20bb2b5d8298939e782"
+   },
+   {
+    "role": "card",
+    "width": 262,
+    "height": 360,
+    "bytes": 30396,
+    "path": "archive/D05A-s.webp",
+    "sha256": "a89e10b8dfc2c89236ee162dd2a6c971904f3461a0415200565a5585156d2da4"
+   }
+  ],
+  "dhash": "1001101010001010100001101010100110010100010001001001101000011010"
+ },
+ {
+  "key": "D05B",
+  "src": "localmedia/files/3605163a-578b-4bb4-bcd6-5a1167dd8f9f.png",
+  "original": "evidence/media/curated/D05B.png",
+  "original_sha": "92ed4a1e78e4a95235ceddbcbb75d293af2f1dad04a1cd7500cada8b2ae18566",
+  "width": 512,
+  "height": 704,
+  "bytes": 612472,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 704,
+    "bytes": 110618,
+    "path": "archive/D05B.webp",
+    "sha256": "ec862a221cf62962de8a527e6ac220830f7c37674c6d60c678d8341fc54b53bc"
+   },
+   {
+    "role": "card",
+    "width": 262,
+    "height": 360,
+    "bytes": 25784,
+    "path": "archive/D05B-s.webp",
+    "sha256": "82b5a83105916eb7f49410bdb69f9a7342534f167e459e106a5deee775ca8d91"
+   }
+  ],
+  "dhash": "1000100011000010111001101110100010010000110101001001000010011010"
+ },
+ {
+  "key": "D06A",
+  "src": "localmedia/files/ff4db600-2fb8-4461-ab72-c99756991ee4.png",
+  "original": "evidence/media/curated/D06A.png",
+  "original_sha": "d06a7078a50edcab07d8cfe3f9b7745f855d25037cdabfd5f8eb2d0e67e3bfe4",
+  "width": 512,
+  "height": 512,
+  "bytes": 376457,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 45112,
+    "path": "archive/D06A.webp",
+    "sha256": "997a84b09dff25bbbd9548fcf80cbcc8565f017277be0b78d62112b191aaec5d"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 12666,
+    "path": "archive/D06A-s.webp",
+    "sha256": "5e0bdbb6bc2b7719c5bd36682596c6a5ad7a73864df419f13ffeed18f91e9e2e"
+   }
+  ],
+  "dhash": "0010101100001001000110000001111000001110001011100001011100010111"
+ },
+ {
+  "key": "D06B",
+  "src": "localmedia/files/3f736047-cf26-4d55-8576-cce911c104ce.png",
+  "original": "evidence/media/curated/D06B.png",
+  "original_sha": "a31346b2582b33e14c008991eed10e69df24eecf2cc74fe6d1e191bb20d5e1d2",
+  "width": 512,
+  "height": 512,
+  "bytes": 424269,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 62594,
+    "path": "archive/D06B.webp",
+    "sha256": "1ee470fd7bac3f16d72b2c8446f6d88c84df900e396fe09c606fd56e8687a903"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 17400,
+    "path": "archive/D06B-s.webp",
+    "sha256": "038d4382de383942c372496caedcf3ad5bacc7098f4e458939fe07bcaaae3213"
+   }
+  ],
+  "dhash": "0100000000111010001110100011001000100010011000000011011010010000"
+ },
+ {
+  "key": "D07A",
+  "src": "localmedia/files/9357e548-3e94-46b5-9a34-7840665d5b2d.png",
+  "original": "evidence/media/curated/D07A.png",
+  "original_sha": "d6dc4bdd8a65849d21b88a00bfeaa94fdc4468b7c0b4dd46cbf12e15ddc526d6",
+  "width": 512,
+  "height": 512,
+  "bytes": 382143,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 43552,
+    "path": "archive/D07A.webp",
+    "sha256": "832ee7a5cb7301051842a5b923fe2f826cea9e8a8c19a039f5298622c23c99ba"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 6248,
+    "path": "archive/D07A-s.webp",
+    "sha256": "546913f2a95c6f793ca498f5723d73d851ac91c7c5dbb6e5124f5555c5a2d926"
+   }
+  ],
+  "dhash": "0000001100000011000100110010101011001101000111000010111000010111"
+ },
+ {
+  "key": "D07B",
+  "src": "localmedia/files/cb9ebccd-ece3-4963-8af4-f74ae794b5a2.png",
+  "original": "evidence/media/curated/D07B.png",
+  "original_sha": "5522485b7b1ba25725387517df924fe47d718d5b98ccb127ccab5043c8e806f2",
+  "width": 512,
+  "height": 512,
+  "bytes": 389643,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 47838,
+    "path": "archive/D07B.webp",
+    "sha256": "3f79addf5370c542b7186de2a7c88029c7036e33aff6511602de408a0a5dbd9f"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 7458,
+    "path": "archive/D07B-s.webp",
+    "sha256": "6e64c1c6bc3bc7c98fb246687d887744709b520bd7186f2f4c799908abfc6867"
+   }
+  ],
+  "dhash": "0000100100010011010001110110011010001101000011000011110001000010"
+ },
+ {
+  "key": "D08A",
+  "src": "localmedia/files/c0c8b32f-bbab-4612-a9ad-727f497414b3.png",
+  "original": "evidence/media/curated/D08A.png",
+  "original_sha": "5b905feb3c350d110fa887655547e5bc3108309ff9c60f4440555f9690cc9448",
+  "width": 512,
+  "height": 512,
+  "bytes": 450740,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 72340,
+    "path": "archive/D08A.webp",
+    "sha256": "4fb13309784e60492f492fb3cbb1017770c88593bc6c9543e0927062d1d4dfa3"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 26026,
+    "path": "archive/D08A-s.webp",
+    "sha256": "7e50c404f2f2bf3dbc8c1db77444690d95bb0cf5fd5e998779dd8ca8c492b62f"
+   }
+  ],
+  "dhash": "0001011100101010001100100101001110100001100111011101010101101000"
+ },
+ {
+  "key": "D08B",
+  "src": "localmedia/files/d7944cd5-4938-45d4-93fd-70544751d9c5.png",
+  "original": "evidence/media/curated/D08B.png",
+  "original_sha": "8b7af5a9db3353f0fb08b0ade5825354ac7fc80feaebd12d83e73f3907d7fea2",
+  "width": 512,
+  "height": 512,
+  "bytes": 445005,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 71458,
+    "path": "archive/D08B.webp",
+    "sha256": "f3dab6547f56bb98d068f3d5cc6cc5efb35547a4abd469ee75ebadb12f24b66c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 26514,
+    "path": "archive/D08B-s.webp",
+    "sha256": "a24b9bf1e75e3a5694d01d24c91fe0d3046dfbd7d6cf25f18cb5c87d4e265797"
+   }
+  ],
+  "dhash": "0001011000101010001100100111001101110001100010101101010011001000"
+ },
+ {
+  "key": "D10A",
+  "src": "localmedia/files/d206b68f-5b38-4447-a6ed-c456a8740e48.png",
+  "original": "evidence/media/curated/D10A.png",
+  "original_sha": "e99f0743b886b4bf4a739a4c1ae6498128ba721fde90141ace04182f9022dbc0",
+  "width": 512,
+  "height": 512,
+  "bytes": 415510,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 60068,
+    "path": "archive/D10A.webp",
+    "sha256": "01fcc7ae22edd0ad4e4b09841290dc0de96bf18504b6997427891d5547a93850"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 20176,
+    "path": "archive/D10A-s.webp",
+    "sha256": "8b6137284c784fa5818db003bfcdb88aa3446b6da7d994c5398fc9e95c713b87"
+   }
+  ],
+  "dhash": "1001111111000010111100101111010011010110110111000110111000111100"
+ },
+ {
+  "key": "D10B",
+  "src": "localmedia/files/086f5bac-dadc-48af-8fab-67bc6f75fcc9.png",
+  "original": "evidence/media/curated/D10B.png",
+  "original_sha": "f4a8b9f141ca71d986586d2cce624d466a8c801566fbee2038768ef0ffa54cd6",
+  "width": 512,
+  "height": 512,
+  "bytes": 399847,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 54122,
+    "path": "archive/D10B.webp",
+    "sha256": "9095211e6a8419524a9b934d451ecabd4e60f050fdd6b5150bb13ffd86670df8"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 16474,
+    "path": "archive/D10B-s.webp",
+    "sha256": "a4d6bdb2db46c939a162b308ba7f167deff71336d68a6ccb1499445e42496982"
+   }
+  ],
+  "dhash": "1001111111000111111000010111100111011100100111100110111001101100"
+ },
+ {
+  "key": "D11A",
+  "src": "localmedia/files/2950ece7-308d-445a-8e8f-fba013954ffb.png",
+  "original": "evidence/media/curated/D11A.png",
+  "original_sha": "e0d157631b57f2dcc081dd02a45aaad22e68c25815b7b5a3947a73aa30af86d0",
+  "width": 960,
+  "height": 512,
+  "bytes": 1153263,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 960,
+    "height": 512,
+    "bytes": 288864,
+    "path": "archive/D11A.webp",
+    "sha256": "17f8210103b2f0fe7734f0180aeb0922e35e189151fc19d41ca7733eac74a97d"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 192,
+    "bytes": 36472,
+    "path": "archive/D11A-s.webp",
+    "sha256": "307e19f96fc6987bf0b916a6b41f010b0a1d1986b70a729b8fcdcb561ee0a402"
+   }
+  ],
+  "dhash": "0100010100110010010011000010110000101100011110001001100100110001"
+ },
+ {
+  "key": "D11B",
+  "src": "localmedia/files/67b00e83-bf42-476f-bb56-296b6e4161b1.png",
+  "original": "evidence/media/curated/D11B.png",
+  "original_sha": "6e1db287fb975fda4a7a653d0a99f3edbf7733dd6fa7dc46cf10e12fa17bd99f",
+  "width": 960,
+  "height": 512,
+  "bytes": 1113848,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 960,
+    "height": 512,
+    "bytes": 266858,
+    "path": "archive/D11B.webp",
+    "sha256": "3c4a6aa5e7f9437fdc687062ac13f5abf65d0edba7acbbcf10a56a69dd49dc59"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 192,
+    "bytes": 33700,
+    "path": "archive/D11B-s.webp",
+    "sha256": "5ea00cb71823e45e920b82ca45a83eb9033001181bf38d1ae90a4cfec96707ee"
+   }
+  ],
+  "dhash": "1101010100110010010011001010110000101100001010001001100110110000"
+ },
+ {
+  "key": "D13A",
+  "src": "localmedia/files/a5b8c188-2ddb-47b6-b1e8-6bbf28c75c9d.png",
+  "original": "evidence/media/curated/D13A.png",
+  "original_sha": "357f015418dc6943399578395aa1c9494d597e3f48c11d99fd3bb8f51920a0ab",
+  "width": 512,
+  "height": 512,
+  "bytes": 287047,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 13946,
+    "path": "archive/D13A.webp",
+    "sha256": "ac86becac2bacedb12db823810e81da99b64906d0f0ee8df821c9ac437b07c1e"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 3714,
+    "path": "archive/D13A-s.webp",
+    "sha256": "61529e39d52fb1437183537f4fe2a0a8d3fe543ea8390e4cd9f1e698dd04ba6d"
+   }
+  ],
+  "dhash": "1111111111011111001011110011101110010011110011110000111110011111"
+ },
+ {
+  "key": "D13B",
+  "src": "localmedia/files/eeb22eaf-d33f-4933-bcf6-fa1c27bdeb17.png",
+  "original": "evidence/media/curated/D13B.png",
+  "original_sha": "3780cb1cfc2a654bf45cbea02aae574602c7253fab9c58c24fd57fd176ed2303",
+  "width": 512,
+  "height": 512,
+  "bytes": 325072,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 29192,
+    "path": "archive/D13B.webp",
+    "sha256": "0bd973ae4a718dd9f2afd58c60b70417db899f2b6ebafafe382b07f046a8f9e1"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 9304,
+    "path": "archive/D13B-s.webp",
+    "sha256": "66c47dc9cda96e5ed9e013ec300b21dd30decb27c7e4f243886ab3cc9aaddd4c"
+   }
+  ],
+  "dhash": "1101110101101001011010010010101100001011000011110000110111001100"
+ },
+ {
+  "key": "D14A",
+  "src": "localmedia/files/11b11fa0-9bd0-4b60-be43-7c6e53af55cf.png",
+  "original": "evidence/media/curated/D14A.png",
+  "original_sha": "3778cf9347328fb89148924b38903786539ab7143f2332df6a24fb634f5ccc33",
+  "width": 512,
+  "height": 512,
+  "bytes": 479547,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 83030,
+    "path": "archive/D14A.webp",
+    "sha256": "d2608cddf251398ed64c223f0a26aad665a2a93b1936dc48d9e2704c510e6a35"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 30254,
+    "path": "archive/D14A-s.webp",
+    "sha256": "ee528645c25f3069b635a5718889b28a9e72452651ee2c26554660bcedecc302"
+   }
+  ],
+  "dhash": "0100111011011110011100100110100001110000101100001110001101100111"
+ },
+ {
+  "key": "D14B",
+  "src": "localmedia/files/45a801b2-7cb8-4dec-aa1c-233e220b85a1.png",
+  "original": "evidence/media/curated/D14B.png",
+  "original_sha": "bfa039ad2e48fee1214b16cc5d58e889be8875d56842cbb02bcb979ce9e94449",
+  "width": 512,
+  "height": 512,
+  "bytes": 498242,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 89060,
+    "path": "archive/D14B.webp",
+    "sha256": "64b3db033c0323267812078aefbf00d7fe12dc95971c1ec6fa57fdddb12db458"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 31646,
+    "path": "archive/D14B-s.webp",
+    "sha256": "f3b6139d4c341b59c5e1b844a1ca6e93657218a615b8c1f76a67b280dd1ae153"
+   }
+  ],
+  "dhash": "0010111000010010011010100110100001110000101100001110001111100111"
+ },
+ {
+  "key": "D15A",
+  "src": "localmedia/files/fe70c20b-f847-4fa1-aa70-b3435f0c86a5.png",
+  "original": "evidence/media/curated/D15A.png",
+  "original_sha": "7f82a26416dc9c130e403c9470660b58a67c920496dcfbe9db75354da366c536",
+  "width": 512,
+  "height": 512,
+  "bytes": 493792,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 97428,
+    "path": "archive/D15A.webp",
+    "sha256": "303869076176be3186ed118d7dab16d8587c920400db626a2c50a02ee4f757ca"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 30496,
+    "path": "archive/D15A-s.webp",
+    "sha256": "3b7da24dd6c3d00327d9331e20a42c0c2f87e75f5693f6fc8bfa6c00f0aa7064"
+   }
+  ],
+  "dhash": "0011001000010000001000000010000010000000100000000010000000100000"
+ },
+ {
+  "key": "D15B",
+  "src": "localmedia/files/9b02c873-911d-43a3-bd26-e6761279d226.png",
+  "original": "evidence/media/curated/D15B.png",
+  "original_sha": "f3b0a629653f91000c4e4a19e21c699ec70f61977b90f5965429f6394e543b2f",
+  "width": 512,
+  "height": 512,
+  "bytes": 411262,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 53676,
+    "path": "archive/D15B.webp",
+    "sha256": "c497b8b04b352537a486d3e78c409d88fc42d2df7da39be8ea7b2670244d64f5"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 8396,
+    "path": "archive/D15B-s.webp",
+    "sha256": "a8ead7dcdf90c950a4efad4105020a1966e75ca6492e1100f1967c3ae321b655"
+   }
+  ],
+  "dhash": "0001000000110010001000000010000000000010000000000000000000000000"
+ },
+ {
+  "key": "D16A",
+  "src": "localmedia/files/654c941e-23a1-4ba9-83fd-11720f5a67b3.png",
+  "original": "evidence/media/curated/D16A.png",
+  "original_sha": "34591bfdc1c7c5542c77d3eb4c197bee706fc967606c8c5b69f4c5b0c5676d8f",
+  "width": 768,
+  "height": 512,
+  "bytes": 625573,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 768,
+    "height": 512,
+    "bytes": 94950,
+    "path": "archive/D16A.webp",
+    "sha256": "900bebf668ad61dea1ee8df37162e3787ff47883074b7955f0c6af950a10c2be"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 240,
+    "bytes": 16168,
+    "path": "archive/D16A-s.webp",
+    "sha256": "aca17cbd4a43b87222a9e78a65717d9db75c060cfe03ecf9605e83bcb8b02410"
+   }
+  ],
+  "dhash": "0000111111001110010101100101011011011100100011001001101100001011"
+ },
+ {
+  "key": "D16B",
+  "src": "localmedia/files/a9955c90-0b53-43e9-ad24-af51a839b2ab.png",
+  "original": "evidence/media/curated/D16B.png",
+  "original_sha": "875073512e5bf08c93ea3a6d563122bc7415db0376ed9872ba1211baa30a7f40",
+  "width": 768,
+  "height": 512,
+  "bytes": 604074,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 768,
+    "height": 512,
+    "bytes": 89972,
+    "path": "archive/D16B.webp",
+    "sha256": "5afe8cbfab614f2475e57479b0ed1d425aacadb44b9918d6ef11f2a1eb53c770"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 240,
+    "bytes": 16098,
+    "path": "archive/D16B-s.webp",
+    "sha256": "1eafd24f85cba33bf88896c4694d82fe746cde21538f6bf9ed92973e0dade39b"
+   }
+  ],
+  "dhash": "0000111111000100010101100101011001011110100001000001101100011010"
+ },
+ {
+  "key": "D17A",
+  "src": "localmedia/files/ee5b96a6-7684-41ef-863f-1d696d46e24b.png",
+  "original": "evidence/media/curated/D17A.png",
+  "original_sha": "3cc5c49e09b65d2c3b265822adb04cf9373fd78516d9fd8f107bb1d7335431c0",
+  "width": 1024,
+  "height": 640,
+  "bytes": 1103086,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 640,
+    "bytes": 189818,
+    "path": "archive/D17A.webp",
+    "sha256": "aecccfab1f6fc2b30d551ad0e75f7ec33b3f24aff945093fcdbc1d9ba581adf2"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 225,
+    "bytes": 17646,
+    "path": "archive/D17A-s.webp",
+    "sha256": "396cee69ac0b9aa00c9dd517c155625f3008d73488e192ce6a1470a9d9c23aa8"
+   }
+  ],
+  "dhash": "0100000000101110001101001101001010011011100100110001001100010001"
+ },
+ {
+  "key": "D17B",
+  "src": "localmedia/files/e75bbc56-e2c4-4c31-b2f9-c0312cb7f1c9.png",
+  "original": "evidence/media/curated/D17B.png",
+  "original_sha": "b9731df3b0b1f540a97edabe58385756f80fe7c1f2de1ae443743ebe6c13a842",
+  "width": 1024,
+  "height": 640,
+  "bytes": 1086896,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 640,
+    "bytes": 180206,
+    "path": "archive/D17B.webp",
+    "sha256": "a8974e83f926f339b1ae9c87940a663ec716cb1303e1b7f4a859c114f1885e7c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 225,
+    "bytes": 17830,
+    "path": "archive/D17B-s.webp",
+    "sha256": "018e6b4e83c977caefa0a25335f3a29cdffb9b6787371ce6239d9a13fbcfd736"
+   }
+  ],
+  "dhash": "0000000100101110001100101101001011010011111100010001100001110111"
+ },
+ {
+  "key": "D18A",
+  "src": "localmedia/files/a75cde04-cfe3-4ef3-b63a-60fa18247a07.png",
+  "original": "evidence/media/curated/D18A.png",
+  "original_sha": "c8c8c854210a23f880be892ff3801527f812c56eee886d9fea62f703931f92fa",
+  "width": 512,
+  "height": 512,
+  "bytes": 551559,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 110330,
+    "path": "archive/D18A.webp",
+    "sha256": "0cbd238394c285d4ac28cb78ed78d11ff1cc0b2b484178f55055f4bcc9497c03"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 26638,
+    "path": "archive/D18A-s.webp",
+    "sha256": "71e2ac663410e91ac531c35102aa05211a0039136aa4c0df2873d5777c5b1b55"
+   }
+  ],
+  "dhash": "0001111000011110000011110000111000001111000011110000111100001111"
+ },
+ {
+  "key": "D18B",
+  "src": "localmedia/files/84260dcb-cf0d-4cb7-adbe-e90eb4e469b9.png",
+  "original": "evidence/media/curated/D18B.png",
+  "original_sha": "0eecb47191ada56a4714fd73e9e586778177119ad7904c17020954f16e5a6c2e",
+  "width": 512,
+  "height": 512,
+  "bytes": 548436,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 108338,
+    "path": "archive/D18B.webp",
+    "sha256": "e279e32e56f65d6d440faf373fd5574b0547b5ea1bd05a6485521d66c488a5f5"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 24818,
+    "path": "archive/D18B-s.webp",
+    "sha256": "a260b9cecdd396245493007b5224d0695bc63b5b98396678863c222bde7eac56"
+   }
+  ],
+  "dhash": "0001111100011111000011110001111100001111001011110000111100000111"
+ },
+ {
+  "key": "D19A",
+  "src": "localmedia/files/90b93501-627e-48d6-9a00-cee50f9e5818.png",
+  "original": "evidence/media/curated/D19A.png",
+  "original_sha": "6f939622c99c3ad8f63963cb3d1d94f65742bfb86d83b0ddccdf4bda27615bde",
+  "width": 512,
+  "height": 512,
+  "bytes": 476242,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 92358,
+    "path": "archive/D19A.webp",
+    "sha256": "c15b8259324bc0f63f23db292307bcdfa6e7cf38b88509476c38b0c821a29879"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 30450,
+    "path": "archive/D19A-s.webp",
+    "sha256": "2f9f6fec92c7e18bbeb0a49313b10b14ed66bf74d717414e5bf712b09b541130"
+   }
+  ],
+  "dhash": "0000000011101100111100100100101000101100111100110100111010011001"
+ },
+ {
+  "key": "D19B",
+  "src": "localmedia/files/245ae602-a338-4f91-89fe-8bdf2d62ff52.png",
+  "original": "evidence/media/curated/D19B.png",
+  "original_sha": "806c831b6037cb09e94161568a38d9fa0658626ad2779c2db697c2ee08744f8e",
+  "width": 512,
+  "height": 512,
+  "bytes": 500137,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 100954,
+    "path": "archive/D19B.webp",
+    "sha256": "7f0de0b15b6e4fcd84ff544e2e78f060941a553a557d8f92aeef37445591590f"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 33508,
+    "path": "archive/D19B-s.webp",
+    "sha256": "86b2316af9a65f3558a266136b16d5b035a491cb7fe177079bdddf9c5203d346"
+   }
+  ],
+  "dhash": "0000100101010101100110000111001000101100011100110100111010011001"
+ },
+ {
+  "key": "D20A",
+  "src": "localmedia/files/d0d126e2-a1ed-4e7d-854e-841152160740.png",
+  "original": "evidence/media/curated/D20A.png",
+  "original_sha": "b50128450f88a66a9708b782961e3ddb0715cda1a4c65ee0b34a580c116323c8",
+  "width": 512,
+  "height": 512,
+  "bytes": 380162,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 52254,
+    "path": "archive/D20A.webp",
+    "sha256": "7860c08f289dae68d793cefae5e02c05c47eaaefedfb8fd8b8afcab9a52fc4f3"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 9446,
+    "path": "archive/D20A-s.webp",
+    "sha256": "f11876b10a48850881933734dec19fd2ffcd724af2ff1972f7da8f654768c555"
+   }
+  ],
+  "dhash": "1100001110010011000000011011100100010011000001110000111100000111"
+ },
+ {
+  "key": "D20B",
+  "src": "localmedia/files/368660fc-8e92-4b0c-b641-26ed1da57f19.png",
+  "original": "evidence/media/curated/D20B.png",
+  "original_sha": "c1965484fdea882d36afb879cd78c560213941843298aba73550593e6be5f5f2",
+  "width": 512,
+  "height": 512,
+  "bytes": 411358,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 63280,
+    "path": "archive/D20B.webp",
+    "sha256": "cf5faf77642f87b819560c2e9769a3f58af9acc1b17fd08a6a839d2e2f3e035a"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 16062,
+    "path": "archive/D20B-s.webp",
+    "sha256": "8b4ce05b550c72c7755c32faa038af5d6116f87752f23c4de296ee95285b859f"
+   }
+  ],
+  "dhash": "1101001111011011100000011111100100011011000001110001111111100001"
+ },
+ {
+  "key": "D21A",
+  "src": "localmedia/files/d2c453c2-0714-4650-90be-4408b83fbba6.png",
+  "original": "evidence/media/curated/D21A.png",
+  "original_sha": "fa05d9f9422531cf6ab7ab6a1fc7369b22566083f2b96dcbf9890d1f6eca808c",
+  "width": 512,
+  "height": 512,
+  "bytes": 483759,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 81590,
+    "path": "archive/D21A.webp",
+    "sha256": "bcd91413304c7b430954d6099f42883589cd376e65ece64fc3c8b98af65a6621"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 25744,
+    "path": "archive/D21A-s.webp",
+    "sha256": "4a25b33772c05c72db9debe6039ad7dffa5c1a053d63e81c98cd3b2ac584809e"
+   }
+  ],
+  "dhash": "0001011101110001011010010100010101110001011010010011001100010011"
+ },
+ {
+  "key": "D21B",
+  "src": "localmedia/files/e08ab79e-41c5-4ad3-98d1-9f22cd0bb590.png",
+  "original": "evidence/media/curated/D21B.png",
+  "original_sha": "cb2deb327dd20256d26757d2c658c6061f9e5e8052580fe7692f9509f323682d",
+  "width": 512,
+  "height": 512,
+  "bytes": 519493,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 101100,
+    "path": "archive/D21B.webp",
+    "sha256": "583e258f82e6e0d4300a84ae0192e0d2aa40667ae6a6886f3bf431809f6248ac"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 30926,
+    "path": "archive/D21B-s.webp",
+    "sha256": "8ae662eb58a280d7f7a2ca036897d32fe472cf790bbfbcdae952aad34f81c7af"
+   }
+  ],
+  "dhash": "0001111100111001011100000101010001101001001010010001010010010010"
+ },
+ {
+  "key": "D24A",
+  "src": "localmedia/files/6729f2ef-6cf6-4862-a5a0-6ab5df16aea7.png",
+  "original": "evidence/media/curated/D24A.png",
+  "original_sha": "8e508bbaca619acae4c5a89d1fae1a912c796c441116aab6a68501323bd1e3d4",
+  "width": 512,
+  "height": 512,
+  "bytes": 542458,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 116040,
+    "path": "archive/D24A.webp",
+    "sha256": "e377a5017152b64c509f72f25de2198deff66959b6d1b9294857da45e92f0d18"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 50032,
+    "path": "archive/D24A-s.webp",
+    "sha256": "dcce4807969b3c818812e4fca440b2e472813a062e70f8457a1d50bfe5e790f8"
+   }
+  ],
+  "dhash": "0010101100101011101010101000111010001110100011100010101100101011"
+ },
+ {
+  "key": "D24B",
+  "src": "localmedia/files/3f1ff8dd-5568-461f-9878-afe278688bfd.png",
+  "original": "evidence/media/curated/D24B.png",
+  "original_sha": "f34af6c6fe77a31ecb73ad0af60b6b204ffaf102d87163ee25318dd5025d354f",
+  "width": 512,
+  "height": 512,
+  "bytes": 513187,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 98466,
+    "path": "archive/D24B.webp",
+    "sha256": "4baadd5c3a4fc314bb92e3ee72b1ec87d60c1318574d8a0b4e573caba396c11d"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 32574,
+    "path": "archive/D24B-s.webp",
+    "sha256": "83e6b230ee0d92f4ce2ad7545891a37d8da141b92901d303fad53e0c8f9c203d"
+   }
+  ],
+  "dhash": "0110001101100111000001101100111101000101011001100100011100100001"
+ },
+ {
+  "key": "D26A",
+  "src": "localmedia/files/bb6d5b2e-9d20-480c-be5d-72d7ed649ea8.png",
+  "original": "evidence/media/curated/D26A.png",
+  "original_sha": "94349da8aeb71d58415ba5f9dc3757045be773bdfe7fe873930bde241e235f66",
+  "width": 512,
+  "height": 512,
+  "bytes": 436075,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 62330,
+    "path": "archive/D26A.webp",
+    "sha256": "66047029393684f9ffa8cdca59c193113feb2fe4d8c5fc569c533c3454612c60"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 19074,
+    "path": "archive/D26A-s.webp",
+    "sha256": "6aa51464b1b6613b9f0e1ee5900c3bd01b5cf144b8aa4d46fad7bb3997f1644f"
+   }
+  ],
+  "dhash": "0001111100011101000111100001111110011110011111010111110100011111"
+ },
+ {
+  "key": "D26B",
+  "src": "localmedia/files/3dc6c456-1940-4596-b94f-4ac8bdc6bc38.png",
+  "original": "evidence/media/curated/D26B.png",
+  "original_sha": "db0fb3605319a4a1c8677f6e2febe3ca76befc3d67a99bdf36bea358c7520ef1",
+  "width": 512,
+  "height": 512,
+  "bytes": 285695,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 29760,
+    "path": "archive/D26B.webp",
+    "sha256": "0d42013b9f1f1e1e2746c72ec58768de28581722026b1ccfa642676b47d213a2"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 9792,
+    "path": "archive/D26B-s.webp",
+    "sha256": "afb9837f23373a668d9b724c966b81de6f6b863c6f4f19a541021234239401e7"
+   }
+  ],
+  "dhash": "1111111111111111111111111111111110111111111101110101101110100111"
+ },
+ {
+  "key": "D27A",
+  "src": "localmedia/files/054b8d34-f219-4d29-9434-7b5c425019f6.png",
+  "original": "evidence/media/curated/D27A.png",
+  "original_sha": "1ed760be266b1683d8dab09592fb3d03ed4b19e70efb1dbb9f8ba58dd7086243",
+  "width": 512,
+  "height": 512,
+  "bytes": 458525,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 77468,
+    "path": "archive/D27A.webp",
+    "sha256": "b2319965985227c0692cb5696565a7163d6e7fd8a72113ad6376faab566e140c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 24652,
+    "path": "archive/D27A-s.webp",
+    "sha256": "e0322c17591ee20be70a17c9e75e07b605bef5278b9285aa79144264b1b630bd"
+   }
+  ],
+  "dhash": "0000111100001101000010111010111111100111010101011010000110100100"
+ },
+ {
+  "key": "D27B",
+  "src": "localmedia/files/9e72a5c3-e959-467a-a05b-f0e608114405.png",
+  "original": "evidence/media/curated/D27B.png",
+  "original_sha": "2edef3ed3ee16a1ba2aea7b3f93f1a314961cc80a17eb9ed8f5d561af42b9970",
+  "width": 512,
+  "height": 512,
+  "bytes": 370744,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 45506,
+    "path": "archive/D27B.webp",
+    "sha256": "5d883252cde4a018cd9fe5642a839404ee186244a092ae665686faf68805432c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 14514,
+    "path": "archive/D27B-s.webp",
+    "sha256": "081279c3255bcefb685be2b9dfbd3032558c83029ad0d3504b872b63e17ae8ec"
+   }
+  ],
+  "dhash": "0000111100000001000110110010111100100111000101110010001100001101"
+ },
+ {
+  "key": "D28A",
+  "src": "localmedia/files/67bb11f1-5f2a-4963-a841-9c202b403ce8.png",
+  "original": "evidence/media/curated/D28A.png",
+  "original_sha": "7402dd998647c722e0cccf46d53b247325c0ad4d84baa1a38b6d46fb51a21762",
+  "width": 896,
+  "height": 512,
+  "bytes": 893332,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 896,
+    "height": 512,
+    "bytes": 174670,
+    "path": "archive/D28A.webp",
+    "sha256": "ee6b1f86732f3c8494f2998a632b671ade6fcbc80a0b77f9381496c3ec2ec731"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 206,
+    "bytes": 22218,
+    "path": "archive/D28A-s.webp",
+    "sha256": "bcbe6b0babbb4a1d72487ace82dfcb3f03703d8df691ce39450081cb4098f183"
+   }
+  ],
+  "dhash": "0000100100111011010011100011001100111000011001001001001100111011"
+ },
+ {
+  "key": "D28B",
+  "src": "localmedia/files/df04a81b-a8c9-4577-af42-42c05b982105.png",
+  "original": "evidence/media/curated/D28B.png",
+  "original_sha": "75d7706338a54939ee654781dae008d2c6c62521ef1b863ea11cb2aeb8df071b",
+  "width": 896,
+  "height": 512,
+  "bytes": 748598,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 896,
+    "height": 512,
+    "bytes": 121134,
+    "path": "archive/D28B.webp",
+    "sha256": "840fc29cfd025e0cd99eefb32465055ad8cc6705049265f32d40d1eccc7004af"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 206,
+    "bytes": 14508,
+    "path": "archive/D28B-s.webp",
+    "sha256": "9d9a52339e170035a16a21ae8b913b58077e4393118f863a6303aa30caccb070"
+   }
+  ],
+  "dhash": "0100111101101011011100100111011001110110011100101100011011000110"
+ },
+ {
+  "key": "D29A",
+  "src": "localmedia/files/a2c4f518-3399-4372-a47c-e16e380ed5d2.png",
+  "original": "evidence/media/curated/D29A.png",
+  "original_sha": "53a9165687a2a11f49937e76c8fb76c5d0cbaf3d6e869d208c2afe7e0c278177",
+  "width": 512,
+  "height": 512,
+  "bytes": 328674,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 24750,
+    "path": "archive/D29A.webp",
+    "sha256": "7f021466672b7598f2d32c6b0ed348940b99b45e118b415e598bf68d6c9ef4e9"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 6288,
+    "path": "archive/D29A-s.webp",
+    "sha256": "fd53672b8ae95f24e910626b971d4564edb0e77db922086b5ae4683b84381b57"
+   }
+  ],
+  "dhash": "0000000100100001001001110010010100100111001000110011001111100011"
+ },
+ {
+  "key": "D29B",
+  "src": "localmedia/files/ff5680e7-1143-4e52-aaec-2cd9a7cd4108.png",
+  "original": "evidence/media/curated/D29B.png",
+  "original_sha": "2b1293cda07f5196f001c8eb732686438e885184f9280090a445367a18070e46",
+  "width": 512,
+  "height": 512,
+  "bytes": 395401,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 56084,
+    "path": "archive/D29B.webp",
+    "sha256": "becd98a04bc3f977722b825afbc5d1d224e50007db143dda4c92b5b85b5922f3"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 16956,
+    "path": "archive/D29B-s.webp",
+    "sha256": "e194cad9225b8365d7a35f21de1a3814812d3a3ba1578b0a6d539c028ebd4648"
+   }
+  ],
+  "dhash": "1000111101001100111011000010011101100001011100100111000011110001"
+ },
+ {
+  "key": "D30A",
+  "src": "localmedia/files/506bc94a-657a-445f-b971-c58503c536eb.png",
+  "original": "evidence/media/curated/D30A.png",
+  "original_sha": "98a4bc81670e8ddfa0319fb851cb107d26d59d97e5716efa19b1cfc35e88d682",
+  "width": 512,
+  "height": 512,
+  "bytes": 378575,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 44790,
+    "path": "archive/D30A.webp",
+    "sha256": "1e86364059c4401414592b750b74dfd666526c4e74e15c8049f0ffb2848ccf52"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 8528,
+    "path": "archive/D30A-s.webp",
+    "sha256": "4483682baa7a44383b0ac14d5555f82efe08da135888f60c81b40c416e01d94b"
+   }
+  ],
+  "dhash": "0111111101110001011100100001001111001111111011010011111101111111"
+ },
+ {
+  "key": "D30B",
+  "src": "localmedia/files/7f550832-6575-4e29-a0cd-de31d6a6edd9.png",
+  "original": "evidence/media/curated/D30B.png",
+  "original_sha": "1bf7d3f276f31db0c2f5d3f406b78f51054469498295961f95ad6b09b7036361",
+  "width": 512,
+  "height": 512,
+  "bytes": 392658,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 45696,
+    "path": "archive/D30B.webp",
+    "sha256": "558b0701d2a9852c2d16bbc65de1f468a23bba5a58a77e8e139edc1967505a8f"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 9818,
+    "path": "archive/D30B-s.webp",
+    "sha256": "7ce74f5e009cac502c14aab7d6508413e6ccb991d54f2e6e6c8e42e243f9ce2e"
+   }
+  ],
+  "dhash": "0110100001100100001010101101101011001101100011101010011001101111"
+ },
+ {
+  "key": "D31A",
+  "src": "localmedia/files/d9d8a3af-78da-46cf-b5a8-b36f4651b0e0.png",
+  "original": "evidence/media/curated/D31A.png",
+  "original_sha": "d0abe4f390db79226304f3d5ea2dde0eab4412164157a8adc919f1205f96b88c",
+  "width": 640,
+  "height": 768,
+  "bytes": 1052938,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 640,
+    "height": 768,
+    "bytes": 200570,
+    "path": "archive/D31A.webp",
+    "sha256": "602a333e6a3ad9f966dd3020f621ff2fc8bb2b3f62c908b082c07d07a14d4d07"
+   },
+   {
+    "role": "card",
+    "width": 300,
+    "height": 360,
+    "bytes": 23408,
+    "path": "archive/D31A-s.webp",
+    "sha256": "2b624e6d24b719f524ee6380155e415f4eb801c98d955afbbd467f4df3d6f375"
+   }
+  ],
+  "dhash": "1110011101001100100001100001011000011001000010000111101111111110"
+ },
+ {
+  "key": "D31B",
+  "src": "localmedia/files/4f001107-fcec-440e-aa91-3def1928b14d.png",
+  "original": "evidence/media/curated/D31B.png",
+  "original_sha": "7ea3379339fa6bec360c9eaedbc25dfb13a16bc01ed7917978101ae5485a2fe2",
+  "width": 640,
+  "height": 768,
+  "bytes": 963313,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 640,
+    "height": 768,
+    "bytes": 166778,
+    "path": "archive/D31B.webp",
+    "sha256": "17864bd94e2f8781ab3c37d1f71ae5eb59ca2c402bf96175336ffe3df05e1a16"
+   },
+   {
+    "role": "card",
+    "width": 300,
+    "height": 360,
+    "bytes": 13160,
+    "path": "archive/D31B-s.webp",
+    "sha256": "3dc79d420e4b60d514e3a29017b459d9bcaf7f607a462ccd2ab98f7b1ab0fd2a"
+   }
+  ],
+  "dhash": "1111000110000101101011110011011100011001010110010011101111110111"
+ },
+ {
+  "key": "D32A",
+  "src": "localmedia/files/e38bc80c-ba90-4edb-9990-5afff7af475b.png",
+  "original": "evidence/media/curated/D32A.png",
+  "original_sha": "870cc1d007242d13bbc80a8d26c732fcd395de316e495c73714c65b63a7a9e2f",
+  "width": 768,
+  "height": 512,
+  "bytes": 759377,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 768,
+    "height": 512,
+    "bytes": 149814,
+    "path": "archive/D32A.webp",
+    "sha256": "ce7a10f9b34effb67111f052efe1b27b9079558878b32b1bacbc91d977f25729"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 240,
+    "bytes": 25102,
+    "path": "archive/D32A-s.webp",
+    "sha256": "5fbba1500beb40a2f0eb514634c57db90e4d2cdb511406e7cf32726401492818"
+   }
+  ],
+  "dhash": "1100111110000111101111011011111101100110101111111011110100110001"
+ },
+ {
+  "key": "D32B",
+  "src": "localmedia/files/2d8c5381-c7c6-4761-8622-fff668630dee.png",
+  "original": "evidence/media/curated/D32B.png",
+  "original_sha": "3050c72f282feac9a020789b8a5b1e12026ef81e3bd8e644809d438ecb0eead5",
+  "width": 768,
+  "height": 512,
+  "bytes": 767982,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 768,
+    "height": 512,
+    "bytes": 150460,
+    "path": "archive/D32B.webp",
+    "sha256": "a547f9c7f469f6437b2ee0e36985918af873e2894340912b73e96479686f7e81"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 240,
+    "bytes": 24596,
+    "path": "archive/D32B-s.webp",
+    "sha256": "a7388e6e02517a9fd494d4c2268ad6ee95c4d6a1bf3bd73e52b2aa6c0b6291e5"
+   }
+  ],
+  "dhash": "1110011110010101101111011011111001100111001100110011110100110000"
+ },
+ {
+  "key": "D33A",
+  "src": "localmedia/files/66694e3e-9840-4b7b-82c9-cabf410dac5c.png",
+  "original": "evidence/media/curated/D33A.png",
+  "original_sha": "25cb69f0b6388492dc4625a60eff6cda5d75a5f6ae715cf362e8e4a7feceff29",
+  "width": 512,
+  "height": 512,
+  "bytes": 514118,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 91640,
+    "path": "archive/D33A.webp",
+    "sha256": "f545e9ce97671fe6deb3421199bb2aa54d1826153474da5e51f57d2dca526f39"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 16348,
+    "path": "archive/D33A-s.webp",
+    "sha256": "04c70236ee4dfaba46fb8141055557aca8a1ea39cf1209eab62b683552218d4e"
+   }
+  ],
+  "dhash": "1101111111111111010011110000111100001111000001110000000100001010"
+ },
+ {
+  "key": "D33B",
+  "src": "localmedia/files/7e958af9-7bb3-4e7c-ac78-860cbe15ff2e.png",
+  "original": "evidence/media/curated/D33B.png",
+  "original_sha": "1f44a736728ac24c652e4544d0f29d6255931220bb48a27c3cb3ca41968f020f",
+  "width": 512,
+  "height": 512,
+  "bytes": 402881,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 58970,
+    "path": "archive/D33B.webp",
+    "sha256": "d886bcb64270f5f9668255b7b044e12fff115bb88df38edb9e1713d45921c0f3"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 14406,
+    "path": "archive/D33B-s.webp",
+    "sha256": "14120be977731d96e0a68ab31fe9bad8dc4db8a491a4474165ec3e3b44cc7e3c"
+   }
+  ],
+  "dhash": "0100110011001000110001001100110011001100100111001000110011001001"
+ },
+ {
+  "key": "D34A",
+  "src": "localmedia/files/8d11428e-8633-4f70-97fc-0cf0df9b202d.png",
+  "original": "evidence/media/curated/D34A.png",
+  "original_sha": "2881a2a6ea1fbbe791ee886bdff1c8605712363dca521bf96d8289b0892faba5",
+  "width": 512,
+  "height": 512,
+  "bytes": 499733,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 100658,
+    "path": "archive/D34A.webp",
+    "sha256": "09e97799de8aed66a239dd9a73c89db732077632220fad34f3bcb1cf4670ce2c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 28146,
+    "path": "archive/D34A-s.webp",
+    "sha256": "428ffdf19dc0c03d6f479e53b4ecdc5bb44af5994c4c0c8a7e09a024c60d6068"
+   }
+  ],
+  "dhash": "0100011100100110001001100100011100100111000001110000011100000111"
+ },
+ {
+  "key": "D34B",
+  "src": "localmedia/files/1fa523f6-2179-4f3a-a364-377eb5960487.png",
+  "original": "evidence/media/curated/D34B.png",
+  "original_sha": "b53113906323eca1779ff7d9b53727f412f3b23a15105995b0c45f55d71df550",
+  "width": 512,
+  "height": 512,
+  "bytes": 543660,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 118838,
+    "path": "archive/D34B.webp",
+    "sha256": "aa7640972d0f08367e4c86681aef2eaf0f4fa29aeff3cd544f3cac93ddffda75"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 35774,
+    "path": "archive/D34B-s.webp",
+    "sha256": "f704c6b9cd60fbb10a47329000a23520bcd980dac86641a4b25e453cc16afaf1"
+   }
+  ],
+  "dhash": "0100011100100110001001100100001100100111000001110000011100000111"
+ },
+ {
+  "key": "D35A",
+  "src": "localmedia/files/de2bc86e-c8e8-4400-a16f-f1329f3bdf4a.png",
+  "original": "evidence/media/curated/D35A.png",
+  "original_sha": "609c0c07b53f6400c37fc6f824e815909dd03abb4673ccd75264251c26bc03aa",
+  "width": 512,
+  "height": 512,
+  "bytes": 464343,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 79626,
+    "path": "archive/D35A.webp",
+    "sha256": "63cb364345cb97a2264a90ad6ca6698f3f3ed843cf1de0705e55adcb1d1efa73"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 23074,
+    "path": "archive/D35A-s.webp",
+    "sha256": "73b99562ddfbde959e0fbf0dc7f78173a0495f11cc78cf193f8914e322a5d4e3"
+   }
+  ],
+  "dhash": "0011010000111000011101000010011000110110001101000001010000000011"
+ },
+ {
+  "key": "D35B",
+  "src": "localmedia/files/9fca7b82-dfba-4f4d-baab-21f9eca2d1a3.png",
+  "original": "evidence/media/curated/D35B.png",
+  "original_sha": "a13481c3f0cf86f11152d7e8a4e6fa7ed70522c24e2b9e8715641774157065e1",
+  "width": 512,
+  "height": 512,
+  "bytes": 486966,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 93792,
+    "path": "archive/D35B.webp",
+    "sha256": "b475d058b14064fb747471862029b9137b2f9eefeff5c9b281aa602d254de10c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 28288,
+    "path": "archive/D35B-s.webp",
+    "sha256": "9d7445a9eab3c2444b95e505a78c5c4906431eab0874a8af257c0a4da4db72d3"
+   }
+  ],
+  "dhash": "1011000010111000011001000010101010111010001101110001001101010010"
+ },
+ {
+  "key": "D36A",
+  "src": "localmedia/files/2d7d3196-15a4-44f0-9823-bbb63bf66f42.png",
+  "original": "evidence/media/curated/D36A.png",
+  "original_sha": "bec50fd66fb027d7478bd2bab1f350c32c85afcc6a1b2fd0d3b987cea529453c",
+  "width": 512,
+  "height": 512,
+  "bytes": 374759,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 46246,
+    "path": "archive/D36A.webp",
+    "sha256": "2a7b4361e3cd80edd20538f02bf8497e10046db105f11d295ac1ce3ec6d2467f"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 8852,
+    "path": "archive/D36A-s.webp",
+    "sha256": "8d5cc3dda506f38340fdf682b3eeabf6118298ba5671985a8c03bd0f30205ad8"
+   }
+  ],
+  "dhash": "1101111111110101010001110001111110011111011110001111100010100011"
+ },
+ {
+  "key": "D36B",
+  "src": "localmedia/files/1bc5eae0-4f00-4952-96ac-583a5c23dfab.png",
+  "original": "evidence/media/curated/D36B.png",
+  "original_sha": "7ad7dee3efd4d90b99d84d04863d820d2d8e2034c983144fab9b4604e75448af",
+  "width": 512,
+  "height": 512,
+  "bytes": 402514,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 52640,
+    "path": "archive/D36B.webp",
+    "sha256": "ef022d5bd5fe3e4081686f0f9113a5520dfe510bb4e710bb670416ab3303ecf0"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 7398,
+    "path": "archive/D36B-s.webp",
+    "sha256": "fa38d24d48f614d0da509ad42acf8d5ae37dddedab3dfbd83eed53706661125f"
+   }
+  ],
+  "dhash": "1111111111110101110001111001111110011110000011000111100011101111"
+ },
+ {
+  "key": "D38A",
+  "src": "localmedia/files/80e83d0c-fc51-4649-854c-40dafbc6301d.png",
+  "original": "evidence/media/curated/D38A.png",
+  "original_sha": "afa7d54f487a20b7ee05ca763f4939dec1c42fe8fe77946396d05503307e2005",
+  "width": 768,
+  "height": 512,
+  "bytes": 754009,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 768,
+    "height": 512,
+    "bytes": 134198,
+    "path": "archive/D38A.webp",
+    "sha256": "9ef8b65a3b953d6765b2e6dc49c825d38044af5f13bccbb011e4951baf013add"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 240,
+    "bytes": 25424,
+    "path": "archive/D38A-s.webp",
+    "sha256": "5798ef740f41a984ffc39301d1afdcb2f0e7869b9417cd69aae9a858761bb906"
+   }
+  ],
+  "dhash": "1000111010011010100110011100100101101101011101111001101111000011"
+ },
+ {
+  "key": "D38B",
+  "src": "localmedia/files/2682a7e2-5dec-4d88-a83f-ba29170bad03.png",
+  "original": "evidence/media/curated/D38B.png",
+  "original_sha": "937b1dfbcbd458853b9e2831d18b455438d5f935d737df53006acc3ac2fc77b8",
+  "width": 768,
+  "height": 512,
+  "bytes": 748376,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 768,
+    "height": 512,
+    "bytes": 132368,
+    "path": "archive/D38B.webp",
+    "sha256": "997e45be125040749313a0347c5dff5e1a04295007a2c575590c4224dafc6e2d"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 240,
+    "bytes": 22442,
+    "path": "archive/D38B-s.webp",
+    "sha256": "c63dad4ac7059e1b64a50041b47e63851750d6340c39aea5e39b1bc19c0dc5a7"
+   }
+  ],
+  "dhash": "0010101010010010100110010100100101101101000100111001101111000011"
+ },
+ {
+  "key": "D39A",
+  "src": "localmedia/files/dd2a99d5-d2e5-4e5a-bbf7-a5235cdefbb1.png",
+  "original": "evidence/media/curated/D39A.png",
+  "original_sha": "5409317952bf600c085f202a939319f340ceca6503da659df41c097969cab75b",
+  "width": 512,
+  "height": 512,
+  "bytes": 507719,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 80838,
+    "path": "archive/D39A.webp",
+    "sha256": "fcc243dd6f382fe16dbb57722904f4a1413b86da7cd424439e2dde25bb773166"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 11004,
+    "path": "archive/D39A-s.webp",
+    "sha256": "e5993ca9c4dfb8cca331e674e73dc865a7113dbb30045a51e370c631afe0858e"
+   }
+  ],
+  "dhash": "1000000001000000110000001010000100110001110001100000111000000000"
+ },
+ {
+  "key": "D39B",
+  "src": "localmedia/files/6eede4d0-0c49-44c7-8828-03a95f2cf002.png",
+  "original": "evidence/media/curated/D39B.png",
+  "original_sha": "461ff39b51211e0b6e9e6a494c0a1b770c3f0dc28edb8a38a1c40b443fd78b32",
+  "width": 512,
+  "height": 512,
+  "bytes": 490722,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 75984,
+    "path": "archive/D39B.webp",
+    "sha256": "aba85d59e2b324f10b221ca4ff4cbf9637e276076a185452aeb2799a13590975"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 10920,
+    "path": "archive/D39B-s.webp",
+    "sha256": "8c3f85dd8f1804286e4aac8b8985e1e9f4d7f00f903fbb4c35fcbdd98696c95b"
+   }
+  ],
+  "dhash": "1001000001000100101001100010100001101001010101000000101100001001"
+ },
+ {
+  "key": "D40A",
+  "src": "localmedia/files/1abc8449-cc3b-4c2c-8401-e9cc75aa48d3.png",
+  "original": "evidence/media/curated/D40A.png",
+  "original_sha": "3e0dcb2bcda2c1128ece0c17dea0b22032b34793fe252bea8794ad4f4909bdbf",
+  "width": 512,
+  "height": 512,
+  "bytes": 582005,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 127328,
+    "path": "archive/D40A.webp",
+    "sha256": "7934052a450e49787e1dc12f14aaaf7028eaba7c8d05c51e51513e267b911333"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 44366,
+    "path": "archive/D40A-s.webp",
+    "sha256": "c1bae77fa1543dd691beed8c371a5b0627642720ac66bda99015754f4fa1c599"
+   }
+  ],
+  "dhash": "1101100101110101010101010010001101110001101110000011010100101010"
+ },
+ {
+  "key": "D40B",
+  "src": "localmedia/files/abbd48ba-527a-4e7c-97ce-46bcbc1ad8bf.png",
+  "original": "evidence/media/curated/D40B.png",
+  "original_sha": "31714cadee4fb141669214376b47cd5dc446f0e502da453f71b60098e8babe49",
+  "width": 512,
+  "height": 512,
+  "bytes": 546325,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 119760,
+    "path": "archive/D40B.webp",
+    "sha256": "c8eea80988d6c46d050a4d698e58ea2ed39e45c4900b3e73c9c2c0aff4ff1782"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 40752,
+    "path": "archive/D40B-s.webp",
+    "sha256": "08f7c80379bee5d4169f14e4f3681866401dc8cff3166513f4906bbfd6efb657"
+   }
+  ],
+  "dhash": "0101110101010101000101010010000101110001111110000011110100101010"
+ },
+ {
+  "key": "D41A",
+  "src": "localmedia/files/d0b29343-5aa2-4d36-b551-f53e571299f1.png",
+  "original": "evidence/media/curated/D41A.png",
+  "original_sha": "600ee26b6512a20f2104a7291de1b237dfdd2e0dfb0be2cb66e729a4b30a5b9d",
+  "width": 512,
+  "height": 512,
+  "bytes": 374289,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 41654,
+    "path": "archive/D41A.webp",
+    "sha256": "eca01bb58cd6272bba52c73186e5274d870d726562648cd48f3eb8fa20f0722e"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 10198,
+    "path": "archive/D41A-s.webp",
+    "sha256": "2ee2d653efedc62fc199e974f4758885e3fa5c10e4ea8cb00bbf52fdaf17c8a5"
+   }
+  ],
+  "dhash": "1100010111001101110011001100010011110000011100010110000011110000"
+ },
+ {
+  "key": "D41B",
+  "src": "localmedia/files/405daca0-7c57-4b83-82f9-c3fafdf008ab.png",
+  "original": "evidence/media/curated/D41B.png",
+  "original_sha": "b18c2e3cfe91fc8086a97df88267db1ff82ca50a325ef3e7d6b1bfe5e83acd75",
+  "width": 512,
+  "height": 512,
+  "bytes": 420927,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 60378,
+    "path": "archive/D41B.webp",
+    "sha256": "48aa2ac2de0b5937654be40dde55985c26a4feb4587f071d6bafee81397b06ba"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 13022,
+    "path": "archive/D41B-s.webp",
+    "sha256": "9ff5fe3c4e36cf89012c9288818447f735ca4ffa60bee6474735dff59e0149ad"
+   }
+  ],
+  "dhash": "1110000011000000110000001110010011100000111100011111001011100000"
+ },
+ {
+  "key": "D42A",
+  "src": "localmedia/files/bee71471-dca5-4148-b308-693f9737f298.png",
+  "original": "evidence/media/curated/D42A.png",
+  "original_sha": "c6af11ad7fe380583c3c0f30591458c0e96015cf7692d8a3f5e9bc5b31dd9223",
+  "width": 512,
+  "height": 512,
+  "bytes": 449936,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 72812,
+    "path": "archive/D42A.webp",
+    "sha256": "cf6e734d62477c4bc8de05ad48680e23a9f1020e4b4a7f89367aae0895bac905"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 21428,
+    "path": "archive/D42A-s.webp",
+    "sha256": "1522a4096a160074fdcf3f9b5d4fc4ef6ae3f3aca3c9dfef0712ddf4923b5f1b"
+   }
+  ],
+  "dhash": "0001101100011011000110110011111101110010001100110011000100111010"
+ },
+ {
+  "key": "D42B",
+  "src": "localmedia/files/95699ae6-b19e-472a-a24c-33a1c143f5f4.png",
+  "original": "evidence/media/curated/D42B.png",
+  "original_sha": "e9e26d2f43d059fda1258ff3388cd5f5688a7809dcf9dea8760f854e899fde21",
+  "width": 512,
+  "height": 512,
+  "bytes": 498033,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 90766,
+    "path": "archive/D42B.webp",
+    "sha256": "c22682cc7c0d69856d73a4b9ace334337b3e217f086a8feb51387b082f30df4f"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 30170,
+    "path": "archive/D42B-s.webp",
+    "sha256": "84ee916bbd5d78967fa0a1b33ef77fce01028416c91b72e7750b2e88863325d0"
+   }
+  ],
+  "dhash": "1000101100011111000111110011110101110010001100110011000100111010"
+ },
+ {
+  "key": "D44A",
+  "src": "localmedia/files/cec5d929-2dec-49a2-91c0-34c67a3d6999.png",
+  "original": "evidence/media/curated/D44A.png",
+  "original_sha": "2d45a984cd6e82e8401a08a706b14291555806fb1720cb35adb9a06ff7040b81",
+  "width": 512,
+  "height": 512,
+  "bytes": 398415,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 56260,
+    "path": "archive/D44A.webp",
+    "sha256": "1893d7b17082b70e952219b1b9153d556115db634df564cd2b8227ddf49021d1"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 17998,
+    "path": "archive/D44A-s.webp",
+    "sha256": "3d70b1b8b7f3d9cce726f134dc858091e3dc278cb6b8fe50f3a71549b70fdda3"
+   }
+  ],
+  "dhash": "0010001100110001011100011111000111000000111100001110010010001100"
+ },
+ {
+  "key": "D44B",
+  "src": "localmedia/files/84ce82ee-df4a-45c4-8924-8ec7cdb92b50.png",
+  "original": "evidence/media/curated/D44B.png",
+  "original_sha": "db7df19e783c49714b2c03eed77642c68342e46d33778b2cb004bb9c97c7f4b2",
+  "width": 512,
+  "height": 512,
+  "bytes": 420585,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 66664,
+    "path": "archive/D44B.webp",
+    "sha256": "9c5b206279d3e32ccb98c35ee5629fdad1a298b7185393ba5858f9793eeaf6cf"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 22794,
+    "path": "archive/D44B-s.webp",
+    "sha256": "1feb925b23d82e28281d111ee4657f24ff997e14bd2d76226a7612e03371afeb"
+   }
+  ],
+  "dhash": "0010001100100000001100011100001111010001101100000010010100101000"
+ },
+ {
+  "key": "D45A",
+  "src": "localmedia/files/2f380afc-da06-4365-bf80-030305cade8a.png",
+  "original": "evidence/media/curated/D45A.png",
+  "original_sha": "a30f13148146e914e069ad2d437e9ab89efb4816c41c1860372210dccc57d125",
+  "width": 512,
+  "height": 512,
+  "bytes": 310192,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 32784,
+    "path": "archive/D45A.webp",
+    "sha256": "f3432f87d0464b47fb57a5500d8f1fd8a77cf722658eafb72bb1d25a6bb82c5c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 10740,
+    "path": "archive/D45A-s.webp",
+    "sha256": "6dff97f59b1001dd3d94a9a896ffaa928694af0e8713d3866165ef20e29ed21a"
+   }
+  ],
+  "dhash": "0001110001111111111001111100001111110011011110000000000010000000"
+ },
+ {
+  "key": "D45B",
+  "src": "localmedia/files/0599a7e1-4bc4-48ab-8b8b-e7f7bf3b1723.png",
+  "original": "evidence/media/curated/D45B.png",
+  "original_sha": "f28da76bfd8e889e1edf95e8f1a0b76a268ed0a5c587d5f5f798c81f564611d6",
+  "width": 512,
+  "height": 512,
+  "bytes": 290791,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 25730,
+    "path": "archive/D45B.webp",
+    "sha256": "2b0c76deaabb1af53d8021eb9ff7a55a93f12aa52d0ba5db1b6bc3aa8e98a073"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 8652,
+    "path": "archive/D45B-s.webp",
+    "sha256": "2cc5812178fdad24abc6a00ab7c27fa24b917a037c683b2f6ccdfa5b0f7937f6"
+   }
+  ],
+  "dhash": "0001110001111000111101111110001101100011011110001100000001000000"
+ },
+ {
+  "key": "S002",
+  "src": "localmedia/files/af48a242-ad9c-4cf5-b98e-1c0c1cd9cde1.png",
+  "original": "evidence/media/curated/S002.png",
+  "original_sha": "16287e53044bc3f91193b134b6fe43d530c599c19a61ab0a5ce73f977b3bd827",
+  "width": 512,
+  "height": 512,
+  "bytes": 418002,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 61258,
+    "path": "archive/S002.webp",
+    "sha256": "de39f9fa133fcb2293fedf1b3ce7c69ec07e588a0308a56e6706b20aa666d525"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 16306,
+    "path": "archive/S002-s.webp",
+    "sha256": "772cac33ba046942625893937cbc6de49980af15c620e986d97f1ef645ae6951"
+   }
+  ],
+  "dhash": "1101001001100010001000110001101101100011001111001000111011000111"
+ },
+ {
+  "key": "S003",
+  "src": "localmedia/files/6a166224-5081-4095-b30e-b2771d5cebac.png",
+  "original": "evidence/media/curated/S003.png",
+  "original_sha": "7d6c77df2d9c793abe0586347bfcca3612070da68cc1048a4fe56b66ebe23ce0",
+  "width": 512,
+  "height": 512,
+  "bytes": 342549,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 40840,
+    "path": "archive/S003.webp",
+    "sha256": "e205b7c82584a0542949c70f3f59cfde8dc9b7fb168b35282209e139ab8228ef"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 13860,
+    "path": "archive/S003-s.webp",
+    "sha256": "34bc138c82ba20a3a8f8038670694fac4da14e5ca4239c389f2f73f17fb3207c"
+   }
+  ],
+  "dhash": "1000001111100111111000100101100011011100001101100111000011111000"
+ },
+ {
+  "key": "S004",
+  "src": "localmedia/files/94d1df6c-660a-4731-a460-2a21fe9ea24d.png",
+  "original": "evidence/media/curated/S004.png",
+  "original_sha": "d9a71eb3926ad404180a9028aaf675486246e2bf12b137b2a75d8efeb3369153",
+  "width": 512,
+  "height": 512,
+  "bytes": 662165,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 157018,
+    "path": "archive/S004.webp",
+    "sha256": "55803f8712c396ae5d9c8b1650d0777d2a10a78d76878deb2d249c3641bab819"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 52366,
+    "path": "archive/S004-s.webp",
+    "sha256": "bf4275e3b3dca325f0e006e0420e886ed646e01ff254e7e928e9106397054eaa"
+   }
+  ],
+  "dhash": "1100110010110110011011011001111011010100010010011011001011001100"
+ },
+ {
+  "key": "S007",
+  "src": "localmedia/files/6deebb9d-1420-40ec-b122-9a2b55a25ef1.png",
+  "original": "evidence/media/curated/S007.png",
+  "original_sha": "fa3189845b0e8aaa715f659f0e588596e5f715d807bc80be65256e81f2562c07",
+  "width": 512,
+  "height": 512,
+  "bytes": 470063,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 80712,
+    "path": "archive/S007.webp",
+    "sha256": "a0c4d67fa5619f91a8956d64ff3e92c4ad66a07a25612e74c4b63d7c635eb299"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 23264,
+    "path": "archive/S007-s.webp",
+    "sha256": "7ce4c4c4b293c4af05d8f84f2ec6d0870cb4e0a9734517ffedc3219d0e615b06"
+   }
+  ],
+  "dhash": "1001011101001010001000100110000001100100110011001110100001010010"
+ },
+ {
+  "key": "S009",
+  "src": "localmedia/files/bcb07409-1e88-4149-822f-1d1a394cceda.png",
+  "original": "evidence/media/curated/S009.png",
+  "original_sha": "74dde661625b9581f6633b4ac6371d9b36aa2e0f25858f68417f8ceb2c912c16",
+  "width": 1472,
+  "height": 512,
+  "bytes": 1680801,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1400,
+    "height": 487,
+    "bytes": 301620,
+    "path": "archive/S009.webp",
+    "sha256": "89b1eee2e2bdfe61d722e1ef1fac730ea19044d130d2e45bc7fb267884749496"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 125,
+    "bytes": 15704,
+    "path": "archive/S009-s.webp",
+    "sha256": "32587a5bc7daf2c4e9bf17b98f5391b442907757a97b5cee00dcde277e5b9ddf"
+   }
+  ],
+  "dhash": "0011100000001010010010110010101000101001001000011000010010011101"
+ },
+ {
+  "key": "S010",
+  "src": "localmedia/files/6c963e9d-28e8-4c1c-8317-86690df1ff52.png",
+  "original": "evidence/media/curated/S010.png",
+  "original_sha": "7aa0d894311ab0248418dbef7f452d44779f45cbdad953b89baa4fdd79a4036b",
+  "width": 512,
+  "height": 512,
+  "bytes": 338623,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 39324,
+    "path": "archive/S010.webp",
+    "sha256": "1d6b434b9072ee42a75ff36fb245265feaddf7f5242a5a5ea716050adcaaadbd"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 15192,
+    "path": "archive/S010-s.webp",
+    "sha256": "66324fe974eda53bedba982f446e62ef1047b83673ba59136e8914a1e0669213"
+   }
+  ],
+  "dhash": "1101110100011101000110110101101100001011100000011000010101111001"
+ },
+ {
+  "key": "S011",
+  "src": "localmedia/files/473d60a8-8874-47ff-83f9-35bc2bb6ce16.png",
+  "original": "evidence/media/curated/S011.png",
+  "original_sha": "730cc7bdf9bf449510de81ea5d910743a5d25dc2a91eec9ea79d7568f0b77146",
+  "width": 512,
+  "height": 512,
+  "bytes": 447181,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 73688,
+    "path": "archive/S011.webp",
+    "sha256": "4f84e36979bd8743d6c55c3f3eeceb45614ec8314ccca77abe5c96229c8be680"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 22388,
+    "path": "archive/S011-s.webp",
+    "sha256": "755e7f7917c3761020d94273217da49c0691c4d12cbb2ea8d0b6f00a490309a2"
+   }
+  ],
+  "dhash": "1001101001000001010000011111110011110100111101001101110011110000"
+ },
+ {
+  "key": "S012",
+  "src": "localmedia/files/a1c420bc-e627-450d-861a-2b00dcbd723e.png",
+  "original": "evidence/media/curated/S012.png",
+  "original_sha": "44760e731571dedef71e89d8f8af8089f7e3cc9b6a7c5ae4a086cd999650c1af",
+  "width": 512,
+  "height": 512,
+  "bytes": 467644,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 67168,
+    "path": "archive/S012.webp",
+    "sha256": "ea2849dedb0d45cf5bbe938e46056cfa612fc247c715a6a81ab6efd72c61aa96"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 12012,
+    "path": "archive/S012-s.webp",
+    "sha256": "568a5f1b08dc39d88ae178fe38d4536f7b4893a9ab9998affd49529da2318260"
+   }
+  ],
+  "dhash": "0110100011101000011100001111000011101000011100001111000001110000"
+ },
+ {
+  "key": "S013",
+  "src": "localmedia/files/9911ab41-f4c3-4822-bfa3-f19a20c2597c.png",
+  "original": "evidence/media/curated/S013.png",
+  "original_sha": "943de5681d30da13fb62477deb16d0041d1cba02617ee4599a4273a374445c7f",
+  "width": 512,
+  "height": 512,
+  "bytes": 349474,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 31244,
+    "path": "archive/S013.webp",
+    "sha256": "35c47c722f5fa9eb20ac3fdb67d21feceb82466d1c18417ec5c47c005bee45ff"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 5640,
+    "path": "archive/S013-s.webp",
+    "sha256": "aaf6bf9e259ad445e41bc1740f31b92109dcd27ae27eeab80c194633af735a92"
+   }
+  ],
+  "dhash": "0000100100000010000010010000101001110001101001101001001011011000"
+ },
+ {
+  "key": "S014",
+  "src": "localmedia/files/40a19667-d2f9-44df-a1d0-3e24c55a9bc0.png",
+  "original": "evidence/media/curated/S014.png",
+  "original_sha": "61733050b0fbc23cb00d23acd35f7c5e9601a31f06ee02542da0dbac74d61aef",
+  "width": 512,
+  "height": 512,
+  "bytes": 564453,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 105700,
+    "path": "archive/S014.webp",
+    "sha256": "7a2b337a2e05679f7ef4b7c6756aecf9213cbc2742b2e1a4eca1f88ffb446598"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 33714,
+    "path": "archive/S014-s.webp",
+    "sha256": "c71c6dafe0d8603f3b8f6d8727fb3431e4bd867b793a5d70ff3fc5a9dfbec2e4"
+   }
+  ],
+  "dhash": "1110000111100010011100000001010000010100000100001101000010010011"
+ },
+ {
+  "key": "S015",
+  "src": "localmedia/files/dc55145e-dde5-4288-a921-8865c46c4334.png",
+  "original": "evidence/media/curated/S015.png",
+  "original_sha": "8f62f6eb84c47bbe1fd559b163eea58df6fe6a1c81a038378b4c8f38742092fe",
+  "width": 512,
+  "height": 512,
+  "bytes": 343129,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 44860,
+    "path": "archive/S015.webp",
+    "sha256": "9e38c9a38f0da2a25063ac38c03a75d5970981fd0c3fbc7973d9772c30ca26fd"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 15192,
+    "path": "archive/S015-s.webp",
+    "sha256": "6578f8bc0ee028a0768eb22eac865f5f10f9dd6fc9f6f54aff611a7b85209625"
+   }
+  ],
+  "dhash": "0011000000010001100101100011011000110101000101110000111000001111"
+ },
+ {
+  "key": "S017",
+  "src": "localmedia/files/5418f314-10d8-4f3b-894e-9ede54ed6208.png",
+  "original": "evidence/media/curated/S017.png",
+  "original_sha": "4a3de64c8c813e6d16d2ebaed653730e56cadc9413d222e6cbe1a0fb52b4f3e2",
+  "width": 512,
+  "height": 512,
+  "bytes": 383769,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 47308,
+    "path": "archive/S017.webp",
+    "sha256": "94a3b268fca6ae4f924f296829a43f8ef42dee5c30846bb5df62ccfa1e4445c2"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 8160,
+    "path": "archive/S017-s.webp",
+    "sha256": "3535201d1c7061893e9d6faefd0e2e89dee6f7db2a374c5b58b3669d5c73563c"
+   }
+  ],
+  "dhash": "1111000110111001101110011110000111100001100111111101001100000000"
+ },
+ {
+  "key": "S019",
+  "src": "localmedia/files/1f040b62-2d3b-4faf-80c7-df7527567ea8.png",
+  "original": "evidence/media/curated/S019.png",
+  "original_sha": "47617c75144461b776af008f8f938362829084551f713f2f326ca25329846714",
+  "width": 512,
+  "height": 512,
+  "bytes": 543503,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 104314,
+    "path": "archive/S019.webp",
+    "sha256": "da03efcb15400d145156b044ce71464f6db36ff9d55c9b5ce88da42c8eff10f8"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 34104,
+    "path": "archive/S019-s.webp",
+    "sha256": "fd6b2dff14f767c6e0d155a7b8bcee9b2d12750912ac38f2df79105f4ce1c26e"
+   }
+  ],
+  "dhash": "1100111010011110001101110000101100010001001100111001011111010111"
+ },
+ {
+  "key": "S020",
+  "src": "localmedia/files/7a1573ee-de55-4ef2-89c5-40faafa273d2.png",
+  "original": "evidence/media/curated/S020.png",
+  "original_sha": "9c774dcf776a5c06144bcf766482d82048160ed3cb843b8c950be0f35384c789",
+  "width": 512,
+  "height": 512,
+  "bytes": 438250,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 66506,
+    "path": "archive/S020.webp",
+    "sha256": "ced84255b183288c5e53039de138c8e33fd8f02aa7ce7a3e0b2f38058e120972"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 23480,
+    "path": "archive/S020-s.webp",
+    "sha256": "5116fd8e1d297342fa8de70c7ceabb4670545b8a24a3dfcbd6a8783416cf6b22"
+   }
+  ],
+  "dhash": "0011100100111101011111010111110101111101011101010111110100101000"
+ },
+ {
+  "key": "S021",
+  "src": "localmedia/files/f5ea47a9-e9b1-46f1-9d47-d4fca01586a2.png",
+  "original": "evidence/media/curated/S021.png",
+  "original_sha": "d078d6016009cc32acc30dd47286a245311c46bdf98aed0e88a622af7ae480da",
+  "width": 512,
+  "height": 512,
+  "bytes": 429923,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 52868,
+    "path": "archive/S021.webp",
+    "sha256": "91ba77186849ea089a89db91eb00a96aab6870a2989615faea7bf11cdf6d8b85"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 17984,
+    "path": "archive/S021-s.webp",
+    "sha256": "5fcbf3f008d23e985f89ae2f02bcda93c9a85d84ebde847aa05048d3b98dcb43"
+   }
+  ],
+  "dhash": "0010101001110001110100011110100011110000011010000111100000110001"
+ },
+ {
+  "key": "S022",
+  "src": "localmedia/files/b94428ef-8b74-4183-a682-e68bffa3fbd7.png",
+  "original": "evidence/media/curated/S022.png",
+  "original_sha": "6b67bf995c21ca3166bcfa00231753bb031585416a934440b88bcc0b3407ca67",
+  "width": 512,
+  "height": 512,
+  "bytes": 345066,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 41408,
+    "path": "archive/S022.webp",
+    "sha256": "f24fb8e0c991106c97190712d90fca95a1beab2fae1d82432e7563609742f0b1"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 14780,
+    "path": "archive/S022-s.webp",
+    "sha256": "03a324c936e726e94d51d31abf46ae90d01d3e6ad5707330e3ab619ba5216132"
+   }
+  ],
+  "dhash": "0111001110101011011010011100110011010100110011001110000001101101"
+ },
+ {
+  "key": "S023",
+  "src": "localmedia/files/68e4087f-960a-43c3-8c77-b5d0a577b8ad.png",
+  "original": "evidence/media/curated/S023.png",
+  "original_sha": "1592861fb67a47e0f3bad80a26bc82689a20d04d63efb0a3649f6d1737a87f03",
+  "width": 512,
+  "height": 512,
+  "bytes": 392834,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 49888,
+    "path": "archive/S023.webp",
+    "sha256": "84848278320adfe1607d52a9c4e99511915efe44176108de9f4aefb37a451737"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 6566,
+    "path": "archive/S023-s.webp",
+    "sha256": "c5d7a5388a9cd0c2a0770d27f3cc8080c71191c2e515941613ab3c86a8898078"
+   }
+  ],
+  "dhash": "1111111111101101100011101001011010101011100101101000111011101100"
+ },
+ {
+  "key": "S024",
+  "src": "localmedia/files/10f76b1f-8d18-4d22-ae75-a4984e60f241.png",
+  "original": "evidence/media/curated/S024.png",
+  "original_sha": "b6763e13b3253958cc631576c9e6e429217195c4678097713cfdf2e9f074f46c",
+  "width": 512,
+  "height": 512,
+  "bytes": 356225,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 44854,
+    "path": "archive/S024.webp",
+    "sha256": "ace9d3a81a8babb1a7e0c496231ebf692225c0a80121c98fee971579a360fa06"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 14252,
+    "path": "archive/S024-s.webp",
+    "sha256": "32071bb81dd8b5f531d86d98afcc731c357555d4c94d3b894c8c58617771c341"
+   }
+  ],
+  "dhash": "1100010010000001011000110110001011100001111011010011111111111111"
+ },
+ {
+  "key": "S025",
+  "src": "localmedia/files/bd82ed9f-16ce-4197-abaa-980a17d34896.png",
+  "original": "evidence/media/curated/S025.png",
+  "original_sha": "09e9a6f59536018434493aa3d673221101e8ac9f8d0c6a5d9171bbdff49c956e",
+  "width": 512,
+  "height": 512,
+  "bytes": 394679,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 61112,
+    "path": "archive/S025.webp",
+    "sha256": "0a86daf04597fb3962e791da219300f8a92489139b4c8078e1a4cfc83292a02a"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 18384,
+    "path": "archive/S025-s.webp",
+    "sha256": "dcf323bb897bc10892cca8d6e2f49c65936b8591ac706e4d373b8b46f7a67aee"
+   }
+  ],
+  "dhash": "1111111111000101000001010000000011000100100000111010010000111000"
+ },
+ {
+  "key": "S026",
+  "src": "localmedia/files/d75c44bd-89e0-40c7-a6d5-87fe8a93d748.png",
+  "original": "evidence/media/curated/S026.png",
+  "original_sha": "cf435c9be9f68f41aefb57c5a70ec59f93ca281dc4e36a27689d296ab8edc4a6",
+  "width": 512,
+  "height": 512,
+  "bytes": 553409,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 121180,
+    "path": "archive/S026.webp",
+    "sha256": "91c060a2bd58179cc1317d28604208f82e710f6026f5ad47ba55c001cc383b61"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 52022,
+    "path": "archive/S026-s.webp",
+    "sha256": "19c22652875657d4f4410afb897925b328ecba56f38fa6505f359b2e834388f6"
+   }
+  ],
+  "dhash": "0101001100010101011100001110101000100100100010100100110001101010"
+ },
+ {
+  "key": "S027",
+  "src": "localmedia/files/68ca9301-142b-46d9-a966-de3b4f312a31.png",
+  "original": "evidence/media/curated/S027.png",
+  "original_sha": "034656da02259658963a5ca1164f32e111c79fd53e1b6627a830770786c84eb0",
+  "width": 512,
+  "height": 512,
+  "bytes": 376856,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 39760,
+    "path": "archive/S027.webp",
+    "sha256": "c90599ad88a918b7220f922bc1fe8acde847f63e637704ed7551461205fafba8"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 4948,
+    "path": "archive/S027-s.webp",
+    "sha256": "3bde42fcde502af2869ec9fb09897e8cfb285241739b4ddb6efd7f30758819e1"
+   }
+  ],
+  "dhash": "1000000001000000011000000010000011000000000000001000000011000000"
+ },
+ {
+  "key": "S028",
+  "src": "localmedia/files/1f7b9776-8099-4e06-ac75-dd6627e04975.png",
+  "original": "evidence/media/curated/S028.png",
+  "original_sha": "59fbee3dc2a75a51ef5eaa0e7d28e74c9b14cc51b6d15fc3dacfb8369ce982d4",
+  "width": 512,
+  "height": 512,
+  "bytes": 400058,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 69144,
+    "path": "archive/S028.webp",
+    "sha256": "c5066c73a74e5a1ae95a48bfe80074c0e67512df7cd04ed42094e2faa09ce8e7"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 27206,
+    "path": "archive/S028-s.webp",
+    "sha256": "eb14ee2822667ee367f4dce59bf91c66277fd6e78cded33f35269286a36322aa"
+   }
+  ],
+  "dhash": "1111100001110010101001001010001001010001001010101101111010011111"
+ },
+ {
+  "key": "S029",
+  "src": "localmedia/files/13164f10-06cf-414a-9208-445257c15822.png",
+  "original": "evidence/media/curated/S029.png",
+  "original_sha": "3aacbaa97c20c0f60aac8328f184af57ca46a1632e61f725efe1c3085f7eb39c",
+  "width": 512,
+  "height": 512,
+  "bytes": 396532,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 54350,
+    "path": "archive/S029.webp",
+    "sha256": "7e4f1bc2dac2ab84ab997abde4923a013cbd6738c1343738ab57e763d6e01736"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 18812,
+    "path": "archive/S029-s.webp",
+    "sha256": "ccc8705df5d485e2260c56d66b99d57893b04a3367e3ca8bd329f5065ec18da4"
+   }
+  ],
+  "dhash": "0011110111100011111000110000011000000110100000001100000011000001"
+ },
+ {
+  "key": "S030",
+  "src": "localmedia/files/5e6af93c-c173-4f57-9cc4-4a63e05fbdbf.png",
+  "original": "evidence/media/curated/S030.png",
+  "original_sha": "ab961860e568a61d4026b0ae9adbf65a4ab78cb3899c1e96430d84a719b1bdbd",
+  "width": 512,
+  "height": 512,
+  "bytes": 396215,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 47036,
+    "path": "archive/S030.webp",
+    "sha256": "5a44e395fe45aabc2e2f69bfc783a4e8e674a423d1a81140e877272d15981ef0"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 12692,
+    "path": "archive/S030-s.webp",
+    "sha256": "c7981edbed184e64dd3171be97499ee790c32c6d3cb9e70b4ba31f40c2315eb3"
+   }
+  ],
+  "dhash": "1100100011010010101000001011000000111000001000001000000011000100"
+ },
+ {
+  "key": "S032",
+  "src": "localmedia/files/4b92501f-471b-43b1-afbc-3c9ba538a89e.png",
+  "original": "evidence/media/curated/S032.png",
+  "original_sha": "0a74c142791e61018e2d5e555d2a7fc9dc9284e2d20c05464a25bab94fe004d4",
+  "width": 512,
+  "height": 512,
+  "bytes": 344381,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 47768,
+    "path": "archive/S032.webp",
+    "sha256": "1f83c1a7711fad519ea4dca15e0ed60769ed487feca95d5cc9936a7d3c278cc1"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 16602,
+    "path": "archive/S032-s.webp",
+    "sha256": "88c1f87aa43ee119dd3d2a8cb18c37d795c504c28cb87775d2b258e84cab8559"
+   }
+  ],
+  "dhash": "1111111111111011111011111100111111010011110110110001100011110010"
+ },
+ {
+  "key": "S033",
+  "src": "localmedia/files/9e5f789a-d65c-4a3b-88d8-822f98269494.png",
+  "original": "evidence/media/curated/S033.png",
+  "original_sha": "19c10f520414ac94c5e1866f4e506c3d8e4f109bfc3576d49b5ddbbad04870f2",
+  "width": 512,
+  "height": 512,
+  "bytes": 569722,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 123012,
+    "path": "archive/S033.webp",
+    "sha256": "0542dd88bbdfd22eaede7360a628143503031cc6b493e4ad2c4e2e68b41a97b4"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 43296,
+    "path": "archive/S033-s.webp",
+    "sha256": "8c0398353f0d2c8e9a870d666649e87ce10e499b0887cdbe67e5d53ee0307244"
+   }
+  ],
+  "dhash": "1111010011010100110100001101011011010100110100100111001111110000"
+ },
+ {
+  "key": "S034",
+  "src": "localmedia/files/b7e92627-fb8e-49db-bb67-1e0c76a0274f.png",
+  "original": "evidence/media/curated/S034.png",
+  "original_sha": "4aac8f39c124322361bc588a6aecb831360c998d7427bf184e591e017e1f139e",
+  "width": 512,
+  "height": 512,
+  "bytes": 391067,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 49614,
+    "path": "archive/S034.webp",
+    "sha256": "40b6b62bc71cdd3d3d478e3b56dfcef44f2e56023f02d27565e14cff5ebf8a21"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 10926,
+    "path": "archive/S034-s.webp",
+    "sha256": "3d04f4d4c618b584ac6b7eb5e56c9a0295179f82ab3a97e74ea8c35b1f347742"
+   }
+  ],
+  "dhash": "1111111101011111100011111010111101100001111000001111000001111000"
+ },
+ {
+  "key": "S035",
+  "src": "localmedia/files/a22a9564-b44f-4921-952e-8e869ada5818.png",
+  "original": "evidence/media/curated/S035.png",
+  "original_sha": "af126e5c74879e50c5cb4dae3c8c247597b922f8c51ef3666ebe031c4e631765",
+  "width": 512,
+  "height": 512,
+  "bytes": 406832,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 51476,
+    "path": "archive/S035.webp",
+    "sha256": "3cc8e18f58109db9398df3118298071163d356676ede4296d6ad8e7444f403de"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 7566,
+    "path": "archive/S035-s.webp",
+    "sha256": "57193cfad7beecb36c239c536fd7130058f7bb5fbddebdf7947c75d74b61512a"
+   }
+  ],
+  "dhash": "0000011100011101001101000011010001101001101110011111000111100011"
+ },
+ {
+  "key": "S036",
+  "src": "localmedia/files/a5362969-9d2f-4fe1-8afe-89b1c119d81b.png",
+  "original": "evidence/media/curated/S036.png",
+  "original_sha": "977e19ac3a4bd9a3ab83ecb1bf1dd9db11accb5296e8b4b6dd0fd0daee4354ed",
+  "width": 512,
+  "height": 512,
+  "bytes": 420859,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 63782,
+    "path": "archive/S036.webp",
+    "sha256": "58125900899b73aaf27caf6e488a3b412e951076cdec50d4fb1c419536d6a754"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 16712,
+    "path": "archive/S036-s.webp",
+    "sha256": "3bd9b429631b6e06e24c334df3b9ba469c57f8435c076a1431ff4d266339da8d"
+   }
+  ],
+  "dhash": "0000000000000000010000000001000010010000010100000000111010001100"
+ },
+ {
+  "key": "S037",
+  "src": "localmedia/files/78b2df2a-6ec9-4c5c-98f2-60c7e3bc93ec.png",
+  "original": "evidence/media/curated/S037.png",
+  "original_sha": "1cb89c5dffa79bee28e9655c634f16feef0f7c29f597bf8e85312c9907990c8c",
+  "width": 512,
+  "height": 512,
+  "bytes": 454567,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 78382,
+    "path": "archive/S037.webp",
+    "sha256": "aafb2d69922a27497a1b4a5fe0201a7361a06307d146bde3813b4b4dafb85f14"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 28982,
+    "path": "archive/S037-s.webp",
+    "sha256": "815af9086fbad07ce0bda2d48f3da56141cdd016d4b431d920d64eb8754d24da"
+   }
+  ],
+  "dhash": "1110010010101011000110110101010000011000110100101111001101111111"
+ },
+ {
+  "key": "S038",
+  "src": "localmedia/files/04f0802e-99c4-42c2-93c2-3e849620fd62.png",
+  "original": "evidence/media/curated/S038.png",
+  "original_sha": "9b13a5be14b6eb9961de1b32ee925e7f54db7cb4f0861be5732a978e02f8c960",
+  "width": 512,
+  "height": 512,
+  "bytes": 381962,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 47764,
+    "path": "archive/S038.webp",
+    "sha256": "62b121e69d12c6656332bd8dd0b488965c57820276658d533e46d94404680040"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 12832,
+    "path": "archive/S038-s.webp",
+    "sha256": "9d8b5736a2fe7ca25795d7ca0d4a22e455bc1324da4ab9732cd39cacb237edff"
+   }
+  ],
+  "dhash": "0000010100010010100100101001001110011011101001111111110001111000"
+ },
+ {
+  "key": "S039",
+  "src": "localmedia/files/f05d5811-7aad-4cbd-91a5-e890e2e8d6c6.png",
+  "original": "evidence/media/curated/S039.png",
+  "original_sha": "c3467f03ec3ba3521d1237c09b1f206056665f3710990a811715fb273567c783",
+  "width": 512,
+  "height": 512,
+  "bytes": 383516,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 54552,
+    "path": "archive/S039.webp",
+    "sha256": "3f94c6a3deee27ecb3c5ebba840e29501513dc3e2a9c806fd63f9794e6f36080"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 20686,
+    "path": "archive/S039-s.webp",
+    "sha256": "ee26e63af61d775862d1147ee0c5d8025ba98577e3a1630110bce9e9aa6d13e4"
+   }
+  ],
+  "dhash": "0110111110111000101110001110000001110110111100011011010110110101"
+ },
+ {
+  "key": "S040",
+  "src": "localmedia/files/caa67ef3-d2cc-444d-9f80-22a4b98f1399.png",
+  "original": "evidence/media/curated/S040.png",
+  "original_sha": "6df934549c81e40232543a3be323f101c4344b5ff3dc864a421654c15d4d44e6",
+  "width": 512,
+  "height": 512,
+  "bytes": 690099,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 172328,
+    "path": "archive/S040.webp",
+    "sha256": "cc87a8c7d3b469825891c7864efa9c7b56fca8deefc44bed1d047b8bae9580ae"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 55660,
+    "path": "archive/S040-s.webp",
+    "sha256": "08d740d891af2244ec82cf1262de8c99118484e5d025a93208383e2db01a3004"
+   }
+  ],
+  "dhash": "0011111100101111011010110111001101101011011010110010111100101111"
+ },
+ {
+  "key": "S041",
+  "src": "localmedia/files/a9b604f1-523c-4ac7-97d5-15aa3671933f.png",
+  "original": "evidence/media/curated/S041.png",
+  "original_sha": "98252017dc343e65d9fbff5de427ff6386106d4bca063b10bf6f6fb124273677",
+  "width": 512,
+  "height": 512,
+  "bytes": 443986,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 79550,
+    "path": "archive/S041.webp",
+    "sha256": "f890581ef97647946af367e3435f00577b157838afdaf25deef8f226adc7367b"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 26006,
+    "path": "archive/S041-s.webp",
+    "sha256": "eec1e52551cbc453adcde233cd87f692106fba05e160f519391dac1738a29520"
+   }
+  ],
+  "dhash": "0000111000001111000011100000111000000110000001100000011000000110"
+ },
+ {
+  "key": "S042",
+  "src": "localmedia/files/02e0470e-742b-4ed9-bd7a-bae7b9d23234.png",
+  "original": "evidence/media/curated/S042.png",
+  "original_sha": "af0529c80b8f98c6b04039063c258e57b40bb568fd5878bbe3ebf322bf1e2b33",
+  "width": 576,
+  "height": 768,
+  "bytes": 555062,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 576,
+    "height": 768,
+    "bytes": 38744,
+    "path": "archive/S042.webp",
+    "sha256": "1c7e7e09ad32d964adbbc74373d51073b870f127c315b9798a5feb77cedf256e"
+   },
+   {
+    "role": "card",
+    "width": 270,
+    "height": 360,
+    "bytes": 3482,
+    "path": "archive/S042-s.webp",
+    "sha256": "3e703bac946771d0697a1f7407a77a4c025726ad9961ffd0541360da9205ce06"
+   }
+  ],
+  "dhash": "1100000111000001110000001101001001110100001011001100110000000111"
+ },
+ {
+  "key": "S043",
+  "src": "localmedia/files/e2894f44-0df0-485e-8cb1-2503c3a6453f.png",
+  "original": "evidence/media/curated/S043.png",
+  "original_sha": "266cc7df7be476ae265e85faca4954ce6ac9446672d42070982eeaa01f67e67a",
+  "width": 512,
+  "height": 512,
+  "bytes": 375849,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 49922,
+    "path": "archive/S043.webp",
+    "sha256": "25de6eb4c10df76d25958c93430d2424121b62d34a6aef405d046002af735c36"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 15822,
+    "path": "archive/S043-s.webp",
+    "sha256": "9892a2f4b071827055ffe41fabfb4f66a84876bcbd2cbd200a9aaa96fc181fcb"
+   }
+  ],
+  "dhash": "0110001000110011001100110010101100110011000011100011001101100010"
+ },
+ {
+  "key": "S044",
+  "src": "localmedia/files/73731748-9d5e-4229-8441-78e6ab21e659.png",
+  "original": "evidence/media/curated/S044.png",
+  "original_sha": "75a6269f26b442673470192ddb232ed59d8281665769b4de43f0e357077a6626",
+  "width": 512,
+  "height": 512,
+  "bytes": 546238,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 114894,
+    "path": "archive/S044.webp",
+    "sha256": "2412018adb7a3b944f53b53110391039fd4dffa350576b855da1ce50bb804f4b"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 40160,
+    "path": "archive/S044-s.webp",
+    "sha256": "32f8efa671babeb3ccfa53163712104e1fa35b3e5a95e29efd2a70d26180091c"
+   }
+  ],
+  "dhash": "0100010101111011111001011101111001111111111101110111011100111011"
+ },
+ {
+  "key": "S045",
+  "src": "localmedia/files/19837002-45fc-4dc2-bb71-a77c205b0fc3.png",
+  "original": "evidence/media/curated/S045.png",
+  "original_sha": "af99365b94725e04742dc1f9cb1e0093db52ef6dfef0da588a832395c4404d58",
+  "width": 896,
+  "height": 512,
+  "bytes": 956462,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 896,
+    "height": 512,
+    "bytes": 189868,
+    "path": "archive/S045.webp",
+    "sha256": "a14a8432aa47e132344dd62d9b4a118dbbbd553c3bcd8663996f5cf8def60d12"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 206,
+    "bytes": 18344,
+    "path": "archive/S045-s.webp",
+    "sha256": "dac29c4db1ed36717b522757c1f0d48cf5736fe63dc43a206caa5878eb4a4fe5"
+   }
+  ],
+  "dhash": "0011011100010111000110110001101100011011000110111101010100011010"
+ },
+ {
+  "key": "S046",
+  "src": "localmedia/files/06ec2d86-55a6-4f6f-bc17-94923518b593.png",
+  "original": "evidence/media/curated/S046.png",
+  "original_sha": "f27addd8c29a1184c9411f2f35aaa42fb16a66f8565d3644019918812567b542",
+  "width": 512,
+  "height": 512,
+  "bytes": 444292,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 71722,
+    "path": "archive/S046.webp",
+    "sha256": "da7b4820814d72958a384e49488cf2a65a3fc59cbb7994ab5256950f58472ff4"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 17506,
+    "path": "archive/S046-s.webp",
+    "sha256": "654ccb1b8181ed00465dcf6ce7243faad92b60048f7f6142b2e7dda97026d356"
+   }
+  ],
+  "dhash": "1100011001111111000110110001100100010111010100100011010000111100"
+ },
+ {
+  "key": "S047",
+  "src": "localmedia/files/e9c5635b-cc1a-40f0-8499-976bd1403516.png",
+  "original": "evidence/media/curated/S047.png",
+  "original_sha": "d15e086ae6b92d85b3599e23cfe34f5cfdcd8b55f4dec3a0c47fc1cf05e8a5aa",
+  "width": 512,
+  "height": 512,
+  "bytes": 488761,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 89518,
+    "path": "archive/S047.webp",
+    "sha256": "4931ff613ab397de21b36fa4fd77532afc470bc7b218d98b0f9e772f95de8842"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 30208,
+    "path": "archive/S047-s.webp",
+    "sha256": "94ad8e06f95aa03440c35c428c24b717cb7b9a4eb3c54b179e17745dea6dac3c"
+   }
+  ],
+  "dhash": "1111100000111100001111001111100011100010110010000111000011110000"
+ },
+ {
+  "key": "S048",
+  "src": "localmedia/files/ede7842b-e042-4270-900b-3d9493a0b9cd.png",
+  "original": "evidence/media/curated/S048.png",
+  "original_sha": "695b76fd982df3c63e0f07cadc7741ac97dcb3225e93fb60dc008f80a4e68569",
+  "width": 512,
+  "height": 512,
+  "bytes": 655647,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 181294,
+    "path": "archive/S048.webp",
+    "sha256": "6548283944096110d7632d16b32947cde4f1389cce8f719d9866a6051ed04ded"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 66244,
+    "path": "archive/S048-s.webp",
+    "sha256": "ca6f18e582b09324e19c1e8719065d7476980f93e8d83024cc6f2784d7a363d3"
+   }
+  ],
+  "dhash": "1010011000101100001000101001101011101001010101100011011110100101"
+ },
+ {
+  "key": "S049",
+  "src": "localmedia/files/edbed7d6-d661-4609-9d35-1d6339ebd63a.png",
+  "original": "evidence/media/curated/S049.png",
+  "original_sha": "435b50607c34c462b6cb383c27f94c47a202411cb485c15938e63c42aba604d5",
+  "width": 1024,
+  "height": 512,
+  "bytes": 967127,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 512,
+    "bytes": 158346,
+    "path": "archive/S049.webp",
+    "sha256": "385a146acc5c4274332ce4630730914794b500f01538fb0baaec81562990f81f"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 180,
+    "bytes": 5620,
+    "path": "archive/S049-s.webp",
+    "sha256": "dada16fbf9ae8a22a7b3f745de24e112018652e09d066bf8e0dabc1331ab3525"
+   }
+  ],
+  "dhash": "0010000100100000001001000011110101011000011001000011101100110010"
+ },
+ {
+  "key": "S050",
+  "src": "localmedia/files/a96ad614-fcc3-4e14-8293-b563d1d3d8b6.png",
+  "original": "evidence/media/curated/S050.png",
+  "original_sha": "58e413d8dc9131c6a403d6578d53ecec7a921245cc9f14883d99c35f6e27633b",
+  "width": 960,
+  "height": 640,
+  "bytes": 895968,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 960,
+    "height": 640,
+    "bytes": 121120,
+    "path": "archive/S050.webp",
+    "sha256": "739191e185b5980fd915953bbf8b40ecf718bbf869a82b9e62f8ebd95f348e0e"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 240,
+    "bytes": 14920,
+    "path": "archive/S050-s.webp",
+    "sha256": "b754a11ddfc57e2d6337a3164945d8cbce3761257bee9d0f23864e7eed215593"
+   }
+  ],
+  "dhash": "0111001001101100011011000111001001110010011110000101100011011010"
+ },
+ {
+  "key": "S051",
+  "src": "localmedia/files/13c57b5f-9a5e-4c71-a785-eb1bfbe3eebf.png",
+  "original": "evidence/media/curated/S051.png",
+  "original_sha": "c8811f5ea36c5ef6ee1ce985ee9491071d844b806f8e0a81a93e1b8d2b549bf1",
+  "width": 512,
+  "height": 512,
+  "bytes": 472527,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 80762,
+    "path": "archive/S051.webp",
+    "sha256": "2edfaa6d48ff0ca6ac6953ffd392ad548a4a8f8037be0341daa5e011e0613aed"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 23128,
+    "path": "archive/S051-s.webp",
+    "sha256": "8dfd80269e010f906bc6425d7657539b36364695dd6535057ee20793c0b6a6ff"
+   }
+  ],
+  "dhash": "1001101011010110011101011010000110010100110101101011001010010110"
+ },
+ {
+  "key": "S052",
+  "src": "localmedia/files/f1547e61-cdc0-4693-a4bf-b0ae0dce927d.png",
+  "original": "evidence/media/curated/S052.png",
+  "original_sha": "5714086ceb1164b96af346b6661cc2b68718b5b0bcc901ab1be75315a1952a47",
+  "width": 512,
+  "height": 512,
+  "bytes": 411302,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 75736,
+    "path": "archive/S052.webp",
+    "sha256": "c909878042651af76a4b0e663d597a27f3198a777b946fc411e39df33dec7a2e"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 28892,
+    "path": "archive/S052-s.webp",
+    "sha256": "83196a5137c8d2ceb34a734f139c962dd323833aea420eb2b0aea4ec59224683"
+   }
+  ],
+  "dhash": "1010100100101010100101101011000101100101110010011001101111000101"
+ },
+ {
+  "key": "S053",
+  "src": "localmedia/files/e7f109f0-8b98-4f4a-aab5-d698aaa72d27.png",
+  "original": "evidence/media/curated/S053.png",
+  "original_sha": "a7fe407b10e8c5340eeea16ec1bbc581b6d2b140c01d230ef6c7e51cd9961c5a",
+  "width": 512,
+  "height": 512,
+  "bytes": 520961,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 106386,
+    "path": "archive/S053.webp",
+    "sha256": "ce789e57143120d49255fdd31d84a7f8d96839c4567e58c05ef0ab599ef9fb9f"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 30804,
+    "path": "archive/S053-s.webp",
+    "sha256": "7adb975d0cf0d9f8339701d13affc44b694106cbbc6821293e8d626d4bca2773"
+   }
+  ],
+  "dhash": "0000011100100110011001101111011111001100011001100100111011001110"
+ },
+ {
+  "key": "S054",
+  "src": "localmedia/files/667d2784-2ed5-4947-a9c3-7e300232573c.png",
+  "original": "evidence/media/curated/S054.png",
+  "original_sha": "fc8f8d0b480f9cc397c959d53493e1faab229fff1ea3146ca36e9b79841d8dd3",
+  "width": 1024,
+  "height": 512,
+  "bytes": 1042459,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 512,
+    "bytes": 185798,
+    "path": "archive/S054.webp",
+    "sha256": "021f65a321c45cfdf3081bd5930bcffc4a5dbc74bba30a2e37331f2574c48e93"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 180,
+    "bytes": 17086,
+    "path": "archive/S054-s.webp",
+    "sha256": "0fd136334618debcf7ed2778d3bcfc8ebe7fff43031078b61b351c3ade605472"
+   }
+  ],
+  "dhash": "0100011001100110010011110100011011001110110011110100111101001011"
+ },
+ {
+  "key": "S056",
+  "src": "localmedia/files/00778d99-4c95-4f45-bef8-e1f69833dab8.png",
+  "original": "evidence/media/curated/S056.png",
+  "original_sha": "4a235c2511221b5c7dc3e4a38ec69782412ee55d00e46fe097fe58aff5859199",
+  "width": 512,
+  "height": 512,
+  "bytes": 455512,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 76498,
+    "path": "archive/S056.webp",
+    "sha256": "8c1e5671dbb66f35ff76c3f6b13e9cf7d125527e09e23dfc2d3669f6b24e5e08"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 26086,
+    "path": "archive/S056-s.webp",
+    "sha256": "204d93d790c534b27648e2d890f261e7e0fbb64369ebb94f0ab60c2a5fccd714"
+   }
+  ],
+  "dhash": "1111110011100100110100011100000101110001000111000000011001000110"
+ },
+ {
+  "key": "S057",
+  "src": "localmedia/files/79606088-a22f-4afb-a9e2-a595f30c7fed.png",
+  "original": "evidence/media/curated/S057.png",
+  "original_sha": "5d3c8e332aab33426045ffb1ebdd25e5ef8d04c6db7bd69768b4649824c772c5",
+  "width": 512,
+  "height": 512,
+  "bytes": 212303,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 24028,
+    "path": "archive/S057.webp",
+    "sha256": "2b8587524d9d7ac4d99b52381712ee893b444d43077c3015fe6abd4c5c45178b"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 8966,
+    "path": "archive/S057-s.webp",
+    "sha256": "423cfa71d3585fa100115806d7431fbe8a04175af875903d10e5947a9a60beae"
+   }
+  ],
+  "dhash": "0100110010101010010101010100110001101001110011001110100011110000"
+ },
+ {
+  "key": "S060",
+  "src": "localmedia/files/e1e9552e-572a-4ac6-831b-a9ce29ee2118.png",
+  "original": "evidence/media/curated/S060.png",
+  "original_sha": "7894a153161491c6184773877681970ffd04155059b5b123f2ce063c5f178485",
+  "width": 512,
+  "height": 512,
+  "bytes": 484786,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 87072,
+    "path": "archive/S060.webp",
+    "sha256": "13a140e4c599ca5c4cd12621ce7be9b5c8f6ab18eeee5c8bd746798ea88984ff"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 31952,
+    "path": "archive/S060-s.webp",
+    "sha256": "1f899fd2d3bbf1f664bf20d3048ab0f6a475dee8f9f93dfd2d3b09e4b2697af3"
+   }
+  ],
+  "dhash": "1111001001001101000111000011110100111001001100011011110100011101"
+ },
+ {
+  "key": "S062",
+  "src": "localmedia/files/2f3e8987-9dae-4cd6-bb95-f1e4dee2bf64.png",
+  "original": "evidence/media/curated/S062.png",
+  "original_sha": "25276c5ccd3e925841e137db707f0c31ae1c6aa22c48585272112b6dd9d8b729",
+  "width": 512,
+  "height": 512,
+  "bytes": 614808,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 154554,
+    "path": "archive/S062.webp",
+    "sha256": "0cb32949105778d08e4eae2459002bbc23443c1d891f46158aa4df770c5efe56"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 59440,
+    "path": "archive/S062-s.webp",
+    "sha256": "e73ecde138c5f019916fda26124512bf857618802d3b6efe613bf7a15f5a2c73"
+   }
+  ],
+  "dhash": "1111000011101000110101001000111010001100110101001100110011110000"
+ },
+ {
+  "key": "S063",
+  "src": "localmedia/files/0e417b21-98e0-4502-97ff-2c20317652a2.png",
+  "original": "evidence/media/curated/S063.png",
+  "original_sha": "d929e58147bef574bdfd7464dc809aefd905865ab955cae94112cfa7ba79b5b2",
+  "width": 512,
+  "height": 512,
+  "bytes": 527535,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 106886,
+    "path": "archive/S063.webp",
+    "sha256": "1c3638e9151e9dab09e662d487ce3305b119889c5cf3746ea1449242e5622099"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 41170,
+    "path": "archive/S063-s.webp",
+    "sha256": "9a855e2a126c780c866ba6fdeddead5563cc0abc0793bb132dc9b24dda4753d9"
+   }
+  ],
+  "dhash": "0101001001100101111100011101101011001011001010011100001110100001"
+ },
+ {
+  "key": "S064",
+  "src": "localmedia/files/19ad95cf-dd7f-45e0-bfcf-6d51e454d487.png",
+  "original": "evidence/media/curated/S064.png",
+  "original_sha": "8d57e237d784c1ef3b6d82d79c30b19b67b7c38d49ad20c3dd204ac41e3dbe33",
+  "width": 512,
+  "height": 512,
+  "bytes": 364477,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 42166,
+    "path": "archive/S064.webp",
+    "sha256": "7bdfd6250ee0ee1e71533e5568771d4471262d44040a59113ea0ecda9235cef8"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 12738,
+    "path": "archive/S064-s.webp",
+    "sha256": "a4c2ee5417da173e31adb190a4482a49858361fd7833dac1307c649d0c998a60"
+   }
+  ],
+  "dhash": "0110110001111110011110000111100000111010001111100001111000011100"
+ },
+ {
+  "key": "S065",
+  "src": "localmedia/files/dcfe930a-8285-4e79-b62c-260950ffd24d.png",
+  "original": "evidence/media/curated/S065.png",
+  "original_sha": "a43647f8885794a1cb4c881bdb6ec9b1879ae92a14752a016343938132e34f3e",
+  "width": 512,
+  "height": 512,
+  "bytes": 581934,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 137478,
+    "path": "archive/S065.webp",
+    "sha256": "a609b2fe819edb0b660f5f57912ad3896747bf2968edb36dae237c7b39ffae68"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 49538,
+    "path": "archive/S065-s.webp",
+    "sha256": "5364f222c999074485b158c7ffe492de7e6a20bf7e771687a0ac020e30e06918"
+   }
+  ],
+  "dhash": "1110101011100010111010111110101011111011111010111111101111111010"
+ },
+ {
+  "key": "S066",
+  "src": "localmedia/files/1418eda0-3f26-4912-9e8a-20cc54f5db4d.png",
+  "original": "evidence/media/curated/S066.png",
+  "original_sha": "2f90d85e1ce5f7554bdcf7f73f81dfae0539c35c1428759abb835dd449d07404",
+  "width": 512,
+  "height": 512,
+  "bytes": 572134,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 110482,
+    "path": "archive/S066.webp",
+    "sha256": "97dc698978cb7d401bca57d1620678de4c13056a451deecbdac81d9352dc9802"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 35892,
+    "path": "archive/S066-s.webp",
+    "sha256": "5dd0478f8c37226e7c59f9364eea615bbd47dae0ba7ccbe09216d7fe39a6b70e"
+   }
+  ],
+  "dhash": "0000111101001111001111100011110000011101000110010001101100010111"
+ },
+ {
+  "key": "S068",
+  "src": "localmedia/files/73ba1640-a702-4b51-9ed8-e65a9c9492ff.png",
+  "original": "evidence/media/curated/S068.png",
+  "original_sha": "0503b51bc1548f2e8450aa676bcd3ec22725e9b70352c0d302adf5047675b796",
+  "width": 512,
+  "height": 512,
+  "bytes": 564379,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 127214,
+    "path": "archive/S068.webp",
+    "sha256": "3e107cdd359826ef5a6f9a695249812c70701bdc96e8b43a5094dfd200284790"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 50600,
+    "path": "archive/S068-s.webp",
+    "sha256": "9a6205b639c46b409c189276c1ca572953126cd621eb93857ba2761a19d0951b"
+   }
+  ],
+  "dhash": "0001111010111000101010101001001001010000110101000001110000011110"
+ },
+ {
+  "key": "S069",
+  "src": "localmedia/files/54d7b005-1b90-4eb0-a6d5-01214991a256.png",
+  "original": "evidence/media/curated/S069.png",
+  "original_sha": "6f39160977d55a22420ba421d7f96d46bb912cc24c8ffe690962e5839e621502",
+  "width": 512,
+  "height": 512,
+  "bytes": 510364,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 109268,
+    "path": "archive/S069.webp",
+    "sha256": "b9045e4a92fde893767ea0dd7cb7a1f06888323bcf335f0168c41c7584150369"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 42652,
+    "path": "archive/S069-s.webp",
+    "sha256": "1bb3ea3c5dda8278fe092fbad5e77edb2e77908375e6fe58aac2578783fc9fd0"
+   }
+  ],
+  "dhash": "1000110001101001100011010100101001100001110011011000111111001011"
+ },
+ {
+  "key": "S071",
+  "src": "localmedia/files/6cde9195-de7e-4c79-85ce-8793b8a52a88.png",
+  "original": "evidence/media/curated/S071.png",
+  "original_sha": "0e100aac14b0d1ab1651d7361d33e2c9804025ee1840806d54f23563c242922e",
+  "width": 512,
+  "height": 512,
+  "bytes": 362212,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 39868,
+    "path": "archive/S071.webp",
+    "sha256": "cddf669157aaaef56278350f8813ad75d5c4948a79ed0f9c411f68c2271e4297"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 11200,
+    "path": "archive/S071-s.webp",
+    "sha256": "d57573a483893b269d5fe2fbbff1d1d61013431f00dc290a7bba1735bb114717"
+   }
+  ],
+  "dhash": "1110000011000010000001100111011001000011011111110110010011000100"
+ },
+ {
+  "key": "S073",
+  "src": "localmedia/files/0411c22b-fa9a-48ca-befc-bcadd178a394.png",
+  "original": "evidence/media/curated/S073.png",
+  "original_sha": "37f741f0835a65418680bf3caa6f264a0d7bfa6002f35968cfe2be5b4f311630",
+  "width": 512,
+  "height": 512,
+  "bytes": 504891,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 91596,
+    "path": "archive/S073.webp",
+    "sha256": "03927a2df06cd75972c7376559859513751a3e24badb83fc40d71af3b655597f"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 30038,
+    "path": "archive/S073-s.webp",
+    "sha256": "5477c50283ce1e1b6b49b7ce3945fcf25e185bca8dca7c949a8393d72d61f3b2"
+   }
+  ],
+  "dhash": "0011010000100100011001000110010011100100111001010000111100000111"
+ },
+ {
+  "key": "S074",
+  "src": "localmedia/files/23547e9b-4526-433b-aedf-5a6f43b4625b.png",
+  "original": "evidence/media/curated/S074.png",
+  "original_sha": "9afe72559b358438779c4c182e77419002d7cf86c9e6f0bf7816b4008d01afac",
+  "width": 512,
+  "height": 512,
+  "bytes": 479154,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 85908,
+    "path": "archive/S074.webp",
+    "sha256": "f83b6645374c699010dbd6d304fb5ae9cfba031ff902a1553ea76c31269bea79"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 32440,
+    "path": "archive/S074-s.webp",
+    "sha256": "20d0666ec152203ad09c69b5385ade280467292b16ac26cc14646f2f04965d91"
+   }
+  ],
+  "dhash": "0100110101101001001100110111000101001010100011110010111100101111"
+ },
+ {
+  "key": "S076",
+  "src": "localmedia/files/e8ee6e26-434e-4cfe-881e-875b0dd4d546.png",
+  "original": "evidence/media/curated/S076.png",
+  "original_sha": "5979d567e49128f87c9e82a4f790d8595d528c1f02b70a17576fd1f9e3a4202b",
+  "width": 512,
+  "height": 512,
+  "bytes": 521519,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 93242,
+    "path": "archive/S076.webp",
+    "sha256": "eccb6c3a6c244442f0efcdc751915e0c6df08d7a92f924fa0bfd940a9256908f"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 27150,
+    "path": "archive/S076-s.webp",
+    "sha256": "bddd92e66056cca02fef6fd03559284e2697705fb2ae7bd270ec21a7b446c2de"
+   }
+  ],
+  "dhash": "0000000000011000000111000001110000001000000110100100101000000010"
+ },
+ {
+  "key": "S078",
+  "src": "localmedia/files/32718cbe-918a-47a8-8254-21561add6ed1.png",
+  "original": "evidence/media/curated/S078.png",
+  "original_sha": "96ed3d180e4dc06147d56dd2e16438e7b910f25880abd46b6596bc81c761a83e",
+  "width": 768,
+  "height": 512,
+  "bytes": 586419,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 768,
+    "height": 512,
+    "bytes": 81722,
+    "path": "archive/S078.webp",
+    "sha256": "45d71a2e293afe20947c8aa9be91fc54ed2779061478637cebd3aeac55f2b787"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 240,
+    "bytes": 12102,
+    "path": "archive/S078-s.webp",
+    "sha256": "d3221a138d03ce42c1b38809b021fb9abac37f2341f48c05db1122a275bde374"
+   }
+  ],
+  "dhash": "0110110001001100000011000000100000110111100110100100001101111001"
+ },
+ {
+  "key": "S081",
+  "src": "localmedia/files/c196facd-81be-4997-8c89-8830fc998f2f.png",
+  "original": "evidence/media/curated/S081.png",
+  "original_sha": "5c1988af0edebc9c18fe919fb15e3410a8f791387e9237bcfd8f30fc990677e9",
+  "width": 512,
+  "height": 512,
+  "bytes": 306561,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 24500,
+    "path": "archive/S081.webp",
+    "sha256": "4efdfd47f9306bd1681189b0855ac8ecdfdc46a3b208763feb12f194800a3d19"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 5586,
+    "path": "archive/S081-s.webp",
+    "sha256": "0f1cca29d12d50d8f9bcf78bd8f1583a4e18c3ac95dc476003b12daf6a2ce680"
+   }
+  ],
+  "dhash": "0010011101100111011001110110011101100111000011101001000111000111"
+ },
+ {
+  "key": "S083",
+  "src": "localmedia/files/12fce37f-9f33-428b-8bab-2510fd140eef.png",
+  "original": "evidence/media/curated/S083.png",
+  "original_sha": "e458cab97cc74f84f7b238abd310d1d939ba02b20b215a93b063321f5f5d9545",
+  "width": 512,
+  "height": 512,
+  "bytes": 388249,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 58018,
+    "path": "archive/S083.webp",
+    "sha256": "a742cf2539c13bade755b2630118f27a0a3c794bd3ebec03d078644b23b1ce62"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 12436,
+    "path": "archive/S083-s.webp",
+    "sha256": "617ad861ae811368ec28b6f26bb04d958c22d04e0235afffe60666b262545524"
+   }
+  ],
+  "dhash": "0111011111110000111000001001010010011001100000011100000011110000"
+ },
+ {
+  "key": "S084",
+  "src": "localmedia/files/c4989daa-5b95-4219-a73e-974c1813abde.png",
+  "original": "evidence/media/curated/S084.png",
+  "original_sha": "338dda61258a59bb47a81712087b92fa23e084532f07ec449b96b2e252f37ea9",
+  "width": 512,
+  "height": 512,
+  "bytes": 376249,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 46802,
+    "path": "archive/S084.webp",
+    "sha256": "332179daec18594eb5dacbfbe521a47920c7d81126595758bad1118c565e38bb"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 9924,
+    "path": "archive/S084-s.webp",
+    "sha256": "6d80e8f36544027bb16e8d0e55b34170f1625c080034e698f814243f938eccb7"
+   }
+  ],
+  "dhash": "0000010000001000000000000010100001101000011000100100000110000010"
+ },
+ {
+  "key": "S085",
+  "src": "localmedia/files/b016cb21-7537-44a5-8899-467e3f6ddd37.png",
+  "original": "evidence/media/curated/S085.png",
+  "original_sha": "244f2a52364e085570e411b9ed7e99146c7590e04bca208fc52d40c9f143892d",
+  "width": 512,
+  "height": 512,
+  "bytes": 476355,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 83380,
+    "path": "archive/S085.webp",
+    "sha256": "38ebbe1d8bed76a7f4e21897924d39981894bff904180510a6d92eebea2cb4e5"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 26454,
+    "path": "archive/S085-s.webp",
+    "sha256": "1ddac9a8c537ad9452d9fd121d0568599a745198df0a76ea34ca07f7e0f2d500"
+   }
+  ],
+  "dhash": "1001000010000000111110001111011011111101101110110110111101101111"
+ },
+ {
+  "key": "S086",
+  "src": "localmedia/files/4f95b2ce-2731-4516-a963-249ccd8768b3.png",
+  "original": "evidence/media/curated/S086.png",
+  "original_sha": "f2a26fb5a5c8e5518c02606233f6e7afffccbb43a615c545016958664979f27e",
+  "width": 512,
+  "height": 512,
+  "bytes": 354443,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 49490,
+    "path": "archive/S086.webp",
+    "sha256": "04b205c68dd845424a23d47f7c1590b844b5fefb8f88570fd4116a8e087d6a1a"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 16256,
+    "path": "archive/S086-s.webp",
+    "sha256": "47fc3f354b940ee5b1a5b2703855693d123bc55b4ed7bc2e7faee6383b44aa72"
+   }
+  ],
+  "dhash": "1010110010001101111010011110100111000101110001110100000101011001"
+ },
+ {
+  "key": "S088",
+  "src": "localmedia/files/ed30ea44-4c9e-4fc0-a796-7c6d5db0973e.png",
+  "original": "evidence/media/curated/S088.png",
+  "original_sha": "4bae9678ee8c616b7faf24b5fa135a56d029a6a264a70f7f7859020aecc2389c",
+  "width": 512,
+  "height": 512,
+  "bytes": 428157,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 69384,
+    "path": "archive/S088.webp",
+    "sha256": "a5521a96dda40e0ff783de3a6ddae360a96c3092795d57e81485e330f8c05b64"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 23428,
+    "path": "archive/S088-s.webp",
+    "sha256": "90c37b8c4b4dbccf3afe622af1b10fdc4b1ede9f2bc4ceea148cac787e78a2f8"
+   }
+  ],
+  "dhash": "0000011000000100101001101010011000100100001000010110001011000111"
+ },
+ {
+  "key": "S090",
+  "src": "localmedia/files/7db2efc0-ebde-4c0c-93cd-a35d2a36098b.png",
+  "original": "evidence/media/curated/S090.png",
+  "original_sha": "c18a364ba5e05fbc8239fcfd7a9d0696fc32cbff42eabef9845598ad81652bad",
+  "width": 768,
+  "height": 768,
+  "bytes": 845789,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 768,
+    "height": 768,
+    "bytes": 115048,
+    "path": "archive/S090.webp",
+    "sha256": "aeea3a6eed542dfd8829921f801744bf958c6cbeb99641e221df6c07e7c62d16"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 14446,
+    "path": "archive/S090-s.webp",
+    "sha256": "c662d025a2268903abf7566e267af3b57e18802249ad56ef9caf733b6cf5fd29"
+   }
+  ],
+  "dhash": "0001000000011101100011110001111100011111110111111100001101000001"
+ },
+ {
+  "key": "S091",
+  "src": "localmedia/files/e4785d1f-5a8c-409d-9f4f-4447bc6a9849.png",
+  "original": "evidence/media/curated/S091.png",
+  "original_sha": "97399926736ceb7335023579020b22d6ef72d17e6c23f72dca1ba0af2af24647",
+  "width": 512,
+  "height": 512,
+  "bytes": 579107,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 129922,
+    "path": "archive/S091.webp",
+    "sha256": "5cbfd51cf4b969a74afb1ef4bce2e11f6a0f168f0e7018189c5e3bf1b3c68c65"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 43336,
+    "path": "archive/S091-s.webp",
+    "sha256": "92dcdeda31f853f70400cc46c3bbc644b40f3c5f84a95941d809c76416bba5ff"
+   }
+  ],
+  "dhash": "0110011001000110011000100110100100100110010001100101011001110110"
+ },
+ {
+  "key": "S092",
+  "src": "localmedia/files/007d8b3d-18a2-44fc-a3e2-df88374014d6.png",
+  "original": "evidence/media/curated/S092.png",
+  "original_sha": "84d4af0ea979ff1206442a66aecb28fefb72f66edb3237de8c540b7238e61714",
+  "width": 512,
+  "height": 512,
+  "bytes": 484778,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 89702,
+    "path": "archive/S092.webp",
+    "sha256": "1d60d3f284880a93c2391652dd37c13def30aa30b632b8829042cf9fe764b401"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 30744,
+    "path": "archive/S092-s.webp",
+    "sha256": "c6afffac39394fb05f9ec5864c599b80bbf09aad1f495f353ca790affe350f84"
+   }
+  ],
+  "dhash": "0001101000001101001111000011010001010001000101110001011001001100"
+ },
+ {
+  "key": "S094",
+  "src": "localmedia/files/94cc6d04-3d90-4190-af86-359dcb713d43.png",
+  "original": "evidence/media/curated/S094.png",
+  "original_sha": "9b25b4446017a244c9b3495b172b2f0e93cd7dd6f52db286ab8e2bb78b692eb9",
+  "width": 512,
+  "height": 512,
+  "bytes": 591209,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 134234,
+    "path": "archive/S094.webp",
+    "sha256": "5dd1a0dbe92428e02a02a18834857d040b88e62bc90ea70dd98b8eb3c1152543"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 48172,
+    "path": "archive/S094-s.webp",
+    "sha256": "da202f6aa869b76ebd65edb6bbce8cf91c7d22c663725fc4d32933cf6ec6c74b"
+   }
+  ],
+  "dhash": "0001101101001011001100010001010100000101000111010001101100111111"
+ },
+ {
+  "key": "S095",
+  "src": "localmedia/files/f02d43a1-ebbf-472e-9883-b96a5135e6da.png",
+  "original": "evidence/media/curated/S095.png",
+  "original_sha": "84ef167117ea1b89de3cb0b342da43ff6e9b3b82430ed6736bfca66ddf730087",
+  "width": 1280,
+  "height": 512,
+  "bytes": 1608543,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1280,
+    "height": 512,
+    "bytes": 376688,
+    "path": "archive/S095.webp",
+    "sha256": "e1b9628d4c6d9da3264171d935fc183d0525e0bc5e93426e7c2dda742eeb1014"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 144,
+    "bytes": 19966,
+    "path": "archive/S095-s.webp",
+    "sha256": "2938fb6bf569f93d9f64ad9826dca8191b25494d73cc8d93d95228be8cbd3fa4"
+   }
+  ],
+  "dhash": "1100110000101000101000000010011011001011010001000000101001010110"
+ },
+ {
+  "key": "S096",
+  "src": "localmedia/files/f28b2d6c-290a-4b2b-942f-d0e5949b3cf1.png",
+  "original": "evidence/media/curated/S096.png",
+  "original_sha": "65e16c24a70704464bf0912334aa128924536de8c563bd182dc94461418eff17",
+  "width": 512,
+  "height": 512,
+  "bytes": 293551,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 30868,
+    "path": "archive/S096.webp",
+    "sha256": "2a92039563051dc4c549da529d92a8bcf11b22567cd018be4cee6ba7ba87a74c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 10038,
+    "path": "archive/S096-s.webp",
+    "sha256": "7a67b2445aa30d44a02580a4bff5c662683d23547bfa8e6b2d0af13aee5754e5"
+   }
+  ],
+  "dhash": "0000000000100000000110100000100000001000000110100000000000000000"
+ },
+ {
+  "key": "S097",
+  "src": "localmedia/files/55750956-46bc-4512-bbd1-b4f4b95f30e7.png",
+  "original": "evidence/media/curated/S097.png",
+  "original_sha": "c528b01ba40b93df80de13b1a3cad21c29869dfde1b15c5d0e6b54f050342230",
+  "width": 768,
+  "height": 1344,
+  "bytes": 2692640,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 768,
+    "height": 1344,
+    "bytes": 743226,
+    "path": "archive/S097.webp",
+    "sha256": "a09ad88ec3f493fc7b2cde716964a0e8b1a9d6df9a200afb43788c5f186390e7"
+   },
+   {
+    "role": "card",
+    "width": 206,
+    "height": 360,
+    "bytes": 36226,
+    "path": "archive/S097-s.webp",
+    "sha256": "7d1b30772d782ac736081baedba2b7aa10320e5d69b1fff0657a1a20b9347eba"
+   }
+  ],
+  "dhash": "0000011010100010100110000001100010101000111010001101111010111000"
+ },
+ {
+  "key": "S099",
+  "src": "localmedia/files/2bea803c-7d98-448b-8920-a9f46de4ae9c.png",
+  "original": "evidence/media/curated/S099.png",
+  "original_sha": "7330cc027a907278d5fab077857f766ffa0debb43ea4a3af38580b16d042c43c",
+  "width": 1024,
+  "height": 512,
+  "bytes": 1186384,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 512,
+    "bytes": 261138,
+    "path": "archive/S099.webp",
+    "sha256": "dde69c15bfa2b2eb9dba8187c79dbcf7cd325c65f963e417a34e0b4cdc0d5ed4"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 180,
+    "bytes": 22340,
+    "path": "archive/S099-s.webp",
+    "sha256": "3f9e62e140236173f24272c1d343b2e9c30a10ae586f83b30a2147ba89c8ed42"
+   }
+  ],
+  "dhash": "0110101111100011011100010101010001000110101100111111100101101011"
+ },
+ {
+  "key": "S100",
+  "src": "localmedia/files/c427dc67-b8b4-43e0-ac20-c6ce68b10e01.png",
+  "original": "evidence/media/curated/S100.png",
+  "original_sha": "f377cc83b56a254d517b4c0744218ca99c7d2a9d3b3bea913e438f238ef56f61",
+  "width": 512,
+  "height": 512,
+  "bytes": 479412,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 80960,
+    "path": "archive/S100.webp",
+    "sha256": "7e7683e2d38e33146133582a7b2c18e4e49030f44a109d67a849c27419737dd1"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 23396,
+    "path": "archive/S100-s.webp",
+    "sha256": "d5558416d5692f5f543c9c13d004cef04936e031be4bdf5d38bf541d22ede9a6"
+   }
+  ],
+  "dhash": "0000111100000111000100100011001100110011001100110011001101111011"
+ },
+ {
+  "key": "S101",
+  "src": "localmedia/files/2abb66a4-cecb-4ce3-b0ce-9e8f8ef5c5b4.png",
+  "original": "evidence/media/curated/S101.png",
+  "original_sha": "8f8daf410c2f982e42144fc0a6dc4a9f261dbdad6eb878eb3539c5ea6e746e4a",
+  "width": 1088,
+  "height": 640,
+  "bytes": 1337638,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1088,
+    "height": 640,
+    "bytes": 262170,
+    "path": "archive/S101.webp",
+    "sha256": "03839f213cc8232937190553753af20ecc44fbb139cd9e7cb7ee83ab79fb8a66"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 212,
+    "bytes": 19570,
+    "path": "archive/S101-s.webp",
+    "sha256": "94e3efffc6dff8b53f5942b11533ac6dc5b556d6e9c2b3ac229f7deecc123382"
+   }
+  ],
+  "dhash": "1110000010011100101001000001011001010010011100101100101110001101"
+ },
+ {
+  "key": "S102",
+  "src": "localmedia/files/90b718bf-5ff9-4ec2-9002-8c0047f36c90.png",
+  "original": "evidence/media/curated/S102.png",
+  "original_sha": "33674c58d74eadf40eeb4a3ac66f378acab59ce958a4792d8d7464606ab55e39",
+  "width": 512,
+  "height": 512,
+  "bytes": 453579,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 69494,
+    "path": "archive/S102.webp",
+    "sha256": "05aefbb31a00f26675a1396561d3555317050e12328826d7cfedf352b13f294b"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 14834,
+    "path": "archive/S102-s.webp",
+    "sha256": "401fe21c69bfd8d8dab2dca497d01c1c4f0692786df73b270384fb685e33031b"
+   }
+  ],
+  "dhash": "0000000000000000000011000000000000000001000111100100110101111111"
+ },
+ {
+  "key": "S103",
+  "src": "localmedia/files/cc1a574a-2623-499e-aa53-12fbd4011fe4.png",
+  "original": "evidence/media/curated/S103.png",
+  "original_sha": "626daa13201b8609a9c0a6a825efa8bcab04ca6cab1ae06035877c6d0d4ad9d2",
+  "width": 512,
+  "height": 512,
+  "bytes": 505508,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 96304,
+    "path": "archive/S103.webp",
+    "sha256": "ae17589b315a19d27804b6cc8bdfad2f3fbf61544a3638d4bf2f195c07e4eefa"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 27610,
+    "path": "archive/S103-s.webp",
+    "sha256": "bebfc080d25f488fa2830aed0f8901f4d46d488c88fef2c7bb1fcadd8af71846"
+   }
+  ],
+  "dhash": "0000000110000001000011100001101010111011011001100100111001011010"
+ },
+ {
+  "key": "S104",
+  "src": "localmedia/files/7df357d1-3f91-4d18-9bfc-1bd7cae418ce.png",
+  "original": "evidence/media/curated/S104.png",
+  "original_sha": "4cbc58997fa8e4c050aaa8a4b07abc6ad899cc3db9ec53a1a027fcf940fdc2dd",
+  "width": 512,
+  "height": 512,
+  "bytes": 534119,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 98456,
+    "path": "archive/S104.webp",
+    "sha256": "fc9af084a564b091db16c90803e36e0c080db2e71fbb50d69904144c016804df"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 27428,
+    "path": "archive/S104-s.webp",
+    "sha256": "9a86a023c13286c81c4fd6b033bc09414d8a7794fcf9524e30542c5561ce54aa"
+   }
+  ],
+  "dhash": "0110100101100101011010010100110110101101010101010101000111010101"
+ },
+ {
+  "key": "S105",
+  "src": "localmedia/files/62695fea-36fd-4700-9407-ddacefcb4463.png",
+  "original": "evidence/media/curated/S105.png",
+  "original_sha": "d41537841fb3df6cbbccfa344971462b0c1acceb098b65cde108b77c5bea2c01",
+  "width": 1024,
+  "height": 768,
+  "bytes": 1631876,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 768,
+    "bytes": 359646,
+    "path": "archive/S105.webp",
+    "sha256": "8b9e10effb610079cb734f7a2c55c01f6ad7ec6fafe9182c674252932c958bb8"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 270,
+    "bytes": 35514,
+    "path": "archive/S105-s.webp",
+    "sha256": "3d757255561494014cf51aa23931f36fcdac3838ed434a9d55025da3a9169f49"
+   }
+  ],
+  "dhash": "0011001100110011001100110001001100011011010000110101001101011011"
+ },
+ {
+  "key": "S107",
+  "src": "localmedia/files/80ef7808-33f8-4036-aa53-b67c352dbce1.png",
+  "original": "evidence/media/curated/S107.png",
+  "original_sha": "60ca1920c1c19f68451ab391d498bbf39d92995cfa7127bbe414423671bfc368",
+  "width": 512,
+  "height": 512,
+  "bytes": 503558,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 100012,
+    "path": "archive/S107.webp",
+    "sha256": "db10a58d88ab5851c127e007ab700801079169cc49342ec6abeea48cb76c1d61"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 32530,
+    "path": "archive/S107-s.webp",
+    "sha256": "9ea69d7931d3cd55ee8b003f240bfc9da289b3c12acb89cc7b5b18e64a15a446"
+   }
+  ],
+  "dhash": "0111010101110100001100001001000000110010010011000001011000101111"
+ },
+ {
+  "key": "S108",
+  "src": "localmedia/files/bdedbdca-f235-4066-a222-d8432987545b.png",
+  "original": "evidence/media/curated/S108.png",
+  "original_sha": "36971cf7adbf84b3b1f93fccfd5eb7ab97141567ce6811f8feffac3ea5f90d68",
+  "width": 1024,
+  "height": 512,
+  "bytes": 1096061,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 512,
+    "bytes": 225168,
+    "path": "archive/S108.webp",
+    "sha256": "e6af29aedda7160487f6e0f24177ed8a112bd6aaaa997ea6a2d3560022c9763d"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 180,
+    "bytes": 20158,
+    "path": "archive/S108-s.webp",
+    "sha256": "beafd9414c7fe6503658592f48c1cb76e7c8b373a1290ad192085b39117e1c76"
+   }
+  ],
+  "dhash": "0001111100011111100110111001011110011001000111011101110111011111"
+ },
+ {
+  "key": "S109",
+  "src": "localmedia/files/087ee548-ae56-4c97-bb66-c338ffa57743.png",
+  "original": "evidence/media/curated/S109.png",
+  "original_sha": "2f3c0eb492cc5a58eb75a7216d56c6c73ce8dac8342ea05af31608fba291b3df",
+  "width": 2048,
+  "height": 512,
+  "bytes": 2267696,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1400,
+    "height": 350,
+    "bytes": 228018,
+    "path": "archive/S109.webp",
+    "sha256": "6769c192fa7d8c651232a799278f67c89eb0be882b17646a859957277f5c0785"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 90,
+    "bytes": 10216,
+    "path": "archive/S109-s.webp",
+    "sha256": "1d7bc439d23882cdbc2c0a65b5c4f29081aee3ab9d3cf557b0d51484693c491e"
+   }
+  ],
+  "dhash": "1011001010110100101010001110000010110010100100101011101011110011"
+ },
+ {
+  "key": "S110",
+  "src": "localmedia/files/5936a39c-af19-43b5-9222-361d2979ca58.png",
+  "original": "evidence/media/curated/S110.png",
+  "original_sha": "171db69e282bfeaf8d8bfde1f7c215a29f5319f082097fc48034562d0662317b",
+  "width": 512,
+  "height": 512,
+  "bytes": 549471,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 122214,
+    "path": "archive/S110.webp",
+    "sha256": "e548392e35579f98ac37bae638c7bc6db8f22bd8ddf0f0b785bf503e1f4e24fc"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 39466,
+    "path": "archive/S110-s.webp",
+    "sha256": "b5a28adc86c942befe62f3465cdc047785b44405c0a6753f38df4f4fbb9163e5"
+   }
+  ],
+  "dhash": "0110000101100001011001100011010010110010100110111101100001100001"
+ },
+ {
+  "key": "S111",
+  "src": "localmedia/files/3378ea8d-3eed-428d-8b90-e8cf20986dec.png",
+  "original": "evidence/media/curated/S111.png",
+  "original_sha": "91fb31aae934ff585822659b7acfc0ba83a44d278d842c9573542a3c1b54ac35",
+  "width": 512,
+  "height": 512,
+  "bytes": 415682,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 59252,
+    "path": "archive/S111.webp",
+    "sha256": "18602e4cdc8aa0ef7bac4f63d6163a6c84c01ff7e578086ec2f2333c6d7ab7c7"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 11850,
+    "path": "archive/S111-s.webp",
+    "sha256": "af5d379548f233eea8b51b07e2a8b847c845d5dd3da2d246e8c48112aa1499c2"
+   }
+  ],
+  "dhash": "1111001111100001111011011110011011100011111001111110011111110111"
+ },
+ {
+  "key": "S112",
+  "src": "localmedia/files/9b51a6a1-b9a1-433e-80b7-9445a0dd364a.png",
+  "original": "evidence/media/curated/S112.png",
+  "original_sha": "eec6f0c8df65fef4fe416280aa5012aa34dbe72d4c129b33fbf677941aade492",
+  "width": 512,
+  "height": 512,
+  "bytes": 388662,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 47342,
+    "path": "archive/S112.webp",
+    "sha256": "eca5d45704b8a2b1e190a28a7d1e6fc1cf720d9939c2018d2eb666fc3d23d962"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 8756,
+    "path": "archive/S112-s.webp",
+    "sha256": "55fb6f5fe4a012a102f7cb68c3bf1fcdf7c3941f2753496e706493a3d10dc041"
+   }
+  ],
+  "dhash": "1001101110110011101001111010001110100111100111011100100010100000"
+ },
+ {
+  "key": "S113",
+  "src": "localmedia/files/e5a6c21a-8084-4fff-b790-c7bc5dd1ca2e.png",
+  "original": "evidence/media/curated/S113.png",
+  "original_sha": "fd7429dbd8f4e7ed2212976ad0e21b94ba9af0fb108ce387e3df4a1ecc945d8b",
+  "width": 512,
+  "height": 512,
+  "bytes": 398944,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 85456,
+    "path": "archive/S113.webp",
+    "sha256": "40a2e903772a1e4a3c5b74f9171955a3a1457bef6725b971f73d81177e72e25b"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 34120,
+    "path": "archive/S113-s.webp",
+    "sha256": "8df453750507ef23e4c0c8b43ae2564c0a878dc714555edf6e60ce7c73259e02"
+   }
+  ],
+  "dhash": "1110100011010000101000101010001010110010101010101100010011110000"
+ },
+ {
+  "key": "S116",
+  "src": "localmedia/files/1b29c116-2cf6-4fea-88d8-bec22b05011c.png",
+  "original": "evidence/media/curated/S116.png",
+  "original_sha": "60c7b6d603b133cd17613e8e967a1965f8c8ad378a9f34b2b18cc098e382a2ec",
+  "width": 512,
+  "height": 512,
+  "bytes": 537384,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 102636,
+    "path": "archive/S116.webp",
+    "sha256": "1c52d82fa505e2404fac3f9bd5a35c63464b66d23c6ccec6d1caec3a13493ca9"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 27758,
+    "path": "archive/S116-s.webp",
+    "sha256": "07e05637d709bfabca2cfca3133c1ceb5c0f567ca0a805e857e639cc458bd38e"
+   }
+  ],
+  "dhash": "0111100001110001001100010000000100111001100110010000000000000111"
+ },
+ {
+  "key": "S117",
+  "src": "localmedia/files/f855df6e-3b94-4c91-a53f-648c4b699545.png",
+  "original": "evidence/media/curated/S117.png",
+  "original_sha": "9dbee9fa90d44d8e7e10d5340427ec12ef0dfb2ae0d313311ed9ec36fb1e2a2c",
+  "width": 1024,
+  "height": 512,
+  "bytes": 857032,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 512,
+    "bytes": 141860,
+    "path": "archive/S117.webp",
+    "sha256": "49440e7af198003c339eeb8a2f0c2efb9a127500a021df1da25daaeac901a191"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 180,
+    "bytes": 10320,
+    "path": "archive/S117-s.webp",
+    "sha256": "584474d2495a62bd0d87f4872e808548054df1dd280ae4f2a061dcbe773c407b"
+   }
+  ],
+  "dhash": "0101101100011011010100010101010100110101010000110100011001001100"
+ },
+ {
+  "key": "S118",
+  "src": "localmedia/files/07421400-a7a9-453d-9be1-15c4ce51d984.png",
+  "original": "evidence/media/curated/S118.png",
+  "original_sha": "21e93fab06e81f857554a0a956763e7b08636fe8b66a4e892f9103469b5f9f25",
+  "width": 512,
+  "height": 512,
+  "bytes": 334973,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 46632,
+    "path": "archive/S118.webp",
+    "sha256": "a7700305c7e0d31a9bcc09c53455c74275d74b609845221fe6c26b2218115b8a"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 17598,
+    "path": "archive/S118-s.webp",
+    "sha256": "87016f6600b53244d45f556fe4e0dc0018a6ac82d7ca5d1a9a1a218d9f2f8016"
+   }
+  ],
+  "dhash": "0111000011011000100101101001100010011110110011111110001010110110"
+ },
+ {
+  "key": "S120",
+  "src": "localmedia/files/b40ebe04-141e-47b2-91ad-021cb02bff88.png",
+  "original": "evidence/media/curated/S120.png",
+  "original_sha": "4f7b44b6407a90b696f9b1da7b3acf6283c9d86969fe5f2f4056f34abe5d5058",
+  "width": 512,
+  "height": 512,
+  "bytes": 378792,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 41720,
+    "path": "archive/S120.webp",
+    "sha256": "9df4a1cc0974aafe2650c86631b1be90eb8571959f540bcc7cf6a2545edf0b3c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 5926,
+    "path": "archive/S120-s.webp",
+    "sha256": "f791c35bd2452b9aaa25905b38e2cd52f3e69a6f38fb6987c2f58e4e4fe411d0"
+   }
+  ],
+  "dhash": "0001001101110001111001001110100011101000111000000000000000001000"
+ },
+ {
+  "key": "S121",
+  "src": "localmedia/files/738f258a-d0f4-451c-9542-4104cbb4fe78.png",
+  "original": "evidence/media/curated/S121.png",
+  "original_sha": "04b3b840082e2d9b7c0d580f1458995045d4b430f512b2007b0c675ac7698578",
+  "width": 512,
+  "height": 512,
+  "bytes": 506971,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 82568,
+    "path": "archive/S121.webp",
+    "sha256": "f47c39c9306de959eea2faf02bf19f194f62bfc41ba14f8d69d4aca60af276aa"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 17626,
+    "path": "archive/S121-s.webp",
+    "sha256": "e141911eb7cfe21d7224ac9213dba978472b21550be7cc4babce0b847ef00c87"
+   }
+  ],
+  "dhash": "1101101100101101001010100110001001101010001011101011100111001101"
+ },
+ {
+  "key": "S123",
+  "src": "localmedia/files/b15fc77c-15c6-4a12-8ce0-38e76b299506.png",
+  "original": "evidence/media/curated/S123.png",
+  "original_sha": "5ab8ef9d9608b13ebd2d17a2d3d9a85ba11bf21aa693d2d3b3a67327e7a17fbd",
+  "width": 512,
+  "height": 512,
+  "bytes": 323332,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 31240,
+    "path": "archive/S123.webp",
+    "sha256": "c52b547a7fc3a883bd44585702b0094ffffeb607b5061fdd42f6f4b4fd30a7ef"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 8972,
+    "path": "archive/S123-s.webp",
+    "sha256": "0e233f5188c616fd7c828d173b278273339b72fdce75803e799471054c1ca1b8"
+   }
+  ],
+  "dhash": "0001111100110111001111010010111101100011001110000011000000110111"
+ },
+ {
+  "key": "S125",
+  "src": "localmedia/files/4d5d41ff-c4cd-4ef4-b1d4-b07117c93d6d.png",
+  "original": "evidence/media/curated/S125.png",
+  "original_sha": "9445c4aafd89a9fdf7638e85c8efbf6f74ac3c114e0fab8dd4ffe102aa00b4e0",
+  "width": 512,
+  "height": 512,
+  "bytes": 463223,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 79620,
+    "path": "archive/S125.webp",
+    "sha256": "7382e2255ad13b5afd85b0ec5aba66932fa7bef9e9d6cc5a20716bd84b83ca0c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 23386,
+    "path": "archive/S125-s.webp",
+    "sha256": "111fa5aa036ccd1d38eefab887152f4d951be165c5c56d470954f796f433b380"
+   }
+  ],
+  "dhash": "1000010101011010100101010101001010000000001100000001010000010011"
+ },
+ {
+  "key": "S126",
+  "src": "localmedia/files/88e21b02-cadc-4842-bd4c-d48048861b65.png",
+  "original": "evidence/media/curated/S126.png",
+  "original_sha": "75fc66c039a7e9ba9cc5c9e8cf701e45d810a20472159f8f4d74c5844a882489",
+  "width": 768,
+  "height": 512,
+  "bytes": 977352,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 768,
+    "height": 512,
+    "bytes": 240678,
+    "path": "archive/S126.webp",
+    "sha256": "230492184dfff5d1c116a14160690da21b295276780bc1f964b3a9b4c5f2ff0c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 240,
+    "bytes": 43366,
+    "path": "archive/S126-s.webp",
+    "sha256": "6cd6a392b14acb247d306ec6500f6d1efe314bc36a74f2c0e364579e52128e94"
+   }
+  ],
+  "dhash": "0110010001100110101010011001010001001010001001001011000101001110"
+ },
+ {
+  "key": "S131",
+  "src": "localmedia/files/5afb903e-9393-4450-965f-58156ee59f76.png",
+  "original": "evidence/media/curated/S131.png",
+  "original_sha": "e33155d1b59ac086ee92e25841598a09d2a579c3cf1cc4f86436ed3a272912e2",
+  "width": 512,
+  "height": 512,
+  "bytes": 492177,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 94158,
+    "path": "archive/S131.webp",
+    "sha256": "1105fdb818434d6abbb33090f002ce6b7580d3e306bae420937d358eec322c84"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 30372,
+    "path": "archive/S131-s.webp",
+    "sha256": "581ef66d5eddfef948c0e83a89ac81209a9bf6398fa9a7253a42be84732fd89b"
+   }
+  ],
+  "dhash": "0000001101110001110000001000010010000000100000001100000111100001"
+ },
+ {
+  "key": "S132",
+  "src": "localmedia/files/fa6f3c96-cabb-4169-95dd-6df36647a95d.png",
+  "original": "evidence/media/curated/S132.png",
+  "original_sha": "7289991307b57804275b0a88beca72141893a606c6141449016da38244d405aa",
+  "width": 704,
+  "height": 704,
+  "bytes": 1008031,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 704,
+    "height": 704,
+    "bytes": 188688,
+    "path": "archive/S132.webp",
+    "sha256": "f7b37f196704761467be3f3e5a9a42cb62bdbd726febeb4c8ea233dbc6b9df54"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 24724,
+    "path": "archive/S132-s.webp",
+    "sha256": "f36ebd500c21d5e5aa25afc0398eed0d5c0a3278c7760c635e62189cf17cafb3"
+   }
+  ],
+  "dhash": "1011001011011110111010111111011111011100110110001101100010111000"
+ },
+ {
+  "key": "S133",
+  "src": "localmedia/files/78906c91-7fe4-4b86-94d1-923b15eed744.png",
+  "original": "evidence/media/curated/S133.png",
+  "original_sha": "1244ec4af35a7490611e1ac449a31952aab4fd9afc92ce04581ac7dba598a01d",
+  "width": 512,
+  "height": 512,
+  "bytes": 374296,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 44974,
+    "path": "archive/S133.webp",
+    "sha256": "46c7b5018c4364f964f7483bcf73c78e5da1ee7379569615a77cf3f8acc92689"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 3844,
+    "path": "archive/S133-s.webp",
+    "sha256": "f466a6fc69a8864ae3eaa16a3a48a3aa26656d912ba8f4b60833a100ede4ad46"
+   }
+  ],
+  "dhash": "1011001011101100010011001010101010110010111100001111000011110000"
+ },
+ {
+  "key": "S134",
+  "src": "localmedia/files/c4032711-14be-45eb-9b90-78b04b6cc17c.png",
+  "original": "evidence/media/curated/S134.png",
+  "original_sha": "09234505d9a0c0ce12e127e82c50c16a477ef35be655e5e6afab2c09bf97c564",
+  "width": 512,
+  "height": 512,
+  "bytes": 472305,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 75254,
+    "path": "archive/S134.webp",
+    "sha256": "982f32c62d990fb8aeb93fbb4e17587a4203c283530220a390d5979ee962d64e"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 16254,
+    "path": "archive/S134-s.webp",
+    "sha256": "7f007538a5d84276ee33bcfb1f5fec84fb50315dc20fec42821c5f7ad839800a"
+   }
+  ],
+  "dhash": "1000111001100011010111011011110010110100010111010011001110001110"
+ },
+ {
+  "key": "S135",
+  "src": "localmedia/files/ad1a7d32-3daf-4199-a655-3ae4b89afd20.png",
+  "original": "evidence/media/curated/S135.png",
+  "original_sha": "fedb54ffb106ca4cf914e54a459a02350c1a8c3026e0ca7c3f8bcdb8747aa1b4",
+  "width": 512,
+  "height": 512,
+  "bytes": 528682,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 119606,
+    "path": "archive/S135.webp",
+    "sha256": "5006879f9c77ce05477c22fe181e987f18ade54526617614d7648f6029d95901"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 31816,
+    "path": "archive/S135-s.webp",
+    "sha256": "a4190cf06f6946253197c3a8ad307c8a45344520733a87ece76e7a1e53355e19"
+   }
+  ],
+  "dhash": "0010000100011100111000001110000010011001110000001100000000110100"
+ },
+ {
+  "key": "S136",
+  "src": "localmedia/files/b2469082-c877-4484-8075-c0aa8e45b259.png",
+  "original": "evidence/media/curated/S136.png",
+  "original_sha": "84961f4a6bbf416eb6bfff6f2d1e7674b1e1e3c1eda23d9742272b5a555f827a",
+  "width": 512,
+  "height": 512,
+  "bytes": 518092,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 89012,
+    "path": "archive/S136.webp",
+    "sha256": "79d034159d372b8ff200f69e2cf4c3d50613c2ef70633cfef5a7f960ee568adf"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 33196,
+    "path": "archive/S136-s.webp",
+    "sha256": "b49f7273e48cb0cf103bf62ee9e69c4d7560de26e20857d15b5a1205ebedf92e"
+   }
+  ],
+  "dhash": "0011101111001111100110000111010011100100100010100110100011010001"
+ },
+ {
+  "key": "S137",
+  "src": "localmedia/files/2d1a8963-b314-4a50-a671-178518732e4b.png",
+  "original": "evidence/media/curated/S137.png",
+  "original_sha": "d90fcdb8568fe4bccb7a57d67b21e05fe2f0bb3115c6354a19e22aaaa1b25ae4",
+  "width": 512,
+  "height": 512,
+  "bytes": 541179,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 127434,
+    "path": "archive/S137.webp",
+    "sha256": "e654f989de46c6ed601c173c04d367e0f1da35d9d80a5beb7d604aff6fd93139"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 50274,
+    "path": "archive/S137-s.webp",
+    "sha256": "941346fb68c9876b85ff26ceda875c7746da314944abd5abfa8e28b811bed93d"
+   }
+  ],
+  "dhash": "0111101110110110100100100100011000001101001010010100101001011101"
+ },
+ {
+  "key": "S138",
+  "src": "localmedia/files/24074a1f-ae3e-437b-ab50-b0201e8d6b32.png",
+  "original": "evidence/media/curated/S138.png",
+  "original_sha": "e58ba914d95459787b7f6ff52ff0b965944a21b596a60045327f5c2c03cf2ee8",
+  "width": 512,
+  "height": 512,
+  "bytes": 520509,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 108566,
+    "path": "archive/S138.webp",
+    "sha256": "d3293e40b02d57215b71935e4ac744f79b097a106d13dd510f219963eab5762c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 40892,
+    "path": "archive/S138-s.webp",
+    "sha256": "056ab3531c5e391902f091d07a7ce1a05a6a3c256e7cab5f04f3fd9b9353d88c"
+   }
+  ],
+  "dhash": "1101001010111000100110100110101001001000010110000101101000011011"
+ },
+ {
+  "key": "S140",
+  "src": "localmedia/files/68699098-f155-4b25-8612-035ff7b932e5.png",
+  "original": "evidence/media/curated/S140.png",
+  "original_sha": "4d818a637c7e4168589b212b2bf5acb992263b702f89bba030385ac1da8188d2",
+  "width": 1024,
+  "height": 512,
+  "bytes": 542604,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 512,
+    "bytes": 50734,
+    "path": "archive/S140.webp",
+    "sha256": "d26e2f4336f4cfef1e28ae024864204070218913df194ee26960601d989479df"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 180,
+    "bytes": 7124,
+    "path": "archive/S140-s.webp",
+    "sha256": "3b0d80692aea2338cbe6b67523cf2c4cc2636ee59d01f43e71a3456f8905635c"
+   }
+  ],
+  "dhash": "0001100100000001001001110010011101100110011001100000010000000011"
+ },
+ {
+  "key": "S141",
+  "src": "localmedia/files/151cb38d-ea78-4a9c-a6ef-ad28b24ccb7f.png",
+  "original": "evidence/media/curated/S141.png",
+  "original_sha": "ddb41af0757b42c44b2f585b620b3da9986461a65b996906620ad6ce351d6a81",
+  "width": 768,
+  "height": 768,
+  "bytes": 1239529,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 768,
+    "height": 768,
+    "bytes": 258550,
+    "path": "archive/S141.webp",
+    "sha256": "28ce8575887015fc4392920526fad3391162000724887d98a1b679dcaa48290c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 49724,
+    "path": "archive/S141-s.webp",
+    "sha256": "9633f996e1c7f213e654066b23bfa6d0049240b9abf84ae002e31099f90162ee"
+   }
+  ],
+  "dhash": "0110010100110100001010101100101110001110001000100011001100101000"
+ },
+ {
+  "key": "S142",
+  "src": "localmedia/files/894e889c-46f5-4937-bc9c-cc728975a823.png",
+  "original": "evidence/media/curated/S142.png",
+  "original_sha": "871e5ba1b5dc50281382d577cae84bc7369709e1ca02e88773532e49d34b1869",
+  "width": 512,
+  "height": 512,
+  "bytes": 477266,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 86712,
+    "path": "archive/S142.webp",
+    "sha256": "bfb412c86b988aa2172a4f16933cbe12dadaa9880ef3357a783fc8804d970314"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 30398,
+    "path": "archive/S142-s.webp",
+    "sha256": "575c21f8112ecc01c28e1c47f4de2b3c040bfd8e41fb952ec5843e513c512ef1"
+   }
+  ],
+  "dhash": "1000101000110110010100111010101100110111001011110010111111110000"
+ },
+ {
+  "key": "S144",
+  "src": "localmedia/files/c4c79b8d-5942-4a45-9cca-b458412b49b7.png",
+  "original": "evidence/media/curated/S144.png",
+  "original_sha": "9575a9c058de6e3bbdaa81a83e3162b852d809e895dab09169fe308d5c1c5426",
+  "width": 512,
+  "height": 512,
+  "bytes": 400261,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 51872,
+    "path": "archive/S144.webp",
+    "sha256": "bdd089ddecf7b9f227cfc382c6890d91896a1e916ce050281bde2d7eeea1475a"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 15046,
+    "path": "archive/S144-s.webp",
+    "sha256": "9eb23424d561b186ad62e499fdb3646fc47a00f4c4e006d45a74a707037d4619"
+   }
+  ],
+  "dhash": "0000000000000010010011011000110001001010011010110110100100001100"
+ },
+ {
+  "key": "S146",
+  "src": "localmedia/files/22e047f0-4cf2-4b44-a21c-19ea7275832f.png",
+  "original": "evidence/media/curated/S146.png",
+  "original_sha": "167d5ed0c820701d7bbcf849ae823a0888005601101079bbe9167fb5985ac0fb",
+  "width": 512,
+  "height": 512,
+  "bytes": 308030,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 28834,
+    "path": "archive/S146.webp",
+    "sha256": "080eb0425b0baaa9b4189d6353e9de995dd972197408f15b9cdf7208deef359f"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 10034,
+    "path": "archive/S146-s.webp",
+    "sha256": "4afcbc5864faa4588d88acfb2a104e12b97e256d6fe3caaf55f1952003162cec"
+   }
+  ],
+  "dhash": "0101100101101001011110010111111111000111100001111011101001001110"
+ },
+ {
+  "key": "S147",
+  "src": "localmedia/files/485a29a9-5d0d-4324-998d-10933c5949b1.png",
+  "original": "evidence/media/curated/S147.png",
+  "original_sha": "db7f0ca2beafaf054f97a20c8b608c1f9d70c8338f278d25e513e684a58c6892",
+  "width": 512,
+  "height": 512,
+  "bytes": 553166,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 117256,
+    "path": "archive/S147.webp",
+    "sha256": "8fbe3f112eba29f26bf0538c0875844ac84bb760492d233bd27040e76c11d2b4"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 38976,
+    "path": "archive/S147-s.webp",
+    "sha256": "f774e7d07d852cc43a68e7e58f5fb834c8be173c320ba3108dce837d6a26a57e"
+   }
+  ],
+  "dhash": "0000111110011111000110100011010000110001001110000110001000111111"
+ },
+ {
+  "key": "S148",
+  "src": "localmedia/files/682288a0-b50c-4d15-b7c1-64d8fe797d06.png",
+  "original": "evidence/media/curated/S148.png",
+  "original_sha": "99cd57754162263f3051ddbafcd7755164a14958d9fdd0ba64fc5190f85aff1d",
+  "width": 512,
+  "height": 512,
+  "bytes": 408629,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 54214,
+    "path": "archive/S148.webp",
+    "sha256": "b7859e9b8391117f5129a6dd46cc7460dbad57434e3913471b4a74ee10c27d1b"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 7410,
+    "path": "archive/S148-s.webp",
+    "sha256": "716caa45cd8f7fa4e5f989b3f8d1714470cc4353e2e69d4d4ea2d8bb0a32ec2b"
+   }
+  ],
+  "dhash": "1000100100001011000011110000011100000111010000110001011100011001"
+ },
+ {
+  "key": "S152",
+  "src": "localmedia/files/aa487687-58bd-4890-8eb4-09f14d789262.png",
+  "original": "evidence/media/curated/S152.png",
+  "original_sha": "1e36525c011dd9c4cf6a97649fb38052f2683b7606cf85ce7e1099d7fbd93b1c",
+  "width": 512,
+  "height": 512,
+  "bytes": 569421,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 112792,
+    "path": "archive/S152.webp",
+    "sha256": "9976db72ff08c863044569a2f7e521e6e6fda1cb83d7a3d391c4f946705afd3d"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 40052,
+    "path": "archive/S152-s.webp",
+    "sha256": "5a81bb3f1eb52bbabec5c6a9fef84e4964840e28a981a100d24a77b75fa05964"
+   }
+  ],
+  "dhash": "0000100000011010100111101010010010010101100100010000000100001111"
+ },
+ {
+  "key": "S153",
+  "src": "localmedia/files/d91ddcd0-a94c-44c7-b468-0adbc980d04f.png",
+  "original": "evidence/media/curated/S153.png",
+  "original_sha": "900c3f3008a2ca5577e85a425d7117ce4c36b929b9fda80c6ae55f439bc4bfd2",
+  "width": 512,
+  "height": 512,
+  "bytes": 339017,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 31580,
+    "path": "archive/S153.webp",
+    "sha256": "51541d92f1f09eebe7c8e017028c11a95e75833133735991c5e060a49f908d46"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 10334,
+    "path": "archive/S153-s.webp",
+    "sha256": "fe1627e0809acd59838009cc3e0d2e55256562ffc4bd85269118495bc21d23c7"
+   }
+  ],
+  "dhash": "0001100100011001001100111010011110000111110001111000111110011111"
+ },
+ {
+  "key": "S154",
+  "src": "localmedia/files/9ea4204e-222e-433c-8af0-db2b2329ee70.png",
+  "original": "evidence/media/curated/S154.png",
+  "original_sha": "812814328f075b53bfd62ddf1330a4ceb7cab2c2679f8fbbd5c27513e4eddf39",
+  "width": 768,
+  "height": 512,
+  "bytes": 802338,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 768,
+    "height": 512,
+    "bytes": 145650,
+    "path": "archive/S154.webp",
+    "sha256": "c4262a82beab69ff36839b753522517ce83d05135a58d52eebc51b84b3f71528"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 240,
+    "bytes": 23218,
+    "path": "archive/S154-s.webp",
+    "sha256": "74e6ba6019bec93f4bdd9e9c084f3c0710a837314739b67ce16a680c79d673b1"
+   }
+  ],
+  "dhash": "0000101111110111011111110100111100011111110100000110100001100100"
+ },
+ {
+  "key": "S155",
+  "src": "localmedia/files/4dddec9d-78c0-4a82-8f6b-8c37d637bafb.png",
+  "original": "evidence/media/curated/S155.png",
+  "original_sha": "6ee0c32d0258ac08c0fa815e0dfe6f6c5be4611b1bb91a6d34aa534af7c10c8c",
+  "width": 512,
+  "height": 512,
+  "bytes": 532893,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 116186,
+    "path": "archive/S155.webp",
+    "sha256": "6d3d977564f79438a82b8f9a0b0911daa70c19d56244638f7b17f8ecab6cf086"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 37992,
+    "path": "archive/S155-s.webp",
+    "sha256": "ab91e36b45c112d0f502894060654dbeb460ef4f9f825e650b1fc139d949e183"
+   }
+  ],
+  "dhash": "1001000010010000011010011011001111010010100100010011100111100110"
+ },
+ {
+  "key": "S156",
+  "src": "localmedia/files/7a044005-6229-47bf-b154-bf5ffb0e87ee.png",
+  "original": "evidence/media/curated/S156.png",
+  "original_sha": "dea2f5bdad3ce2787fa87cafae7d8f63675c8b995ed12ce4323b3cb614709be2",
+  "width": 512,
+  "height": 1024,
+  "bytes": 799344,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 1024,
+    "bytes": 105824,
+    "path": "archive/S156.webp",
+    "sha256": "762c463881eef71fc91619efecd9d3f043fd7b4cac9b631c7a6ac939cb801cd8"
+   },
+   {
+    "role": "card",
+    "width": 180,
+    "height": 360,
+    "bytes": 13198,
+    "path": "archive/S156-s.webp",
+    "sha256": "315f9ecb8b302a0c5c99d639488fda32cc7df291659b2a2309e03118a9d074ed"
+   }
+  ],
+  "dhash": "0001111100001111100011101000111010011101110011100111111101101111"
+ },
+ {
+  "key": "S158",
+  "src": "localmedia/files/d802a774-7f96-4378-a457-167030d5cb0a.png",
+  "original": "evidence/media/curated/S158.png",
+  "original_sha": "4ded8ce0d85925420c322e626a1c58ead8889a7f4be2d671952666c5c181c51e",
+  "width": 512,
+  "height": 512,
+  "bytes": 329911,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 42412,
+    "path": "archive/S158.webp",
+    "sha256": "fb8aa54a55b2dc1b5a9aa922f275fdbda3b4eaae4640da28f3360495de6f7fdb"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 13564,
+    "path": "archive/S158-s.webp",
+    "sha256": "7eae2e3d94dc88d1a11f6bc745af0cfff5f174b588f16ae528066317eea3979c"
+   }
+  ],
+  "dhash": "1000110010001000100011000000110001001100000011000000110000001100"
+ },
+ {
+  "key": "S160",
+  "src": "localmedia/files/bfc6c89a-4805-44a7-bc31-77d23000618a.png",
+  "original": "evidence/media/curated/S160.png",
+  "original_sha": "b4b17ccf258ec8c11b35c2b2e0cc8f4db18048a62b7452514cbb6311c3260239",
+  "width": 512,
+  "height": 512,
+  "bytes": 292374,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 16952,
+    "path": "archive/S160.webp",
+    "sha256": "d75824b88448d85d54b572ed4ce4571c282f388cc4b0c8d615cd4993741ad5a5"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 3870,
+    "path": "archive/S160-s.webp",
+    "sha256": "6381d49b0e62a75b7726167eb68321dd7c45ed18a6537aa9db58249bf2f44a26"
+   }
+  ],
+  "dhash": "0000001100000011000000110000001100000011000000110000001100000011"
+ },
+ {
+  "key": "S161",
+  "src": "localmedia/files/3212e679-08f3-428c-8d28-e4dfb945d53c.png",
+  "original": "evidence/media/curated/S161.png",
+  "original_sha": "da2500397dff235e934c65c504668bdfc652c59afad7a2e61ebdd7ff1bffe374",
+  "width": 512,
+  "height": 512,
+  "bytes": 473525,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 86882,
+    "path": "archive/S161.webp",
+    "sha256": "b0fcb4d974675e90afb9fe53c67ce76b3e4d5db3dcaabe6eae888123bc0979d1"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 29522,
+    "path": "archive/S161-s.webp",
+    "sha256": "8abab5372df45a214e59db079fc7f6b916eb46e125dd50106d91a78b153d0d3e"
+   }
+  ],
+  "dhash": "1100011001010101011011111110001101110011011110111000001110000111"
+ },
+ {
+  "key": "S163",
+  "src": "localmedia/files/5bcea87e-89e1-422c-a64a-710e9c9d27bd.png",
+  "original": "evidence/media/curated/S163.png",
+  "original_sha": "e8dc2f7c5ef7f35e358a4be717f1fa08ac2979a651cb66079a11f89f235a464b",
+  "width": 512,
+  "height": 512,
+  "bytes": 323417,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 29158,
+    "path": "archive/S163.webp",
+    "sha256": "8fe97ac0e36c713ae784d2a3d484522f7a7b00def33bd8c6b2b1e54f0b6518d6"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 9008,
+    "path": "archive/S163-s.webp",
+    "sha256": "17fba5b61e87d9ae5c6ffd89e4d913b3dd3419a467befa1505e1131838662b27"
+   }
+  ],
+  "dhash": "0000100101100101100110001100100101110011111100111000010111001100"
+ },
+ {
+  "key": "S164",
+  "src": "localmedia/files/8f39e4e7-4bb3-46d5-bb11-25b936e491fc.png",
+  "original": "evidence/media/curated/S164.png",
+  "original_sha": "f09f073612b3ae434f9d44d1472292cfc3b308b6615c6a141c270d90e14f5174",
+  "width": 1024,
+  "height": 512,
+  "bytes": 697014,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 512,
+    "bytes": 88268,
+    "path": "archive/S164.webp",
+    "sha256": "e10e3d5486d7b09be677dc806e2e76563803957c730d162d1039f436832e8e57"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 180,
+    "bytes": 10974,
+    "path": "archive/S164-s.webp",
+    "sha256": "2ebb2435009d04df8f1623cb74f99f40fa7596a3d814838719026910f23075eb"
+   }
+  ],
+  "dhash": "1011011101110101110000111110001111101011111110011111111111101001"
+ },
+ {
+  "key": "S165",
+  "src": "localmedia/files/1e72da45-3611-4e78-874e-5883777c641b.png",
+  "original": "evidence/media/curated/S165.png",
+  "original_sha": "8c2888a48935262b80abe75e9dffbab020fc6e7f75aa9ce11b4e743b4914f274",
+  "width": 512,
+  "height": 512,
+  "bytes": 434027,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 64500,
+    "path": "archive/S165.webp",
+    "sha256": "48cedab900ce23382ba08e9d433c7a23d082223ee06be2f7f26ab12a93165e9f"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 14136,
+    "path": "archive/S165-s.webp",
+    "sha256": "e95cdf06071b16fe868cbae53a2d0ef2bfcd632925d06147be49a0560ef1b1aa"
+   }
+  ],
+  "dhash": "0100110000001101011000110110000100110001001100010001010110001101"
+ },
+ {
+  "key": "S166",
+  "src": "localmedia/files/28005e9f-e371-410a-a575-39ccfed9f9b2.png",
+  "original": "evidence/media/curated/S166.png",
+  "original_sha": "281d11e08cb8f9f6814b51f1b05d36e1793cade0c592283b76006306bab59824",
+  "width": 512,
+  "height": 512,
+  "bytes": 204577,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 32322,
+    "path": "archive/S166.webp",
+    "sha256": "71c8588ea5b504ec735f39c366d07159b7bf197fb086fba4de16556a9af58652"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 11196,
+    "path": "archive/S166-s.webp",
+    "sha256": "1bb9d1df7c86ad3ab42920b4cda3aeb1456e9be5b8b3bdc50f4dc0116563cf62"
+   }
+  ],
+  "dhash": "0001110001110000111000000000110001101000111010000001010100000000"
+ },
+ {
+  "key": "S168",
+  "src": "localmedia/files/26d4f5c7-754d-49f7-9946-1b3e7b70c6c6.png",
+  "original": "evidence/media/curated/S168.png",
+  "original_sha": "65905ddb1ff271ea21436641e254e7706f5f40921bea76032c34580f56edbe4d",
+  "width": 512,
+  "height": 832,
+  "bytes": 750018,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 832,
+    "bytes": 131084,
+    "path": "archive/S168.webp",
+    "sha256": "700c3f7684bbc556978520923a244abd783edafd819fa9f6e8ca1360e7cc02fb"
+   },
+   {
+    "role": "card",
+    "width": 222,
+    "height": 360,
+    "bytes": 17428,
+    "path": "archive/S168-s.webp",
+    "sha256": "1801c22dc21620133311a2631cd0dba1cc6d533ba239af32993a2d8313abe10d"
+   }
+  ],
+  "dhash": "0101010001110100111001101101101101110011110100111001100001111100"
+ },
+ {
+  "key": "S171",
+  "src": "localmedia/files/b7cd902d-0914-43ca-a00d-2b00fb4e6d5e.png",
+  "original": "evidence/media/curated/S171.png",
+  "original_sha": "83cc1f303bd698011bceea207a8704431e32ae195ab21a3e30ae79b1605bd33b",
+  "width": 512,
+  "height": 512,
+  "bytes": 411122,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 59990,
+    "path": "archive/S171.webp",
+    "sha256": "730bcb6e5933058a56f8c5a0406d0301b468bd812cbf8c7bb6c8b8572b908bf7"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 15536,
+    "path": "archive/S171-s.webp",
+    "sha256": "c4e168904813927a10449c35f8ecd972e8c3bcdeedd82bd2e06b2e52dc30c8f9"
+   }
+  ],
+  "dhash": "0000000100000110000000110000011100011011001110111001111100101111"
+ },
+ {
+  "key": "S172",
+  "src": "localmedia/files/77fbbfd3-eb79-42ea-8216-45af868d3cdc.png",
+  "original": "evidence/media/curated/S172.png",
+  "original_sha": "1cbfc8bc697bca697b5d20faf752f3e359571cd13f6b1dc4dccb404aff42059e",
+  "width": 512,
+  "height": 512,
+  "bytes": 505975,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 93602,
+    "path": "archive/S172.webp",
+    "sha256": "455959afd25fb6c82cb7657312e5b7bd0c07332506f7b7aa989265e2908b9e69"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 32286,
+    "path": "archive/S172-s.webp",
+    "sha256": "bb65a1632fc361cbb86377751419200b91f24755ebb80c2f397aed58ac03034c"
+   }
+  ],
+  "dhash": "0111001111110001110000011110010010001100001111101110101001101111"
+ },
+ {
+  "key": "S173",
+  "src": "localmedia/files/38c761c6-9c8c-43b1-9426-9d14f61972aa.png",
+  "original": "evidence/media/curated/S173.png",
+  "original_sha": "821ca513ec454607aa2698c221e3617a922136bb2367fc7852a43e42f14188c9",
+  "width": 512,
+  "height": 512,
+  "bytes": 343791,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 46986,
+    "path": "archive/S173.webp",
+    "sha256": "83dc75c8072d64020ddf7bc15129f6717527e9fbbc86075bcf97992ea7135574"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 16842,
+    "path": "archive/S173-s.webp",
+    "sha256": "218d9d3f494ea69f70f5039d9fa11c1d9b6d816fd2afc297d9ba08928c0d6ae2"
+   }
+  ],
+  "dhash": "0110011101111011111011011000011100100110001001100001101100000011"
+ },
+ {
+  "key": "S174",
+  "src": "localmedia/files/fa0523a6-af5e-416c-b4a3-74abd746ceeb.png",
+  "original": "evidence/media/curated/S174.png",
+  "original_sha": "865ae276d9489a452f7e5bc745a1827ac8dc60ce271d652ca10758ae63cb485a",
+  "width": 512,
+  "height": 512,
+  "bytes": 333215,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 36366,
+    "path": "archive/S174.webp",
+    "sha256": "6da9ca23cb077afe0c744b7546553bb8e4f8b816b9b2c2934c143b147105beca"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 12374,
+    "path": "archive/S174-s.webp",
+    "sha256": "34626238f742ae12cdb897d801a555454bf7a2d793ea69de48fb45bc9de9451f"
+   }
+  ],
+  "dhash": "0000011100001101000010010101000100011001000110010001100100001111"
+ },
+ {
+  "key": "S176",
+  "src": "localmedia/files/b59d0505-21ca-4bd3-a718-5eb12045bcc8.png",
+  "original": "evidence/media/curated/S176.png",
+  "original_sha": "6ced64011365c193f90270a53b21b1737c77a2dfd045afcd91ff1a86afef4ace",
+  "width": 512,
+  "height": 512,
+  "bytes": 507292,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 100464,
+    "path": "archive/S176.webp",
+    "sha256": "a040c6565562cc5a02e209296c777137dde341f15d48b2ce949e7b6a921c41c0"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 30986,
+    "path": "archive/S176-s.webp",
+    "sha256": "e52d131d5aeb12083fbc35a2fcace29a1248c444c453eddc4a9bd274ddea41bc"
+   }
+  ],
+  "dhash": "0001000100100010001000100110000000000000001000010010000000000000"
+ },
+ {
+  "key": "S178",
+  "src": "localmedia/files/5b07716b-401b-4118-b9bd-d88996c4ab47.png",
+  "original": "evidence/media/curated/S178.png",
+  "original_sha": "3d8f916df408349af30097c89d0f85b7aa840a4dafc1e6fb20ad073b20ab1529",
+  "width": 512,
+  "height": 512,
+  "bytes": 618302,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 187462,
+    "path": "archive/S178.webp",
+    "sha256": "417441b647ad6a85c5572d62b11106ac53bf6b05da79c4b1244e3dc14d2ccbaa"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 78420,
+    "path": "archive/S178-s.webp",
+    "sha256": "964863cb260687ea83fd87ffd9e65b0e3a7aabc83d7ecd7c1dcacb1ce8a904f3"
+   }
+  ],
+  "dhash": "1001000110011001001100010001100100011001000110011001000100010001"
+ },
+ {
+  "key": "S181",
+  "src": "localmedia/files/73a1d4f5-d467-4734-91d8-ecd9ef06e10e.png",
+  "original": "evidence/media/curated/S181.png",
+  "original_sha": "b118ffd95320773be2d7b102ddc49a7b567c76cb8f3c0741d149bd616fb0f0ab",
+  "width": 512,
+  "height": 512,
+  "bytes": 470489,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 88724,
+    "path": "archive/S181.webp",
+    "sha256": "9c2f52b5221476d2cf9b7b18b65564825d20dffc22e23ebe9547e2f10aae1f1a"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 25188,
+    "path": "archive/S181-s.webp",
+    "sha256": "250d5b18ab606225465abb10bc90f17a93c7e4445a4b0c1d9431ad03da0692bf"
+   }
+  ],
+  "dhash": "0100100111101000101100100111000110110000111010000100100101001101"
+ },
+ {
+  "key": "S183",
+  "src": "localmedia/files/2d148184-b506-4b12-98f0-61c584a4b6a6.png",
+  "original": "evidence/media/curated/S183.png",
+  "original_sha": "a9723686c085f9d2909c26ae45a2e0c1eb329d56d2aa43c4a6b2b6afb5ad6fd2",
+  "width": 512,
+  "height": 512,
+  "bytes": 461432,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 89994,
+    "path": "archive/S183.webp",
+    "sha256": "ebb4aff87654cf177d64bff9fbfd49dfa5c1f122acc90d04aa4abdff4d181e7b"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 38876,
+    "path": "archive/S183-s.webp",
+    "sha256": "4b1241d6b1e92735fb884feb1c6ea0ce2b0b2abe2b0aad3141c333d710aac180"
+   }
+  ],
+  "dhash": "0101010111101001110011000101010101010101110011000110100101010101"
+ },
+ {
+  "key": "S184",
+  "src": "localmedia/files/a55b3b4d-18ee-47f2-85df-c5e8562580de.png",
+  "original": "evidence/media/curated/S184.png",
+  "original_sha": "805c02891e57fd1fff6a3c52bca964b5ca6aefccb2dede3ee95ae1d04f781d2f",
+  "width": 512,
+  "height": 512,
+  "bytes": 466669,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 72980,
+    "path": "archive/S184.webp",
+    "sha256": "d66916457407efc06d34125f58740e5106aab6e920c3df3bb452e0917a886311"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 13366,
+    "path": "archive/S184-s.webp",
+    "sha256": "3b25c1f6a77d65d82f82f0a10b17e47706204b0af10bbaee52b00fd8e40092ed"
+   }
+  ],
+  "dhash": "0000000001000000110000001100100011001000110010001100100110000000"
+ },
+ {
+  "key": "S186",
+  "src": "localmedia/files/a86a6986-729f-420d-a046-cfbf82c542a4.png",
+  "original": "evidence/media/curated/S186.png",
+  "original_sha": "96a58a065eb1240e9d35dc044a0813749b0f82dbdc7c611f0bb13ac6955ee50f",
+  "width": 512,
+  "height": 512,
+  "bytes": 501219,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 103402,
+    "path": "archive/S186.webp",
+    "sha256": "cd0b36db3cc90f73223118e698a8861e3e9cb4f9bc91b478a9240688d1e9d1a4"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 32838,
+    "path": "archive/S186-s.webp",
+    "sha256": "9e491ddcaa88f80266ef3170329fbb3e0aaefa910529179f3f37a9156a14a4ef"
+   }
+  ],
+  "dhash": "0000111001100101110001001000110110110001110101000100111000110011"
+ },
+ {
+  "key": "S188",
+  "src": "localmedia/files/739573ac-6ba1-42f7-b74d-bd6e7d9af557.png",
+  "original": "evidence/media/curated/S188.png",
+  "original_sha": "d7cb3bf468eb5a8742251421abd41a1ea257f4c98b3070a4a544da0bc402497f",
+  "width": 512,
+  "height": 512,
+  "bytes": 442391,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 68530,
+    "path": "archive/S188.webp",
+    "sha256": "701c0d800da5f016eb4b99f6a5790dee21cee9675d2d9b467a25fc7e431f647d"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 18836,
+    "path": "archive/S188-s.webp",
+    "sha256": "c065062d06af53fa8c7fbe8f22277f9ceb1ea9baa5ade98ce3c0f4694f30cb73"
+   }
+  ],
+  "dhash": "0000011101110011111000011011110010011000110111010111001100000111"
+ },
+ {
+  "key": "S189",
+  "src": "localmedia/files/4798d1bc-355b-4ab2-8049-5147dde09e9c.png",
+  "original": "evidence/media/curated/S189.png",
+  "original_sha": "1cc419333be2a9a056572b83ae603c441a65ed5bd284d24c4c46d81df80a6bc9",
+  "width": 512,
+  "height": 512,
+  "bytes": 446821,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 73484,
+    "path": "archive/S189.webp",
+    "sha256": "72ccadd83e6d4788c0b32a8752a6d1381d9cec6f7d3f1a8ed5ded027fc5639cd"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 21278,
+    "path": "archive/S189-s.webp",
+    "sha256": "02c2c1d480b9287b93152ad9eb9850ebf3c2bae2b6fa061e672093456e82af3c"
+   }
+  ],
+  "dhash": "1111011111111011111111011000110000011001111011011111111011101001"
+ },
+ {
+  "key": "S191",
+  "src": "localmedia/files/6f40af44-832a-4d2e-b7e2-75df12b9de68.png",
+  "original": "evidence/media/curated/S191.png",
+  "original_sha": "8a6a876e99b55cd49e6f175b9c07f5c2bfe827d540f474229c6393efec15d5a3",
+  "width": 512,
+  "height": 512,
+  "bytes": 463018,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 82216,
+    "path": "archive/S191.webp",
+    "sha256": "e5c7ef80ae2bb2f2294d625d3ab4d5cddaa195af76be3353a4f6566e2a101d33"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 21718,
+    "path": "archive/S191-s.webp",
+    "sha256": "bf980ae2da8e1080fb02cdf451eb270591f396e061a520eb1b2e1ea70f383e98"
+   }
+  ],
+  "dhash": "0000011100001111010011010100110100001101000110110011111111111110"
+ },
+ {
+  "key": "S192",
+  "src": "localmedia/files/0b4ec83c-c619-4b92-b7ef-4fecf19b6da9.png",
+  "original": "evidence/media/curated/S192.png",
+  "original_sha": "5ed9a86d0ab6c40a0b1781e097cd102e68ebc8eaa6cc44de949c67d0ea340e39",
+  "width": 512,
+  "height": 512,
+  "bytes": 419993,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 63554,
+    "path": "archive/S192.webp",
+    "sha256": "290834f5297c946b0c77cae8ba9e2d25d93344412c9ad9f6bc4b0084d723e488"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 18740,
+    "path": "archive/S192-s.webp",
+    "sha256": "9a6d3c3550791efdbf61f8e46ee6c0d1b2b67aaff63dce4507ba8e183ed77850"
+   }
+  ],
+  "dhash": "0000111100001111000001110110001000000001101000010000011000011000"
+ },
+ {
+  "key": "S193",
+  "src": "localmedia/files/25ed3fbf-3e84-4d48-823c-65f21743e559.png",
+  "original": "evidence/media/curated/S193.png",
+  "original_sha": "8f65228bca82190ae4687ebeb2e4f8f1a9a7067411095623bda44670c87a363c",
+  "width": 1024,
+  "height": 576,
+  "bytes": 780613,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 576,
+    "bytes": 86932,
+    "path": "archive/S193.webp",
+    "sha256": "713469d649d32d27f9be95c697cc0c17ebe47e266808398bfb5b75cddf62f4fd"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 203,
+    "bytes": 6020,
+    "path": "archive/S193-s.webp",
+    "sha256": "d10b900bfe514aae941af23dad3e2d7103e9901ccd0316da813a56d56fc40ce3"
+   }
+  ],
+  "dhash": "0110011101100111001001100001011000011000010011011101101100001001"
+ },
+ {
+  "key": "S194",
+  "src": "localmedia/files/30889fae-dd82-4ee4-be17-0361bbb60d71.png",
+  "original": "evidence/media/curated/S194.png",
+  "original_sha": "d3d20bdebc634d584ddee28d12b48012ed645fa29cc9ef9bfc76044251eba76c",
+  "width": 512,
+  "height": 512,
+  "bytes": 343171,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 36008,
+    "path": "archive/S194.webp",
+    "sha256": "ebdc2c88cefe0698a9803e6be1421690467400824f77feec28aadecaea0d15a6"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 11192,
+    "path": "archive/S194-s.webp",
+    "sha256": "f2194eb580a33f1c279f3b36cc0f765781a6ccf9e64a334f362109c0d47f3052"
+   }
+  ],
+  "dhash": "0111100001110011111000111110000100110001111100011110001100110111"
+ },
+ {
+  "key": "S195",
+  "src": "localmedia/files/2d9a3840-d271-4b81-bd5e-77c5f1d1d60c.png",
+  "original": "evidence/media/curated/S195.png",
+  "original_sha": "c2a0122740706a367b49f9ae9485754d6a6f4f56cf8948bd9954f8fbfe12ab57",
+  "width": 768,
+  "height": 512,
+  "bytes": 618278,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 768,
+    "height": 512,
+    "bytes": 90824,
+    "path": "archive/S195.webp",
+    "sha256": "ab47dc9b32212ef862d21fc15ea92eeecd83018f1e9c32e0775d89ca871122d5"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 240,
+    "bytes": 15424,
+    "path": "archive/S195-s.webp",
+    "sha256": "9ec83a5a1a6a005d24f8b1eb2065e73f36121ee8ce9e50106b6393e579cbc318"
+   }
+  ],
+  "dhash": "0010111100101111011001110000011100001111000001110000011100001011"
+ },
+ {
+  "key": "S197",
+  "src": "localmedia/files/09065d73-4310-453a-8a9a-1c53921de628.png",
+  "original": "evidence/media/curated/S197.png",
+  "original_sha": "b21540be28b5e14ad57dffaf14a5f6c794cb6fe3cf3fbf48ab6c1af44c7be5ef",
+  "width": 512,
+  "height": 512,
+  "bytes": 389898,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 57348,
+    "path": "archive/S197.webp",
+    "sha256": "59f6fd46d226a4cb50d3d48d49507f06bc84bea66d53e2621c99009bfdaa7bcd"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 22304,
+    "path": "archive/S197-s.webp",
+    "sha256": "0b9128891f01e413c58e013506a65b0bb3b544e25ba97b7b22860044ca84cb5a"
+   }
+  ],
+  "dhash": "1001000001101000110011001101010011010101110001011110110101100010"
+ },
+ {
+  "key": "S198",
+  "src": "localmedia/files/82cdcefc-3e37-4c91-8437-fa3903a35fee.png",
+  "original": "evidence/media/curated/S198.png",
+  "original_sha": "ffa42a31c13280143152b7c742ea5c5e155a86216778cded75470147f3781616",
+  "width": 512,
+  "height": 512,
+  "bytes": 416058,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 65926,
+    "path": "archive/S198.webp",
+    "sha256": "95faffc85eed7b7cd7445907d51c2c396a5648ba877cba6b37a0447f2cfdd606"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 20764,
+    "path": "archive/S198-s.webp",
+    "sha256": "a752f37bda63693aabe027468ff184ab6afe899893226a9cfca0a1092bc1c95d"
+   }
+  ],
+  "dhash": "0110111101111111011110110110101100101000010011011001110100011000"
+ },
+ {
+  "key": "S199",
+  "src": "localmedia/files/f6e0cc64-09d4-4bb2-b639-8c47a50d7700.png",
+  "original": "evidence/media/curated/S199.png",
+  "original_sha": "b858a10ae7a1168381a948b6d871513e31f8616db8fc74716a150afbcab9e552",
+  "width": 512,
+  "height": 512,
+  "bytes": 344006,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 43242,
+    "path": "archive/S199.webp",
+    "sha256": "1851dec06a36a2b227a0cfb9df07cb55bacb8ba18b5214984cd9f4f4122bc91a"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 12996,
+    "path": "archive/S199-s.webp",
+    "sha256": "08897634dea569a5b65997d04f44b83de7bc6ec06d6b2552e3e270c92c9738b4"
+   }
+  ],
+  "dhash": "0001111100011111000111110001111100011111000111110001111100011111"
+ },
+ {
+  "key": "S200",
+  "src": "localmedia/files/fa308776-7d3c-42e0-ac4c-c595ee1d2797.png",
+  "original": "evidence/media/curated/S200.png",
+  "original_sha": "9c33195fe5fdf8d8d8687f047de1d82d6ab4249cc702bc2d802088691f2dff04",
+  "width": 512,
+  "height": 512,
+  "bytes": 443594,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 73200,
+    "path": "archive/S200.webp",
+    "sha256": "1dea9bdfdf73550fef184d1dbea461f55c50d5000d1b0199b237961a0402a06a"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 18024,
+    "path": "archive/S200-s.webp",
+    "sha256": "304ad46ef4381b99777cb2c053825921970ae24880f4461fad1879d565337d57"
+   }
+  ],
+  "dhash": "0011111100111111011111110111111101111111011111110111111100111110"
+ },
+ {
+  "key": "S201",
+  "src": "localmedia/files/dbf498df-30b0-4fb4-a2bd-d475326211d0.png",
+  "original": "evidence/media/curated/S201.png",
+  "original_sha": "af19560a5c18256d590c0e26604c98345b732db9da58ed877669be2bd6b49a37",
+  "width": 512,
+  "height": 512,
+  "bytes": 330702,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 26810,
+    "path": "archive/S201.webp",
+    "sha256": "a49aa89f466b81306ab23685c04cc580e2d46db467f4b99b0302cc90a6b7b506"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 3650,
+    "path": "archive/S201-s.webp",
+    "sha256": "d9a611a96283526fd52e500656659600109cbd7b091b2592b6ac04d6cecad0dc"
+   }
+  ],
+  "dhash": "0101111111010111111000010000000100000000000000000000000000000000"
+ },
+ {
+  "key": "S202",
+  "src": "localmedia/files/640f3cb3-e333-4c9f-85b5-80213e5d7f60.png",
+  "original": "evidence/media/curated/S202.png",
+  "original_sha": "71a1a182766720e06318d86bba633145a5b563bbb97afa6c0213817fcd9b453b",
+  "width": 512,
+  "height": 704,
+  "bytes": 596703,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 704,
+    "bytes": 89236,
+    "path": "archive/S202.webp",
+    "sha256": "0086b7967b654f0278564fa0fa2d2f6b4e0e1e2accb0bc8f9276d78c054ca645"
+   },
+   {
+    "role": "card",
+    "width": 262,
+    "height": 360,
+    "bytes": 8988,
+    "path": "archive/S202-s.webp",
+    "sha256": "fce158df8635ff3d0142a583eb8041b9938d37c5c2f2625bfe758ba13d5632a4"
+   }
+  ],
+  "dhash": "0111111100110111000110110000111100000011000000010000011100000111"
+ },
+ {
+  "key": "S204",
+  "src": "localmedia/files/bc3d3a5d-3c31-4ba1-8b9e-b7326989b83d.png",
+  "original": "evidence/media/curated/S204.png",
+  "original_sha": "a6853719dac3f49b3f73b8d3189c1788f18dd960f6eb5681d2607a5b452c9e0c",
+  "width": 512,
+  "height": 512,
+  "bytes": 360399,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 37168,
+    "path": "archive/S204.webp",
+    "sha256": "28103b2480968c33f244184d77eedd6a91b043374b91f4afbf29a30c8a43f63b"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 8672,
+    "path": "archive/S204-s.webp",
+    "sha256": "26388a5a9b7c7bbabbe0d791b6d84424d700b7e8085baa45cfacc8ad9892da70"
+   }
+  ],
+  "dhash": "1011101111111111110011111100111111110011010000110010111100001011"
+ },
+ {
+  "key": "S206",
+  "src": "localmedia/files/64f6b808-7fa1-4b75-9465-9a5783d6e57d.png",
+  "original": "evidence/media/curated/S206.png",
+  "original_sha": "679f61b5eab4dfeff533a1eaa15f3516e06771505cf37341f1c0936bb9f7858f",
+  "width": 512,
+  "height": 512,
+  "bytes": 321175,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 33994,
+    "path": "archive/S206.webp",
+    "sha256": "2817c57b699258235d1d90c194baebf6bc8de714fa52af608c1f775fb953ab19"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 7152,
+    "path": "archive/S206-s.webp",
+    "sha256": "7045f4acb87e05553b1ab7cd5f55bc4a2307fc240e76f8a3c5feda51eea85540"
+   }
+  ],
+  "dhash": "0000011100000011000000110011110100001001010101101000011010001001"
+ },
+ {
+  "key": "S207",
+  "src": "localmedia/files/8dc4061d-642e-4ca1-a3e9-9d17499b65f2.png",
+  "original": "evidence/media/curated/S207.png",
+  "original_sha": "7c1486f9dad11a0946447c1012d8c63a99f9fe4cc70322a570fd6b00813236eb",
+  "width": 512,
+  "height": 512,
+  "bytes": 500775,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 92894,
+    "path": "archive/S207.webp",
+    "sha256": "1adbe73cb28b8a30be8b4471167c3c15aacfffad761b4d05c3374ddba3c28dbb"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 24908,
+    "path": "archive/S207-s.webp",
+    "sha256": "3be1369e217198422d49340964171b9b09e9fbde7baaf4a9a3ca1b64e4e2c641"
+   }
+  ],
+  "dhash": "0000000000100010010000000000000100100111010010010100101010000011"
+ },
+ {
+  "key": "S210",
+  "src": "localmedia/files/ca540fc1-0377-4b0b-a064-43e658c4c591.png",
+  "original": "evidence/media/curated/S210.png",
+  "original_sha": "df1d0fccb5c3052bef21f30382a1b07a954d12acb458a8a741e36f3e0298f9f9",
+  "width": 512,
+  "height": 512,
+  "bytes": 534166,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 102256,
+    "path": "archive/S210.webp",
+    "sha256": "c05d1e3340eff50e56ed8242ad991d680ac2bcb7e5efaba7bb4a09a7c6f12cce"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 25588,
+    "path": "archive/S210-s.webp",
+    "sha256": "40ac10daf361efe3096ea2c8f14dd783929572a3acdf82e728da0e7f8c8bd29c"
+   }
+  ],
+  "dhash": "0000001100011111001101110011011000110110001101100011011100110110"
+ },
+ {
+  "key": "S211",
+  "src": "localmedia/files/daede100-b22f-4e1c-84a3-ea42b0b84296.png",
+  "original": "evidence/media/curated/S211.png",
+  "original_sha": "7c8d40e545e77e26a04443d8fdf6edccba2482ee6ddcddb9c0cef1b9b22ce209",
+  "width": 1024,
+  "height": 1024,
+  "bytes": 1504950,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 217234,
+    "path": "archive/S211.webp",
+    "sha256": "e431b82e53c4770432adc9cc7bac2ec3a6be72cccd48b210b653aacbafa13921"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 15128,
+    "path": "archive/S211-s.webp",
+    "sha256": "9999bcbdb7ba231c1b6ba77071b4b3b4abfb3f44cc17959ee9b6e7be9a71fbcf"
+   }
+  ],
+  "dhash": "0000111100000011001100110001110101001011001101110011011100110111"
+ },
+ {
+  "key": "S212",
+  "src": "localmedia/files/53e5a063-750c-47d5-b1da-1c745ba08859.png",
+  "original": "evidence/media/curated/S212.png",
+  "original_sha": "358a4d5c710f1010792166474e3f0bce2c5dff32506accaa460b349fb0c9dc68",
+  "width": 512,
+  "height": 512,
+  "bytes": 442959,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 80042,
+    "path": "archive/S212.webp",
+    "sha256": "48e71c5f5ad5b85d669f78473d93781a2d5a7b4373ebc2432031978fd6179afb"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 28256,
+    "path": "archive/S212-s.webp",
+    "sha256": "c5f894b8096ff883c97bad1cd00f42d8745a20c55147f27691ee30a4780b0e02"
+   }
+  ],
+  "dhash": "0011101101110111001101110011111100111110101011110111011001100110"
+ },
+ {
+  "key": "S214",
+  "src": "localmedia/files/b4b88453-0d96-4981-9763-a56c089d333d.png",
+  "original": "evidence/media/curated/S214.png",
+  "original_sha": "796a97d8a2f9c2520738481af46e2484f7ac9ac9a04b3797f977660d194ff33d",
+  "width": 512,
+  "height": 512,
+  "bytes": 490913,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 94980,
+    "path": "archive/S214.webp",
+    "sha256": "9b3692c9c3fde33344fd93079fc5abf54a3525aa6603c9d8fb4fcf184a0cfbda"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 27062,
+    "path": "archive/S214-s.webp",
+    "sha256": "8b63ab8f0d7e71230c960d46d11a066962bf7ca16201617301988e792b0f9ed3"
+   }
+  ],
+  "dhash": "1011111001011111001001001001010000011000001101100001111100011110"
+ },
+ {
+  "key": "S215",
+  "src": "localmedia/files/3447ee89-decc-43d4-ab68-5683226d5c68.png",
+  "original": "evidence/media/curated/S215.png",
+  "original_sha": "e14a2be56dca27b13f9c8d34fe5e77c4bc98ac44c9275fc796420a14638bff6e",
+  "width": 512,
+  "height": 512,
+  "bytes": 321705,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 22822,
+    "path": "archive/S215.webp",
+    "sha256": "2f24da457394451faad9ba33f2bee6dea3138ca5de64a040874a86c3fdea7e4f"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 3928,
+    "path": "archive/S215-s.webp",
+    "sha256": "0833824ed90e911e88f1dc03f19e414559b8001dec453b69f0076f39c76f9c2e"
+   }
+  ],
+  "dhash": "0000000000000000000000000000000001001111000011110001011100110011"
+ },
+ {
+  "key": "S216",
+  "src": "localmedia/files/c069ccc1-a576-44a6-b721-985df5a881c4.png",
+  "original": "evidence/media/curated/S216.png",
+  "original_sha": "34114df44f109e9e4ffd97a8e73bf9eba214943ceed728bcf103b9ac26bf815d",
+  "width": 1088,
+  "height": 512,
+  "bytes": 975222,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1088,
+    "height": 512,
+    "bytes": 185880,
+    "path": "archive/S216.webp",
+    "sha256": "beb6a37204e46c02a3e6660f16510d9b4e0bb2fd23e92b191d2f2271f2d0d742"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 169,
+    "bytes": 16348,
+    "path": "archive/S216-s.webp",
+    "sha256": "3403478a7470e5b9b5f99dfd5fdf089d08dd17c13d76bd16e2c29c759b3f564b"
+   }
+  ],
+  "dhash": "1101100101100010100100110100110000110011001000010000111100011001"
+ },
+ {
+  "key": "S220",
+  "src": "localmedia/files/b2c10870-5386-4e7d-b0a8-2149fd8d358e.png",
+  "original": "evidence/media/curated/S220.png",
+  "original_sha": "8d8d203d55c7bee0d5d4ad8339843c723fcc84f8c13b428a2c9295c3c0be0bdc",
+  "width": 512,
+  "height": 512,
+  "bytes": 432149,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 512,
+    "height": 512,
+    "bytes": 71254,
+    "path": "archive/S220.webp",
+    "sha256": "848a0c31553519be15a4a3d3b3e0c7379130a255c6375fab4465c345861a6b20"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 21484,
+    "path": "archive/S220-s.webp",
+    "sha256": "4f2d1d8422e8243bb23328be48df484362d69aa0cd643d5814cf4923546f4010"
+   }
+  ],
+  "dhash": "1010010010011110100111101000111010010110100101101001000110000111"
+ },
+ {
+  "key": "G30",
+  "src": "incoming/awesome-gpt4o-images-main/cases/30/example_35mm_moscow_flying_island.png",
+  "original": "evidence/media/curated/G30.png",
+  "original_sha": "c1b1db28a08aa3404122b05fae088943cdda17f11249bb25810a66413272089d",
+  "width": 1536,
+  "height": 1024,
+  "bytes": 712651,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1400,
+    "height": 933,
+    "bytes": 201258,
+    "path": "archive/G30.webp",
+    "sha256": "68af2dd339723b82e9aec1383773f0f8a79b96b00bce2f9ce62f469c50c108bf"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 240,
+    "bytes": 10114,
+    "path": "archive/G30-s.webp",
+    "sha256": "8aaa404acdebcf79abbbd118648a6b9d94320c22574ff8ffbba152f14fc937f2"
+   }
+  ],
+  "dhash": "0011100101110011011100010110000101011000011110000111000101110011"
+ },
+ {
+  "key": "G35",
+  "src": "incoming/awesome-gpt4o-images-main/cases/35/example_fluffy_pumpkin.png",
+  "original": "evidence/media/curated/G35.png",
+  "original_sha": "3b722a49f698ad3d0bce9dc4e37317fd6e3e2c4ad710c1b04e66c62e930600a6",
+  "width": 1024,
+  "height": 1024,
+  "bytes": 424351,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 101076,
+    "path": "archive/G35.webp",
+    "sha256": "2d94966ff632175cd1186adc81b8c40d6005c9c8a634bc3cf62d33718432c684"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 5892,
+    "path": "archive/G35-s.webp",
+    "sha256": "9f3cd40bd758e7ef78a478fde4ce804eebae927a62b4dcf26b3cd28a44f5c593"
+   }
+  ],
+  "dhash": "0001101100110011111100001110100011100000111000001111000111100010"
+ },
+ {
+  "key": "G47",
+  "src": "incoming/awesome-gpt4o-images-main/cases/47/example_esc_keycap_diorama.png",
+  "original": "evidence/media/curated/G47.png",
+  "original_sha": "68006154c6749db762eaef17fcac0e7a7ad321b5703b9a08243102dd006d46ee",
+  "width": 1024,
+  "height": 1024,
+  "bytes": 563221,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 216452,
+    "path": "archive/G47.webp",
+    "sha256": "8bdd4474f46e325431e2557f1a391ce04a9048a8ef7fbb3453a4795f4e47915c"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 13096,
+    "path": "archive/G47-s.webp",
+    "sha256": "64f23562ea8c2422e6e5fc372abd7ea2e779f13934390c83a75545232e4f37b4"
+   }
+  ],
+  "dhash": "1101111010001100100011111001101010011011011110010110110010101101"
+ },
+ {
+  "key": "G52",
+  "src": "incoming/awesome-gpt4o-images-main/cases/52/example_paper_craft_emoji_fire.png",
+  "original": "evidence/media/curated/G52.png",
+  "original_sha": "8a1e5ccc77f4cb68d72d37920f5d83ca5cda8797d2b5048e741c27c95cab9b31",
+  "width": 1024,
+  "height": 1024,
+  "bytes": 713630,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 192370,
+    "path": "archive/G52.webp",
+    "sha256": "8d7a0cdd797796bddb44fb1893f586d241223b060f60b1c1e735b5c2fd569423"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 6680,
+    "path": "archive/G52-s.webp",
+    "sha256": "3b622744b46a92b13c7b93a7824ce49574875de7b38af19399bf576a3df3fe0f"
+   }
+  ],
+  "dhash": "0101010000110000011100001110100011001100111010000111000000110110"
+ },
+ {
+  "key": "G63",
+  "src": "incoming/awesome-gpt4o-images-main/cases/63/example_ice_cream_emoji_strawberry.png",
+  "original": "evidence/media/curated/G63.png",
+  "original_sha": "4eba417343b1b04e27c26654c44bbe58efcc61aa826365de79bbb5ab960ba02b",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 586528,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 933,
+    "height": 1400,
+    "bytes": 60968,
+    "path": "archive/G63.webp",
+    "sha256": "068af0dad35a3a0985eba1c4f78f5fe93930b37e6531291cd41a2b6fbf8a32a9"
+   },
+   {
+    "role": "card",
+    "width": 240,
+    "height": 360,
+    "bytes": 3264,
+    "path": "archive/G63-s.webp",
+    "sha256": "e8e5762fb91eb6ba9015524acf2e6dbe164edc7066ad7782bf5b4276cb69bc4b"
+   }
+  ],
+  "dhash": "0001100000000110000001100100001101100000011000000110011000011000"
+ },
+ {
+  "key": "G64",
+  "src": "incoming/awesome-gpt4o-images-main/cases/64/example_steampunk_fish.jpg",
+  "original": "evidence/media/curated/G64.jpg",
+  "original_sha": "56989056ac6dde248972da538acd877d09fafcf2c60f076f59afa65b57f4ebb0",
+  "width": 1024,
+  "height": 1024,
+  "bytes": 304498,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 326884,
+    "path": "archive/G64.webp",
+    "sha256": "b3d7225e138f6978faa0a92d6e201e5f2516f8e21477788ef58a698415f91a07"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 13272,
+    "path": "archive/G64-s.webp",
+    "sha256": "338869e8d11c91045bea0562bff0e037a00220ef8757623278562ea8846aa5ef"
+   }
+  ],
+  "dhash": "0010111101100011011100001111010011110100011110000101000100000111"
+ },
+ {
+  "key": "G65",
+  "src": "incoming/awesome-gpt4o-images-main/cases/65/surreal-underwater-scene-popsicle.png",
+  "original": "evidence/media/curated/G65.png",
+  "original_sha": "dd62cb8d8b1f5c17c68476a8488443c57d33ab597c12b5951371c5860538b075",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 587810,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 933,
+    "height": 1400,
+    "bytes": 262180,
+    "path": "archive/G65.webp",
+    "sha256": "469bd1ef1ec772a31713436d60783b03d2fc72bed1bf7d22405887d40be254a1"
+   },
+   {
+    "role": "card",
+    "width": 240,
+    "height": 360,
+    "bytes": 9070,
+    "path": "archive/G65-s.webp",
+    "sha256": "917e8000181c31f17a60cea87089e331d329137d7109f97866734bd241b8b7cf"
+   }
+  ],
+  "dhash": "0010011000000110000001101001011110010111001101010101111110110110"
+ },
+ {
+  "key": "G66",
+  "src": "incoming/awesome-gpt4o-images-main/cases/66/example_silk_creation_universe.png",
+  "original": "evidence/media/curated/G66.png",
+  "original_sha": "7eb62c578306b8a3b791d09ad2d9f9508fe3307f47930535f8f0242b2b19a247",
+  "width": 1024,
+  "height": 1024,
+  "bytes": 543633,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 34792,
+    "path": "archive/G66.webp",
+    "sha256": "b2bf7df7ba6e26dddf9f90e876d172c0c67b06daf7c748279affb82dc42fa1ef"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 4688,
+    "path": "archive/G66-s.webp",
+    "sha256": "aa238e51ad67f2215a3e2a7014d5391ad752847b02b0f06ceb254ca963eb4338"
+   }
+  ],
+  "dhash": "0000011100100111100100011101010011100001110101000001000000100001"
+ },
+ {
+  "key": "G71",
+  "src": "incoming/awesome-gpt4o-images-main/cases/71/example_cyberpunk_tilt_shift_miniature.jpg",
+  "original": "evidence/media/curated/G71.jpg",
+  "original_sha": "668e457e0c845208d479dc842ac945ed58864b80aa1ca517410872d449220b63",
+  "width": 1024,
+  "height": 1536,
+  "bytes": 214056,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 933,
+    "height": 1400,
+    "bytes": 221182,
+    "path": "archive/G71.webp",
+    "sha256": "59628f63cade90d77bd0feb751b48b737cde52be69797def2a72c5feb6eecf35"
+   },
+   {
+    "role": "card",
+    "width": 240,
+    "height": 360,
+    "bytes": 17288,
+    "path": "archive/G71-s.webp",
+    "sha256": "1a4fc48b7f406e60ff2512d7a627d3753c9edf6be996269fa57f4bf35afe9cc7"
+   }
+  ],
+  "dhash": "0110101001011100010010100100111001101010001010100001111000110110"
+ },
+ {
+  "key": "G84",
+  "src": "incoming/awesome-gpt4o-images-main/cases/84/case.png",
+  "original": "evidence/media/curated/G84.png",
+  "original_sha": "769fb6c1b83b053b87fef131265ff7d0c4927d4c506a5ed9546df28a29445b32",
+  "width": 1024,
+  "height": 1024,
+  "bytes": 458552,
+  "derivatives": [
+   {
+    "role": "full",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 85064,
+    "path": "archive/G84.webp",
+    "sha256": "39f4915d2f797fca1d81c5dd78cd29a15d363fd47ca89762766f99109598eb78"
+   },
+   {
+    "role": "card",
+    "width": 360,
+    "height": 360,
+    "bytes": 5156,
+    "path": "archive/G84-s.webp",
+    "sha256": "101f89084cb440fc6a3b2576c522b3d10e79288329ebe84d34d782d64b12b900"
+   }
+  ],
+  "dhash": "0011011001001001110011000101000011010010100010001101100100111010"
+ }
+]

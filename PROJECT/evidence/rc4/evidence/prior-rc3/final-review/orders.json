@@ -1,0 +1,26 @@
+{
+ "website_sha256": "2a8f15395225c01de91aa03a5221a50818c0b69c05e7407c38377610d8b6ac05",
+ "utc": "2026-12-13T17:55:40.086995+00:00",
+ "previous_open": 207,
+ "matched_since_rc2": 39,
+ "current": {
+  "IMG": {
+   "MATCH_LOCAL": 106,
+   "OPEN": 89,
+   "PARTIAL": 5
+  },
+  "VID": {
+   "OPEN": 39,
+   "MATCH_LOCAL": 10,
+   "PARTIAL": 1
+  },
+  "CMP": {
+   "MATCH_LOCAL": 16,
+   "OPEN": 33,
+   "PARTIAL": 1
+  }
+ },
+ "remaining": 168,
+ "all_orders": 300,
+ "scope": "One row per original order. Partial examples, posters, input panels and repeated assets never increase the number of completed briefs. Local internal evaluation only."
+}

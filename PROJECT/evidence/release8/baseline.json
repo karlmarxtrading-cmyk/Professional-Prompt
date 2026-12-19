@@ -1,0 +1,15 @@
+{
+ "archive": "HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RELEASE_CANDIDATE.zip",
+ "sha256": "20247d7b54060a35d03de3ff03f4bdccea2bc0b3a7880d02775b4a98fdfa2419",
+ "bytes": 758340732,
+ "entries": 9215,
+ "crc_verified_on_extraction": 9215,
+ "manifest_verified": 9214,
+ "website_sha256": "fa30417d4153f482fa63db3e1ee80915efd4e21e0cf0d205a607b5526009ac78",
+ "gates": {
+  "PASS": 87,
+  "BLOCKED": 10,
+  "SUPERSEDED BY PRODUCT OWNER DECISION": 3
+ },
+ "utc": "2026-12-14T05:29:11.832692+00:00"
+}

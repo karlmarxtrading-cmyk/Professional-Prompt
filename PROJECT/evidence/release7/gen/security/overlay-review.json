@@ -1,0 +1,249 @@
+{
+  "mode": "intercepted first-party static files",
+  "engine": "chromium",
+  "overlay": true,
+  "browserVersion": "159.0.8154.6",
+  "runtime_js_sha256": {
+    "js/theme.js": "b6ed7bd1949cc679f1195cd03e64be7c7911ac4f58632483376e04e260e50a64",
+    "js/app.js": "3718a2d9fbad45930ea5d61b13e9813d30c2633a074203538006ba1d1058965e",
+    "js/labs.js": "347838c77a68ddd3971223695773e6106780b445f0af34e7322ef8049ff9d19c",
+    "js/academy.js": "cf528175afcb13f774f9eab97d46e432e1f3bae7545fe0b3767db604bf4c85d2",
+    "js/demos.js": "d23f411eb891e4583ed1712f48364ae018f9ce30ebd74819e116b7a981eb4d50"
+  },
+  "results": [
+    {
+      "case": "valid EN to ID builder mode",
+      "ok": true
+    },
+    {
+      "case": "valid EN to ID field preserved as text",
+      "ok": true
+    },
+    {
+      "case": "one-use transfer and no draft in URL",
+      "ok": true
+    },
+    {
+      "case": "unchanged field not transferred a second time",
+      "ok": false
+    },
+    {
+      "case": "ignore invalid mode",
+      "ok": true
+    },
+    {
+      "case": "consume invalid mode",
+      "ok": true
+    },
+    {
+      "case": "ignore missing timestamp",
+      "ok": true
+    },
+    {
+      "case": "consume missing timestamp",
+      "ok": true
+    },
+    {
+      "case": "ignore future timestamp",
+      "ok": true
+    },
+    {
+      "case": "consume future timestamp",
+      "ok": true
+    },
+    {
+      "case": "ignore expired timestamp",
+      "ok": true
+    },
+    {
+      "case": "consume expired timestamp",
+      "ok": true
+    },
+    {
+      "case": "ignore non-numeric timestamp",
+      "ok": true
+    },
+    {
+      "case": "consume non-numeric timestamp",
+      "ok": true
+    },
+    {
+      "case": "ignore missing fields",
+      "ok": true
+    },
+    {
+      "case": "consume missing fields",
+      "ok": true
+    },
+    {
+      "case": "ignore fractional index",
+      "ok": true
+    },
+    {
+      "case": "consume fractional index",
+      "ok": true
+    },
+    {
+      "case": "ignore negative index",
+      "ok": true
+    },
+    {
+      "case": "consume negative index",
+      "ok": true
+    },
+    {
+      "case": "ignore out-of-bounds index",
+      "ok": true
+    },
+    {
+      "case": "consume out-of-bounds index",
+      "ok": true
+    },
+    {
+      "case": "ignore duplicate index",
+      "ok": true
+    },
+    {
+      "case": "consume duplicate index",
+      "ok": true
+    },
+    {
+      "case": "ignore invalid field type",
+      "ok": true
+    },
+    {
+      "case": "consume invalid field type",
+      "ok": true
+    },
+    {
+      "case": "ignore partly valid transfer",
+      "ok": true
+    },
+    {
+      "case": "consume partly valid transfer",
+      "ok": true
+    },
+    {
+      "case": "ignore different page",
+      "ok": true
+    },
+    {
+      "case": "consume different page",
+      "ok": true
+    },
+    {
+      "case": "ignore different destination language",
+      "ok": true
+    },
+    {
+      "case": "consume different destination language",
+      "ok": true
+    },
+    {
+      "case": "invalid JSON consumed safely",
+      "ok": true
+    },
+    {
+      "case": "second tab respects opt-out immediately",
+      "ok": true
+    },
+    {
+      "case": "session bookmark retained",
+      "ok": true
+    },
+    {
+      "case": "old saved theme ignored during opt-out",
+      "ok": true
+    },
+    {
+      "case": "opt-out prevents draft transfer",
+      "ok": true
+    },
+    {
+      "case": "saving resumes after opt-in",
+      "ok": true
+    },
+    {
+      "case": "agenda rejects invalid JSON",
+      "ok": true
+    },
+    {
+      "case": "read does not overwrite invalid JSON",
+      "ok": true
+    },
+    {
+      "case": "agenda rejects empty name",
+      "ok": true
+    },
+    {
+      "case": "read does not overwrite empty name",
+      "ok": true
+    },
+    {
+      "case": "agenda rejects impossible date",
+      "ok": true
+    },
+    {
+      "case": "read does not overwrite impossible date",
+      "ok": true
+    },
+    {
+      "case": "agenda rejects non-date",
+      "ok": true
+    },
+    {
+      "case": "read does not overwrite non-date",
+      "ok": true
+    },
+    {
+      "case": "agenda rejects invalid field type",
+      "ok": true
+    },
+    {
+      "case": "read does not overwrite invalid field type",
+      "ok": true
+    },
+    {
+      "case": "agenda rejects incorrect row arity",
+      "ok": true
+    },
+    {
+      "case": "read does not overwrite incorrect row arity",
+      "ok": true
+    },
+    {
+      "case": "valid leap date and literal text survive reload",
+      "ok": true
+    },
+    {
+      "case": "edit preserves row identity",
+      "ok": true
+    },
+    {
+      "case": "delete persists",
+      "ok": true
+    },
+    {
+      "case": "clear removes class state",
+      "ok": true
+    },
+    {
+      "case": "unrelated keys preserved",
+      "ok": true
+    },
+    {
+      "case": "storage-unavailable fallback",
+      "ok": true
+    },
+    {
+      "case": "uncaught page errors absent",
+      "ok": true
+    },
+    {
+      "case": "out-of-scope requests absent",
+      "ok": true
+    }
+  ],
+  "pageErrors": [],
+  "blockedRequestReasons": []
+}

@@ -1,0 +1,167 @@
+{
+ "website_sha256": "57460d8598ddbf004f7b5bc77a45158cc1e29c3ee4cf30b92f2cdd435b171c4b",
+ "scope": "Final local QA run, wall clock UTC. Outputs truncated to the last 2000 characters. Process return code alone is not a gate verdict. Read evidence/static-results.json for SRC01. Labels map to commands in commands.md. Node models = model-tests.cjs. Boards = comparison.cjs then boards.cjs.",
+ "runs": [
+  {
+   "name": "validate",
+   "start": "2026-12-13 09:06:27 UTC",
+   "end": "2026-12-13 09:07:00 UTC",
+   "code": 0,
+   "output": "1236 HTML pages · 444 legacy prompt records · 34 labs · 40 modules · 20 projects 57460d8598ddbf004f7b5bc77a45158cc1e29c3ee4cf30b92f2cdd435b171c4b 16509023\r\n"
+  },
+  {
+   "name": "probe",
+   "start": "2026-12-13 09:07:00 UTC",
+   "end": "2026-12-13 09:07:06 UTC",
+   "code": 0,
+   "output": "screen-en.mp4 8.120000 ['h264', 'aac'] .0 q=-0.0 Lsize=N/A time=00:00:08.12 bitrate=N/A speed=18.5x elapsed=0:00:00.43    \r\r\n\r\nscreen-id.mp4 8.360000 ['h264', 'aac'] .0 q=-0.0 Lsize=N/A time=00:00:08.36 bitrate=N/A speed=17.5x elapsed=0:00:00.47    \r\r\n\r\n"
+  },
+  {
+   "name": "static",
+   "start": "2026-12-13 09:07:06 UTC",
+   "end": "2026-12-13 09:07:36 UTC",
+   "code": 0,
+   "output": "HTML 1236 failed [('SRC01', 'All four input digests present and match the completed package verification')]\r\n{}\r\n"
+  },
+  {
+   "name": "model",
+   "start": "2026-12-13 09:07:36 UTC",
+   "end": "2026-12-13 09:07:39 UTC",
+   "code": 0,
+   "output": ""
+  },
+  {
+   "name": "projects.py",
+   "start": "2026-12-13 09:07:39 UTC",
+   "end": "2026-12-13 09:08:09 UTC",
+   "code": 0,
+   "output": "VC01 True\r\nVC02 True\r\nVC03 True\r\nVC04 True\r\nVC05 True\r\nVC06 True\r\nVC07 True\r\nVC08 True\r\nVC09 True\r\nVC10 True\r\nVC11 True\r\nVC12 True\r\nVC13 True\r\nVC14 True\r\nVC15 True\r\nVC16 True\r\nVC17 True\r\nVC18 True\r\nVC19 True\r\nVC20 True\r\n"
+  },
+  {
+   "name": "continuity.py raw/JAGO",
+   "start": "2026-12-13 09:08:09 UTC",
+   "end": "2026-12-13 09:09:09 UTC",
+   "code": 0,
+   "output": "Lost IDs 0 []\r\nid 390 ['assets/media/screen-id.mp4'] 0.258632\r\nid 1280 ['assets/media/screen-id.mp4'] 0.368474\r\nen 390 ['assets/media/screen-en.mp4'] 0.242926\r\nen 1280 ['assets/media/screen-en.mp4'] 0.285691\r\nFocus exceptions [] Network exceptions 0\r\n"
+  },
+  {
+   "name": "browser.py layout",
+   "start": "2026-12-13 09:08:03 UTC",
+   "end": "2026-12-13 09:09:38 UTC",
+   "code": 0,
+   "output": "layout 24 checks; 0 failed\r\n"
+  },
+  {
+   "name": "browser.py axe",
+   "start": "2026-12-13 09:09:38 UTC",
+   "end": "2026-12-13 09:10:57 UTC",
+   "code": 0,
+   "output": "axe 2 checks; 0 failed\r\n"
+  },
+  {
+   "name": "interaction.py",
+   "start": "2026-12-13 09:10:57 UTC",
+   "end": "2026-12-13 09:11:36 UTC",
+   "code": 0,
+   "output": "112 tests. []\r\n"
+  },
+  {
+   "name": "browser.py journeys",
+   "start": "2026-12-13 09:11:36 UTC",
+   "end": "2026-12-13 09:12:30 UTC",
+   "code": 0,
+   "output": "journeys 132 checks; 0 failed\r\n"
+  },
+  {
+   "name": "boards",
+   "start": "2026-12-13 09:12:30 UTC",
+   "end": "2026-12-13 09:12:39 UTC",
+   "code": 0,
+   "output": ""
+  },
+  {
+   "name": "pro.py labs",
+   "start": "2026-12-13 09:09:09 UTC",
+   "end": "2026-12-13 09:10:30 UTC",
+   "code": 0,
+   "output": "labs 80 checks 0 failed 0 errors\r\n"
+  },
+  {
+   "name": "pro.py demos",
+   "start": "2026-12-13 09:10:30 UTC",
+   "end": "2026-12-13 09:11:06 UTC",
+   "code": 0,
+   "output": "demos 80 checks 0 failed 0 errors\r\n"
+  },
+  {
+   "name": "pro.py journeys",
+   "start": "2026-12-13 09:11:06 UTC",
+   "end": "2026-12-13 09:11:33 UTC",
+   "code": 0,
+   "output": "journeys 8 checks 0 failed 0 errors\r\n"
+  },
+  {
+   "name": "pro.py copy",
+   "start": "2026-12-13 09:11:33 UTC",
+   "end": "2026-12-13 09:12:16 UTC",
+   "code": 0,
+   "output": "copy 130 checks 0 failed 0 errors\r\n"
+  },
+  {
+   "name": "copy-integrity.py",
+   "start": "2026-12-13 09:12:16 UTC",
+   "end": "2026-12-13 09:13:52 UTC",
+   "code": 0,
+   "output": "444 []\r\n"
+  },
+  {
+   "name": "browser.py engines",
+   "start": "2026-12-13 09:06:36 UTC",
+   "end": "2026-12-13 09:07:38 UTC",
+   "code": 0,
+   "output": "engines 56 checks; 0 failed\r\n"
+  },
+  {
+   "name": "extras.py",
+   "start": "2026-12-13 09:07:38 UTC",
+   "end": "2026-12-13 09:09:02 UTC",
+   "code": 0,
+   "output": "14 [] []\r\n"
+  },
+  {
+   "name": "contrast-zoom.py",
+   "start": "2026-12-13 09:09:02 UTC",
+   "end": "2026-12-13 09:09:53 UTC",
+   "code": 0,
+   "output": "[]\r\n"
+  },
+  {
+   "name": "browser.py performance",
+   "start": "2026-12-13 09:14:19 UTC",
+   "end": "2026-12-13 09:14:36 UTC",
+   "code": 0,
+   "output": "performance 1 checks; 0 failed\r\n"
+  },
+  {
+   "name": "latency.py",
+   "start": "2026-12-13 09:14:36 UTC",
+   "end": "2026-12-13 09:14:48 UTC",
+   "code": 0,
+   "output": "[{'route': 'VC01', 'lang': 'id', 'width': 390, 'dom_ms': 5.800000190734863, 'two_frames_ms': 23.300000190734863}, {'route': 'LABP03', 'lang': 'id', 'width': 390, 'dom_ms': 4.40000057220459, 'two_frames_ms': 29.90000057220459}, {'route': 'VC01', 'lang': 'id', 'width': 1280, 'dom_ms': 6.5, 'two_frames_ms': 22.300000190734863}, {'route': 'LABP03', 'lang': 'id', 'width': 1280, 'dom_ms': 2.799999237060547, 'two_frames_ms': 22.399999618530273}, {'route': 'VC01', 'lang': 'en', 'width': 390, 'dom_ms': 5.100000381469727, 'two_frames_ms': 25.600000381469727}, {'route': 'LABP03', 'lang': 'en', 'width': 390, 'dom_ms': 2.1999998092651367, 'two_frames_ms': 18.699999809265137}, {'route': 'VC01', 'lang': 'en', 'width': 1280, 'dom_ms': 2.1999998092651367, 'two_frames_ms': 18.199999809265137}, {'route': 'LABP03', 'lang': 'en', 'width': 1280, 'dom_ms': 9.199999809265137, 'two_frames_ms': 34.09999942779541}]\r\n"
+  },
+  {
+   "name": "learners.py",
+   "start": "2026-12-13 09:16:37 UTC",
+   "end": "2026-12-13 09:19:10 UTC",
+   "code": 0,
+   "output": "Responses id light 42\r\nResponses id dark 84\r\nResponses en light 126\r\nResponses en dark 168\r\n"
+  },
+  {
+   "name": "contrast_open.py",
+   "start": "2026-12-13 09:20:21 UTC",
+   "end": "2026-12-13 09:20:41 UTC",
+   "code": 0,
+   "output": "30 10.235 []\r\n"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "before": "fa30417d4153f482fa63db3e1ee80915efd4e21e0cf0d205a607b5526009ac78",
+ "started": "2026-12-14T06:42:19.767680+00:00",
+ "end": "2026-12-14T06:43:17.978836+00:00",
+ "engine": "WebKit 27.2",
+ "results": [
+  {
+   "build": "candidate",
+   "iteration": 1,
+   "within_80ms": true,
+   "duration": 2,
+   "position": 1.0090316,
+   "paused": true,
+   "error": null,
+   "measures": [
+    [
+     "seeking",
+     1,
+     true
+    ],
+    [
+     "seeked",
+     1.0090316,
+     true
+    ]
+   ],
+   "deviation": 0.009031599999999917
+  },
+  {
+   "build": "revision",
+   "iteration": 1,
+   "within_80ms": true,
+   "duration": 2,
+   "position": 1.0139194,
+   "paused": true,
+   "error": null,
+   "measures": [
+    [
+     "seeking",
+     1,
+     true
+    ],
+    [
+     "seeked",
+     1.0139194,
+     true
+    ]
+   ],
+   "deviation": 0.013919400000000026
+  },
+  {
+   "build": "revision",
+   "iteration": 2,
+   "within_80ms": true,
+   "duration": 2,
+   "position": 1.0183949,
+   "paused": true,
+   "error": null,
+   "measures": [
+    [
+     "seeking",
+     1,
+     true
+    ],
+    [
+     "seeked",
+     1.0183949,
+     true
+    ]
+   ],
+   "deviation": 0.018394900000000103
+  },
+  {
+   "build": "candidate",
+   "iteration": 2,
+   "within_80ms": true,
+   "duration": 2,
+   "position": 1.0115413,
+   "paused": true,
+   "error": null,
+   "measures": [
+    [
+     "seeking",
+     1.0115413,
+     true
+    ],
+    [
+     "seeked",
+     1.0115413,
+     true
+    ]
+   ],
+   "deviation": 0.011541299999999977
+  },
+  {
+   "build": "candidate",
+   "iteration": 3,
+   "within_80ms": true,
+   "duration": 2,
+   "position": 1.0123695,
+   "paused": true,
+   "error": null,
+   "measures": [
+    [
+     "seeking",
+     1,
+     true
+    ],
+    [
+     "seeked",
+     1.0123695,
+     true
+    ]
+   ],
+   "deviation": 0.012369499999999922
+  },
+  {
+   "build": "revision",
+   "iteration": 3,
+   "within_80ms": true,
+   "duration": 2,
+   "position": 1.0179613,
+   "paused": true,
+   "error": null,
+   "measures": [
+    [
+     "seeking",
+     1,
+     true
+    ],
+    [
+     "seeked",
+     1.0179613,
+     true
+    ]
+   ],
+   "deviation": 0.01796130000000007
+  },
+  {
+   "build": "revision",
+   "iteration": 4,
+   "within_80ms": true,
+   "duration": 2,
+   "position": 1.0167819,
+   "paused": true,
+   "error": null,
+   "measures": [
+    [
+     "seeking",
+     1,
+     true
+    ],
+    [
+     "seeked",
+     1.0167819,
+     true
+    ]
+   ],
+   "deviation": 0.016781900000000016
+  },
+  {
+   "build": "candidate",
+   "iteration": 4,
+   "within_80ms": true,
+   "duration": 2,
+   "position": 1.012679,
+   "paused": true,
+   "error": null,
+   "measures": [
+    [
+     "seeking",
+     1,
+     true
+    ],
+    [
+     "seeked",
+     1.012679,
+     true
+    ]
+   ],
+   "deviation": 0.012679000000000107
+  }
+ ],
+ "errors": [],
+ "scope": "Paired VID032 midpoint after ended, isolated test pages using native Windows decoder in Playwright WebKit."
+}

@@ -1,0 +1,364 @@
+{
+  "utc": "2026-12-13T01:16:15.176803+00:00",
+  "archive": "PAKET_PENGARAHAN_JAGO_PROMPT_AI_EDUCATION.zip",
+  "outer_sha256": "3cb40c0975c7458145b101c3ec99589d77497ef3fdfc3eaae8f300d94ee2639a",
+  "outer_crc": "PASS",
+  "manifests": {
+    "INPUT_SHA256.txt": [
+      {
+        "path": "INPUTS/genmedia-creative-studio-main(2).zip",
+        "expected": "63d35b6bf70eea396d246b070597ad0f619d101e8d5091f2d2d442f53ac48847",
+        "actual": "63d35b6bf70eea396d246b070597ad0f619d101e8d5091f2d2d442f53ac48847",
+        "status": "PASS"
+      },
+      {
+        "path": "INPUTS/JAGO_PROMPT_PREMIUM_BILINGUAL_RELEASE.zip",
+        "expected": "af3016a60c51794990c1779cfdf8c02f78f80fe0fa241d1a8134d1e467f99082",
+        "actual": "af3016a60c51794990c1779cfdf8c02f78f80fe0fa241d1a8134d1e467f99082",
+        "status": "PASS"
+      },
+      {
+        "path": "INPUTS/LES AI -1(2).html",
+        "expected": "281cee49962467aed4f7c378b8c005f6a6cf1bde3fa57652fb3e3c0e265fcfc8",
+        "actual": "281cee49962467aed4f7c378b8c005f6a6cf1bde3fa57652fb3e3c0e265fcfc8",
+        "status": "PASS"
+      },
+      {
+        "path": "INPUTS/PERPUS PROMPT(1).html",
+        "expected": "c8e84fd3ccc6df66db76aa77ea93677162ce83929e81655533a4e05c03e5c386",
+        "actual": "c8e84fd3ccc6df66db76aa77ea93677162ce83929e81655533a4e05c03e5c386",
+        "status": "PASS"
+      }
+    ],
+    "PACKAGE_SHA256.txt": [
+      {
+        "path": "00_START_HERE.md",
+        "expected": "fbf45c59dce62fdf5d4c4df97fb1d4769fec1c5034c0a7878f137a5dfc0bee31",
+        "actual": "fbf45c59dce62fdf5d4c4df97fb1d4769fec1c5034c0a7878f137a5dfc0bee31",
+        "status": "PASS"
+      },
+      {
+        "path": "01_BRAINSTORMING.md",
+        "expected": "760d388bb7ca20a2cb1eb0d8c87963d28253679e8b5bab303597c2211a31d548",
+        "actual": "760d388bb7ca20a2cb1eb0d8c87963d28253679e8b5bab303597c2211a31d548",
+        "status": "PASS"
+      },
+      {
+        "path": "02_PRD.md",
+        "expected": "0a263d6d9b9ec3a017c69cfe70b9f25db8eb2eed687cb6976b0667b1967ce427",
+        "actual": "0a263d6d9b9ec3a017c69cfe70b9f25db8eb2eed687cb6976b0667b1967ce427",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/BASELINE_COUNTS.json",
+        "expected": "1ec5cdd16275aa8f9d917f4edb7f63ecac83980f0e8d72bc366874b027605e86",
+        "actual": "1ec5cdd16275aa8f9d917f4edb7f63ecac83980f0e8d72bc366874b027605e86",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/GENMEDIA_ADOPTION_CANDIDATES.csv",
+        "expected": "d0952bd7d62778c18cfb999fd6cdaa77c594a754542b15027a797a168536631b",
+        "actual": "d0952bd7d62778c18cfb999fd6cdaa77c594a754542b15027a797a168536631b",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/GENMEDIA_APACHE_LICENSE.txt",
+        "expected": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+        "actual": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/GENMEDIA_FILE_INVENTORY.csv",
+        "expected": "f4e63752e9f4e7acc112c74dff5cd79f246833075a824e3d2a2eb801e523d43e",
+        "actual": "f4e63752e9f4e7acc112c74dff5cd79f246833075a824e3d2a2eb801e523d43e",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/GENMEDIA_PROMPT_TRACEABILITY.csv",
+        "expected": "25d4e7ba246354ea18048a415f3c751e422a336e70ce6fc095b691cde48b232a",
+        "actual": "25d4e7ba246354ea18048a415f3c751e422a336e70ce6fc095b691cde48b232a",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/INPUT_MANIFEST.json",
+        "expected": "80638da6ae3f58f54508142b6cfe518488c235a48613ff9af4079904e850e989",
+        "actual": "80638da6ae3f58f54508142b6cfe518488c235a48613ff9af4079904e850e989",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/JAGO_REFERENCE/README_DEPLOY.md",
+        "expected": "be7f920fd09dc4d8e94b8b11b4906de8f55e3bd95dcdeb65cba1bbeecf8ac80c",
+        "actual": "be7f920fd09dc4d8e94b8b11b4906de8f55e3bd95dcdeb65cba1bbeecf8ac80c",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/JAGO_REFERENCE/evidence/DESIGN_REVIEW.md",
+        "expected": "f784d029781552b95270edad9b98cd4d2091fcf3917d5b6b4e1d009acee26ca9",
+        "actual": "f784d029781552b95270edad9b98cd4d2091fcf3917d5b6b4e1d009acee26ca9",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/JAGO_REFERENCE/evidence/GENMEDIA_TRACEABILITY.md",
+        "expected": "451e75a49c7b3ee0f43197313f00c6dcc1b283cda0e41b5304cd4ed278b7ca40",
+        "actual": "451e75a49c7b3ee0f43197313f00c6dcc1b283cda0e41b5304cd4ed278b7ca40",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/JAGO_REFERENCE/evidence/RELEASE_STATUS.md",
+        "expected": "8d768454b01841ce37ddabf4c108b7b9349f4aea446ee3fe329f0ffbeb97f7ba",
+        "actual": "8d768454b01841ce37ddabf4c108b7b9349f4aea446ee3fe329f0ffbeb97f7ba",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/JAGO_REFERENCE/evidence/RIGHTS_AND_LICENSES.md",
+        "expected": "4f6e703aeb3ca52d6ce2283112292ec5eaf6427fcad99df6164982e5ec8777ba",
+        "actual": "4f6e703aeb3ca52d6ce2283112292ec5eaf6427fcad99df6164982e5ec8777ba",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/JAGO_REFERENCE/evidence/browser/screenshots/index-en_desktop_top.jpg",
+        "expected": "e018be282859be2b029d4464ba56245b9b930f84e19b0d804955c2bf7d22e613",
+        "actual": "e018be282859be2b029d4464ba56245b9b930f84e19b0d804955c2bf7d22e613",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/JAGO_REFERENCE/evidence/browser/screenshots/index-en_mobile_top.jpg",
+        "expected": "337e64ce91798bfb1e2e7bc358e8bb6baf3096ad3b11b9baf763ae285e6e6907",
+        "actual": "337e64ce91798bfb1e2e7bc358e8bb6baf3096ad3b11b9baf763ae285e6e6907",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/JAGO_REFERENCE/evidence/browser/screenshots/index_desktop_top.jpg",
+        "expected": "84b7471ce14099135a45a57811c53b92400005345703b23a8326e880e4809bde",
+        "actual": "84b7471ce14099135a45a57811c53b92400005345703b23a8326e880e4809bde",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/JAGO_REFERENCE/evidence/browser/screenshots/index_mobile_top.jpg",
+        "expected": "1452bb1f73dc54ec2b16a928ea16094392529b3506e50c96ba1773aab8fb3454",
+        "actual": "1452bb1f73dc54ec2b16a928ea16094392529b3506e50c96ba1773aab8fb3454",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/PRACTICAL_PROMPT_INVENTORY.csv",
+        "expected": "f1d710c8c789e29fe90ea2ad52aa5c24744c2699830225bd5c904e4b7c75b609",
+        "actual": "f1d710c8c789e29fe90ea2ad52aa5c24744c2699830225bd5c904e4b7c75b609",
+        "status": "PASS"
+      },
+      {
+        "path": "AUDIT/READ_ME_AUDIT.md",
+        "expected": "0fc75206b5c69770871f0165126adce279a93a1cc2a744210707e1a096cb3920",
+        "actual": "0fc75206b5c69770871f0165126adce279a93a1cc2a744210707e1a096cb3920",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/curriculum_outline.json",
+        "expected": "77a26cd97ec9bb6d45050a7761006a549e632e721256a81b8283f869d91fd343",
+        "actual": "77a26cd97ec9bb6d45050a7761006a549e632e721256a81b8283f869d91fd343",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/curriculum_source_blocks.json",
+        "expected": "3a3d900b5e0447985bc64668c7d6192cabe747ca443886d909b89afbbe923c62",
+        "actual": "3a3d900b5e0447985bc64668c7d6192cabe747ca443886d909b89afbbe923c62",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/evidence/cymber_coffee_output.png",
+        "expected": "13a62a4470d5f1b200fe2031586d7100250412e44711c4aa1548567879eb5584",
+        "actual": "13a62a4470d5f1b200fe2031586d7100250412e44711c4aa1548567879eb5584",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/evidence/genmedia/archive/imagen-creative-studio/screenshots/creative_studio.png",
+        "expected": "616f4a1ccc9e54b4aaac07cdd43dd05f4f30908cb56ac479b26b4bc817aec909",
+        "actual": "616f4a1ccc9e54b4aaac07cdd43dd05f4f30908cb56ac479b26b4bc817aec909",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/evidence/genmedia/archive/imagen-creative-studio/screenshots/creative_studio_01.png",
+        "expected": "c5bf43191f6b7ab159cb5260de23d12b80dab8fda1ce88d734dbdd2885ec12fa",
+        "actual": "c5bf43191f6b7ab159cb5260de23d12b80dab8fda1ce88d734dbdd2885ec12fa",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/evidence/genmedia/archive/imagen-creative-studio/screenshots/creative_studio_02.png",
+        "expected": "5eaddd7bc2018fafda786e2239940f7d2618a1811cdcf818f6ed4476c62894f5",
+        "actual": "5eaddd7bc2018fafda786e2239940f7d2618a1811cdcf818f6ed4476c62894f5",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/evidence/genmedia/experiments/veo-genetic-prompt-optimizer/images/1.png",
+        "expected": "a750ff785b222017bf7da4fca04b75efb9ce9475e2e249bc807335af729818f0",
+        "actual": "a750ff785b222017bf7da4fca04b75efb9ce9475e2e249bc807335af729818f0",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/evidence/genmedia/experiments/veo-genetic-prompt-optimizer/images/2.png",
+        "expected": "b4495625835eb22409fd2cc5abed7ae8a9eef266cb9749da444e6a3473a24c60",
+        "actual": "b4495625835eb22409fd2cc5abed7ae8a9eef266cb9749da444e6a3473a24c60",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/evidence/genmedia/experiments/veo-genetic-prompt-optimizer/images/3.png",
+        "expected": "520fe69d37f1f0ca76a82ce5dac13aca89c30f701c21a1fe7be56ab99b2f8c1b",
+        "actual": "520fe69d37f1f0ca76a82ce5dac13aca89c30f701c21a1fe7be56ab99b2f8c1b",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/evidence/genmedia/experiments/veo-genetic-prompt-optimizer/images/4.png",
+        "expected": "24c1d8a182646fe44addf9ac5f819eabaaa5041bc0af1cefb091db203c50ce1b",
+        "actual": "24c1d8a182646fe44addf9ac5f819eabaaa5041bc0af1cefb091db203c50ce1b",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/evidence/genmedia/experiments/veo-genetic-prompt-optimizer/images/5.png",
+        "expected": "ffef6a7d7d46a254f433aa8a4abcc057ccfe70d29c3d5db8ab122b1d3470f37f",
+        "actual": "ffef6a7d7d46a254f433aa8a4abcc057ccfe70d29c3d5db8ab122b1d3470f37f",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/evidence/genmedia/experiments/veo-variations/ui/public/samples/brit_cola.webp",
+        "expected": "0764ae7f192a663b9e4e5e2f712c2b0238b03fb0bfd17c0a2e8c83885b6d12b4",
+        "actual": "0764ae7f192a663b9e4e5e2f712c2b0238b03fb0bfd17c0a2e8c83885b6d12b4",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/evidence/genmedia/experiments/veo-variations/ui/public/samples/neon_sneaker.webp",
+        "expected": "c9eb9565fbed1b16f49a09822f2de3da64b439b5d2151604f909fafac23a6ce9",
+        "actual": "c9eb9565fbed1b16f49a09822f2de3da64b439b5d2151604f909fafac23a6ce9",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/evidence/genmedia/experiments/veo-variations/ui/public/samples/velvet_chair.webp",
+        "expected": "6bfa508d2d47273cdb5ab31b98645300db028171113b2beeecedabf6d67360b9",
+        "actual": "6bfa508d2d47273cdb5ab31b98645300db028171113b2beeecedabf6d67360b9",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/genmedia_prompt_seeds.json",
+        "expected": "02c42a8e3b8338b932ddf894f1623ff5071489209327a3bddf85aeae1619ef9c",
+        "actual": "02c42a8e3b8338b932ddf894f1623ff5071489209327a3bddf85aeae1619ef9c",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/jago_design_tokens.json",
+        "expected": "5cf313a323bd9ee46665affb26c2bbdcf7273869b47cc02112d8950332d5d48b",
+        "actual": "5cf313a323bd9ee46665affb26c2bbdcf7273869b47cc02112d8950332d5d48b",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/library_source_blocks.json",
+        "expected": "057900f729b76da7859ebdffc27b50c7a2952d226a39f3ee60b5663dd67a8136",
+        "actual": "057900f729b76da7859ebdffc27b50c7a2952d226a39f3ee60b5663dd67a8136",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/practical_prompts_286.json",
+        "expected": "4fab191e3712b2db769083ee1d046b11b8979ee58ab2ec8fd4a5f85e8140dbee",
+        "actual": "4fab191e3712b2db769083ee1d046b11b8979ee58ab2ec8fd4a5f85e8140dbee",
+        "status": "PASS"
+      },
+      {
+        "path": "DATA/prompt_record.schema.json",
+        "expected": "2ae173647e2b48c2f70f863b8f8de8195d48c499d1a57a19c141ca9152f56a35",
+        "actual": "2ae173647e2b48c2f70f863b8f8de8195d48c499d1a57a19c141ca9152f56a35",
+        "status": "PASS"
+      },
+      {
+        "path": "INPUT_SHA256.txt",
+        "expected": "f50a55a4d3217b29d996d68d6d25be42a5e0797341ff86454e000c1de3e5adfc",
+        "actual": "f50a55a4d3217b29d996d68d6d25be42a5e0797341ff86454e000c1de3e5adfc",
+        "status": "PASS"
+      },
+      {
+        "path": "PROMPT_EKSEKUSI.txt",
+        "expected": "4a00de8df2216775aa186d3e7b92e6265425edd839d71faea7e62a67395ba608",
+        "actual": "4a00de8df2216775aa186d3e7b92e6265425edd839d71faea7e62a67395ba608",
+        "status": "PASS"
+      },
+      {
+        "path": "SPEC/01_VISUAL_CONTRACT.md",
+        "expected": "593e3791f3052f586f63e4b68afd0c50404e075c8c8dcead99e21d86abc64007",
+        "actual": "593e3791f3052f586f63e4b68afd0c50404e075c8c8dcead99e21d86abc64007",
+        "status": "PASS"
+      },
+      {
+        "path": "SPEC/02_CONTENT_MIGRATION.md",
+        "expected": "7a6d3de2428ce050aba721810fac1f7f71b01fa3f58f29a255e6725e119d1be9",
+        "actual": "7a6d3de2428ce050aba721810fac1f7f71b01fa3f58f29a255e6725e119d1be9",
+        "status": "PASS"
+      },
+      {
+        "path": "SPEC/03_PROMPT_LIBRARY.md",
+        "expected": "2daa4bdc567211539bcbf653e0debf239b2e845ab71ecb5755d941011abff023",
+        "actual": "2daa4bdc567211539bcbf653e0debf239b2e845ab71ecb5755d941011abff023",
+        "status": "PASS"
+      },
+      {
+        "path": "SPEC/04_LEARNING_LABS.md",
+        "expected": "6c3a53e4cc135b7f1159f966de18c4bba93e0d70d5e85b761dbc826a687c605d",
+        "actual": "6c3a53e4cc135b7f1159f966de18c4bba93e0d70d5e85b761dbc826a687c605d",
+        "status": "PASS"
+      },
+      {
+        "path": "SPEC/05_STATIC_ENGINEERING.md",
+        "expected": "c6c0d70ef9778c31752a4eda34f770a4ef22281976052ee6c48c0c25f02e9d6d",
+        "actual": "c6c0d70ef9778c31752a4eda34f770a4ef22281976052ee6c48c0c25f02e9d6d",
+        "status": "PASS"
+      },
+      {
+        "path": "SPEC/06_QA_AND_RELEASE.md",
+        "expected": "c22bdf47e76c39d223ac408288bcd9a6c436b66bf4c6e97e7e944ce5789173b2",
+        "actual": "c22bdf47e76c39d223ac408288bcd9a6c436b66bf4c6e97e7e944ce5789173b2",
+        "status": "PASS"
+      },
+      {
+        "path": "SPEC/07_PROVENANCE_RIGHTS.md",
+        "expected": "dd604b453b4cc59f5fd2e80e86d82d43becc8905baffe792e93384f7c6e0997f",
+        "actual": "dd604b453b4cc59f5fd2e80e86d82d43becc8905baffe792e93384f7c6e0997f",
+        "status": "PASS"
+      },
+      {
+        "path": "SPEC/08_IMPLEMENTATION_RUNBOOK.md",
+        "expected": "316360a16ef8f0ad0b54178b4c22788be92f6a93bb473075545cc336453f6e80",
+        "actual": "316360a16ef8f0ad0b54178b4c22788be92f6a93bb473075545cc336453f6e80",
+        "status": "PASS"
+      },
+      {
+        "path": "SPEC/QA_GATES.csv",
+        "expected": "bec9e2552d8695aa0bf514848a7f4c69c8c71dbe9fc86e39f209d2b1bf0c652d",
+        "actual": "bec9e2552d8695aa0bf514848a7f4c69c8c71dbe9fc86e39f209d2b1bf0c652d",
+        "status": "PASS"
+      },
+      {
+        "path": "TOOLS/verify_package.py",
+        "expected": "bde0ae7bb8c2122542bfe73c9aa6280dd19d79a93bbf2b25c39f474739e54199",
+        "actual": "bde0ae7bb8c2122542bfe73c9aa6280dd19d79a93bbf2b25c39f474739e54199",
+        "status": "PASS"
+      }
+    ]
+  },
+  "alias_copies": [
+    {
+      "canonical": "INPUTS/genmedia-creative-studio-main(2).zip",
+      "supplied": "genmedia-creative-studio-main(3).zip",
+      "sha256": "63d35b6bf70eea396d246b070597ad0f619d101e8d5091f2d2d442f53ac48847"
+    },
+    {
+      "canonical": "INPUTS/JAGO_PROMPT_PREMIUM_BILINGUAL_RELEASE.zip",
+      "supplied": "JAGO_PROMPT_PREMIUM_BILINGUAL_RELEASE(1).zip",
+      "sha256": "af3016a60c51794990c1779cfdf8c02f78f80fe0fa241d1a8134d1e467f99082"
+    },
+    {
+      "canonical": "INPUTS/LES AI -1(2).html",
+      "supplied": "LES AI -1(3).html",
+      "sha256": "281cee49962467aed4f7c378b8c005f6a6cf1bde3fa57652fb3e3c0e265fcfc8"
+    },
+    {
+      "canonical": "INPUTS/PERPUS PROMPT(1).html",
+      "supplied": "PERPUS PROMPT(2).html",
+      "sha256": "c8e84fd3ccc6df66db76aa77ea93677162ce83929e81655533a4e05c03e5c386"
+    }
+  ]
+}

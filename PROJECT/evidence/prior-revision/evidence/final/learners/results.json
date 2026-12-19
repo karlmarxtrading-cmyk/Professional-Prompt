@@ -1,0 +1,3152 @@
+{
+ "checked": "2026-12-13T21:04:16.438952+00:00",
+ "tests": [
+  {
+   "key": "PA01",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "d82b5bf3b9099d1d6ee9431dd1a50348ff6b7eaaa278a0d02444f37c4d792ea8",
+    "bc902835223c9191c07f7a314fa1fa5a2ee8fc54cb0a2424048b91fdc37c2c9d"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA02",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "88688d626fd730d9baab02e5949916efaae65c36d7d6197eb750f525214c03f3",
+    "db03bcc6f5526c6faca6a171fd813625ee5a4e3d835ac8ebc06ca2cccbceb8f8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA03",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "0cfe911079808ef38ad0dde9a4005518dc2123a57291b07bd18ccff11f3bb9c4",
+    "4008a0c8958dba5f1435f96aa54b9ae169c333637d8cea228abf5c7f29b9c27f"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA04",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "455816092cbe54ddcbcc6e10c83a12ac77552e17a8501cc8e84c5d932f961d86",
+    "2a9c05a07ef497af6a995aa3113156e6a298b1b3660ec73e9ec42732f1c47b01"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA05",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "803d07754f89341ac6ec862cff12401d841d9ca6babe0287887bd2525741c923",
+    "a41d10dfcc1cf2505a6c47c96141466ab62bc7a339099f01619dd68c9eb372ba"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA06",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "a46046e8cd05c32cb375000b4640e22b36043dbf1b2a2809fab01c43507e842f",
+    "a4e4194b9fa15a7096515bd22a021e1c86298ff0556aa7cc03feb4b0cf76a6b1"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA07",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "e9758ca1b6587616e558b693a835687fec9094440594a35a53c2b0d9a60ec52d",
+    "d0c14c4b0ed75eb5106f5cd808ed604bdfa4b6398ad723792e1fdc95492f4635"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA08",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "5d008fa908b746fa9518a9e342794e385bc1244111a644573b0357f70ff59c28",
+    "a309b3f4502376dbff286f4e254e34543d10c1748b051a4fcd24e911d12de842"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA09",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "6305b1bd3f06a2f1065ea4f67e6688e014f8001e8c80f6aba4ebeaf2ae8eec04",
+    "1425751d7c189a9e8a0c45465d0360dee8b7687b26a4033eb87ee34aff5a0fb7"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA10",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "a994f4e364cff1cf9b1e5f833511ea958c372468c43a34a9029d31d00953bdcc",
+    "0af75bea176593595bd7fbef3ab8eb4794f36852a71fa7b0ce51c8a55f658fc4"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA11",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "da8f45176745c0c85bf45abad4998d6b4d0fff7c926e94ecb1a542ed406c4dc7",
+    "48b6b44e9dbfb6639392745a20ab9e4afc0bd5fb84201ec4c60ebf4f7d8e2dd8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA12",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "0f4da9c4bd9ac6f32d22c01221162b87417c9432488922324a2adb7c3c882fcb",
+    "6a4e2cac702d6d13261e920d2302b84e75b045a596af3e44006107f0d83046c2"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA13",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "5153f029acc25ae23d64788378c66af38bf495211d8f1473bf0333d71ebed760",
+    "223722604d81beb68c48c6e038972286f03402bc698301d2b56ba820de251eae"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA14",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "9842d798ab822536e422e968f921c6a00c9f4167cace60a998fa93fdb376bfe0",
+    "96d98bf23f1338f6e3311d88c7dc3a84cd731e7531cb5687d263ee9fb3334b67"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA15",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "88a1752e75942907ad5859007f82a76fe8687ce20acba94ff2d42ccb22442fc4",
+    "8f14f9eb7d76d0f26c3eab9a0f859d862f044db59af6fa0f4f90b27d6296db19"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA16",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "31d24c1b474eef42b4169a11b191bf14371b4f91a8b159cda1203daf41c815d0",
+    "030133522eddbd664156cb73d652892ff7e7305a47afbcf355ee270cf25d4f25"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA17",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "24029aab4422ec88349e41ded132435bda0a8ba4e73e27a47cefd394fff31e41",
+    "81992eb3ba0d7224362e2f2453279571a775da8672142d163f7dd49320b945da"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA18",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "2248e5cb30c2b84f3a219284ea96b4a0e9d8a5feb77c37cd0b0e9deccbcc3b43",
+    "6574402882ed320bf61a1b02171173cf7c63d0640697b189a1bf65b28090c823"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA19",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "758bb3ec50d35ad3e40de9cba87a618e5b52f5939698e6b2c515f3edaf79e79a",
+    "f20cc1d841f72d01405c50b9064740f57ad1d5168045cb7e8860fece17e1e0d8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA20",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "b7f032c80b50c146b3aa27707ecca3e4e48b0a6bd19a13b18e6b94735a769387",
+    "d1c56c2fd7107541b85d58b50d334c3388bdb053442fbbb230a0cd228d51b216"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA21",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "c52b73960b955b5d6a790608e103d132251a0191ed2cf3fd7922954126d703d3",
+    "bb65ab800d0f46734051d07276c31a92f14019a436a0ce6e822acb626b1ba62c"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA22",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "0c705efd59617872700e591bca2e688e3b6afcb6382e6af8653035311d32d13b",
+    "e3090cabc15c9a7ec80c661fc773d1bafcbbfe1e121a6fb0a527f0c944125b59"
+   ],
+   "exercises": [
+    "VD010",
+    "VD022",
+    "VD026",
+    "VD037",
+    "VD052",
+    "VD081",
+    "VD083",
+    "VD093",
+    "VD101",
+    "VD115",
+    "VD128",
+    "VD132",
+    "VD151",
+    "VD152",
+    "VD154"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA23",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "3424670dbf1e96ed59d02de4371e53bc204ab16cc1edce47e403db9b7c46e146",
+    "8fe5c40482bd26d16b615d98721dfb54f4325e1f11611acbd5de75dd77ea505a"
+   ],
+   "exercises": [
+    "VD012",
+    "VD013",
+    "VD016",
+    "VD024",
+    "VD038",
+    "VD048",
+    "VD051",
+    "VD067",
+    "VD073",
+    "VD075",
+    "VD088",
+    "VD091",
+    "VD097",
+    "VD100",
+    "VD119",
+    "VD131",
+    "VD143",
+    "VD159"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA24",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "7f4c32dcfb571dfe583f807b7f746c3d0ba25c0bd98647119f7cc1defdcf6e5b",
+    "9f1cb665d13622f359d0f9d46a625deadeae34dbcb67c4e0f526c87f19091101"
+   ],
+   "exercises": [
+    "VD009",
+    "VD011",
+    "VD014",
+    "VD047",
+    "VD078",
+    "VD103",
+    "VD105",
+    "VD111",
+    "VD138",
+    "VD153",
+    "VD161"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA25",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "acd37ab7d630453fe5fae2f353ccdd87887456908aafbc98bdc7522d5b4a50ed",
+    "12337a409cb749c9c070547ec2a1b9bbe47b8d6e1a1c987157b8615f543e7ac0"
+   ],
+   "exercises": [
+    "VD008",
+    "VD018",
+    "VD025",
+    "VD028",
+    "VD044",
+    "VD058",
+    "VD060",
+    "VD068",
+    "VD070",
+    "VD086",
+    "VD095",
+    "VD099",
+    "VD110",
+    "VD112",
+    "VD117",
+    "VD122",
+    "VD125",
+    "VD129",
+    "VD135",
+    "VD142",
+    "VD149",
+    "VD156"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA26",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "17ef27582830d687955436f611064aafc990687fe562de9cc3af218aa21a7630",
+    "f9848aa504ba273ec29e0f893e8bbf47ad896620dd3a3bc038193ad3eea4fb14"
+   ],
+   "exercises": [
+    "VD061",
+    "VD072",
+    "VD080",
+    "VD084",
+    "VD098",
+    "VD104",
+    "VD109",
+    "VD113",
+    "VD130",
+    "VD134",
+    "VD145",
+    "VD150"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA27",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "2a938fa7cc0efc224ea7fb4f92b432d813142e24da0dde1926486ec00a7b6a5c",
+    "500c4b8ec6832d258733f85d33ec04f31471cde33ff28a660de065bcbdcfeb07"
+   ],
+   "exercises": [
+    "VD002",
+    "VD015",
+    "VD031",
+    "VD033",
+    "VD035",
+    "VD040",
+    "VD054",
+    "VD057",
+    "VD064",
+    "VD069",
+    "VD082",
+    "VD085",
+    "VD089",
+    "VD090",
+    "VD092",
+    "VD102",
+    "VD106",
+    "VD114",
+    "VD116",
+    "VD120",
+    "VD123",
+    "VD126",
+    "VD133",
+    "VD148",
+    "VD157",
+    "VD158"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "4bdcea944b081c57ace8adce890e840585ce8c0b085aaecde6985e85011c7da4",
+    "88f12325a14f54aa27d6ac6516e514c819f8acd0fb4906b47fda6f5973ca1673"
+   ],
+   "exercises": [
+    "VD003",
+    "VD006",
+    "VD017",
+    "VD020",
+    "VD021",
+    "VD029",
+    "VD032",
+    "VD036",
+    "VD039",
+    "VD041",
+    "VD042",
+    "VD043",
+    "VD046",
+    "VD053",
+    "VD056",
+    "VD063",
+    "VD065",
+    "VD071",
+    "VD074",
+    "VD076",
+    "VD077",
+    "VD094",
+    "VD096",
+    "VD108",
+    "VD121",
+    "VD139",
+    "VD141",
+    "VD144",
+    "VD155",
+    "VD160"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA29",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "5a7b1c2bccfa62064a560e96a04a3c1f025e5c86f9791d90cb063043043f78e7",
+    "5a4ba6a95ac69cbecc2ea9226381beb9eb5c2cc788bbd53f9ad02425c342049b"
+   ],
+   "exercises": [
+    "VD001",
+    "VD004",
+    "VD005",
+    "VD019",
+    "VD030",
+    "VD034",
+    "VD045",
+    "VD049",
+    "VD050",
+    "VD059",
+    "VD079",
+    "VD107",
+    "VD118",
+    "VD127",
+    "VD136",
+    "VD137",
+    "VD146",
+    "VD147",
+    "VD162"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA30",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "1db2ff5600b74a1ff593925ed53cc21ae0a9d216dcc2a2dcd08edb1fef16f3fe",
+    "3b77b1a8f9593b486ebb383d8b13947d251b12bf6bab5bea9e52c1d1ee95befd"
+   ],
+   "exercises": [
+    "VD007",
+    "VD023",
+    "VD027",
+    "VD055",
+    "VD062",
+    "VD066",
+    "VD087",
+    "VD124",
+    "VD140"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA31",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "82f75ff926ec01ba53e827a41852af14e5ed47b8d8cb92552c987dae1d42da40",
+    "ce778b4aa3344d490e6cbd2b1b9fec7d5320cd091bdefda0a870f41ed5221007"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA32",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "a2b5aba6bc85f53f2a07792ad28643bcda2b842ca923dff00e18d5e31a96fc88",
+    "0580814f8be90ec5ebc0ae65344608bf2772a77c866556b0c9f48f1424793f57"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA33",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "f858bd38d1ed57816d72832f9720a97426c37651977515fa6550245d216e9d7d",
+    "e551955155a83801c91261140142f243cd7a6d08c402d4dc4d5b9fe9c49ef5e6"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA34",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "69c7e324134f01da747a386b4680a6f83955c8704b48328ae4e721c862525f9b",
+    "2e55d7ce527d22fc4c1cb7a4c159bfb09e2aca70f5961abe9c0cff342263cb3c"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA35",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "c65b364cba574711c0fb950acfa31c6289de3aaa4606417aa0ca2cf2eb9c8817",
+    "1255bd44b2a1128a79d123c045ca8ab2a797b01066e653a6117dcf0946f1ea59"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA36",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "94584a23c785e87b5414caa25d1024b6aede3ee36414067f37296ad4edec41ee",
+    "adc8009417cf14b36e367aaebcc1e0b80d66abb7b18cc7a1a38052c5fcf039a9"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA37",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "956572464aac778f64dbade9ea68ddf9bfe336930f5170d429d10ace21b590cf",
+    "b5d8c31f6819cb0a1303848df1f62fb9bc61e250a44ae0a2e405bb72ea04f0bc"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA38",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "ea8706df9360b33566d9945218ccdd9c4733859bce62eab01b14679b918efed5",
+    "b370988e18d8877fe51f49082b80f42d1a5b229b1ed46fb169c3dd03d6f6a797"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA39",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "5786c62e906dd3663dc2a1377f9197a78f8bb5fbc265c13bceb4f80861940559",
+    "84066bd11076e6a1bb809d739d62f448774f5000d64ec99079a751b02fb9b084"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA40",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "1a0973ed1aebf9d60cdad40b980e69a8fe3c5d0fa0799e5d30c74cd3790f549e",
+    "b276c5d6f2a379554ba2f9b366b32324a21d832f19a1e279918c86b4aae0738c"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "LABP04",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b",
+    "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "LABP10",
+   "lang": "id",
+   "theme": "light",
+   "hashes": [
+    "88688d626fd730d9baab02e5949916efaae65c36d7d6197eb750f525214c03f3",
+    "db03bcc6f5526c6faca6a171fd813625ee5a4e3d835ac8ebc06ca2cccbceb8f8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA01",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "d82b5bf3b9099d1d6ee9431dd1a50348ff6b7eaaa278a0d02444f37c4d792ea8",
+    "bc902835223c9191c07f7a314fa1fa5a2ee8fc54cb0a2424048b91fdc37c2c9d"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA02",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "88688d626fd730d9baab02e5949916efaae65c36d7d6197eb750f525214c03f3",
+    "db03bcc6f5526c6faca6a171fd813625ee5a4e3d835ac8ebc06ca2cccbceb8f8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA03",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "0cfe911079808ef38ad0dde9a4005518dc2123a57291b07bd18ccff11f3bb9c4",
+    "4008a0c8958dba5f1435f96aa54b9ae169c333637d8cea228abf5c7f29b9c27f"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA04",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "455816092cbe54ddcbcc6e10c83a12ac77552e17a8501cc8e84c5d932f961d86",
+    "2a9c05a07ef497af6a995aa3113156e6a298b1b3660ec73e9ec42732f1c47b01"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA05",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "803d07754f89341ac6ec862cff12401d841d9ca6babe0287887bd2525741c923",
+    "a41d10dfcc1cf2505a6c47c96141466ab62bc7a339099f01619dd68c9eb372ba"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA06",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "a46046e8cd05c32cb375000b4640e22b36043dbf1b2a2809fab01c43507e842f",
+    "a4e4194b9fa15a7096515bd22a021e1c86298ff0556aa7cc03feb4b0cf76a6b1"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA07",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "e9758ca1b6587616e558b693a835687fec9094440594a35a53c2b0d9a60ec52d",
+    "d0c14c4b0ed75eb5106f5cd808ed604bdfa4b6398ad723792e1fdc95492f4635"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA08",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "5d008fa908b746fa9518a9e342794e385bc1244111a644573b0357f70ff59c28",
+    "a309b3f4502376dbff286f4e254e34543d10c1748b051a4fcd24e911d12de842"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA09",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "6305b1bd3f06a2f1065ea4f67e6688e014f8001e8c80f6aba4ebeaf2ae8eec04",
+    "1425751d7c189a9e8a0c45465d0360dee8b7687b26a4033eb87ee34aff5a0fb7"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA10",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "a994f4e364cff1cf9b1e5f833511ea958c372468c43a34a9029d31d00953bdcc",
+    "0af75bea176593595bd7fbef3ab8eb4794f36852a71fa7b0ce51c8a55f658fc4"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA11",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "da8f45176745c0c85bf45abad4998d6b4d0fff7c926e94ecb1a542ed406c4dc7",
+    "48b6b44e9dbfb6639392745a20ab9e4afc0bd5fb84201ec4c60ebf4f7d8e2dd8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA12",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "0f4da9c4bd9ac6f32d22c01221162b87417c9432488922324a2adb7c3c882fcb",
+    "6a4e2cac702d6d13261e920d2302b84e75b045a596af3e44006107f0d83046c2"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA13",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "5153f029acc25ae23d64788378c66af38bf495211d8f1473bf0333d71ebed760",
+    "223722604d81beb68c48c6e038972286f03402bc698301d2b56ba820de251eae"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA14",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "9842d798ab822536e422e968f921c6a00c9f4167cace60a998fa93fdb376bfe0",
+    "96d98bf23f1338f6e3311d88c7dc3a84cd731e7531cb5687d263ee9fb3334b67"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA15",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "88a1752e75942907ad5859007f82a76fe8687ce20acba94ff2d42ccb22442fc4",
+    "8f14f9eb7d76d0f26c3eab9a0f859d862f044db59af6fa0f4f90b27d6296db19"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA16",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "31d24c1b474eef42b4169a11b191bf14371b4f91a8b159cda1203daf41c815d0",
+    "030133522eddbd664156cb73d652892ff7e7305a47afbcf355ee270cf25d4f25"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA17",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "24029aab4422ec88349e41ded132435bda0a8ba4e73e27a47cefd394fff31e41",
+    "81992eb3ba0d7224362e2f2453279571a775da8672142d163f7dd49320b945da"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA18",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "2248e5cb30c2b84f3a219284ea96b4a0e9d8a5feb77c37cd0b0e9deccbcc3b43",
+    "6574402882ed320bf61a1b02171173cf7c63d0640697b189a1bf65b28090c823"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA19",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "758bb3ec50d35ad3e40de9cba87a618e5b52f5939698e6b2c515f3edaf79e79a",
+    "f20cc1d841f72d01405c50b9064740f57ad1d5168045cb7e8860fece17e1e0d8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA20",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "b7f032c80b50c146b3aa27707ecca3e4e48b0a6bd19a13b18e6b94735a769387",
+    "d1c56c2fd7107541b85d58b50d334c3388bdb053442fbbb230a0cd228d51b216"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA21",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "c52b73960b955b5d6a790608e103d132251a0191ed2cf3fd7922954126d703d3",
+    "bb65ab800d0f46734051d07276c31a92f14019a436a0ce6e822acb626b1ba62c"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA22",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "0c705efd59617872700e591bca2e688e3b6afcb6382e6af8653035311d32d13b",
+    "e3090cabc15c9a7ec80c661fc773d1bafcbbfe1e121a6fb0a527f0c944125b59"
+   ],
+   "exercises": [
+    "VD010",
+    "VD022",
+    "VD026",
+    "VD037",
+    "VD052",
+    "VD081",
+    "VD083",
+    "VD093",
+    "VD101",
+    "VD115",
+    "VD128",
+    "VD132",
+    "VD151",
+    "VD152",
+    "VD154"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA23",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "3424670dbf1e96ed59d02de4371e53bc204ab16cc1edce47e403db9b7c46e146",
+    "8fe5c40482bd26d16b615d98721dfb54f4325e1f11611acbd5de75dd77ea505a"
+   ],
+   "exercises": [
+    "VD012",
+    "VD013",
+    "VD016",
+    "VD024",
+    "VD038",
+    "VD048",
+    "VD051",
+    "VD067",
+    "VD073",
+    "VD075",
+    "VD088",
+    "VD091",
+    "VD097",
+    "VD100",
+    "VD119",
+    "VD131",
+    "VD143",
+    "VD159"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA24",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "7f4c32dcfb571dfe583f807b7f746c3d0ba25c0bd98647119f7cc1defdcf6e5b",
+    "9f1cb665d13622f359d0f9d46a625deadeae34dbcb67c4e0f526c87f19091101"
+   ],
+   "exercises": [
+    "VD009",
+    "VD011",
+    "VD014",
+    "VD047",
+    "VD078",
+    "VD103",
+    "VD105",
+    "VD111",
+    "VD138",
+    "VD153",
+    "VD161"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA25",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "acd37ab7d630453fe5fae2f353ccdd87887456908aafbc98bdc7522d5b4a50ed",
+    "12337a409cb749c9c070547ec2a1b9bbe47b8d6e1a1c987157b8615f543e7ac0"
+   ],
+   "exercises": [
+    "VD008",
+    "VD018",
+    "VD025",
+    "VD028",
+    "VD044",
+    "VD058",
+    "VD060",
+    "VD068",
+    "VD070",
+    "VD086",
+    "VD095",
+    "VD099",
+    "VD110",
+    "VD112",
+    "VD117",
+    "VD122",
+    "VD125",
+    "VD129",
+    "VD135",
+    "VD142",
+    "VD149",
+    "VD156"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA26",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "17ef27582830d687955436f611064aafc990687fe562de9cc3af218aa21a7630",
+    "f9848aa504ba273ec29e0f893e8bbf47ad896620dd3a3bc038193ad3eea4fb14"
+   ],
+   "exercises": [
+    "VD061",
+    "VD072",
+    "VD080",
+    "VD084",
+    "VD098",
+    "VD104",
+    "VD109",
+    "VD113",
+    "VD130",
+    "VD134",
+    "VD145",
+    "VD150"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA27",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "2a938fa7cc0efc224ea7fb4f92b432d813142e24da0dde1926486ec00a7b6a5c",
+    "500c4b8ec6832d258733f85d33ec04f31471cde33ff28a660de065bcbdcfeb07"
+   ],
+   "exercises": [
+    "VD002",
+    "VD015",
+    "VD031",
+    "VD033",
+    "VD035",
+    "VD040",
+    "VD054",
+    "VD057",
+    "VD064",
+    "VD069",
+    "VD082",
+    "VD085",
+    "VD089",
+    "VD090",
+    "VD092",
+    "VD102",
+    "VD106",
+    "VD114",
+    "VD116",
+    "VD120",
+    "VD123",
+    "VD126",
+    "VD133",
+    "VD148",
+    "VD157",
+    "VD158"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "4bdcea944b081c57ace8adce890e840585ce8c0b085aaecde6985e85011c7da4",
+    "88f12325a14f54aa27d6ac6516e514c819f8acd0fb4906b47fda6f5973ca1673"
+   ],
+   "exercises": [
+    "VD003",
+    "VD006",
+    "VD017",
+    "VD020",
+    "VD021",
+    "VD029",
+    "VD032",
+    "VD036",
+    "VD039",
+    "VD041",
+    "VD042",
+    "VD043",
+    "VD046",
+    "VD053",
+    "VD056",
+    "VD063",
+    "VD065",
+    "VD071",
+    "VD074",
+    "VD076",
+    "VD077",
+    "VD094",
+    "VD096",
+    "VD108",
+    "VD121",
+    "VD139",
+    "VD141",
+    "VD144",
+    "VD155",
+    "VD160"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA29",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "5a7b1c2bccfa62064a560e96a04a3c1f025e5c86f9791d90cb063043043f78e7",
+    "5a4ba6a95ac69cbecc2ea9226381beb9eb5c2cc788bbd53f9ad02425c342049b"
+   ],
+   "exercises": [
+    "VD001",
+    "VD004",
+    "VD005",
+    "VD019",
+    "VD030",
+    "VD034",
+    "VD045",
+    "VD049",
+    "VD050",
+    "VD059",
+    "VD079",
+    "VD107",
+    "VD118",
+    "VD127",
+    "VD136",
+    "VD137",
+    "VD146",
+    "VD147",
+    "VD162"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA30",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "1db2ff5600b74a1ff593925ed53cc21ae0a9d216dcc2a2dcd08edb1fef16f3fe",
+    "3b77b1a8f9593b486ebb383d8b13947d251b12bf6bab5bea9e52c1d1ee95befd"
+   ],
+   "exercises": [
+    "VD007",
+    "VD023",
+    "VD027",
+    "VD055",
+    "VD062",
+    "VD066",
+    "VD087",
+    "VD124",
+    "VD140"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA31",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "82f75ff926ec01ba53e827a41852af14e5ed47b8d8cb92552c987dae1d42da40",
+    "ce778b4aa3344d490e6cbd2b1b9fec7d5320cd091bdefda0a870f41ed5221007"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA32",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "a2b5aba6bc85f53f2a07792ad28643bcda2b842ca923dff00e18d5e31a96fc88",
+    "0580814f8be90ec5ebc0ae65344608bf2772a77c866556b0c9f48f1424793f57"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA33",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "f858bd38d1ed57816d72832f9720a97426c37651977515fa6550245d216e9d7d",
+    "e551955155a83801c91261140142f243cd7a6d08c402d4dc4d5b9fe9c49ef5e6"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA34",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "69c7e324134f01da747a386b4680a6f83955c8704b48328ae4e721c862525f9b",
+    "2e55d7ce527d22fc4c1cb7a4c159bfb09e2aca70f5961abe9c0cff342263cb3c"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA35",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "c65b364cba574711c0fb950acfa31c6289de3aaa4606417aa0ca2cf2eb9c8817",
+    "1255bd44b2a1128a79d123c045ca8ab2a797b01066e653a6117dcf0946f1ea59"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA36",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "94584a23c785e87b5414caa25d1024b6aede3ee36414067f37296ad4edec41ee",
+    "adc8009417cf14b36e367aaebcc1e0b80d66abb7b18cc7a1a38052c5fcf039a9"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA37",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "956572464aac778f64dbade9ea68ddf9bfe336930f5170d429d10ace21b590cf",
+    "b5d8c31f6819cb0a1303848df1f62fb9bc61e250a44ae0a2e405bb72ea04f0bc"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA38",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "ea8706df9360b33566d9945218ccdd9c4733859bce62eab01b14679b918efed5",
+    "b370988e18d8877fe51f49082b80f42d1a5b229b1ed46fb169c3dd03d6f6a797"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA39",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "5786c62e906dd3663dc2a1377f9197a78f8bb5fbc265c13bceb4f80861940559",
+    "84066bd11076e6a1bb809d739d62f448774f5000d64ec99079a751b02fb9b084"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA40",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "1a0973ed1aebf9d60cdad40b980e69a8fe3c5d0fa0799e5d30c74cd3790f549e",
+    "b276c5d6f2a379554ba2f9b366b32324a21d832f19a1e279918c86b4aae0738c"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "LABP04",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b",
+    "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "LABP10",
+   "lang": "id",
+   "theme": "dark",
+   "hashes": [
+    "88688d626fd730d9baab02e5949916efaae65c36d7d6197eb750f525214c03f3",
+    "db03bcc6f5526c6faca6a171fd813625ee5a4e3d835ac8ebc06ca2cccbceb8f8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA01",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "d82b5bf3b9099d1d6ee9431dd1a50348ff6b7eaaa278a0d02444f37c4d792ea8",
+    "bc902835223c9191c07f7a314fa1fa5a2ee8fc54cb0a2424048b91fdc37c2c9d"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA02",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "88688d626fd730d9baab02e5949916efaae65c36d7d6197eb750f525214c03f3",
+    "db03bcc6f5526c6faca6a171fd813625ee5a4e3d835ac8ebc06ca2cccbceb8f8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA03",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "0cfe911079808ef38ad0dde9a4005518dc2123a57291b07bd18ccff11f3bb9c4",
+    "4008a0c8958dba5f1435f96aa54b9ae169c333637d8cea228abf5c7f29b9c27f"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA04",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "455816092cbe54ddcbcc6e10c83a12ac77552e17a8501cc8e84c5d932f961d86",
+    "2a9c05a07ef497af6a995aa3113156e6a298b1b3660ec73e9ec42732f1c47b01"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA05",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "803d07754f89341ac6ec862cff12401d841d9ca6babe0287887bd2525741c923",
+    "a41d10dfcc1cf2505a6c47c96141466ab62bc7a339099f01619dd68c9eb372ba"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA06",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "a46046e8cd05c32cb375000b4640e22b36043dbf1b2a2809fab01c43507e842f",
+    "a4e4194b9fa15a7096515bd22a021e1c86298ff0556aa7cc03feb4b0cf76a6b1"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA07",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "e9758ca1b6587616e558b693a835687fec9094440594a35a53c2b0d9a60ec52d",
+    "d0c14c4b0ed75eb5106f5cd808ed604bdfa4b6398ad723792e1fdc95492f4635"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA08",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "5d008fa908b746fa9518a9e342794e385bc1244111a644573b0357f70ff59c28",
+    "a309b3f4502376dbff286f4e254e34543d10c1748b051a4fcd24e911d12de842"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA09",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "6305b1bd3f06a2f1065ea4f67e6688e014f8001e8c80f6aba4ebeaf2ae8eec04",
+    "1425751d7c189a9e8a0c45465d0360dee8b7687b26a4033eb87ee34aff5a0fb7"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA10",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "a994f4e364cff1cf9b1e5f833511ea958c372468c43a34a9029d31d00953bdcc",
+    "0af75bea176593595bd7fbef3ab8eb4794f36852a71fa7b0ce51c8a55f658fc4"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA11",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "da8f45176745c0c85bf45abad4998d6b4d0fff7c926e94ecb1a542ed406c4dc7",
+    "48b6b44e9dbfb6639392745a20ab9e4afc0bd5fb84201ec4c60ebf4f7d8e2dd8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA12",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "0f4da9c4bd9ac6f32d22c01221162b87417c9432488922324a2adb7c3c882fcb",
+    "6a4e2cac702d6d13261e920d2302b84e75b045a596af3e44006107f0d83046c2"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA13",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "5153f029acc25ae23d64788378c66af38bf495211d8f1473bf0333d71ebed760",
+    "223722604d81beb68c48c6e038972286f03402bc698301d2b56ba820de251eae"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA14",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "9842d798ab822536e422e968f921c6a00c9f4167cace60a998fa93fdb376bfe0",
+    "96d98bf23f1338f6e3311d88c7dc3a84cd731e7531cb5687d263ee9fb3334b67"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA15",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "88a1752e75942907ad5859007f82a76fe8687ce20acba94ff2d42ccb22442fc4",
+    "8f14f9eb7d76d0f26c3eab9a0f859d862f044db59af6fa0f4f90b27d6296db19"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA16",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "31d24c1b474eef42b4169a11b191bf14371b4f91a8b159cda1203daf41c815d0",
+    "030133522eddbd664156cb73d652892ff7e7305a47afbcf355ee270cf25d4f25"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA17",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "24029aab4422ec88349e41ded132435bda0a8ba4e73e27a47cefd394fff31e41",
+    "81992eb3ba0d7224362e2f2453279571a775da8672142d163f7dd49320b945da"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA18",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "2248e5cb30c2b84f3a219284ea96b4a0e9d8a5feb77c37cd0b0e9deccbcc3b43",
+    "6574402882ed320bf61a1b02171173cf7c63d0640697b189a1bf65b28090c823"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA19",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "758bb3ec50d35ad3e40de9cba87a618e5b52f5939698e6b2c515f3edaf79e79a",
+    "f20cc1d841f72d01405c50b9064740f57ad1d5168045cb7e8860fece17e1e0d8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA20",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "b7f032c80b50c146b3aa27707ecca3e4e48b0a6bd19a13b18e6b94735a769387",
+    "d1c56c2fd7107541b85d58b50d334c3388bdb053442fbbb230a0cd228d51b216"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA21",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "c52b73960b955b5d6a790608e103d132251a0191ed2cf3fd7922954126d703d3",
+    "bb65ab800d0f46734051d07276c31a92f14019a436a0ce6e822acb626b1ba62c"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA22",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "0c705efd59617872700e591bca2e688e3b6afcb6382e6af8653035311d32d13b",
+    "e3090cabc15c9a7ec80c661fc773d1bafcbbfe1e121a6fb0a527f0c944125b59"
+   ],
+   "exercises": [
+    "VD010",
+    "VD022",
+    "VD026",
+    "VD037",
+    "VD052",
+    "VD081",
+    "VD083",
+    "VD093",
+    "VD101",
+    "VD115",
+    "VD128",
+    "VD132",
+    "VD151",
+    "VD152",
+    "VD154"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA23",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "3424670dbf1e96ed59d02de4371e53bc204ab16cc1edce47e403db9b7c46e146",
+    "8fe5c40482bd26d16b615d98721dfb54f4325e1f11611acbd5de75dd77ea505a"
+   ],
+   "exercises": [
+    "VD012",
+    "VD013",
+    "VD016",
+    "VD024",
+    "VD038",
+    "VD048",
+    "VD051",
+    "VD067",
+    "VD073",
+    "VD075",
+    "VD088",
+    "VD091",
+    "VD097",
+    "VD100",
+    "VD119",
+    "VD131",
+    "VD143",
+    "VD159"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA24",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "7f4c32dcfb571dfe583f807b7f746c3d0ba25c0bd98647119f7cc1defdcf6e5b",
+    "9f1cb665d13622f359d0f9d46a625deadeae34dbcb67c4e0f526c87f19091101"
+   ],
+   "exercises": [
+    "VD009",
+    "VD011",
+    "VD014",
+    "VD047",
+    "VD078",
+    "VD103",
+    "VD105",
+    "VD111",
+    "VD138",
+    "VD153",
+    "VD161"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA25",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "acd37ab7d630453fe5fae2f353ccdd87887456908aafbc98bdc7522d5b4a50ed",
+    "12337a409cb749c9c070547ec2a1b9bbe47b8d6e1a1c987157b8615f543e7ac0"
+   ],
+   "exercises": [
+    "VD008",
+    "VD018",
+    "VD025",
+    "VD028",
+    "VD044",
+    "VD058",
+    "VD060",
+    "VD068",
+    "VD070",
+    "VD086",
+    "VD095",
+    "VD099",
+    "VD110",
+    "VD112",
+    "VD117",
+    "VD122",
+    "VD125",
+    "VD129",
+    "VD135",
+    "VD142",
+    "VD149",
+    "VD156"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA26",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "17ef27582830d687955436f611064aafc990687fe562de9cc3af218aa21a7630",
+    "f9848aa504ba273ec29e0f893e8bbf47ad896620dd3a3bc038193ad3eea4fb14"
+   ],
+   "exercises": [
+    "VD061",
+    "VD072",
+    "VD080",
+    "VD084",
+    "VD098",
+    "VD104",
+    "VD109",
+    "VD113",
+    "VD130",
+    "VD134",
+    "VD145",
+    "VD150"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA27",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "2a938fa7cc0efc224ea7fb4f92b432d813142e24da0dde1926486ec00a7b6a5c",
+    "500c4b8ec6832d258733f85d33ec04f31471cde33ff28a660de065bcbdcfeb07"
+   ],
+   "exercises": [
+    "VD002",
+    "VD015",
+    "VD031",
+    "VD033",
+    "VD035",
+    "VD040",
+    "VD054",
+    "VD057",
+    "VD064",
+    "VD069",
+    "VD082",
+    "VD085",
+    "VD089",
+    "VD090",
+    "VD092",
+    "VD102",
+    "VD106",
+    "VD114",
+    "VD116",
+    "VD120",
+    "VD123",
+    "VD126",
+    "VD133",
+    "VD148",
+    "VD157",
+    "VD158"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "4bdcea944b081c57ace8adce890e840585ce8c0b085aaecde6985e85011c7da4",
+    "88f12325a14f54aa27d6ac6516e514c819f8acd0fb4906b47fda6f5973ca1673"
+   ],
+   "exercises": [
+    "VD003",
+    "VD006",
+    "VD017",
+    "VD020",
+    "VD021",
+    "VD029",
+    "VD032",
+    "VD036",
+    "VD039",
+    "VD041",
+    "VD042",
+    "VD043",
+    "VD046",
+    "VD053",
+    "VD056",
+    "VD063",
+    "VD065",
+    "VD071",
+    "VD074",
+    "VD076",
+    "VD077",
+    "VD094",
+    "VD096",
+    "VD108",
+    "VD121",
+    "VD139",
+    "VD141",
+    "VD144",
+    "VD155",
+    "VD160"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA29",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "5a7b1c2bccfa62064a560e96a04a3c1f025e5c86f9791d90cb063043043f78e7",
+    "5a4ba6a95ac69cbecc2ea9226381beb9eb5c2cc788bbd53f9ad02425c342049b"
+   ],
+   "exercises": [
+    "VD001",
+    "VD004",
+    "VD005",
+    "VD019",
+    "VD030",
+    "VD034",
+    "VD045",
+    "VD049",
+    "VD050",
+    "VD059",
+    "VD079",
+    "VD107",
+    "VD118",
+    "VD127",
+    "VD136",
+    "VD137",
+    "VD146",
+    "VD147",
+    "VD162"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA30",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "1db2ff5600b74a1ff593925ed53cc21ae0a9d216dcc2a2dcd08edb1fef16f3fe",
+    "3b77b1a8f9593b486ebb383d8b13947d251b12bf6bab5bea9e52c1d1ee95befd"
+   ],
+   "exercises": [
+    "VD007",
+    "VD023",
+    "VD027",
+    "VD055",
+    "VD062",
+    "VD066",
+    "VD087",
+    "VD124",
+    "VD140"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA31",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "82f75ff926ec01ba53e827a41852af14e5ed47b8d8cb92552c987dae1d42da40",
+    "ce778b4aa3344d490e6cbd2b1b9fec7d5320cd091bdefda0a870f41ed5221007"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA32",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "a2b5aba6bc85f53f2a07792ad28643bcda2b842ca923dff00e18d5e31a96fc88",
+    "0580814f8be90ec5ebc0ae65344608bf2772a77c866556b0c9f48f1424793f57"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA33",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "f858bd38d1ed57816d72832f9720a97426c37651977515fa6550245d216e9d7d",
+    "e551955155a83801c91261140142f243cd7a6d08c402d4dc4d5b9fe9c49ef5e6"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA34",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "69c7e324134f01da747a386b4680a6f83955c8704b48328ae4e721c862525f9b",
+    "2e55d7ce527d22fc4c1cb7a4c159bfb09e2aca70f5961abe9c0cff342263cb3c"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA35",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "c65b364cba574711c0fb950acfa31c6289de3aaa4606417aa0ca2cf2eb9c8817",
+    "1255bd44b2a1128a79d123c045ca8ab2a797b01066e653a6117dcf0946f1ea59"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA36",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "94584a23c785e87b5414caa25d1024b6aede3ee36414067f37296ad4edec41ee",
+    "adc8009417cf14b36e367aaebcc1e0b80d66abb7b18cc7a1a38052c5fcf039a9"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA37",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "956572464aac778f64dbade9ea68ddf9bfe336930f5170d429d10ace21b590cf",
+    "b5d8c31f6819cb0a1303848df1f62fb9bc61e250a44ae0a2e405bb72ea04f0bc"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA38",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "ea8706df9360b33566d9945218ccdd9c4733859bce62eab01b14679b918efed5",
+    "b370988e18d8877fe51f49082b80f42d1a5b229b1ed46fb169c3dd03d6f6a797"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA39",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "5786c62e906dd3663dc2a1377f9197a78f8bb5fbc265c13bceb4f80861940559",
+    "84066bd11076e6a1bb809d739d62f448774f5000d64ec99079a751b02fb9b084"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA40",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "1a0973ed1aebf9d60cdad40b980e69a8fe3c5d0fa0799e5d30c74cd3790f549e",
+    "b276c5d6f2a379554ba2f9b366b32324a21d832f19a1e279918c86b4aae0738c"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "LABP04",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b",
+    "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "LABP10",
+   "lang": "en",
+   "theme": "light",
+   "hashes": [
+    "88688d626fd730d9baab02e5949916efaae65c36d7d6197eb750f525214c03f3",
+    "db03bcc6f5526c6faca6a171fd813625ee5a4e3d835ac8ebc06ca2cccbceb8f8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA01",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "d82b5bf3b9099d1d6ee9431dd1a50348ff6b7eaaa278a0d02444f37c4d792ea8",
+    "bc902835223c9191c07f7a314fa1fa5a2ee8fc54cb0a2424048b91fdc37c2c9d"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA02",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "88688d626fd730d9baab02e5949916efaae65c36d7d6197eb750f525214c03f3",
+    "db03bcc6f5526c6faca6a171fd813625ee5a4e3d835ac8ebc06ca2cccbceb8f8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA03",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "0cfe911079808ef38ad0dde9a4005518dc2123a57291b07bd18ccff11f3bb9c4",
+    "4008a0c8958dba5f1435f96aa54b9ae169c333637d8cea228abf5c7f29b9c27f"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA04",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "455816092cbe54ddcbcc6e10c83a12ac77552e17a8501cc8e84c5d932f961d86",
+    "2a9c05a07ef497af6a995aa3113156e6a298b1b3660ec73e9ec42732f1c47b01"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA05",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "803d07754f89341ac6ec862cff12401d841d9ca6babe0287887bd2525741c923",
+    "a41d10dfcc1cf2505a6c47c96141466ab62bc7a339099f01619dd68c9eb372ba"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA06",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "a46046e8cd05c32cb375000b4640e22b36043dbf1b2a2809fab01c43507e842f",
+    "a4e4194b9fa15a7096515bd22a021e1c86298ff0556aa7cc03feb4b0cf76a6b1"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA07",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "e9758ca1b6587616e558b693a835687fec9094440594a35a53c2b0d9a60ec52d",
+    "d0c14c4b0ed75eb5106f5cd808ed604bdfa4b6398ad723792e1fdc95492f4635"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA08",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "5d008fa908b746fa9518a9e342794e385bc1244111a644573b0357f70ff59c28",
+    "a309b3f4502376dbff286f4e254e34543d10c1748b051a4fcd24e911d12de842"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA09",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "6305b1bd3f06a2f1065ea4f67e6688e014f8001e8c80f6aba4ebeaf2ae8eec04",
+    "1425751d7c189a9e8a0c45465d0360dee8b7687b26a4033eb87ee34aff5a0fb7"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA10",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "a994f4e364cff1cf9b1e5f833511ea958c372468c43a34a9029d31d00953bdcc",
+    "0af75bea176593595bd7fbef3ab8eb4794f36852a71fa7b0ce51c8a55f658fc4"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA11",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "da8f45176745c0c85bf45abad4998d6b4d0fff7c926e94ecb1a542ed406c4dc7",
+    "48b6b44e9dbfb6639392745a20ab9e4afc0bd5fb84201ec4c60ebf4f7d8e2dd8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA12",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "0f4da9c4bd9ac6f32d22c01221162b87417c9432488922324a2adb7c3c882fcb",
+    "6a4e2cac702d6d13261e920d2302b84e75b045a596af3e44006107f0d83046c2"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA13",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "5153f029acc25ae23d64788378c66af38bf495211d8f1473bf0333d71ebed760",
+    "223722604d81beb68c48c6e038972286f03402bc698301d2b56ba820de251eae"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA14",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "9842d798ab822536e422e968f921c6a00c9f4167cace60a998fa93fdb376bfe0",
+    "96d98bf23f1338f6e3311d88c7dc3a84cd731e7531cb5687d263ee9fb3334b67"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA15",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "88a1752e75942907ad5859007f82a76fe8687ce20acba94ff2d42ccb22442fc4",
+    "8f14f9eb7d76d0f26c3eab9a0f859d862f044db59af6fa0f4f90b27d6296db19"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA16",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "31d24c1b474eef42b4169a11b191bf14371b4f91a8b159cda1203daf41c815d0",
+    "030133522eddbd664156cb73d652892ff7e7305a47afbcf355ee270cf25d4f25"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA17",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "24029aab4422ec88349e41ded132435bda0a8ba4e73e27a47cefd394fff31e41",
+    "81992eb3ba0d7224362e2f2453279571a775da8672142d163f7dd49320b945da"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA18",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "2248e5cb30c2b84f3a219284ea96b4a0e9d8a5feb77c37cd0b0e9deccbcc3b43",
+    "6574402882ed320bf61a1b02171173cf7c63d0640697b189a1bf65b28090c823"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA19",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "758bb3ec50d35ad3e40de9cba87a618e5b52f5939698e6b2c515f3edaf79e79a",
+    "f20cc1d841f72d01405c50b9064740f57ad1d5168045cb7e8860fece17e1e0d8"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA20",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "b7f032c80b50c146b3aa27707ecca3e4e48b0a6bd19a13b18e6b94735a769387",
+    "d1c56c2fd7107541b85d58b50d334c3388bdb053442fbbb230a0cd228d51b216"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA21",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "c52b73960b955b5d6a790608e103d132251a0191ed2cf3fd7922954126d703d3",
+    "bb65ab800d0f46734051d07276c31a92f14019a436a0ce6e822acb626b1ba62c"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA22",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "0c705efd59617872700e591bca2e688e3b6afcb6382e6af8653035311d32d13b",
+    "e3090cabc15c9a7ec80c661fc773d1bafcbbfe1e121a6fb0a527f0c944125b59"
+   ],
+   "exercises": [
+    "VD010",
+    "VD022",
+    "VD026",
+    "VD037",
+    "VD052",
+    "VD081",
+    "VD083",
+    "VD093",
+    "VD101",
+    "VD115",
+    "VD128",
+    "VD132",
+    "VD151",
+    "VD152",
+    "VD154"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA23",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "3424670dbf1e96ed59d02de4371e53bc204ab16cc1edce47e403db9b7c46e146",
+    "8fe5c40482bd26d16b615d98721dfb54f4325e1f11611acbd5de75dd77ea505a"
+   ],
+   "exercises": [
+    "VD012",
+    "VD013",
+    "VD016",
+    "VD024",
+    "VD038",
+    "VD048",
+    "VD051",
+    "VD067",
+    "VD073",
+    "VD075",
+    "VD088",
+    "VD091",
+    "VD097",
+    "VD100",
+    "VD119",
+    "VD131",
+    "VD143",
+    "VD159"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA24",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "7f4c32dcfb571dfe583f807b7f746c3d0ba25c0bd98647119f7cc1defdcf6e5b",
+    "9f1cb665d13622f359d0f9d46a625deadeae34dbcb67c4e0f526c87f19091101"
+   ],
+   "exercises": [
+    "VD009",
+    "VD011",
+    "VD014",
+    "VD047",
+    "VD078",
+    "VD103",
+    "VD105",
+    "VD111",
+    "VD138",
+    "VD153",
+    "VD161"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA25",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "acd37ab7d630453fe5fae2f353ccdd87887456908aafbc98bdc7522d5b4a50ed",
+    "12337a409cb749c9c070547ec2a1b9bbe47b8d6e1a1c987157b8615f543e7ac0"
+   ],
+   "exercises": [
+    "VD008",
+    "VD018",
+    "VD025",
+    "VD028",
+    "VD044",
+    "VD058",
+    "VD060",
+    "VD068",
+    "VD070",
+    "VD086",
+    "VD095",
+    "VD099",
+    "VD110",
+    "VD112",
+    "VD117",
+    "VD122",
+    "VD125",
+    "VD129",
+    "VD135",
+    "VD142",
+    "VD149",
+    "VD156"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA26",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "17ef27582830d687955436f611064aafc990687fe562de9cc3af218aa21a7630",
+    "f9848aa504ba273ec29e0f893e8bbf47ad896620dd3a3bc038193ad3eea4fb14"
+   ],
+   "exercises": [
+    "VD061",
+    "VD072",
+    "VD080",
+    "VD084",
+    "VD098",
+    "VD104",
+    "VD109",
+    "VD113",
+    "VD130",
+    "VD134",
+    "VD145",
+    "VD150"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA27",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "2a938fa7cc0efc224ea7fb4f92b432d813142e24da0dde1926486ec00a7b6a5c",
+    "500c4b8ec6832d258733f85d33ec04f31471cde33ff28a660de065bcbdcfeb07"
+   ],
+   "exercises": [
+    "VD002",
+    "VD015",
+    "VD031",
+    "VD033",
+    "VD035",
+    "VD040",
+    "VD054",
+    "VD057",
+    "VD064",
+    "VD069",
+    "VD082",
+    "VD085",
+    "VD089",
+    "VD090",
+    "VD092",
+    "VD102",
+    "VD106",
+    "VD114",
+    "VD116",
+    "VD120",
+    "VD123",
+    "VD126",
+    "VD133",
+    "VD148",
+    "VD157",
+    "VD158"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "4bdcea944b081c57ace8adce890e840585ce8c0b085aaecde6985e85011c7da4",
+    "88f12325a14f54aa27d6ac6516e514c819f8acd0fb4906b47fda6f5973ca1673"
+   ],
+   "exercises": [
+    "VD003",
+    "VD006",
+    "VD017",
+    "VD020",
+    "VD021",
+    "VD029",
+    "VD032",
+    "VD036",
+    "VD039",
+    "VD041",
+    "VD042",
+    "VD043",
+    "VD046",
+    "VD053",
+    "VD056",
+    "VD063",
+    "VD065",
+    "VD071",
+    "VD074",
+    "VD076",
+    "VD077",
+    "VD094",
+    "VD096",
+    "VD108",
+    "VD121",
+    "VD139",
+    "VD141",
+    "VD144",
+    "VD155",
+    "VD160"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA29",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "5a7b1c2bccfa62064a560e96a04a3c1f025e5c86f9791d90cb063043043f78e7",
+    "5a4ba6a95ac69cbecc2ea9226381beb9eb5c2cc788bbd53f9ad02425c342049b"
+   ],
+   "exercises": [
+    "VD001",
+    "VD004",
+    "VD005",
+    "VD019",
+    "VD030",
+    "VD034",
+    "VD045",
+    "VD049",
+    "VD050",
+    "VD059",
+    "VD079",
+    "VD107",
+    "VD118",
+    "VD127",
+    "VD136",
+    "VD137",
+    "VD146",
+    "VD147",
+    "VD162"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA30",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "1db2ff5600b74a1ff593925ed53cc21ae0a9d216dcc2a2dcd08edb1fef16f3fe",
+    "3b77b1a8f9593b486ebb383d8b13947d251b12bf6bab5bea9e52c1d1ee95befd"
+   ],
+   "exercises": [
+    "VD007",
+    "VD023",
+    "VD027",
+    "VD055",
+    "VD062",
+    "VD066",
+    "VD087",
+    "VD124",
+    "VD140"
+   ],
+   "passed": true
+  },
+  {
+   "key": "PA31",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "82f75ff926ec01ba53e827a41852af14e5ed47b8d8cb92552c987dae1d42da40",
+    "ce778b4aa3344d490e6cbd2b1b9fec7d5320cd091bdefda0a870f41ed5221007"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA32",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "a2b5aba6bc85f53f2a07792ad28643bcda2b842ca923dff00e18d5e31a96fc88",
+    "0580814f8be90ec5ebc0ae65344608bf2772a77c866556b0c9f48f1424793f57"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA33",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "f858bd38d1ed57816d72832f9720a97426c37651977515fa6550245d216e9d7d",
+    "e551955155a83801c91261140142f243cd7a6d08c402d4dc4d5b9fe9c49ef5e6"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA34",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "69c7e324134f01da747a386b4680a6f83955c8704b48328ae4e721c862525f9b",
+    "2e55d7ce527d22fc4c1cb7a4c159bfb09e2aca70f5961abe9c0cff342263cb3c"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA35",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "c65b364cba574711c0fb950acfa31c6289de3aaa4606417aa0ca2cf2eb9c8817",
+    "1255bd44b2a1128a79d123c045ca8ab2a797b01066e653a6117dcf0946f1ea59"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA36",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "94584a23c785e87b5414caa25d1024b6aede3ee36414067f37296ad4edec41ee",
+    "adc8009417cf14b36e367aaebcc1e0b80d66abb7b18cc7a1a38052c5fcf039a9"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA37",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "956572464aac778f64dbade9ea68ddf9bfe336930f5170d429d10ace21b590cf",
+    "b5d8c31f6819cb0a1303848df1f62fb9bc61e250a44ae0a2e405bb72ea04f0bc"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA38",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "ea8706df9360b33566d9945218ccdd9c4733859bce62eab01b14679b918efed5",
+    "b370988e18d8877fe51f49082b80f42d1a5b229b1ed46fb169c3dd03d6f6a797"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA39",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "5786c62e906dd3663dc2a1377f9197a78f8bb5fbc265c13bceb4f80861940559",
+    "84066bd11076e6a1bb809d739d62f448774f5000d64ec99079a751b02fb9b084"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "PA40",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "1a0973ed1aebf9d60cdad40b980e69a8fe3c5d0fa0799e5d30c74cd3790f549e",
+    "b276c5d6f2a379554ba2f9b366b32324a21d832f19a1e279918c86b4aae0738c"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "LABP04",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b",
+    "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b"
+   ],
+   "exercises": [],
+   "passed": true
+  },
+  {
+   "key": "LABP10",
+   "lang": "en",
+   "theme": "dark",
+   "hashes": [
+    "88688d626fd730d9baab02e5949916efaae65c36d7d6197eb750f525214c03f3",
+    "db03bcc6f5526c6faca6a171fd813625ee5a4e3d835ac8ebc06ca2cccbceb8f8"
+   ],
+   "exercises": [],
+   "passed": true
+  }
+ ],
+ "accessibility": [
+  {
+   "key": "PA05",
+   "language": "id",
+   "theme": "light",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "p:nth-child(7)"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 28
+  },
+  {
+   "key": "PA16",
+   "language": "id",
+   "theme": "light",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        ".jp-reader > p:nth-child(8)"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 29
+  },
+  {
+   "key": "PA23",
+   "language": "id",
+   "theme": "light",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        ".deck.actions:nth-child(10) > .text-link:nth-child(1)"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ],
+      [
+       [
+        ".deck.actions:nth-child(10) > .text-link:nth-child(2)"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 28
+  },
+  {
+   "key": "PA28",
+   "language": "id",
+   "theme": "light",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        ".deck.actions:nth-child(10) > .text-link:nth-child(1)"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ],
+      [
+       [
+        ".deck.actions:nth-child(10) > .text-link:nth-child(2)"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 33
+  },
+  {
+   "key": "LABP04",
+   "language": "id",
+   "theme": "light",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "a[href=\"../../academy/pa06/index.html\"]"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ],
+      [
+       [
+        ".text-link[href=\"../index.html\"]"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 29
+  },
+  {
+   "key": "LABP10",
+   "language": "id",
+   "theme": "light",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "a[href=\"../../academy/pa10/index.html\"]"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ],
+      [
+       [
+        "a[href=\"../../academy/pa15/index.html\"]"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ],
+      [
+       [
+        ".text-link[href=\"../index.html\"]"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 30
+  },
+  {
+   "key": "PA05",
+   "language": "id",
+   "theme": "dark",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "#experiment > h2"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 28
+  },
+  {
+   "key": "PA16",
+   "language": "id",
+   "theme": "dark",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "#experiment > h2"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 29
+  },
+  {
+   "key": "PA23",
+   "language": "id",
+   "theme": "dark",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "#experiment > h2"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 28
+  },
+  {
+   "key": "PA28",
+   "language": "id",
+   "theme": "dark",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "#experiment > h2"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 33
+  },
+  {
+   "key": "LABP04",
+   "language": "id",
+   "theme": "dark",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "#experiment > h2"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 29
+  },
+  {
+   "key": "LABP10",
+   "language": "id",
+   "theme": "dark",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "#experiment > h2"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 30
+  },
+  {
+   "key": "PA05",
+   "language": "en",
+   "theme": "light",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "p:nth-child(7)"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 28
+  },
+  {
+   "key": "PA16",
+   "language": "en",
+   "theme": "light",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        ".jp-reader > p:nth-child(8)"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 29
+  },
+  {
+   "key": "PA23",
+   "language": "en",
+   "theme": "light",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        ".deck.actions:nth-child(10) > .text-link:nth-child(1)"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ],
+      [
+       [
+        ".deck.actions:nth-child(10) > .text-link:nth-child(2)"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 28
+  },
+  {
+   "key": "PA28",
+   "language": "en",
+   "theme": "light",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        ".deck.actions:nth-child(10) > .text-link:nth-child(1)"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ],
+      [
+       [
+        ".deck.actions:nth-child(10) > .text-link:nth-child(2)"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 33
+  },
+  {
+   "key": "LABP04",
+   "language": "en",
+   "theme": "light",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "a[href=\"../../academy/pa06/index.html\"]"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ],
+      [
+       [
+        ".text-link[href=\"../index.html\"]"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 29
+  },
+  {
+   "key": "LABP10",
+   "language": "en",
+   "theme": "light",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "a[href=\"../../academy/pa10/index.html\"]"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ],
+      [
+       [
+        "a[href=\"../../academy/pa15/index.html\"]"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ],
+      [
+       [
+        ".text-link[href=\"../index.html\"]"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 30
+  },
+  {
+   "key": "PA05",
+   "language": "en",
+   "theme": "dark",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "#experiment > h2"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 28
+  },
+  {
+   "key": "PA16",
+   "language": "en",
+   "theme": "dark",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "#experiment > h2"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 29
+  },
+  {
+   "key": "PA23",
+   "language": "en",
+   "theme": "dark",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "#experiment > h2"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 28
+  },
+  {
+   "key": "PA28",
+   "language": "en",
+   "theme": "dark",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "#experiment > h2"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 33
+  },
+  {
+   "key": "LABP04",
+   "language": "en",
+   "theme": "dark",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "#experiment > h2"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 29
+  },
+  {
+   "key": "LABP10",
+   "language": "en",
+   "theme": "dark",
+   "incomplete": [
+    "color-contrast"
+   ],
+   "review": [
+    [
+     "color-contrast",
+     [
+      [
+       [
+        "#experiment > h2"
+       ],
+       "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+      ]
+     ]
+    ]
+   ],
+   "issues": [],
+   "passes": 30
+  }
+ ],
+ "errors": []
+}

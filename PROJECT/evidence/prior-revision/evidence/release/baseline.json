@@ -1,0 +1,16 @@
+{
+ "crc": "OK",
+ "verified_manifest_rows": 6178,
+ "archive_entries": 6179,
+ "website_sha256": "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b",
+ "site_files": 3136,
+ "evidence_hashed": 1696,
+ "gate_totals": {
+  "PASS": 85,
+  "BLOCKED": 12,
+  "FAIL": 3
+ },
+ "zip_sha256": "724bca46e3212b08d4871ed7da6431a0824d271ad8acd2e680901817373c3c46",
+ "masterclass_sha256": "ff7b5c4aad4c0b2aefe1ffcf368dacf46d2729d9dd99aade81642ba2e4d42a22",
+ "request_sha256": "66faee283a29ceda23e3b2dfaee6039287309e41f886b43efd6730be4e6afa01"
+}

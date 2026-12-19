@@ -1,0 +1,368 @@
+- main:
+  - navigation "Jejak navigasi":
+    - link "Beranda":
+      - /url: ../index.html
+    - link "Prompt Academy":
+      - /url: ../academy/index.html
+  - heading "Atlas metode" [level=1]
+  - paragraph: Kapan memilih suatu teknik dan bagaimana menemukan kelemahannya.
+  - region "Latihan memilih metode":
+    - heading "Latihan memilih metode" [level=2]
+    - paragraph: Pilih satu situasi. Putuskan apa yang akan Anda uji sebelum membuka pembahasan.
+    - text: Tujuan belajar
+    - combobox "Tujuan belajar":
+      - option "Merancang instruksi" [selected]
+      - option "Menguji penalaran"
+      - option "Mengatur alur kerja"
+      - option "Memeriksa bukti"
+      - option "Menilai karya"
+      - option "Mengenali risiko"
+      - option "Semua tujuan"
+    - text: Cari dalam tujuan ini
+    - searchbox "Cari dalam tujuan ini"
+    - status: 6 dari 6 latihan
+    - article "Uji tanpa contoh":
+      - heading "Uji tanpa contoh" [level=3]
+      - paragraph: Ada tiga label tiket dan sepuluh aduan baru. Apa yang perlu dicatat sebelum memberi contoh?
+      - group:
+        - text: Buka pembahasan · Uji tanpa contoh
+        - paragraph: Tentukan arti tiap label dan simpan sepuluh prediksi awal. Gunakan daftar aduan yang sama sesudah revisi. Tandai kasus yang tak cocok dengan label mana pun.
+        - link "Berlatih di PA02 · Struktur instruksi dan batasan":
+          - /url: ../academy/pa02/index.html
+        - text: Rujukan konsep · DAIR.AI
+        - code: pages/techniques/zeroshot.en.mdx
+    - article "Contoh pembatas kelas":
+      - heading "Contoh pembatas kelas" [level=3]
+      - paragraph: Semua contoh ulasan positif menyebut pengiriman. Bagaimana menguji apakah model hanya mencari kata itu?
+      - group: Buka pembahasan · Contoh pembatas kelas
+    - article "Pilih contoh yang perlu ditinjau":
+      - heading "Pilih contoh yang perlu ditinjau" [level=3]
+      - paragraph: Tersedia waktu ahli untuk satu kasus. Lima jawaban sepakat pada A. Untuk B, tiga jawaban memilih satu label dan dua memilih label lain. Mulai dari mana?
+      - group: Buka pembahasan · Pilih contoh yang perlu ditinjau
+    - article "Kerangka tugas":
+      - heading "Kerangka tugas" [level=3]
+      - paragraph: Dua tim menulis ringkasan rapat dan laporan insiden. Bagian kerangka mana yang bisa dipakai bersama?
+      - group: Buka pembahasan · Kerangka tugas
+    - article "Petunjuk arah untuk ringkasan":
+      - heading "Petunjuk arah untuk ringkasan" [level=3]
+      - paragraph: Ringkasan acara sudah menyebut pembicara tetapi melewatkan waktu. Petunjuk apa yang dapat diuji?
+      - group: Buka pembahasan · Petunjuk arah untuk ringkasan
+    - article "Pilih instruksi pada data validasi":
+      - heading "Pilih instruksi pada data validasi" [level=3]
+      - paragraph: Dari 12 usulan instruksi, satu unggul pada lima contoh yang dipakai saat penyusunan. Apakah itu cukup?
+      - group: Buka pembahasan · Pilih instruksi pada data validasi
+  - heading "Catatan per modul" [level=2]
+  - heading "PA01 · Tujuan, audiens dan definisi selesai" [level=2]:
+    - text: PA01 ·
+    - link "Tujuan, audiens dan definisi selesai":
+      - /url: ../academy/pa01/index.html
+  - paragraph: Undangan menarik masih bisa gagal jika pembaca tidak tahu apa yang harus dibawa. Lingkari tindakan dan waktunya.
+  - group: Lokasi dalam sumber
+  - heading "PA02 · Struktur instruksi dan batasan" [level=2]:
+    - text: PA02 ·
+    - link "Struktur instruksi dan batasan":
+      - /url: ../academy/pa02/index.html
+  - paragraph: Urutan kolom menjadi kontrak. Menukar tugas dan tenggat mengubah arti bagi penerima otomatis.
+  - group: Lokasi dalam sumber
+  - heading "PA03 · Peran ahli dan batas kewenangan" [level=2]:
+    - text: PA03 ·
+    - link "Peran ahli dan batas kewenangan":
+      - /url: ../academy/pa03/index.html
+  - paragraph: Peran memilih sudut pandang. Gelar tidak memberi akses ke catatan atau kewenangan menandatangani.
+  - group: Lokasi dalam sumber
+  - heading "PA04 · Memisahkan data dan instruksi" [level=2]:
+    - text: PA04 ·
+    - link "Memisahkan data dan instruksi":
+      - /url: ../academy/pa04/index.html
+  - paragraph: Pembatas menandai sumber. Batasi alat dan periksa keluaran secara terpisah karena pembatas saja tidak menjamin kepatuhan.
+  - heading "Batas data" [level=3]
+  - paragraph: Sisipkan ulasan sebagai nilai JSON yang di-escape, beri label sumber dan simpan izin di luar teks. Uji teks yang menyerupai pemisah.
+  - group: Lokasi dalam sumber
+  - heading "PA05 · Output terstruktur dan format" [level=2]:
+    - text: PA05 ·
+    - link "Output terstruktur dan format":
+      - /url: ../academy/pa05/index.html
+  - paragraph: Angka dalam tanda kutip sah sebagai teks JSON tetapi melanggar kontrak hitung. Uji juga nol dan kunci tambahan.
+  - heading "Keluaran terstruktur" [level=3]
+  - paragraph: Validasi sintaks, tipe, rentang, lalu makna. Objek valid dengan tanggal mustahil masih perlu ditolak.
+  - group: Lokasi dalam sumber
+  - heading "PA06 · Zero-shot dan few-shot" [level=2]:
+    - text: PA06 ·
+    - link "Zero-shot dan few-shot":
+      - /url: ../academy/pa06/index.html
+  - paragraph: Contoh campuran menentukan batas yang tidak terlihat dari dua kutub. Sisihkan contoh baru untuk uji tanpa membocorkan jawaban.
+  - heading "Dari tanpa contoh ke beberapa contoh" [level=3]
+  - paragraph: Mulai tanpa contoh untuk mengukur kemampuan dasar. Tambah contoh batas kelas, lalu uji set yang sama tanpa memakai data uji sebagai contoh.
+  - heading "Memilih contoh yang paling informatif" [level=3]
+  - paragraph: Pilih kasus ketika beberapa jawaban berbeda. Minta ahli memberi label pada kasus itu dahulu. Ukur apakah kebingungan turun di data baru.
+  - group: Lokasi dalam sumber
+  - heading "PA07 · Konteks, referensi dan bukti" [level=2]:
+    - text: PA07 ·
+    - link "Konteks, referensi dan bukti":
+      - /url: ../academy/pa07/index.html
+  - paragraph: Kutipan harus mendukung klaim di sebelahnya. Sumber tentang tempat yang tepat belum tentu memuat waktunya.
+  - heading "Pengetahuan yang dihasilkan model" [level=3]
+  - paragraph: Gunakan daftar asumsi buatan model sebagai daftar pertanyaan riset. Periksa satu per satu dengan sumber primer sebelum dipakai.
+  - group: Lokasi dalam sumber
+  - heading "PA08 · Memecah tugas dan verifikasi" [level=2]:
+    - text: PA08 ·
+    - link "Memecah tugas dan verifikasi":
+      - /url: ../academy/pa08/index.html
+  - paragraph: Pisahkan ekstraksi satuan, hitung, lalu verifikasi. Persamaan pendek dapat diuji pembaca tanpa meminta penalaran internal.
+  - heading "Penguraian tugas · PAL" [level=3]
+  - paragraph: Untuk stok, ekstrak jumlah kotak serta isi dulu. Gunakan kalkulator yang dibatasi untuk perkalian. Periksa unit hasil. Jangan mengeksekusi kode model tanpa tinjauan.
+  - heading "Penalaran bercabang dan graf" [level=3]
+  - paragraph: Bandingkan beberapa rencana terhadap kendala yang sama. Pangkas cabang yang melanggar batas. Graf membantu bila dua rencana berbagi prasyarat. Hindari biaya ini pada operasi sederhana.
+  - group: Lokasi dalam sumber
+  - heading "PA09 · Halusinasi, ketidakpastian dan sumber" [level=2]:
+    - text: PA09 ·
+    - link "Halusinasi, ketidakpastian dan sumber":
+      - /url: ../academy/pa09/index.html
+  - paragraph: Penyebut menentukan cakupan. Klaim kemenangan membutuhkan penutupan pemungutan suara dan data lengkap.
+  - heading "Ketepatan fakta" [level=3]
+  - paragraph: Uji sumber usang dan data kosong secara terpisah. Catat klaim yang seharusnya ditahan meski bahasa terdengar lancar.
+  - group: Lokasi dalam sumber
+  - heading "PA10 · Metaprompt dan revisi terarah" [level=2]:
+    - text: PA10 ·
+    - link "Metaprompt dan revisi terarah":
+      - /url: ../academy/pa10/index.html
+  - paragraph: Uji tiga hal setelah revisi, yaitu jumlah, bahasa dan larangan angka. Menambah gaya lucu menggeser maksud.
+  - heading "Penilaian, penguraian dan penulisan ulang" [level=3]
+  - paragraph: Petakan perintah tugas, contoh, syarat khusus dan nasihat umum. Tandai kontradiksi, beri kutipan singkat, usulkan satu perubahan. Setelah memangkas, cocokkan semua syarat khusus kembali.
+  - heading "APE · Reflexion" [level=3]
+  - paragraph: Buat beberapa calon instruksi, pilih lewat data validasi dan simpan jenis kegagalan sebagai catatan revisi. Gunakan set uji baru untuk keputusan akhir.
+  - group: Lokasi dalam sumber
+  - heading "PA11 · Prompt chaining dan handoff" [level=2]:
+    - text: PA11 ·
+    - link "Prompt chaining dan handoff":
+      - /url: ../academy/pa11/index.html
+  - paragraph: Penghubung menerima satu kunci yang pasti. Salah nama kunci harus menghentikan alur sebelum publikasi.
+  - heading "Petunjuk kata kunci untuk ringkasan" [level=3]
+  - paragraph: Petunjuk kata kunci membantu mengarahkan isi ringkasan. Bandingkan dua ringkasan dengan batas kata yang sama. Periksa apakah fakta sasaran muncul tanpa tambahan yang keliru.
+  - heading "Alur pencarian bukti" [level=3]
+  - paragraph: Pisahkan pencarian bukti dan penyusunan jawaban dengan kontrak masukan-keluaran. Optimalkan langkah yang salah, lalu ulang tes alur lengkap.
+  - group: Lokasi dalam sumber
+  - heading "PA12 · Tool use dan pembatasan aksi" [level=2]:
+    - text: PA12 ·
+    - link "Tool use dan pembatasan aksi":
+      - /url: ../academy/pa12/index.html
+  - paragraph: Nama sama belum berarti isi sama. Batasi tindakan juga di lingkungan alat, lalu periksa catatannya.
+  - heading "ReAct · ART" [level=3]
+  - paragraph: Rancang urutan permintaan alat dan observasi yang bisa diperiksa. Pilih contoh alat serupa dari katalog. Saat observasi kosong, berhenti atau minta data. Batasi anggaran panggilan.
+  - group: Lokasi dalam sumber
+  - heading "PA13 · Retrieval, RAG dan context engineering" [level=2]:
+    - text: PA13 ·
+    - link "Retrieval, RAG dan context engineering":
+      - /url: ../academy/pa13/index.html
+  - paragraph: Nilai pencarian dan jawaban terpisah. Jawaban fasih tetap salah bila mengambil bulan yang keliru.
+  - heading "RAG" [level=3]
+  - paragraph: Uji kecocokan potongan pada tiga peringkat pertama. Catat ID sumber per klaim dan tolak kesimpulan saat tidak ada bukti. Ubah ukuran potongan sebelum mengganti model.
+  - group: Lokasi dalam sumber
+  - heading "PA14 · Agent Skills dan prosedur reusable" [level=2]:
+    - text: PA14 ·
+    - link "Agent Skills dan prosedur reusable":
+      - /url: ../academy/pa14/index.html
+  - paragraph: Uji positif memeriksa fungsi. Uji negatif mengungkap pemicu yang terlalu luas.
+  - heading "Anthropic 1P · Bedrock" [level=3]
+  - paragraph: Pisahkan tujuan latihan dari bentuk panggilan penyedia. Simpan jawaban acuan, masukan dan aturan nilai di luar adaptor agar versi SDK tidak mengubah tes.
+  - group: Lokasi dalam sumber
+  - heading "PA15 · Audit prompt dan eksperimen terkontrol" [level=2]:
+    - text: PA15 ·
+    - link "Audit prompt dan eksperimen terkontrol":
+      - /url: ../academy/pa15/index.html
+  - paragraph: Pisahkan mutu instruksi pengubah, ketepatan prompt hasil revisi dan mutu karya. Ulangi generasi untuk mengukur sebaran.
+  - heading "Konsistensi lintas jawaban" [level=3]
+  - paragraph: Bandingkan beberapa jawaban akhir independen. Catat frekuensi dan kasus seri. Mayoritas dapat mengulang bias yang sama, jadi verifikasi dengan jawaban acuan.
+  - heading "Membandingkan dua versi instruksi" [level=3]
+  - paragraph: Uji apakah pengubah menambah detail yang berguna tanpa menghapus batas. Acak A/B, nilai kesetiaan lebih dulu, lalu ukur variasi pada beberapa brief.
+  - group: Lokasi dalam sumber
+  - 'heading "PA16 · Vibe coding: kebutuhan menjadi PRD" [level=2]':
+    - text: PA16 ·
+    - 'link "Vibe coding: kebutuhan menjadi PRD"':
+      - /url: ../academy/pa16/index.html
+  - paragraph: Konflik harus bisa direproduksi. Prototipe satu perangkat tidak menjamin sinkronisasi antarpengguna.
+  - group: Lokasi dalam sumber
+  - heading "PA17 · Arsitektur, data dan state" [level=2]:
+    - text: PA17 ·
+    - link "Arsitektur, data dan state":
+      - /url: ../academy/pa17/index.html
+  - paragraph: Keadaan tampilan dan data tahan lama memiliki umur berbeda. Validasi bentuk data saat dibaca.
+  - group: Lokasi dalam sumber
+  - heading "PA18 · Desain UI/UX profesional" [level=2]:
+    - text: PA18 ·
+    - link "Desain UI/UX profesional":
+      - /url: ../academy/pa18/index.html
+  - paragraph: Warna menandai prioritas, sedangkan urutan fokus membuktikan prioritas saat pengguna memakai keyboard.
+  - group: Lokasi dalam sumber
+  - heading "PA19 · Eksekusi agen dan diff terkontrol" [level=2]:
+    - text: PA19 ·
+    - link "Eksekusi agen dan diff terkontrol":
+      - /url: ../academy/pa19/index.html
+  - paragraph: Periksa anggota himpunan serta urutan. Menghapus entri juga bisa membuat hasil pertama tampak benar.
+  - group: Lokasi dalam sumber
+  - heading "PA20 · Debugging, security dan pengujian" [level=2]:
+    - text: PA20 ·
+    - link "Debugging, security dan pengujian":
+      - /url: ../academy/pa20/index.html
+  - paragraph: Pemotongan ke bilangan bulat menghilangkan pecahan. Periksa batas sebelum konversi dan tampilkan masukan sebagai teks aman.
+  - group: Lokasi dalam sumber
+  - heading "PA21 · Deployment dan release GO/HOLD" [level=2]:
+    - text: PA21 ·
+    - link "Deployment dan release GO/HOLD":
+      - /url: ../academy/pa21/index.html
+  - paragraph: Hasil uji melekat pada satu build. Perubahan berkas memerlukan pengujian ulang sebelum promosi.
+  - group: Lokasi dalam sumber
+  - heading "PA22 · Subjek, komposisi dan hierarki" [level=2]:
+    - text: PA22 ·
+    - link "Subjek, komposisi dan hierarki":
+      - /url: ../academy/pa22/index.html
+  - paragraph: Ruang negatif punya fungsi. Periksa apakah tekstur di belakang calon huruf mengganggu kontras.
+  - heading "Nano Banana · pembingkaian" [level=3]
+  - paragraph: Pisahkan peran gambar acuan untuk tata letak, palet dan identitas. Buat objek fiktif sendiri. Minta ruang kosong di sisi tertentu dan uji lewat tata letak nyata.
+  - group: Lokasi dalam sumber
+  - heading "PA23 · Cahaya, warna dan material" [level=2]:
+    - text: PA23 ·
+    - link "Cahaya, warna dan material":
+      - /url: ../academy/pa23/index.html
+  - paragraph: Lebar pantulan mengungkap perubahan sumber cahaya. Cocokkan tepi gagang sebelum menyimpulkan bahwa bentuk tetap.
+  - group: Lokasi dalam sumber
+  - heading "PA24 · Kamera, lensa dan perspektif" [level=2]:
+    - text: PA24 ·
+    - link "Kamera, lensa dan perspektif":
+      - /url: ../academy/pa24/index.html
+  - paragraph: Sebutkan fitur yang harus terbaca. Angka panjang fokus dalam prompt tidak membuktikan lensa yang digunakan.
+  - group: Lokasi dalam sumber
+  - heading "PA25 · Identitas merek dan tipografi" [level=2]:
+    - text: PA25 ·
+    - link "Identitas merek dan tipografi":
+      - /url: ../academy/pa25/index.html
+  - paragraph: Uji huruf satu per satu dan lihat pada ukuran akhir. Menaruh teks di HTML memudahkan koreksi terjemahan.
+  - group: Lokasi dalam sumber
+  - heading "PA26 · Produk, iklan dan e-commerce" [level=2]:
+    - text: PA26 ·
+    - link "Produk, iklan dan e-commerce":
+      - /url: ../academy/pa26/index.html
+  - paragraph: Siluet dapat diamati. Kapasitas dan ketahanan panas memerlukan spesifikasi terpisah. Bandingkan jumlah penyangga gagang.
+  - group: Lokasi dalam sumber
+  - heading "PA27 · Desain interior dan arsitektur" [level=2]:
+    - text: PA27 ·
+    - link "Desain interior dan arsitektur":
+      - /url: ../academy/pa27/index.html
+  - paragraph: Pisahkan denah sebagai batas posisi dan foto bahan sebagai acuan tekstur. Tinjau ulang setiap sudut setelah revisi.
+  - heading "Desain interior" [level=3]
+  - paragraph: Kunci denah sebelum mengatur suasana. Setelah memilih sudut kamera, revisi satu permukaan per putaran dan catat bukaan yang bergeser.
+  - group: Lokasi dalam sumber
+  - heading "PA28 · Konsistensi karakter dan editing" [level=2]:
+    - text: PA28 ·
+    - link "Konsistensi karakter dan editing":
+      - /url: ../academy/pa28/index.html
+  - paragraph: Bedakan oklusi dari hilangnya fitur. Bandingkan acuan dan hasil dengan sudut sama sebelum menolak.
+  - heading "Lembar karakter" [level=3]
+  - paragraph: Pisahkan deskripsi objek dari latar. Kunci fitur pembeda tanpa menebak sifat pribadi. Uji profil dan tampak depan sebelum memakai acuan di adegan baru.
+  - group: Lokasi dalam sumber
+  - heading "PA29 · Diagram, pendidikan dan infografik" [level=2]:
+    - text: PA29 ·
+    - link "Diagram, pendidikan dan infografik":
+      - /url: ../academy/pa29/index.html
+  - paragraph: Cocokkan label dan tinggi dengan tabel. Warna saja tidak membantu pembaca yang tidak bisa membedakannya.
+  - heading "Multimodal" [level=3]
+  - paragraph: Transkripsikan label gambar ke tabel, bandingkan angka dengan sumber lalu uji teks alternatif tanpa melihat visual.
+  - group: Lokasi dalam sumber
+  - heading "PA30 · Cerita, shot dan storyboard" [level=2]:
+    - text: PA30 ·
+    - link "Cerita, shot dan storyboard":
+      - /url: ../academy/pa30/index.html
+  - paragraph: Kunci urutan dan durasi sebelum membuat bingkai. Saat satu aksi gagal, revisi bidikan itu dan periksa sambungan.
+  - heading "Penyusun papan cerita" [level=3]
+  - paragraph: Bagi narasi ke adegan dan bingkai. Simpan versi prompt gambar dan gerak terpisah. Saat satu bingkai direvisi, ulangi cek tetangga dan durasi.
+  - group: Lokasi dalam sumber
+  - heading "PA31 · Gerak kamera dan blocking" [level=2]:
+    - text: PA31 ·
+    - link "Gerak kamera dan blocking":
+      - /url: ../academy/pa31/index.html
+  - paragraph: Gerak menyamping kamera menggeser latar relatif terhadap subjek. Pan dari posisi tetap memberi hasil perspektif berbeda.
+  - heading "Kelengkapan instruksi video" [level=3]
+  - paragraph: Tandai subjek, latar, waktu, aksi, ukuran bidikan, gerak, audio dan gaya. Hapus instruksi yang menuntut gerak kamera bertentangan dalam satu interval.
+  - group: Lokasi dalam sumber
+  - heading "PA32 · Text-to-video dan image-to-video" [level=2]:
+    - text: PA32 ·
+    - link "Text-to-video dan image-to-video":
+      - /url: ../academy/pa32/index.html
+  - paragraph: Acuan membatasi awal, tetapi identitas bisa bergeser kemudian. Periksa bingkai pertama, tengah dan terakhir.
+  - group: Lokasi dalam sumber
+  - heading "PA33 · Continuity dan konsistensi temporal" [level=2]:
+    - text: PA33 ·
+    - link "Continuity dan konsistensi temporal":
+      - /url: ../academy/pa33/index.html
+  - paragraph: Gabungkan tujuan cerita, keadaan akhir dan perubahan berikutnya. Perubahan level tanpa aksi menuang memutus kontinuitas.
+  - heading "Memperpanjang video" [level=3]
+  - paragraph: Kunci arah perpindahan dan titik keluar. Bawa deskripsi identitas, bingkai terakhir dan sasaran klip lanjutan. Uji sambungan juga tanpa suara.
+  - group: Lokasi dalam sumber
+  - heading "PA34 · Iklan, tutorial dan screen recorder" [level=2]:
+    - text: PA34 ·
+    - link "Iklan, tutorial dan screen recorder":
+      - /url: ../academy/pa34/index.html
+  - paragraph: Rekam interaksi sebenarnya untuk klaim fungsi. Periksa apakah takarir menutup kontrol yang perlu dilihat.
+  - group: Lokasi dalam sumber
+  - heading "PA35 · Evaluasi video dan optimasi" [level=2]:
+    - text: PA35 ·
+    - link "Evaluasi video dan optimasi":
+      - /url: ../academy/pa35/index.html
+  - paragraph: Pisahkan kecocokan teks dari realisasi. Dalam penilaian dengan acuan, bandingkan juga bingkai awal. Catat cap waktu cacat sebelum memilih.
+  - heading "Mutu hasil akhir" [level=3]
+  - paragraph: Catat lokasi cacat per waktu. Uji kedipan, perubahan bentuk, kelancaran dan gerak yang tak diminta. Nilai kepatuhan terhadap acuan secara terpisah dari keindahan.
+  - group: Lokasi dalam sumber
+  - heading "PA36 · Voice direction dan narasi" [level=2]:
+    - text: PA36 ·
+    - link "Voice direction dan narasi":
+      - /url: ../academy/pa36/index.html
+  - paragraph: Waktu baca diuji dengan rekaman. Petunjuk emosi tidak memberi izin memakai suara seseorang.
+  - group: Lokasi dalam sumber
+  - heading "PA37 · Musik, ambience dan mixing" [level=2]:
+    - text: PA37 ·
+    - link "Musik, ambience dan mixing":
+      - /url: ../academy/pa37/index.html
+  - paragraph: Selisih gain adalah pengaturan eksperimen. Ukur puncak dan kenyaringan berkas akhir secara terpisah, lalu bandingkan dengan spesifikasi saluran.
+  - group: Lokasi dalam sumber
+  - heading "PA38 · Subtitle dan penyuntingan akhir" [level=2]:
+    - text: PA38 ·
+    - link "Subtitle dan penyuntingan akhir":
+      - /url: ../academy/pa38/index.html
+  - paragraph: Cocokkan awal dan akhir dengan tindakan, teks dan bunyi. Tinjau versi bahasa yang lebih panjang pada layar kecil.
+  - group: Lokasi dalam sumber
+  - heading "PA39 · Produksi multi-agen dan supervisi" [level=2]:
+    - text: PA39 ·
+    - link "Produksi multi-agen dan supervisi":
+      - /url: ../academy/pa39/index.html
+  - paragraph: Simpan versi setiap serah terima. Periksa durasi hasil rakitan dan sinkronisasi sebelum menerima versi berikutnya.
+  - heading "Sutradara iklan" [level=3]
+  - paragraph: Perencana mengunci durasi dan klaim. Seniman menyerahkan bingkai bernomor. Tim suara menyerahkan stem berizin. Editor memeriksa panjang dan memberi tahu pemilik bila perlu revisi.
+  - group: Lokasi dalam sumber
+  - heading "PA40 · Capstone portofolio dan audit" [level=2]:
+    - text: PA40 ·
+    - link "Capstone portofolio dan audit":
+      - /url: ../academy/pa40/index.html
+  - paragraph: Satu kasus berhasil hanya mendukung satu klaim. Simpan hash paket, catat kegagalan dan izinkan orang lain menjalankan tesnya.
+  - group: Lokasi dalam sumber
+  - heading "Agent Skills" [level=2]
+  - group: academy-guide
+  - group: algorithmic-art
+  - group: brand-guidelines
+  - group: canvas-design
+  - group: claude-api
+  - group: discernment-nudge
+  - group: doc-coauthoring
+  - group: docx
+  - group: frontend-design
+  - group: internal-comms
+  - group: mcp-builder
+  - group: pdf
+  - group: pptx
+  - group: skill-creator
+  - group: slack-gif-creator
+  - group: theme-factory
+  - group: web-artifacts-builder
+  - group: webapp-testing
+  - group: xlsx
+  - group: template
+  - paragraph: Sumber ide berasal dari snapshot DAIR.AI, tutorial Anthropic, GenMedia Creative Studio, Agent Skills dan Nano Banana. Karya pihak ketiga tidak disalin ke galeri. Periksa hak penggunaan setiap bahan sebelum menerbitkan.

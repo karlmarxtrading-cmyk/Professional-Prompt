@@ -1,0 +1,26 @@
+{
+ "website_sha256": "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b",
+ "utc": "2026-12-13T19:03:52.003982+00:00",
+ "members": 5560,
+ "units": 97140,
+ "distinct_span_hashes_by_corpus": 58367,
+ "member_review": {
+  "OPEN": 3170,
+  "BUILD_METADATA": 59,
+  "RIGHTS_CONTEXT": 8,
+  "IDENTICAL_FILE": 532,
+  "EMPTY": 3,
+  "MEDIA_HELD": 252,
+  "TOPIC_ONLY": 52,
+  "ROUTE_RETAINED": 1040,
+  "PRESERVED_BYTES": 444
+ },
+ "localized": {
+  "OPEN": 11613,
+  "MAPPED_LABEL": 67,
+  "MODULE_IMPORT": 73,
+  "LAYOUT_ONLY": 4
+ },
+ "priority_numeric_or_acronym": 3913,
+ "limit": "Only exact byte identity, simple layout syntax and listed localized labels close narrow findings. Candidate links and numeric cues do not certify semantic equivalence."
+}

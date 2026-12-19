@@ -1,0 +1,314 @@
+[
+ {
+  "type": "directory",
+  "oid": "0e1f5b4f5ba70c77b88c2f054aecce982d1dbb46",
+  "size": 0,
+  "path": "annotated"
+ },
+ {
+  "type": "directory",
+  "oid": "8ec0130f26c272245cbc6cccc6a2d49675713e65",
+  "size": 0,
+  "path": "real"
+ },
+ {
+  "type": "directory",
+  "oid": "8cb8d97ab467d71af40024b8d191200739199431",
+  "size": 0,
+  "path": "test"
+ },
+ {
+  "type": "directory",
+  "oid": "ac0db127a55052da2df66bd24237e1abfac8bb99",
+  "size": 0,
+  "path": "train"
+ },
+ {
+  "type": "file",
+  "oid": "802f704802310e18801ce3af5b50a4bb9b46fc4f",
+  "size": 5299,
+  "path": ".gitattributes"
+ },
+ {
+  "type": "file",
+  "oid": "5e641d76f6c6fa5b8640b1169f81e56cd9a07cbb",
+  "size": 4199,
+  "path": "README.md"
+ },
+ {
+  "type": "file",
+  "oid": "2e92a9fda5a80f0f872335909e00807bd65af3f3",
+  "size": 728152084,
+  "lfs": {
+   "oid": "fb6b2aed7ebb6810d28b05670d365d5641547e129f56caffbb74caaf8eda6282",
+   "size": 728152084,
+   "pointerSize": 134
+  },
+  "xetHash": "655cff480cb17de2d5fdb298aba54dc1d6e0af1ec420954108d16cf62461c90b",
+  "path": "annotated/frames_annotated_test.zip"
+ },
+ {
+  "type": "file",
+  "oid": "ac1a7252aab3f2cb09f5f48818519091b9e233dc",
+  "size": 35906164090,
+  "lfs": {
+   "oid": "e15e58d119e77fb4d7a9654a58f36bf023274634c170793718c4fb30e2635f36",
+   "size": 35906164090,
+   "pointerSize": 136
+  },
+  "xetHash": "567dee5c57a63eed1706aef7297d2a59bdb99dc59c94c5b489f8c052b6c6c5b0",
+  "path": "annotated/frames_annotated_train.zip"
+ },
+ {
+  "type": "file",
+  "oid": "231cf7c414b0cd200ec48ffc2a9df98822cfc7fc",
+  "size": 240901,
+  "lfs": {
+   "oid": "028fccd2aa6aa02f3938ff547d617eb23de01d8c9cb734a8bf1b79d4dc2959bb",
+   "size": 240901,
+   "pointerSize": 131
+  },
+  "xetHash": "5364bc6b09c14a8d6500cf2227403d571391db1d4f94153c744c4fa758b047f7",
+  "path": "annotated/test-00000-of-00001.parquet"
+ },
+ {
+  "type": "file",
+  "oid": "273bdca0bf6549a6aca0af9c60b4aa17d531af86",
+  "size": 11106774,
+  "lfs": {
+   "oid": "f0dc0132a0a102a7f1423dbf6b3c3e43dae4064d94364c0d0340067bf64f8b2f",
+   "size": 11106774,
+   "pointerSize": 133
+  },
+  "xetHash": "004685e754c5cc0a2afc1105532ea76a2c55edb4fe9387d0ed44e62e247cf140",
+  "path": "annotated/train-00000-of-00001.parquet"
+ },
+ {
+  "type": "file",
+  "oid": "6f2175f65e149d057c2f6b4119d85b2d645f2f74",
+  "size": 168405889,
+  "lfs": {
+   "oid": "c9cfb0a72c26660408070e0fcc90a5832633c398ac2f49cf0172c3c022cdb4b6",
+   "size": 168405889,
+   "pointerSize": 134
+  },
+  "xetHash": "a991be0748d361f68fec74573c658fc350ddcf4564b9f0d6f9d610aab9c72456",
+  "path": "annotated/videos_annotated_test.zip"
+ },
+ {
+  "type": "file",
+  "oid": "3bb369bbc95a3f5abf392bc929b568e417b2af86",
+  "size": 7857427572,
+  "lfs": {
+   "oid": "b63300c695a23cd1e1547ac71fac98e458bc6b4cf8154dd854d3634211353348",
+   "size": 7857427572,
+   "pointerSize": 135
+  },
+  "xetHash": "117acf27a115ab18c7250bd510c0383c6846700bd532a948b12fe1af69686db9",
+  "path": "annotated/videos_annotated_train.zip"
+ },
+ {
+  "type": "file",
+  "oid": "874de683331e0d809f3d3bb2a3c59dc3dc663643",
+  "size": 120422832,
+  "lfs": {
+   "oid": "db802b66c10efb9592c4860510ebad1246c1e7787b77af03a78c5e6aa921a032",
+   "size": 120422832,
+   "pointerSize": 134
+  },
+  "xetHash": "32d8295511703d5717aecff5ad9811fc24266ca7850f12f5016c0ba3ea59ed74",
+  "path": "real/frames_real_test.zip"
+ },
+ {
+  "type": "file",
+  "oid": "d87d908b5e973bfad50345e01871c2e609e94403",
+  "size": 5908710408,
+  "lfs": {
+   "oid": "069a383c600ff6e7d167b6749fac7132fc0753fab8e599f5d56ce30f2d2dfa87",
+   "size": 5908710408,
+   "pointerSize": 135
+  },
+  "xetHash": "ff860dc5a837b479ce71d920dc073b99e3beb1eb46c440fb2f1035eec8679968",
+  "path": "real/frames_real_train.zip"
+ },
+ {
+  "type": "file",
+  "oid": "5f6053a7f4791e0bf1ccee19043371a9291185f1",
+  "size": 35805,
+  "lfs": {
+   "oid": "a02d2af07231899ae3c61a240ab2783944fd7be2c93d5a5bc971cb277fcc00cd",
+   "size": 35805,
+   "pointerSize": 130
+  },
+  "xetHash": "4d935935e85ef5bd3a5e6da0d012a3da71f8842e8f1d338bec5667ff857624b2",
+  "path": "real/test-00000-of-00001.parquet"
+ },
+ {
+  "type": "file",
+  "oid": "3a71d4e7cedde3685bfd57413295356d85d7fdf3",
+  "size": 1233496,
+  "lfs": {
+   "oid": "5366ba454f0dde561409ae363b0c94f92d674031170c84c733c28f21ba7ee24c",
+   "size": 1233496,
+   "pointerSize": 132
+  },
+  "xetHash": "2b36e364a643d0b78a250964145162e38dea38deefe1aeb1f181bf99b8d83917",
+  "path": "real/train-00000-of-00001.parquet"
+ },
+ {
+  "type": "file",
+  "oid": "cea6e40729c2cd3d75c6e1f2e8b5321997b0d0a6",
+  "size": 15870368,
+  "lfs": {
+   "oid": "fb4dcf445590747d64f72b817fd21f159ffff068e6eeb203b66603874c48280e",
+   "size": 15870368,
+   "pointerSize": 133
+  },
+  "xetHash": "002253e9ce2e2edb806e8968789c00dca4af4c25066744d8c6d7174817870f56",
+  "path": "real/videos_real_test.zip"
+ },
+ {
+  "type": "file",
+  "oid": "75a0cd151116b80063e0a556041a0ed3105233be",
+  "size": 769585451,
+  "lfs": {
+   "oid": "212027d48140a4b0af8f1d64a2c492a54f9c01f0731581e656cb7203352ad5ae",
+   "size": 769585451,
+   "pointerSize": 134
+  },
+  "xetHash": "1d90b63bbe8415b19c049a583062c4f8fec2daad907479d291250637d3cf15c5",
+  "path": "real/videos_real_train.zip"
+ },
+ {
+  "type": "file",
+  "oid": "e931e675e094090aaaa16f1360682a71964c1ec6",
+  "size": 1760253,
+  "path": "test/data_annotated.json"
+ },
+ {
+  "type": "file",
+  "oid": "ebdf68d73004e086a1ca9d39a361b148db2b6cf6",
+  "size": 215763,
+  "path": "test/data_real.json"
+ },
+ {
+  "type": "file",
+  "oid": "2e92a9fda5a80f0f872335909e00807bd65af3f3",
+  "size": 728152084,
+  "lfs": {
+   "oid": "fb6b2aed7ebb6810d28b05670d365d5641547e129f56caffbb74caaf8eda6282",
+   "size": 728152084,
+   "pointerSize": 134
+  },
+  "xetHash": "655cff480cb17de2d5fdb298aba54dc1d6e0af1ec420954108d16cf62461c90b",
+  "path": "test/frames_annotated.zip"
+ },
+ {
+  "type": "file",
+  "oid": "874de683331e0d809f3d3bb2a3c59dc3dc663643",
+  "size": 120422832,
+  "lfs": {
+   "oid": "db802b66c10efb9592c4860510ebad1246c1e7787b77af03a78c5e6aa921a032",
+   "size": 120422832,
+   "pointerSize": 134
+  },
+  "xetHash": "32d8295511703d5717aecff5ad9811fc24266ca7850f12f5016c0ba3ea59ed74",
+  "path": "test/frames_real.zip"
+ },
+ {
+  "type": "file",
+  "oid": "6f2175f65e149d057c2f6b4119d85b2d645f2f74",
+  "size": 168405889,
+  "lfs": {
+   "oid": "c9cfb0a72c26660408070e0fcc90a5832633c398ac2f49cf0172c3c022cdb4b6",
+   "size": 168405889,
+   "pointerSize": 134
+  },
+  "xetHash": "a991be0748d361f68fec74573c658fc350ddcf4564b9f0d6f9d610aab9c72456",
+  "path": "test/videos_annotated.zip"
+ },
+ {
+  "type": "file",
+  "oid": "cea6e40729c2cd3d75c6e1f2e8b5321997b0d0a6",
+  "size": 15870368,
+  "lfs": {
+   "oid": "fb4dcf445590747d64f72b817fd21f159ffff068e6eeb203b66603874c48280e",
+   "size": 15870368,
+   "pointerSize": 133
+  },
+  "xetHash": "002253e9ce2e2edb806e8968789c00dca4af4c25066744d8c6d7174817870f56",
+  "path": "test/videos_real.zip"
+ },
+ {
+  "type": "file",
+  "oid": "5fc09ac847673b1e94539cb8f127654ce24b89a9",
+  "size": 85313539,
+  "lfs": {
+   "oid": "69b198a320c1201385ef70dcb99c7cb5a42005a60ee41af6a25b723f291d1274",
+   "size": 85313539,
+   "pointerSize": 133
+  },
+  "xetHash": "9b53cbf57b83ee0a543294a01378af929858ede5bf0606bba223bd197be58cbf",
+  "path": "train/data_annotated.json"
+ },
+ {
+  "type": "file",
+  "oid": "195aa3f3440907433ce1529c60f827a179d7afca",
+  "size": 10729664,
+  "lfs": {
+   "oid": "5c790b80e0bbe2760e0e08550e9c3192fd8a50d9d63626041c564d47d90b1ec4",
+   "size": 10729664,
+   "pointerSize": 133
+  },
+  "xetHash": "fce366f554b75f9a544dc48997e1b777ecb0925bc864d8dce17349761c045ef9",
+  "path": "train/data_real.json"
+ },
+ {
+  "type": "file",
+  "oid": "ac1a7252aab3f2cb09f5f48818519091b9e233dc",
+  "size": 35906164090,
+  "lfs": {
+   "oid": "e15e58d119e77fb4d7a9654a58f36bf023274634c170793718c4fb30e2635f36",
+   "size": 35906164090,
+   "pointerSize": 136
+  },
+  "xetHash": "567dee5c57a63eed1706aef7297d2a59bdb99dc59c94c5b489f8c052b6c6c5b0",
+  "path": "train/frames_annotated.zip"
+ },
+ {
+  "type": "file",
+  "oid": "d87d908b5e973bfad50345e01871c2e609e94403",
+  "size": 5908710408,
+  "lfs": {
+   "oid": "069a383c600ff6e7d167b6749fac7132fc0753fab8e599f5d56ce30f2d2dfa87",
+   "size": 5908710408,
+   "pointerSize": 135
+  },
+  "xetHash": "ff860dc5a837b479ce71d920dc073b99e3beb1eb46c440fb2f1035eec8679968",
+  "path": "train/frames_real.zip"
+ },
+ {
+  "type": "file",
+  "oid": "3bb369bbc95a3f5abf392bc929b568e417b2af86",
+  "size": 7857427572,
+  "lfs": {
+   "oid": "b63300c695a23cd1e1547ac71fac98e458bc6b4cf8154dd854d3634211353348",
+   "size": 7857427572,
+   "pointerSize": 135
+  },
+  "xetHash": "117acf27a115ab18c7250bd510c0383c6846700bd532a948b12fe1af69686db9",
+  "path": "train/videos_annotated.zip"
+ },
+ {
+  "type": "file",
+  "oid": "75a0cd151116b80063e0a556041a0ed3105233be",
+  "size": 769585451,
+  "lfs": {
+   "oid": "212027d48140a4b0af8f1d64a2c492a54f9c01f0731581e656cb7203352ad5ae",
+   "size": 769585451,
+   "pointerSize": 134
+  },
+  "xetHash": "1d90b63bbe8415b19c049a583062c4f8fec2daad907479d291250637d3cf15c5",
+  "path": "train/videos_real.zip"
+ }
+]

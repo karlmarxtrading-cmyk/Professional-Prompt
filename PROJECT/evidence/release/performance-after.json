@@ -1,0 +1,731 @@
+{
+ "runs": [
+  {
+   "key": "home",
+   "lang": "id",
+   "width": 390,
+   "runs": [
+    {
+     "lcp": 248,
+     "cls": 0.014290227016925396,
+     "dom": 242.9000005722046,
+     "transfer": 256642,
+     "requests": 19,
+     "video": 0
+    },
+    {
+     "lcp": 220,
+     "cls": 0.014290227016925396,
+     "dom": 210.10000038146973,
+     "transfer": 256642,
+     "requests": 19,
+     "video": 0
+    },
+    {
+     "lcp": 308,
+     "cls": 0.006912952886269372,
+     "dom": 288.79999923706055,
+     "transfer": 256642,
+     "requests": 19,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 248,
+    "cls": 0.014290227016925396,
+    "dom": 242.9000005722046,
+    "transfer": 256642,
+    "requests": 19,
+    "video": 0
+   }
+  },
+  {
+   "key": "home",
+   "lang": "en",
+   "width": 1366,
+   "runs": [
+    {
+     "lcp": 192,
+     "cls": 0.0009864025418388467,
+     "dom": 172.9000005722046,
+     "transfer": 256343,
+     "requests": 19,
+     "video": 0
+    },
+    {
+     "lcp": 224,
+     "cls": 0.0013113081926781546,
+     "dom": 201.19999980926514,
+     "transfer": 256343,
+     "requests": 19,
+     "video": 0
+    },
+    {
+     "lcp": 292,
+     "cls": 0.0013113081926781546,
+     "dom": 276.5,
+     "transfer": 256343,
+     "requests": 19,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 224,
+    "cls": 0.0013113081926781546,
+    "dom": 201.19999980926514,
+    "transfer": 256343,
+    "requests": 19,
+    "video": 0
+   }
+  },
+  {
+   "key": "academy",
+   "lang": "id",
+   "width": 390,
+   "runs": [
+    {
+     "lcp": 136,
+     "cls": 0.007778666001940679,
+     "dom": 131.70000076293945,
+     "transfer": 185859,
+     "requests": 14,
+     "video": 0
+    },
+    {
+     "lcp": 152,
+     "cls": 0.007778666001940679,
+     "dom": 144.19999980926514,
+     "transfer": 185859,
+     "requests": 14,
+     "video": 0
+    },
+    {
+     "lcp": 220,
+     "cls": 0.007778666001940679,
+     "dom": 214.20000076293945,
+     "transfer": 185859,
+     "requests": 14,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 152,
+    "cls": 0.007778666001940679,
+    "dom": 144.19999980926514,
+    "transfer": 185859,
+    "requests": 14,
+    "video": 0
+   }
+  },
+  {
+   "key": "academy",
+   "lang": "en",
+   "width": 1366,
+   "runs": [
+    {
+     "lcp": 240,
+     "cls": 0.005614191115626644,
+     "dom": 220.19999980926514,
+     "transfer": 186000,
+     "requests": 14,
+     "video": 0
+    },
+    {
+     "lcp": 172,
+     "cls": 0.005417345091612544,
+     "dom": 153.69999980926514,
+     "transfer": 186000,
+     "requests": 14,
+     "video": 0
+    },
+    {
+     "lcp": 224,
+     "cls": 0.005703308991161872,
+     "dom": 213.19999980926514,
+     "transfer": 186000,
+     "requests": 14,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 224,
+    "cls": 0.005614191115626644,
+    "dom": 213.19999980926514,
+    "transfer": 186000,
+    "requests": 14,
+    "video": 0
+   }
+  },
+  {
+   "key": "library",
+   "lang": "id",
+   "width": 390,
+   "runs": [
+    {
+     "lcp": 252,
+     "cls": 0.00014903584102335404,
+     "dom": 255.9000005722046,
+     "transfer": 769580,
+     "requests": 18,
+     "video": 0
+    },
+    {
+     "lcp": 192,
+     "cls": 0.00014903584102335404,
+     "dom": 180,
+     "transfer": 769580,
+     "requests": 18,
+     "video": 0
+    },
+    {
+     "lcp": 164,
+     "cls": 0.00014903584102335404,
+     "dom": 165.4000005722046,
+     "transfer": 769580,
+     "requests": 18,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 192,
+    "cls": 0.00014903584102335404,
+    "dom": 180,
+    "transfer": 769580,
+    "requests": 18,
+    "video": 0
+   }
+  },
+  {
+   "key": "library",
+   "lang": "en",
+   "width": 1366,
+   "runs": [
+    {
+     "lcp": 304,
+     "cls": 0.001032894613537348,
+     "dom": 296.5,
+     "transfer": 770304,
+     "requests": 18,
+     "video": 0
+    },
+    {
+     "lcp": 168,
+     "cls": 0.0013670170715693376,
+     "dom": 163.70000076293945,
+     "transfer": 770304,
+     "requests": 18,
+     "video": 0
+    },
+    {
+     "lcp": 216,
+     "cls": 0.001032894613537348,
+     "dom": 215.10000038146973,
+     "transfer": 770304,
+     "requests": 18,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 216,
+    "cls": 0.001032894613537348,
+    "dom": 215.10000038146973,
+    "transfer": 770304,
+    "requests": 18,
+    "video": 0
+   }
+  },
+  {
+   "key": "find",
+   "lang": "id",
+   "width": 390,
+   "runs": [
+    {
+     "lcp": 216,
+     "cls": 0.00014903584102335404,
+     "dom": 216.39999961853027,
+     "transfer": 932309,
+     "requests": 19,
+     "video": 0
+    },
+    {
+     "lcp": 144,
+     "cls": 0.00014903584102335404,
+     "dom": 147.4000005722046,
+     "transfer": 932309,
+     "requests": 19,
+     "video": 0
+    },
+    {
+     "lcp": 164,
+     "cls": 0.00014903584102335404,
+     "dom": 158.30000019073486,
+     "transfer": 932309,
+     "requests": 19,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 164,
+    "cls": 0.00014903584102335404,
+    "dom": 158.30000019073486,
+    "transfer": 932309,
+    "requests": 19,
+    "video": 0
+   }
+  },
+  {
+   "key": "find",
+   "lang": "en",
+   "width": 1366,
+   "runs": [
+    {
+     "lcp": 224,
+     "cls": 0.0013670170715693376,
+     "dom": 221.29999923706055,
+     "transfer": 933121,
+     "requests": 19,
+     "video": 0
+    },
+    {
+     "lcp": 272,
+     "cls": 0.001032894613537348,
+     "dom": 254.5,
+     "transfer": 933121,
+     "requests": 19,
+     "video": 0
+    },
+    {
+     "lcp": 144,
+     "cls": 0.0008970243862739989,
+     "dom": 142.20000076293945,
+     "transfer": 933121,
+     "requests": 19,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 224,
+    "cls": 0.001032894613537348,
+    "dom": 221.29999923706055,
+    "transfer": 933121,
+    "requests": 19,
+    "video": 0
+   }
+  },
+  {
+   "key": "image",
+   "lang": "id",
+   "width": 390,
+   "runs": [
+    {
+     "lcp": 220,
+     "cls": 0.000270527239301628,
+     "dom": 174.69999980926514,
+     "transfer": 961183,
+     "requests": 26,
+     "video": 0
+    },
+    {
+     "lcp": 416,
+     "cls": 0.000270527239301628,
+     "dom": 351.80000019073486,
+     "transfer": 961183,
+     "requests": 26,
+     "video": 0
+    },
+    {
+     "lcp": 224,
+     "cls": 0.000270527239301628,
+     "dom": 179.70000076293945,
+     "transfer": 961183,
+     "requests": 26,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 224,
+    "cls": 0.000270527239301628,
+    "dom": 179.70000076293945,
+    "transfer": 961183,
+    "requests": 26,
+    "video": 0
+   }
+  },
+  {
+   "key": "image",
+   "lang": "en",
+   "width": 1366,
+   "runs": [
+    {
+     "lcp": 268,
+     "cls": 0.000869491785303876,
+     "dom": 212.9000005722046,
+     "transfer": 1850326,
+     "requests": 38,
+     "video": 0
+    },
+    {
+     "lcp": 244,
+     "cls": 0.0008416095427802502,
+     "dom": 200.60000038146973,
+     "transfer": 1850326,
+     "requests": 38,
+     "video": 0
+    },
+    {
+     "lcp": 484,
+     "cls": 0.0008416095427802502,
+     "dom": 428.0999994277954,
+     "transfer": 1850326,
+     "requests": 38,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 268,
+    "cls": 0.0008416095427802502,
+    "dom": 212.9000005722046,
+    "transfer": 1850326,
+    "requests": 38,
+    "video": 0
+   }
+  },
+  {
+   "key": "prolabs",
+   "lang": "id",
+   "width": 390,
+   "runs": [
+    {
+     "lcp": 164,
+     "cls": 0.00025251119793751167,
+     "dom": 149.0999994277954,
+     "transfer": 179862,
+     "requests": 14,
+     "video": 0
+    },
+    {
+     "lcp": 184,
+     "cls": 0.00025251119793751167,
+     "dom": 174,
+     "transfer": 179862,
+     "requests": 14,
+     "video": 0
+    },
+    {
+     "lcp": 240,
+     "cls": 0.00025251119793751167,
+     "dom": 227.80000019073486,
+     "transfer": 179862,
+     "requests": 14,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 184,
+    "cls": 0.00025251119793751167,
+    "dom": 174,
+    "transfer": 179862,
+    "requests": 14,
+    "video": 0
+   }
+  },
+  {
+   "key": "prolabs",
+   "lang": "en",
+   "width": 1366,
+   "runs": [
+    {
+     "lcp": 176,
+     "cls": 0.0005562427341083598,
+     "dom": 156.80000019073486,
+     "transfer": 179969,
+     "requests": 14,
+     "video": 0
+    },
+    {
+     "lcp": 156,
+     "cls": 0.0008223329124427618,
+     "dom": 140.60000038146973,
+     "transfer": 179969,
+     "requests": 14,
+     "video": 0
+    },
+    {
+     "lcp": 172,
+     "cls": 0.0008223329124427618,
+     "dom": 161.5,
+     "transfer": 179969,
+     "requests": 14,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 172,
+    "cls": 0.0008223329124427618,
+    "dom": 156.80000019073486,
+    "transfer": 179969,
+    "requests": 14,
+    "video": 0
+   }
+  },
+  {
+   "key": "MC",
+   "lang": "id",
+   "width": 390,
+   "runs": [
+    {
+     "lcp": 268,
+     "cls": 0.0058640542785592595,
+     "dom": 285,
+     "transfer": 196587,
+     "requests": 15,
+     "video": 0
+    },
+    {
+     "lcp": 216,
+     "cls": 0.0058640542785592595,
+     "dom": 227.9000005722046,
+     "transfer": 196587,
+     "requests": 15,
+     "video": 0
+    },
+    {
+     "lcp": 156,
+     "cls": 0.0058640542785592595,
+     "dom": 156.5,
+     "transfer": 196587,
+     "requests": 15,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 216,
+    "cls": 0.0058640542785592595,
+    "dom": 227.9000005722046,
+    "transfer": 196587,
+    "requests": 15,
+    "video": 0
+   }
+  },
+  {
+   "key": "MC",
+   "lang": "en",
+   "width": 1366,
+   "runs": [
+    {
+     "lcp": 332,
+     "cls": 0.020984455262874947,
+     "dom": 346.80000019073486,
+     "transfer": 195737,
+     "requests": 15,
+     "video": 0
+    },
+    {
+     "lcp": 244,
+     "cls": 0.0006356334683676263,
+     "dom": 225,
+     "transfer": 195737,
+     "requests": 15,
+     "video": 0
+    },
+    {
+     "lcp": 180,
+     "cls": 0.020984455262874947,
+     "dom": 179.5,
+     "transfer": 195737,
+     "requests": 15,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 244,
+    "cls": 0.020984455262874947,
+    "dom": 225,
+    "transfer": 195737,
+    "requests": 15,
+    "video": 0
+   }
+  },
+  {
+   "key": "MC10",
+   "lang": "id",
+   "width": 390,
+   "runs": [
+    {
+     "lcp": 312,
+     "cls": 0.006778348809006514,
+     "dom": 310.79999923706055,
+     "transfer": 240087,
+     "requests": 15,
+     "video": 0
+    },
+    {
+     "lcp": 296,
+     "cls": 0.00659538282764879,
+     "dom": 308.5,
+     "transfer": 240087,
+     "requests": 15,
+     "video": 0
+    },
+    {
+     "lcp": 168,
+     "cls": 0.006778348809006514,
+     "dom": 173,
+     "transfer": 240087,
+     "requests": 15,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 296,
+    "cls": 0.006778348809006514,
+    "dom": 308.5,
+    "transfer": 240087,
+    "requests": 15,
+    "video": 0
+   }
+  },
+  {
+   "key": "MC10",
+   "lang": "en",
+   "width": 1366,
+   "runs": [
+    {
+     "lcp": 228,
+     "cls": 0.005298747743638791,
+     "dom": 227.5999994277954,
+     "transfer": 237170,
+     "requests": 15,
+     "video": 0
+    },
+    {
+     "lcp": 340,
+     "cls": 0.005333125545386414,
+     "dom": 331.69999980926514,
+     "transfer": 237170,
+     "requests": 15,
+     "video": 0
+    },
+    {
+     "lcp": 240,
+     "cls": 0.005298747743638791,
+     "dom": 236.5,
+     "transfer": 237170,
+     "requests": 15,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 240,
+    "cls": 0.005298747743638791,
+    "dom": 236.5,
+    "transfer": 237170,
+    "requests": 15,
+    "video": 0
+   }
+  },
+  {
+   "key": "MC16",
+   "lang": "id",
+   "width": 390,
+   "runs": [
+    {
+     "lcp": 180,
+     "cls": 0.0009440207859938981,
+     "dom": 168.19999980926514,
+     "transfer": 200135,
+     "requests": 15,
+     "video": 0
+    },
+    {
+     "lcp": 284,
+     "cls": 0.0009440207859938981,
+     "dom": 274,
+     "transfer": 200135,
+     "requests": 15,
+     "video": 0
+    },
+    {
+     "lcp": 200,
+     "cls": 0.0009440207859938981,
+     "dom": 189.80000019073486,
+     "transfer": 200135,
+     "requests": 15,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 200,
+    "cls": 0.0009440207859938981,
+    "dom": 189.80000019073486,
+    "transfer": 200135,
+    "requests": 15,
+    "video": 0
+   }
+  },
+  {
+   "key": "MC16",
+   "lang": "en",
+   "width": 1366,
+   "runs": [
+    {
+     "lcp": 168,
+     "cls": 0.0011757752972085679,
+     "dom": 47.10000038146973,
+     "transfer": 199834,
+     "requests": 15,
+     "video": 0
+    },
+    {
+     "lcp": 276,
+     "cls": 0.0009320302848299415,
+     "dom": 265.1000003814697,
+     "transfer": 199834,
+     "requests": 15,
+     "video": 0
+    },
+    {
+     "lcp": 240,
+     "cls": 0.0009320302848299415,
+     "dom": 228.80000019073486,
+     "transfer": 199834,
+     "requests": 15,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 240,
+    "cls": 0.0009320302848299415,
+    "dom": 228.80000019073486,
+    "transfer": 199834,
+    "requests": 15,
+    "video": 0
+   }
+  }
+ ],
+ "paths": {
+  "home.id": "ec3471f12d2a5aa2e967a6c2d6ccd3058bcc2a086baf37724ee4638082855e05",
+  "home.en": "5324f9fb7a9a3c92e998b1f92e524a4d8817e5299410c96e44cd227f85a92738",
+  "academy.id": "3f44ea91f782ffdffaa3d5ac9144ad9193373d94e7914d138e38c2e43378b23b",
+  "academy.en": "38030b61c8eef5a03b5f3f56a11c75db1912f4239e7163cb1e4851bbef41193c",
+  "library.id": "13fde2390d55ef2b775405db174e8cced6690f88034c359d2832e4f3ae49bb0f",
+  "library.en": "4f0f1cd3211fbc6f75e3747698142533b46d6da17f3822e8bcb5b2451f44bdd6",
+  "find.id": "7b97f7d8930455ad8e424d27ae41c9a04506a054d2cf1ac80f04a916b26c46fb",
+  "find.en": "f5e221f81092ce2e942e2c8b7283dd49e98c3ca293d7d11862cac50adbee43ff",
+  "image.id": "af633e5077a324aeb2d2280e040a9b60c1694ffa3e54020016f81eb7b6ac6e49",
+  "image.en": "aa95d4475ceaad757777aa4fca85a5ba7f8b7479b7414ab27878dd787536e48b",
+  "prolabs.id": "d2c837fb1a4cc62be0038664bd3787e9d9b017d0a7bc71db9d40cd3111396a15",
+  "prolabs.en": "47f752baf3452a24133b4052c123ffa65674f49214f2e5e75d7a6f841cb6f0e8",
+  "MC.id": "7024ff868594aeba4d1f50dcc4b99c5c48ca6e0dba44e075aef151dd4ec07058",
+  "MC.en": "2f7e850202c1b58f93add644749e242638370331a54ac4180acfc67762b70288",
+  "MC10.id": "6563e31708fca9cd2c099a9649e5ede905b8dcaa0a71b94672fc8db5040665e3",
+  "MC10.en": "0f290ba34e45dd82665e73f503d3e8aca5887390be0c61ab6a61cbdcf7ded787",
+  "MC16.id": "db945dc538390c334a29548a4c396e4863929ed1e7a491f1e99dbc55f0f3ae2b",
+  "MC16.en": "e9f10678c388f6971e370571464507888cf487c10837cf719080adf30d1874d7"
+ },
+ "utc": "2026-12-14T07:20:35.811807+00:00",
+ "chromium": "159.0.8154.6",
+ "system": "Windows-10-10.0.19045-SP0",
+ "errors": [],
+ "index": "ec3471f12d2a5aa2e967a6c2d6ccd3058bcc2a086baf37724ee4638082855e05"
+}

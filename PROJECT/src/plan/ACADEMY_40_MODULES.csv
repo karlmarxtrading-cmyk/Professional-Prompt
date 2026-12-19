@@ -1,0 +1,84 @@
+﻿module_id,track,title_id,title_en,observable_outcome_en,source_member_paths,required_artifacts
+PA01,FOUNDATION,"Tujuan, audiens dan definisi selesai","Goals, audience and definition of done",Rewrite an ambiguous brief into a measurable request,"prompt-eng-interactive-tutorial-master/Anthropic 1P/01_Basic_Prompt_Structure.ipynb
+prompt-eng-interactive-tutorial-master/Anthropic 1P/02_Being_Clear_and_Direct.ipynb",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA02,FOUNDATION,Struktur instruksi dan batasan,Instruction structure and constraints,Compare ambiguous vs explicit instructions on same task,"prompt-eng-interactive-tutorial-master/Anthropic 1P/01_Basic_Prompt_Structure.ipynb
+prompt-eng-interactive-tutorial-master/Anthropic 1P/02_Being_Clear_and_Direct.ipynb",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA03,FOUNDATION,Peran ahli dan batas kewenangan,Expert roles and scope,Select role by task; separate expertise from fabricated authority,prompt-eng-interactive-tutorial-master/Anthropic 1P/03_Assigning_Roles_Role_Prompting.ipynb,ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA04,FOUNDATION,Memisahkan data dan instruksi,Separate data from instructions,Use delimited untrusted source; test injection resistance,"prompt-eng-interactive-tutorial-master/Anthropic 1P/04_Separating_Data_and_Instructions.ipynb
+Prompt-Engineering-Guide-main/pages/risks/adversarial.en.mdx",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA05,FOUNDATION,Output terstruktur dan format,Structured outputs and formats,Create and validate output schema; show parsing failure,prompt-eng-interactive-tutorial-master/Anthropic 1P/05_Formatting_Output_and_Speaking_for_Claude.ipynb,ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA06,FOUNDATION,Zero-shot dan few-shot,Zero-shot and few-shot,Compare examples and out-of-distribution tests,"Prompt-Engineering-Guide-main/pages/techniques/zeroshot.en.mdx
+Prompt-Engineering-Guide-main/pages/techniques/fewshot.en.mdx
+prompt-eng-interactive-tutorial-master/Anthropic 1P/07_Using_Examples_Few-Shot_Prompting.ipynb",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA07,FOUNDATION,"Konteks, referensi dan bukti","Context, references and evidence",Choose relevant context; refuse to invent missing sources,"prompt-eng-interactive-tutorial-master/Anthropic 1P/08_Avoiding_Hallucinations.ipynb
+Prompt-Engineering-Guide-main/pages/techniques/rag.en.mdx",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA08,FOUNDATION,Memecah tugas dan verifikasi,Task decomposition and verification,Build a checkable plan and concise evidence; do not demand hidden reasoning,"prompt-eng-interactive-tutorial-master/Anthropic 1P/06_Precognition_Thinking_Step_by_Step.ipynb
+Prompt-Engineering-Guide-main/pages/techniques/prompt_chaining.en.mdx",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA09,FOUNDATION,"Halusinasi, ketidakpastian dan sumber","Hallucination, uncertainty and sources",Use evidence-grounded answers and abstention,"prompt-eng-interactive-tutorial-master/Anthropic 1P/08_Avoiding_Hallucinations.ipynb
+Prompt-Engineering-Guide-main/pages/risks/factuality.en.mdx",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA10,FOUNDATION,Metaprompt dan revisi terarah,Metaprompts and targeted revision,Critic checks intent and rewrites one variable,"genmedia-creative-studio-main/experiments/promptlandia/models/prompts.py
+Prompt-Engineering-Guide-main/pages/techniques/meta-prompting.en.mdx",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA11,AGENTS,Prompt chaining dan handoff,Prompt chaining and handoffs,Validate output-to-input contract across three steps,"prompt-eng-interactive-tutorial-master/Anthropic 1P/10.1_Appendix_Chaining Prompts.ipynb
+Prompt-Engineering-Guide-main/pages/techniques/prompt_chaining.en.mdx",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA12,AGENTS,Tool use dan pembatasan aksi,Tool use and action permissions,"Distinguish read, write, destructive operations; handle tool errors","prompt-eng-interactive-tutorial-master/Anthropic 1P/10.2_Appendix_Tool Use.ipynb
+Prompt-Engineering-Guide-main/pages/applications/function_calling.en.mdx",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA13,AGENTS,"Retrieval, RAG dan context engineering","Retrieval, RAG and context engineering","Compare retrieval relevance, quote grounding and missing evidence","prompt-eng-interactive-tutorial-master/Anthropic 1P/10.3_Appendix_Search & Retrieval.ipynb
+Prompt-Engineering-Guide-main/pages/techniques/rag.en.mdx",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA14,AGENTS,Agent Skills dan prosedur reusable,Agent Skills and reusable procedures,"Design SKILL contract with triggers, inputs, output and tests","skills-main/skills/skill-creator/SKILL.md
+skills-main/skills/mcp-builder/SKILL.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA15,AGENTS,Audit prompt dan eksperimen terkontrol,Prompt auditing and controlled experiments,"Design a pairwise rubric, repeat trials and report variance","genmedia-creative-studio-main/experiments/veo-genetic-prompt-optimizer/veo_genetic_prompt_optimizer/veo_prompt_eval_templates.py
+genmedia-creative-studio-main/experiments/veo-genetic-prompt-optimizer/veo_genetic_prompt_optimizer/veo_video_eval_templates.py",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA16,CODING,Vibe coding: kebutuhan menjadi PRD,Vibe coding: needs to PRD,"Create requirements, constraints, non-goals and acceptance tests","skills-main/skills/doc-coauthoring/SKILL.md
+Prompt-Engineering-Guide-main/pages/applications/coding.en.mdx",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA17,CODING,"Arsitektur, data dan state","Architecture, data and state",Model data lifecycle and failure states; avoid unnecessary backend,"skills-main/skills/web-artifacts-builder/SKILL.md
+Prompt-Engineering-Guide-main/pages/applications/coding.en.mdx",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA18,CODING,Desain UI/UX profesional,Professional UI/UX direction,Write UI specification using brand tokens and progressive disclosure,"skills-main/skills/frontend-design/SKILL.md
+skills-main/skills/theme-factory/SKILL.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA19,CODING,Eksekusi agen dan diff terkontrol,Agent execution and controlled diffs,"Constrain changes, protect baseline and demand executable evidence","skills-main/skills/skill-creator/SKILL.md
+skills-main/skills/webapp-testing/SKILL.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA20,CODING,"Debugging, security dan pengujian","Debugging, security and testing","Reproduce, patch, regress, test hostile input and keyboard flow","skills-main/skills/webapp-testing/SKILL.md
+Prompt-Engineering-Guide-main/pages/risks/adversarial.en.mdx",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA21,CODING,Deployment dan release GO/HOLD,Deployment and GO/HOLD release,"Build clean, verify hashes, preview, smoke test and rollback","skills-main/skills/webapp-testing/SKILL.md
+Prompt-Engineering-Guide-main/pages/applications/coding.en.mdx",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA22,IMAGE,"Subjek, komposisi dan hierarki","Subject, composition and hierarchy",Compare framing and visual hierarchy with actual outputs,"genmedia-creative-studio-main/experiments/promptlandia/models/prompts.py
+Awesome-Nano-Banana-images-main/README_en.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA23,IMAGE,"Cahaya, warna dan material","Light, color and material",Hold subject fixed while varying lighting and material,"genmedia-creative-studio-main/experiments/promptlandia/models/prompts.py
+Awesome-Nano-Banana-images-main/README_en.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA24,IMAGE,"Kamera, lensa dan perspektif","Camera, lens and perspective",Design framing and perspective without unsupported exact camera claims,"genmedia-creative-studio-main/experiments/promptlandia/models/prompts.py
+Awesome-Nano-Banana-images-main/README_en.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA25,IMAGE,Identitas merek dan tipografi,Brand identity and typography,Make readable poster with locked palette and type checks,"skills-main/skills/canvas-design/SKILL.md
+skills-main/skills/frontend-design/SKILL.md
+Awesome-Nano-Banana-images-main/README_en.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA26,IMAGE,"Produk, iklan dan e-commerce","Product, ads and e-commerce","Preserve product identity, package details, claims and usage","genmedia-creative-studio-main/experiments/mcp-genmedia/sample-agents/adk-genmedia-series/ad-creative-director/ad_creative_director/agent.py
+Awesome-Nano-Banana-images-main/README_en.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA27,IMAGE,Desain interior dan arsitektur,Interior and architectural direction,Preserve room constraints and layout in image edit,"genmedia-creative-studio-main/pages/interior_design_v2.py
+Awesome-Nano-Banana-images-main/README_en.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA28,IMAGE,Konsistensi karakter dan editing,Character consistency and editing,Lock identity via consented/synthetic references; isolate change,"genmedia-creative-studio-main/experiments/veo3-item-consistency/prompts.py
+genmedia-creative-studio-main/config/character_sheet_prompts.py
+Awesome-Nano-Banana-images-main/README_en.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA29,IMAGE,"Diagram, pendidikan dan infografik","Diagrams, education and infographics","Check labels, facts, accessibility and visual hierarchy","Awesome-Nano-Banana-images-main/README_en.md
+skills-main/skills/canvas-design/SKILL.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA30,VIDEO,"Cerita, shot dan storyboard","Story, shots and storyboard","Map script to shots, durations and narrative function","genmedia-creative-studio-main/pages/storyboarder.py
+genmedia-creative-studio-main/experiments/mcp-genmedia/skills/story-generator/SKILL.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA31,VIDEO,Gerak kamera dan blocking,Camera movement and blocking,"Specify movement, subject motion and camera independently","genmedia-creative-studio-main/experiments/veo-genetic-prompt-optimizer/veo_guide.md
+genmedia-creative-studio-main/experiments/promptlandia/models/prompts.py",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA32,VIDEO,Text-to-video dan image-to-video,Text-to-video and image-to-video,"Preserve start reference and motion constraints, test both modes","genmedia-creative-studio-main/experiments/veo3-item-consistency/prompts.py
+genmedia-creative-studio-main/experiments/veo-genetic-prompt-optimizer/veo_guide.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA33,VIDEO,Continuity dan konsistensi temporal,Continuity and temporal consistency,"Use shot bible, reference frames, continuity ledger and QC","genmedia-creative-studio-main/experiments/veo3-item-consistency/prompts.py
+genmedia-creative-studio-main/experiments/mcp-genmedia/sample-agents/adk-genmedia-series/ad-creative-director/ad_creative_director/agent.py",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA34,VIDEO,"Iklan, tutorial dan screen recorder","Ads, tutorials and screen recording","Plan purpose, real recording vs generated shot, captions and claims","genmedia-creative-studio-main/experiments/mcp-genmedia/sample-agents/adk-genmedia-series/ad-creative-director/ad_creative_director/agent.py
+genmedia-creative-studio-main/experiments/mcp-genmedia/skills/genmedia-video-editor/SKILL.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA35,VIDEO,Evaluasi video dan optimasi,Video evaluation and optimization,"Score intent, temporal coherence, artifacts and pairwise changes","genmedia-creative-studio-main/experiments/veo-genetic-prompt-optimizer/veo_genetic_prompt_optimizer/veo_video_eval_templates.py
+genmedia-creative-studio-main/experiments/veo-genetic-prompt-optimizer/veo_genetic_prompt_optimizer/veo_prompt_eval_templates.py",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA36,AUDIO,Voice direction dan narasi,Voice direction and narration,"Write pacing, pronunciation, emotion and consent constraints","genmedia-creative-studio-main/experiments/mcp-genmedia/skills/genmedia-voice-director/SKILL.md
+genmedia-creative-studio-main/experiments/mcp-genmedia/sample-agents/adk-genmedia-series/ad-creative-director/ad_creative_director/agent.py",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA37,AUDIO,"Musik, ambience dan mixing","Music, ambience and mixing","Choose licensed assets, mix intelligible narration, verify clipping","genmedia-creative-studio-main/experiments/mcp-genmedia/skills/genmedia-audio-engineer/SKILL.md
+genmedia-creative-studio-main/experiments/mcp-genmedia/sample-agents/adk-genmedia-series/ad-creative-director/ad_creative_director/agent.py",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA38,AUDIO,Subtitle dan penyuntingan akhir,Subtitles and final editing,"Align timed bilingual subtitles, audio and export","genmedia-creative-studio-main/experiments/mcp-genmedia/skills/genmedia-video-editor/SKILL.md
+genmedia-creative-studio-main/experiments/mcp-genmedia/sample-agents/adk-genmedia-series/ad-creative-director/ad_creative_director/agent.py",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA39,PRODUCTION,Produksi multi-agen dan supervisi,Multi-agent production and supervision,"Assign roles, artifact contracts, review queues and rollback","genmedia-creative-studio-main/experiments/mcp-genmedia/sample-agents/adk-genmedia-series/ad-creative-director/ad_creative_director/agent.py
+genmedia-creative-studio-main/experiments/mcp-genmedia/skills/genmedia-producer/SKILL.md
+skills-main/skills/skill-creator/SKILL.md",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation
+PA40,PRODUCTION,Capstone portofolio dan audit,Portfolio capstone and audit,Deliver functional artifact plus reproducible evidence and GO/HOLD,"skills-main/skills/webapp-testing/SKILL.md
+genmedia-creative-studio-main/experiments/veo-genetic-prompt-optimizer/veo_genetic_prompt_optimizer/veo_prompt_eval_templates.py
+genmedia-creative-studio-main/experiments/veo-genetic-prompt-optimizer/veo_genetic_prompt_optimizer/veo_video_eval_templates.py",ID+EN lesson; weak prompt; revised prompt; actual results; exercise; rubric; feedback; source citation

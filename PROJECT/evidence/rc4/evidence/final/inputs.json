@@ -1,0 +1,66 @@
+[
+ {
+  "name": "prompt-eng-interactive-tutorial-master.zip",
+  "bytes": 349663,
+  "expected": "529e3a665d00301df91fa436d90857137f1199b752fe9a0525be63cef7dea330",
+  "actual": "529e3a665d00301df91fa436d90857137f1199b752fe9a0525be63cef7dea330",
+  "compared_at": "2026-12-13T08:10:13.494213+00:00",
+  "comparison": "INPUT_SHA256.txt"
+ },
+ {
+  "name": "Prompt-Engineering-Guide-main.zip",
+  "bytes": 74571845,
+  "expected": "d045995b1762eadbec23b39b0fd003e2159ab732d4a4137c6768bd28f1c2ca8e",
+  "actual": "d045995b1762eadbec23b39b0fd003e2159ab732d4a4137c6768bd28f1c2ca8e",
+  "compared_at": "2026-12-13T08:10:13.494213+00:00",
+  "comparison": "INPUT_SHA256.txt"
+ },
+ {
+  "name": "genmedia-creative-studio-main.zip",
+  "bytes": 155296224,
+  "expected": "63d35b6bf70eea396d246b070597ad0f619d101e8d5091f2d2d442f53ac48847",
+  "actual": "63d35b6bf70eea396d246b070597ad0f619d101e8d5091f2d2d442f53ac48847",
+  "compared_at": "2026-12-13T08:10:13.494213+00:00",
+  "comparison": "INPUT_SHA256.txt"
+ },
+ {
+  "name": "HASIL_JAGO_PROMPT_AI_EDUCATION.zip",
+  "bytes": 13932390,
+  "expected": "469e8513505c8eab012fd48fa5005b5e64d95b066ba28e04e011fcdf93d1ca09",
+  "actual": "469e8513505c8eab012fd48fa5005b5e64d95b066ba28e04e011fcdf93d1ca09",
+  "compared_at": "2026-12-13T08:10:13.494213+00:00",
+  "comparison": "INPUT_SHA256.txt"
+ },
+ {
+  "name": "Awesome-Nano-Banana-images-main.zip",
+  "bytes": 308570299,
+  "expected": "78df4656a61d204240eed24e40a96bb5d02d94d3dd15b1fdba8da32ec19c52c7",
+  "actual": "78df4656a61d204240eed24e40a96bb5d02d94d3dd15b1fdba8da32ec19c52c7",
+  "compared_at": "2026-12-13T08:10:13.494213+00:00",
+  "comparison": "INPUT_SHA256.txt"
+ },
+ {
+  "name": "skills-main.zip",
+  "bytes": 4587735,
+  "expected": "0031f5a994c21902d6b7213f6acc817ae4df09c8bab3615220b1d4d6d278dbaf",
+  "actual": "0031f5a994c21902d6b7213f6acc817ae4df09c8bab3615220b1d4d6d278dbaf",
+  "compared_at": "2026-12-13T08:10:13.494213+00:00",
+  "comparison": "INPUT_SHA256.txt"
+ },
+ {
+  "name": "PAKET_PENGARAHAN_JAGO_PROMPT_PROFESSIONAL_ACADEMY.zip",
+  "bytes": 705444,
+  "expected": "6eee071577217f121f34f7ebba142d931bf9616815ae14de51bdde360b83306c",
+  "actual": "6eee071577217f121f34f7ebba142d931bf9616815ae14de51bdde360b83306c",
+  "compared_at": "2026-12-13T08:10:13.494213+00:00",
+  "comparison": "original intake hash"
+ },
+ {
+  "name": "PROMPT_EKSEKUSI_JAGO_PROMPT_PROFESSIONAL_ACADEMY.txt",
+  "bytes": 5192,
+  "expected": "74cf16a1d7b1c3b97ccf11110cd674340eda5468da5a48662f22cc6abec99b30",
+  "actual": "74cf16a1d7b1c3b97ccf11110cd674340eda5468da5a48662f22cc6abec99b30",
+  "compared_at": "2026-12-13T08:10:13.494213+00:00",
+  "comparison": "extracted PROMPT_EKSEKUSI.txt"
+ }
+]

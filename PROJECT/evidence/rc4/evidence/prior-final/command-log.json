@@ -1,0 +1,215 @@
+{
+ "website_sha256": "f24ee97bc094f87369aa23c21404a00e90f20532a5b9a50c7bc6cbf81e8a36aa",
+ "runs": [
+  {
+   "name": "validate",
+   "start": "2026-12-13 10:09:55 UTC",
+   "end": "2026-12-13 10:10:50 UTC",
+   "code": 0,
+   "output": "1730 HTML pages · 444 legacy prompt records · 34 labs · 40 modules · 20 projects f24ee97bc094f87369aa23c21404a00e90f20532a5b9a50c7bc6cbf81e8a36aa 76778777\r\n"
+  },
+  {
+   "name": "probe",
+   "start": "2026-12-13 10:10:50 UTC",
+   "end": "2026-12-13 10:10:53 UTC",
+   "code": 0,
+   "output": "screen-en.mp4 8.120000 ['h264', 'aac'] .0 q=-0.0 Lsize=N/A time=00:00:08.12 bitrate=N/A speed=31.1x elapsed=0:00:00.26    \r\r\n\r\nscreen-id.mp4 8.360000 ['h264', 'aac'] .0 q=-0.0 Lsize=N/A time=00:00:08.36 bitrate=N/A speed=36.6x elapsed=0:00:00.22    \r\r\n\r\n"
+  },
+  {
+   "name": "static",
+   "start": "2026-12-13 10:10:53 UTC",
+   "end": "2026-12-13 10:11:11 UTC",
+   "code": 0,
+   "output": "HTML 1730 failed [('SRC01', 'All four input digests present and match the completed package verification')]\r\n{}\r\n"
+  },
+  {
+   "name": "model",
+   "start": "2026-12-13 10:11:11 UTC",
+   "end": "2026-12-13 10:11:14 UTC",
+   "code": 0,
+   "output": ""
+  },
+  {
+   "name": "projects.py",
+   "start": "2026-12-13 10:11:14 UTC",
+   "end": "2026-12-13 10:11:37 UTC",
+   "code": 0,
+   "output": "VC01 True\r\nVC02 True\r\nVC03 True\r\nVC04 True\r\nVC05 True\r\nVC06 True\r\nVC07 True\r\nVC08 True\r\nVC09 True\r\nVC10 True\r\nVC11 True\r\nVC12 True\r\nVC13 True\r\nVC14 True\r\nVC15 True\r\nVC16 True\r\nVC17 True\r\nVC18 True\r\nVC19 True\r\nVC20 True\r\n"
+  },
+  {
+   "name": "continuity.py raw/JAGO",
+   "start": "2026-12-13 10:11:37 UTC",
+   "end": "2026-12-13 10:12:16 UTC",
+   "code": 0,
+   "output": "Lost IDs 0 []\r\nid 390 ['assets/media/screen-id.mp4'] 0.263599\r\nid 1280 ['assets/media/screen-id.mp4'] 0.296645\r\nen 390 ['assets/media/screen-en.mp4'] 0.207865\r\nen 1280 ['assets/media/screen-en.mp4'] 0.310627\r\nFocus exceptions [] Network exceptions 0\r\n"
+  },
+  {
+   "name": "browser.py layout",
+   "start": "2026-12-13 10:14:00 UTC",
+   "end": "2026-12-13 10:16:03 UTC",
+   "code": 0,
+   "output": "layout 24 checks; 0 failed\r\n"
+  },
+  {
+   "name": "browser.py axe",
+   "start": "2026-12-13 10:16:03 UTC",
+   "end": "2026-12-13 10:17:41 UTC",
+   "code": 0,
+   "output": "axe 2 checks; 0 failed\r\n"
+  },
+  {
+   "name": "interaction.py",
+   "start": "2026-12-13 10:17:41 UTC",
+   "end": "2026-12-13 10:18:21 UTC",
+   "code": 0,
+   "output": "112 tests. []\r\n"
+  },
+  {
+   "name": "browser.py journeys",
+   "start": "2026-12-13 10:18:21 UTC",
+   "end": "2026-12-13 10:19:11 UTC",
+   "code": 0,
+   "output": "journeys 132 checks; 0 failed\r\n"
+  },
+  {
+   "name": "boards",
+   "start": "2026-12-13 10:19:11 UTC",
+   "end": "2026-12-13 10:19:17 UTC",
+   "code": 0,
+   "output": ""
+  },
+  {
+   "name": "pro.py labs",
+   "start": "2026-12-13 10:12:16 UTC",
+   "end": "2026-12-13 10:13:42 UTC",
+   "code": 0,
+   "output": "labs 80 checks 0 failed 0 errors\r\n"
+  },
+  {
+   "name": "pro.py demos",
+   "start": "2026-12-13 10:13:42 UTC",
+   "end": "2026-12-13 10:14:48 UTC",
+   "code": 0,
+   "output": "demos 80 checks 0 failed 0 errors\r\n"
+  },
+  {
+   "name": "pro.py journeys",
+   "start": "2026-12-13 10:14:48 UTC",
+   "end": "2026-12-13 10:15:34 UTC",
+   "code": 0,
+   "output": "journeys 8 checks 0 failed 0 errors\r\n"
+  },
+  {
+   "name": "pro.py copy",
+   "start": "2026-12-13 10:15:34 UTC",
+   "end": "2026-12-13 10:16:41 UTC",
+   "code": 0,
+   "output": "copy 130 checks 0 failed 0 errors\r\n"
+  },
+  {
+   "name": "copy-integrity.py",
+   "start": "2026-12-13 10:16:41 UTC",
+   "end": "2026-12-13 10:18:49 UTC",
+   "code": 0,
+   "output": "444 []\r\n"
+  },
+  {
+   "name": "browser.py engines",
+   "start": "2026-12-13 10:10:04 UTC",
+   "end": "2026-12-13 10:10:57 UTC",
+   "code": 0,
+   "output": "engines 56 checks; 0 failed\r\n"
+  },
+  {
+   "name": "extras.py",
+   "start": "2026-12-13 10:10:57 UTC",
+   "end": "2026-12-13 10:12:01 UTC",
+   "code": 0,
+   "output": "14 [] []\r\n"
+  },
+  {
+   "name": "contrast-zoom.py",
+   "start": "2026-12-13 10:12:01 UTC",
+   "end": "2026-12-13 10:12:40 UTC",
+   "code": 0,
+   "output": "[]\r\n"
+  },
+  {
+   "name": "browser.py performance",
+   "start": "2026-12-13 10:19:29 UTC",
+   "end": "2026-12-13 10:19:46 UTC",
+   "code": 0,
+   "output": "performance 1 checks; 0 failed\r\n"
+  },
+  {
+   "name": "latency.py",
+   "start": "2026-12-13 10:19:46 UTC",
+   "end": "2026-12-13 10:19:57 UTC",
+   "code": 0,
+   "output": "[{'route': 'VC01', 'lang': 'id', 'width': 390, 'dom_ms': 2.90000057220459, 'two_frames_ms': 21.800000190734863}, {'route': 'LABP03', 'lang': 'id', 'width': 390, 'dom_ms': 5.299999237060547, 'two_frames_ms': 34.69999980926514}, {'route': 'VC01', 'lang': 'id', 'width': 1280, 'dom_ms': 2.90000057220459, 'two_frames_ms': 17.800000190734863}, {'route': 'LABP03', 'lang': 'id', 'width': 1280, 'dom_ms': 3.6999998092651367, 'two_frames_ms': 21.799999237060547}, {'route': 'VC01', 'lang': 'en', 'width': 390, 'dom_ms': 2.3000001907348633, 'two_frames_ms': 19.200000762939453}, {'route': 'LABP03', 'lang': 'en', 'width': 390, 'dom_ms': 2.09999942779541, 'two_frames_ms': 18.399999618530273}, {'route': 'VC01', 'lang': 'en', 'width': 1280, 'dom_ms': 4.300000190734863, 'two_frames_ms': 23.899999618530273}, {'route': 'LABP03', 'lang': 'en', 'width': 1280, 'dom_ms': 4.90000057220459, 'two_frames_ms': 24.800000190734863}]\r\n"
+  },
+  {
+   "name": "learners.py",
+   "start": "2026-12-13 10:10:00 UTC",
+   "end": "2026-12-13 10:13:10 UTC",
+   "code": 0,
+   "output": "Responses id light 42\r\nResponses id dark 84\r\nResponses en light 126\r\nResponses en dark 168\r\n"
+  },
+  {
+   "name": "contrast_open.py",
+   "start": "2026-12-13 10:13:10 UTC",
+   "end": "2026-12-13 10:14:00 UTC",
+   "code": 0,
+   "output": "34 10.235 []\r\n"
+  },
+  {
+   "name": "curated_browser.py pilot",
+   "start": "2026-12-13 10:12:13 UTC",
+   "end": "2026-12-13 10:12:49 UTC",
+   "code": 0,
+   "output": "pilot 8 18 4 18 [] []\r\n"
+  },
+  {
+   "name": "curated_browser.py pages",
+   "start": "2026-12-13 10:12:57 UTC",
+   "end": "2026-12-13 10:16:20 UTC",
+   "code": 0,
+   "output": "checked 80\r\nchecked 160\r\nchecked 240\r\nchecked 320\r\nchecked 400\r\nchecked 480\r\npages 484 18 0 16 [] []\r\n"
+  },
+  {
+   "name": "curated_browser.py video",
+   "start": "2026-12-13 10:12:49 UTC",
+   "end": "2026-12-13 10:14:55 UTC",
+   "code": 0,
+   "output": "ended 10\r\nended 20\r\nended 30\r\nended 40\r\nended 50\r\nended 60\r\nended 70\r\nvideo 0 0 74 1 [] []\r\n"
+  },
+  {
+   "name": "curated_browser.py replay",
+   "start": "2026-12-13 10:16:55 UTC",
+   "end": "2026-12-13 10:17:26 UTC",
+   "code": 0,
+   "output": "replay 0 0 6 0 [] []\r\n"
+  },
+  {
+   "name": "verify_selection.py",
+   "start": "2026-12-13 10:16:17 UTC",
+   "end": "2026-12-13 10:16:41 UTC",
+   "code": 0,
+   "output": "Checked 316 269 74 [{'a': 'D18A', 'b': 'D18B', 'distance': 6}, {'a': 'D34A', 'b': 'D34B', 'distance': 1}, {'a': 'D42A', 'b': 'D42B', 'distance': 5}]\r\n"
+  },
+  {
+   "name": "boundaries.py",
+   "start": "2026-12-13 10:25:42 UTC",
+   "end": "2026-12-13 10:26:09 UTC",
+   "code": 0,
+   "output": "40 []\r\n"
+  },
+  {
+   "name": "genmedia_links.py",
+   "start": "2026-12-13 10:28:15 UTC",
+   "end": "2026-12-13 10:28:18 UTC",
+   "code": 0,
+   "output": "32 61 559\r\n"
+  }
+ ]
+}

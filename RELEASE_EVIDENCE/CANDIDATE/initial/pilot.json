@@ -1,0 +1,14 @@
+{
+ "website_sha256": "e03a2ed871f8066e391b460d20f796fc9b44b2c449017fad9aa696c3d0fe4f63",
+ "time": "2026-12-16T19:20:02.196216+00:00",
+ "count": 0,
+ "views": [],
+ "states": [],
+ "errors": [
+  [
+   "chromium",
+   "BrowserType.launch: Executable doesn't exist at C:\\Users\\Administrator\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1259\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     playwright install                                     ║\n║                      "
+  ]
+ ],
+ "axe": []
+}

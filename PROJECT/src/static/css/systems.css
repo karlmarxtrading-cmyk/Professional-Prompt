@@ -1,0 +1,40 @@
+.sx .sx-lab #sx-reason{min-height:5em;margin-bottom:0}
+.sx-lab button[aria-pressed=true]{color:#411828;background:#ffddb6;border-color:#ffddb6}
+.sx-lab button[aria-pressed=true]::before{content:'✓ '}
+.sx .mc-part strong small{display:block;margin-top:.4rem;font-weight:500;font-size:.87rem;color:var(--muted);line-height:1.6}
+.sx .mc-part [data-done-for]{color:var(--accent);font-weight:700}
+.sx-search{max-width:48rem;margin-bottom:1.3rem}
+.sx-search label,.sx-pre{font-weight:700;font-size:.94rem}
+.sx-row{display:flex;gap:.6rem;margin-top:.5rem}
+.sx-row input{min-width:0;flex:1}
+.sx-search p,.sx .mc-prose .sx-meta{font-size:.94rem;color:var(--muted);margin-top:.6rem}
+.sx .mc-lead strong{color:var(--accent)}
+.sx .mc-top-links{margin-top:1.25rem}
+.sx .sx-marker{display:block}
+.sx h2,.sx h3{letter-spacing:-.035em;line-height:1.25}
+.sx .mc-prose h2,.sx #finish h2{font-size:clamp(1.45rem,2.2vw,2.05rem);margin:2.25rem 0 1rem}
+.sx .mc-prose h2:first-child{margin-top:0}
+.sx .mc-prose .sx-question,.sx .sx-note{padding:1rem 1.3rem;background:var(--tint);border-radius:0 12px 12px 0;border-inline-start:4px solid var(--accent);margin-block:1.35rem}
+.sx .mc-scroll{max-height:70vh;overscroll-behavior-x:contain}
+.sx .mc-scroll thead th{position:sticky;top:0}
+.sx .mc-scroll tbody th{min-width:8rem}
+.sx .mc-scroll td{min-width:13rem}
+.sx a:focus-visible,.sx summary:focus-visible{outline-offset:1px}
+.sx .mc-scroll :focus-visible{scroll-margin-top:5rem}
+.sx .sx-code{border-block:1px solid var(--line);padding:1rem 0}
+.sx-code .mc-finish{justify-content:space-between}
+.sx-code pre{overflow:auto;white-space:pre;padding:1.2rem;border-radius:12px;color:var(--on-stage);background:var(--stage);font-size:.95rem}
+.sx .mc-local a{display:block}
+.sx .mc-heading h1{font-size:clamp(2rem,3.5vw,3.1rem)}
+.sx #finish h2{margin-top:.45rem}
+.sx .mc-section summary{color:var(--accent)}
+.sx .mc-practice .mc-prose{padding-top:1rem}
+.sx .mc-hero .mc-main h1{max-width:15ch;font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.08}
+.sx #reading :target{background-color:var(--accent-soft);box-shadow:inset 3px 0 var(--accent);padding-inline-start:.7rem}
+@media(max-width:600px){.sx .mc-part a{padding:.9rem .15rem;gap:.5rem;grid-template-columns:auto minmax(0,1fr) auto}.sx .mc-part [data-done-for]{grid-column:2}.sx .mc-part [data-done-for]:empty{display:none}.sx .mc-part a>span:last-child{grid-column:3;grid-row:1}.sx .mc-scroll table{font-size:.93rem}.sx .mc-scroll td,.sx .mc-scroll th{padding:.7rem}.sx .mc-practice{padding:1rem}.sx .mc-scroll td{min-width:11rem}}
+@media print{.sx .mc-scroll{max-height:none}.sx .mc-scroll th{position:static}}
+
+.sx .mc-part[hidden],.sx [data-lesson][hidden]{display:none}
+.sx .mc-part a,.sx .mc-heading,.sx .mc-prose,.sx #practice{overflow-wrap:anywhere}
+.sx .mc-scroll tr{scroll-margin-top:5rem}
+.sx .mc-scroll tr:target>*{background:var(--accent-soft)}

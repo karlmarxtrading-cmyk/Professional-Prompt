@@ -1,0 +1,31 @@
+{
+ "utc": "2026-12-13T21:13:48.175385+00:00",
+ "website_sha256": "92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0",
+ "files": 5560,
+ "previous_open": 3170,
+ "current_file_decisions": {
+  "OPEN": 2225,
+  "BUILD_METADATA": 59,
+  "RIGHTS_CONTEXT": 8,
+  "DEFINITION_REVIEW_LINKED": 20,
+  "IDENTICAL_FILE": 532,
+  "REFERENCE_REVIEW_LINKED": 324,
+  "EMPTY": 3,
+  "MEDIA_HELD": 252,
+  "EXCLUDED_ASSET": 504,
+  "CELL_REVIEW_LINKED": 40,
+  "TOPIC_ONLY": 52,
+  "ARCHIVE_ONLY": 45,
+  "REGISTER_LINKED": 12,
+  "ROUTE_RETAINED": 1040,
+  "PRESERVED_BYTES": 444
+ },
+ "localized": {
+  "OPEN": 9033,
+  "HELD_MEDIA_POINTER": 93,
+  "HEADING_REVIEWED": 283,
+  "STRUCTURE_ONLY": 4,
+  "EDITORIAL_NOTICE": 1
+ },
+ "limits": "Reconciliation is scoped to file roles and explicit review records. Exclusions and headings do not certify body text, legal permission or translation parity. Continue with open rows and untranslated examples."
+}

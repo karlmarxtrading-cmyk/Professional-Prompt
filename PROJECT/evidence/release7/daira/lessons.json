@@ -1,0 +1,273 @@
+[
+ {
+  "target": "PA05",
+  "id": [
+   "Label yang terlihat salah",
+   "Sistem inventaris lama menerima kode persis RDY atau HLD. Model memperbaiki HLD menjadi HOLD. Apakah keluaran ini lolos?",
+   "Tolak HOLD. Jelaskan arti tiap kode di luar kolom keluaran. Berikan satu contoh untuk tiap kode, lalu uji kecocokan persis, termasuk huruf besar dan kecil. Terjemahkan penjelasan saja."
+  ],
+  "en": [
+   "The label that looks wrong",
+   "A legacy inventory system accepts exactly RDY or HLD. The model corrects HLD to HOLD. Does the result pass?",
+   "Reject HOLD. Define both codes outside the output field. Give one example per code and test for an exact, case-sensitive match. Translate only the explanation."
+  ],
+  "refs": [
+   "7ee8bb4dd7d54f9ef5a7e3f9a3c6565bd5e80fed8fce85cf3495492d05cf84a6"
+  ]
+ },
+ {
+  "target": "PA20",
+  "id": [
+   "Berhasil di sesi lama",
+   "Fungsi ekspor Python memakai json.dumps. Uji di buku catatan lama berhasil, tetapi proses baru melaporkan nama json tidak dikenal. Apa yang perlu diuji sebelum mengubah prompt lagi?",
+   "Periksa apakah sel terdahulu mengimpor modul itu. Pastikan berkas ekspor memuat import json, lalu uji satu catatan dalam proses baru. Baca kembali hasilnya dan cocokkan nama kolom serta tipe nilainya."
+  ],
+  "en": [
+   "It worked in the old session",
+   "A Python export function calls json.dumps. It works in an old notebook, but a fresh process reports that json is undefined. What should you check before revising the prompt again?",
+   "Check whether an earlier cell imported the module. Make sure the export file contains import json, then test one record in a fresh process. Read the output back and compare field names and value types."
+  ],
+  "refs": [
+   "fe04e028f0a6cc558852b98f99aa68fce9601dca291ab06ed50e8e0a0bc9dee9"
+  ]
+ },
+ {
+  "target": "PA12",
+  "id": [
+   "Parameter lengkap, hasil belum ada",
+   "Asisten menyusun permintaan stok untuk barang K7 di gudang B. Kedua parameter valid. Respons dari gudang belum masuk. Bolehkah asisten menyebut stok kosong?",
+   "Laporkan bahwa stok belum diketahui. Setelah ada izin membaca data, cocokkan kode barang dan gudang pada respons. Hanya nilai nol yang dikonfirmasi dapat ditampilkan sebagai stok kosong. Uji juga respons untuk gudang lain."
+  ],
+  "en": [
+   "Complete parameters, missing result",
+   "An assistant prepares a stock request for item K7 in warehouse B. Both parameters are valid. The warehouse has yet to reply. Can the assistant report zero stock?",
+   "Report that the stock level is unknown. Once reading is authorized, match the item and warehouse codes in the response. Only a confirmed zero means no stock. Also test a response for another warehouse."
+  ],
+  "refs": [
+   "18f9208f81269f5b7cf9b1da28cc0bb549a0a01c9739927fd151136342aa3ec6",
+   "9438d0caf6e311c4c084bbfef25851ce86b34fb58885d9ee6023b80f78ca583c",
+   "70f835cd8d4fefcc55839029747aa12659097b2ceb92bac2c39386bff22c2e5c"
+  ]
+ },
+ {
+  "target": "PA06",
+  "id": [
+   "Label pesanan dan isi teks",
+   "Anda meminta contoh keluhan. Salah satu hasil berbunyi “Pesanan datang dua hari lebih awal, terima kasih.” Bagaimana menyiapkannya untuk menguji penggolong pesan?",
+   "Simpan “keluhan” sebagai label permintaan. Minta penilai membaca teks tanpa melihat label itu. Perbaiki atau keluarkan contoh yang tidak sesuai, lalu pisahkan contoh demonstrasi dari bahan uji."
+  ],
+  "en": [
+   "Requested label versus actual text",
+   "You request examples of complaints. One result reads “My order arrived two days early, thank you.” How should you prepare it for a message classifier test?",
+   "Keep “complaint” as the requested label. Have a reviewer read the text without seeing that label. Correct or exclude mismatches and keep demonstrations separate from test cases."
+  ],
+  "refs": [
+   "5516b6c59ad922fc34b5b644ed63935605adf0be23ff5d58520ad4b43ebe952a",
+   "985cf1dc6ba323608bb79f1fc62c6805909712da7dfa12ab18d772350b66a957",
+   "6cec4b2e2ac48fa80d6b239a0759da1533fe97b867c3f08672f309de69d34669"
+  ]
+ },
+ {
+  "target": "PA11",
+  "id": [
+   "Keragaman yang bisa dihitung",
+   "Enam cerita memakai nama tokoh yang berbeda, tetapi semuanya berakhir sama. Anda ingin menguji dua latar dan tiga jenis akhir cerita. Bagaimana memeriksa cakupannya?",
+   "Buat enam pasangan latar dan akhir. Tulis ringkasan untuk tiap pasangan, periksa kedua unsurnya, lalu gunakan ringkasan itu untuk menyusun cerita. Tandai pasangan hanya jika teks akhir mewujudkan kedua unsur. Mengganti nama saja tidak menambah cakupan."
+  ],
+  "en": [
+   "Diversity you can count",
+   "Six stories use different names but all end the same way. You want two settings and three kinds of ending. How do you check coverage?",
+   "List the six setting and ending pairs. Draft a synopsis for each, check both features, then use that synopsis to compose the story. Mark a pair only when the final text contains both features. Changing a name alone adds no coverage."
+  ],
+  "refs": [
+   "250b5e17be6eb9ef97ee43a5fbcfba2321a5b6c83472f0c998c050a4aab27b2f",
+   "322c7e39253d74da982a8aeb7fc834e59ecdf324d35a52f2343e823744874472",
+   "d0562cd8968a02786c5d2d42e546159806e36f5668d53c1c26179cd9caf49ddc",
+   "954e1b0e97dc2d8855cd7a0ed5376b690df68ef4eb3cf0df1bc801fc41d30686"
+  ]
+ },
+ {
+  "target": "PA14",
+  "id": [
+   "Tiga prosedur, satu angka",
+   "Anda menyusun prosedur terjemahkan, perluas, lalu sunting. Pengumuman awal menyebut 18 kursi. Hasil akhirnya menawarkan 80 kursi. Bagaimana menemukan tahap yang harus diperbaiki?",
+   "Tentukan jumlah kursi sebagai data tetap. Simpan hasil tiap tahap dan bandingkan dengan angka 18. Uji ulang tahap pertama yang mengubah angka, lalu jalankan seluruh urutan. Batasi penyuntingan pada gaya bahasa."
+  ],
+  "en": [
+   "Three procedures, one number",
+   "You chain three procedures to translate, expand and edit a notice. The source lists 18 seats. The final notice offers 80. How can you locate the faulty stage?",
+   "Treat the seat count as fixed data. Keep each intermediate result and compare it with 18. Retest the first step that changes the number, then replay the entire sequence. Limit the edit to wording."
+  ],
+  "refs": [
+   "3ba3d9c06da7f8b6862d7f177864761a4978ad2b6903c823b60f02ebd963397f",
+   "bfb2a89a0ab167450437c2910862d39b7ecc428e76ab9b493d45ff9759c45acf",
+   "206d8d8dd0a73c66b482e7bb13306ff849f1615a5ca738a2f9432ea728efe16d",
+   "657a49a9b08e35c6d1c34d068533611e7cd9b6fa652696e9c6a000c11d7eca10",
+   "e46cb39df43ada140c1785a1a07725a43a57033010e56d8682b7c65ec6e40a06",
+   "e2676a14443161cb92e9c8b7acc8ddfa5d0e73bcdfd0b3b1c20b6e6833b2f3a1"
+  ]
+ },
+ {
+  "target": "PA13",
+  "id": [
+   "Dokumen sama, tujuan berbeda",
+   "Sebuah catatan menjelaskan manfaat taman kota. Tim A mencari alasan mendukung pembangunan taman dan tim B mencari keberatan warga. Bolehkah pasangan pertanyaan dan dokumen diberi satu label relevansi untuk kedua tim?",
+   "Tentukan relevansi per tujuan. Catatan itu mendukung tim A. Untuk tim B, cari kutipan yang benar-benar memuat keberatan. Jika tidak ada, jangan jadikan catatan itu contoh positif. Simpan tujuan, ID dokumen dan pertanyaan sebagai satu kesatuan."
+  ],
+  "en": [
+   "Same document, different purpose",
+   "A note describes the benefits of a city park. Team A wants arguments in favor of building it. Team B wants residents’ objections. Should one relevance label apply to both teams?",
+   "Define relevance for each purpose. The note supports team A. For team B, look for a passage that actually states an objection. Without one, exclude the note as a positive match. Store the purpose, document ID and query together."
+  ],
+  "refs": [
+   "5b7d5bd14d622d7d9761641ef44abff5baa03581bcf43a5988cefd6579e5d626",
+   "c901481a0b88a259ffaf0b12e699760cbdb5a4d56262e0433a284e3237167740",
+   "fc0e5cc3d869b5e8f8d20fbac132daf39c04819e0184d07b46e19a9c7d20d42a",
+   "74adc5225e066d6866fe005dc30a5188193b68a3ab19c1f039f5f33db05483f0"
+  ]
+ },
+ {
+  "target": "PA15",
+  "id": [
+   "Benar isinya atau rapi formatnya?",
+   "Dalam latihan 10 soal, versi A benar pada 8 soal dan mengikuti format pada 6 soal. Versi B benar pada 7 soal dan mengikuti format pada semua soal. Berapa keluaran tiap versi yang memenuhi kedua syarat?",
+   "B memenuhi keduanya pada 7 soal. Untuk A, jumlahnya antara 4 dan 6. Paling banyak dua jawaban berformat benar bisa salah isinya. Catat kedua penilaian pada tiap soal agar jumlah tepatnya diketahui."
+  ],
+  "en": [
+   "Correct content or tidy format?",
+   "In a ten-item exercise, A gets eight answers right and follows the format six times. B gets seven right and always follows the format. How many answers from each meet both requirements?",
+   "B meets both requirements on seven items. A can meet both on four to six items. At most two correctly formatted answers can have the wrong content. Record both checks per item to get the exact count."
+  ],
+  "refs": [
+   "6d29c6635158eb09e40b6a9feb2ef3c4c6298535e0d4fe9d70e6f7fea2455a78",
+   "5a9fdcbb02d5882c2bdc625ba2eddedf05e88d383dc6e0405bdfd159cbc9c1b0",
+   "5ffde5d4d84dffc55c0223dc560db415d528950b8e2639c5b39f713f23cf2335",
+   "22cece2a0ae8d26b768955a9bbe8adb89af35331b05c53a41b457ca7b7eec3e3"
+  ]
+ },
+ {
+  "target": "PA06",
+  "id": [
+   "Satu kesempatan meminta penilaian",
+   "Lima penilaian untuk tiket A semuanya “retur”. Pada tiket B, tiga memilih “retur” dan dua memilih “perbaikan”. Hanya satu tiket yang bisa diperiksa ahli. Mana yang Anda pilih untuk memperjelas batas kelas?",
+   "Pilih B karena penilaian terpecah. Minta ahli menyebut penentu kelas, lalu jadikan B contoh beranotasi. Uji aturan baru pada tiket lain. Periksa juga sampel yang disepakati saat ada kesempatan karena semua penilai bisa keliru bersama."
+  ],
+  "en": [
+   "One chance to ask a reviewer",
+   "Five ratings for ticket A all say “return”. For ticket B, three say “return” and two say “repair”. An expert can check only one ticket. Which would you choose to clarify the class boundary?",
+   "Choose B because the ratings disagree. Ask the expert for the deciding feature and turn B into an annotated example. Test the new rule on other tickets. Later sample unanimous decisions too, since reviewers can share the same error."
+  ],
+  "refs": [
+   "edd3b407534b2c37e8773317179aeaa2e0ff9f6be291546a4a28723d9f38c48b",
+   "113dd0dff643578c05728635a712a7f654591259b89802c8eb532cd18078ff2e",
+   "ebf9cdaa41089047795b87277e1d0314f2c05d0f3541226b3c0ad4bbabc88f25",
+   "179d198f391452d680c80c7ce6c4a66e76958f21fa8d8f50b04e6d0f75667650"
+  ]
+ },
+ {
+  "target": "PA10",
+  "id": [
+   "Ketika prompt hafal bahan uji",
+   "Anda menyusun tiga instruksi dari empat contoh dan memilih pemenang karena hasilnya sempurna pada empat contoh yang sama. Apa yang belum diketahui?",
+   "Belum diketahui apakah instruksi itu bekerja pada data baru. Tetapkan kriteria sebelum memilih. Gunakan kelompok terpisah untuk memilih kandidat dan kelompok lain untuk menguji pemenang. Jangan mengubah instruksi setelah melihat hasil akhir tanpa menyediakan uji baru."
+  ],
+  "en": [
+   "When a prompt fits the test too well",
+   "You derive three instructions from four examples and choose a winner because it handles those same four perfectly. What is still unknown?",
+   "You still need evidence on new inputs. Fix the criteria first. Use a separate set to choose a candidate and another to test the winner. If you revise after viewing the final results, set aside a fresh test."
+  ],
+  "refs": [
+   "9d31530faa2f9904f2aa084b80a3d2dcecc1bc2547816a3b35e5263fae41215b",
+   "1fce5a989cafd735669fdbeb0b8bc708da1c8a42adbac02dd192b06f88b3edbb"
+  ]
+ },
+ {
+  "target": "PA12",
+  "id": [
+   "Saat alat tidak memberi jawaban",
+   "Contoh prosedur memeriksa jadwal lalu memberi saran jam. Dalam kasus baru, pencarian mengembalikan daftar kosong. Apa langkah berikutnya?",
+   "Hentikan langkah pemberian saran. Periksa tanggal, lokasi dan cakupan pencarian. Jika alat tidak membedakan jadwal kosong dari data yang belum tersinkron, laporkan keterbatasan itu. Jangan menyalin jam dari contoh prosedur."
+  ],
+  "en": [
+   "When the tool has no answer",
+   "An example procedure checks a schedule and recommends a time. For a new request, the search returns an empty list. What comes next?",
+   "Pause the recommendation. Check the date, location and search scope. If the tool cannot distinguish an empty schedule from unsynced data, report that limitation. Never copy a time from the example."
+  ],
+  "refs": [
+   "8847609ab49ded7aa5d9b2dba6fa826c3608ce76d71fdb0ee254e734ab1012c1",
+   "35e19fff9602db1669dab05bb05110c78d3fd0d393d99c328e7eb141d45fc5fd",
+   "a551b85f713b0efbc10ca80a6114fb7be6bd758d45659ceea0ee15af611b1cfa"
+  ]
+ },
+ {
+  "target": "PA08",
+  "id": [
+   "Tiga jawaban, satu kekeliruan",
+   "Dalam tiga percobaan, dua jawaban menyebut jumlah 46 dan satu menyebut 41. Deret yang diperiksa adalah 15, 32, 5, 13, 82, 7, 1. Tugasnya menjumlahkan bilangan ganjil. Hasil mana yang sah?",
+   "Pilih 41. Sisihkan 32 dan 82. Pasangkan 15 dengan 5 serta 13 dengan 7 untuk mendapat dua kelompok bernilai 20, lalu tambahkan 1. Gunakan hasil hitung ini untuk menguji setiap jawaban, termasuk yang paling sering muncul."
+  ],
+  "en": [
+   "Three answers, one shared mistake",
+   "Two of three attempts give a total of 46 and one gives 41. The list is 15, 32, 5, 13, 82, 7, 1. The task asks for the sum of the odd numbers. Which result holds up?",
+   "Choose 41. Set aside 32 and 82. Pair 15 with 5 and 13 with 7 to make two groups of 20, then add 1. Use that calculation to check each answer, including the most frequent one."
+  ],
+  "refs": [
+   "03b471b82aed5ce2d140e241319272913c469850de701780c6ef72802c07b8e6",
+   "1b8928501a19dcefe0ce81648157aac03d06f234a5451c647eb0bffc244cd387",
+   "861ccb93a3ac56f89a96ecbf2952531d0e538e68b52a9114ea11f063a69fdb7b",
+   "828f19266c4e18c5927440397cf820cb5d722603eb0472e69cf9ac01e2ce0201"
+  ]
+ },
+ {
+  "target": "PA29",
+  "id": [
+   "Angka tanpa satuan",
+   "Dalam deskripsi sebuah grafik, batang bulan Mei mencapai 6. Sumbu vertikal diberi label “ribu kunjungan”. Teks pendamping menyebut 600 kunjungan. Apa yang perlu dicatat sebelum menjawab?",
+   "Catat bulan, angka dan satuan terlebih dahulu. Grafik menunjukkan 6.000 kunjungan, sedangkan teks menyebut 600. Sampaikan pertentangan itu dan minta tabel sumber. Kedua angka belum boleh digabungkan menjadi satu klaim."
+  ],
+  "en": [
+   "A number without its unit",
+   "In a chart description, the May bar reaches 6. The vertical axis reads “thousands of visits”. The accompanying text reports 600 visits. What must you record before answering?",
+   "Record the month, value and unit first. The chart indicates 6,000 visits while the text reports 600. Flag the conflict and request the source table. Keep the two observations separate until verified."
+  ],
+  "refs": [
+   "6c320ed8050c91968e00b17a81e4c007a00fe48869c631e08be8f6d3e48b69cf",
+   "d48292b105efbb9506719037f8cc994f4bcda8658103353aa83148c5f5554469"
+  ]
+ },
+ {
+  "target": "PA39",
+  "id": [
+   "Catatan yang berguna pada percobaan berikutnya",
+   "Seorang penulis menulis undangan tanpa mencantumkan zona waktu. Pemeriksa memberi nilai 6 dari 10. Jika hanya satu catatan bisa diteruskan kepada penulis berikutnya, apa isinya?",
+   "Tulis “Zona waktu belum tercantum. Cocokkan waktu dengan sumber dan sertakan zona pada setiap jadwal. Jika sumber tidak menyebutkannya, minta kepastian.” Uji dengan undangan kedua yang memuat dua jadwal."
+  ],
+  "en": [
+   "A note worth carrying forward",
+   "A writer prepares an invitation without a time zone. The reviewer gives it six out of ten. If the next writer can receive only one note, what should it say?",
+   "Write “Time zone missing. Check the source and include the zone for each scheduled time. Ask for clarification if the source omits it.” Test with a second invitation that lists two scheduled times."
+  ],
+  "refs": [
+   "3a9b2dae2cce76afa905022fede36b09b7ddead661e90c57b8b815412ddc570c",
+   "3d36f73b4423a58536a03cae0d99b88a1074c77064b5d032c31dcbce6ac53205",
+   "16dc7b3d4cc43e837f6d1101e85cd9a1a7387f0d6b05a987c21e066553ff12ca",
+   "1976beff07871a1815542ac7f2d9e76e55bfad0343e436d30dd4b91ef3ce3511"
+  ]
+ },
+ {
+  "target": "PA20",
+  "id": [
+   "Menguji pilihan acak",
+   "Fungsi kuis harus memilih tiga pertanyaan berbeda dari daftar berisi sepuluh ID. Uji gagal karena urutan hasil berubah. Apa yang sebenarnya harus diperiksa?",
+   "Periksa bahwa hasil memuat tiga ID unik dan semuanya berasal dari daftar. Tentukan perilaku ketika daftar hanya berisi dua ID. Bandingkan urutan persis hanya jika spesifikasi memang menetapkannya."
+  ],
+  "en": [
+   "Testing a random choice",
+   "A quiz function must select three different questions from a list of ten IDs. The test fails because the order changes. What should it actually check?",
+   "Check that the result contains three unique IDs and that all belong to the list. Specify what happens when only two IDs are available. Compare exact order only if the specification requires it."
+  ],
+  "refs": [
+   "eaba2b4a9cb5803eed8cff9564302e819bb59000eb110bd4348810ab64d918c6"
+  ]
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "file": "awesome-ai-video-prompts-main.zip",
+  "sha256": "ed451b3141b170b2b330c22bbc3961d4f362f698dc370361b4d5265b35c93910",
+  "members": 747,
+  "bytes": 15584613,
+  "uncompressed": 19341630,
+  "crc_matches": 747
+ },
+ {
+  "file": "awesome-gpt4o-images-main.zip",
+  "sha256": "2d408dabcf74e0045f543fbaf01ffc7cb7cd36e35bc541dc6c1550f48b8d907f",
+  "members": 406,
+  "bytes": 123528262,
+  "uncompressed": 124095612,
+  "crc_matches": 406
+ },
+ {
+  "file": "diffusiondb-main.zip",
+  "sha256": "aeff8e2aa8fa686bc953168a6b118690e12db620e89321e552e0d8914a3ec741",
+  "members": 38,
+  "bytes": 5811993,
+  "uncompressed": 15713312,
+  "crc_matches": 38
+ }
+]

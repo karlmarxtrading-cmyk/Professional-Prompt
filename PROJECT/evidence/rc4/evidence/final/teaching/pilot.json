@@ -1,0 +1,1746 @@
+{
+ "website_sha256": "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b",
+ "started": "2026-12-13T19:06:34.619411+00:00",
+ "engine": "159.0.8154.6",
+ "checks": [
+  {
+   "key": "PA01",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Berapa kalimat maksimal dalam undangan ini?",
+     "result": "match"
+    },
+    {
+     "question": "Pengingat orang tua dikirim Kamis. Formulir ditutup Jumat. Hari apa yang menjadi batas pengembalian?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "c6d57a3009fd1d59784f8dc9249675326b07fa4bd71b124acd03002c81ee1edc",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA05",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Tulis objek JSON paling ringkas tanpa spasi untuk dua kursi. Pakai kunci seats.",
+     "result": "match"
+    },
+    {
+     "question": "ISBN dimulai dengan nol. Nama tipe JSON yang mempertahankan nol awal, string atau number?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "31077946ceed98c8e1c2228fbf5e500a1ebcae8deed37ea6bc200c275b567da7",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA16",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Di VC14 pilih 10.00 dua kali dari awal. Berapa pemilihan baru yang sah?",
+     "result": "match"
+    },
+    {
+     "question": "Tiga waktu sudah penuh. Dua orang minta daftar tunggu. Berapa pemesanan baru yang boleh dikonfirmasi?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "27b43b1b533abca74a411110b5e760b2d0c638df47b1f732612a8d10e3db23d8",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA25",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Tulis judul uji tepat seperti spesifikasi, termasuk kapitalisasi.",
+     "result": "match"
+    },
+    {
+     "question": "Lebar spanduk 320 px dengan margin 24 px pada tiap sisi. Berapa lebar isi dalam piksel?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "0115370b2ad12bef93ca9d6474b05eaf5b9485a40269e3c8811b9170b8c0dcaf",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA27",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Berapa jendela utara yang wajib tetap setelah kain sofa diganti?",
+     "result": "match"
+    },
+    {
+     "question": "Rak lebar 90 cm masuk relung 120 cm. Berapa cm tersisa bila rak menempel ke satu sisi?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "e56dc42f425c3ffaf7470e4ee965e3e55993bbb910a10874f76029ddc801bbb7",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Berapa lensa hijau pada seluruh robot meskipun satu dapat tertutup sendiri?",
+     "result": "match"
+    },
+    {
+     "question": "Benda diputar 90 derajat tiga kali searah. Berapa derajat lagi untuk kembali ke tampak awal?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "f7cc2b49bd0590d6b0eb6d44e70dd4de20c79532867aa2c9ac13e78b064be7c8",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA29",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Kelas A 12 dan B 18. Berapa siswa lebih banyak di B?",
+     "result": "match"
+    },
+    {
+     "question": "Empat petak sama besar mewakili satu unit. Berapa petak diwarnai untuk tiga perempat?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "c67ce4eb2a23783d85692b39fb766c29e0e097136439681b47ebb59b061b8e99",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA30",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Awal adegan 0, lokasi selesai detik 2, penutup mulai detik 5. Berapa detik untuk aksi?",
+     "result": "match"
+    },
+    {
+     "question": "Adegan dipangkas ke lima detik. Pertahankan aksi tiga detik dan penutup satu detik. Berapa detik tersisa untuk lokasi?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "750432ddc8f79b5e5d250906937ef026183db20a88198fd7bc740cc21c3879a4",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA31",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Kurir maju 4 m dan kamera sejajar maju 4 m. Berapa meter perpindahan relatif?",
+     "result": "match"
+    },
+    {
+     "question": "Saat kamera terkunci, kurir masih maju 4 m. Berapa meter perpindahan relatif?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "502e9b423f6531913bfd6bb0d3d27b6a145099c1f9e07ff283f8f7f283d0f798",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA32",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Jalur teks T dan jalur gambar I sama-sama dua detik. Jalur mana menerima IMG001?",
+     "result": "match"
+    },
+    {
+     "question": "Daun boleh bergeser 6 piksel pada foto teras. Tepi daun bergeser 9. Berapa piksel di luar batas?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "d2b57c675db8d231370f7ae7861264e32fc16fe5d8afd7c829464e9ba42e16c5",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA33",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Cangkir di kiri, gagang ke kanan. Setelah potongan tanpa gerak, gagang seharusnya di kiri atau kanan?",
+     "result": "match"
+    },
+    {
+     "question": "Serah terima buku berakhir di tangan B dengan sampul di atas. Tulis pemegang pada awal bidikan lanjutan, A atau B.",
+     "result": "match"
+    }
+   ],
+   "export_sha": "e0d9ea33f92b912c16b7787941e9ed51217cc67c2a4995154def1e69a4367b85",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA35",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Bobot 50%, 25%, 25%. Nilai 4, 2, 3. Tuliskan rata-rata dengan titik desimal.",
+     "result": "match"
+    },
+    {
+     "question": "Kandidat X mendapat 4 tetapi belum memiliki hak musik. Sesudah urutan dibalik, putusan untuk X adalah GO atau HOLD?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "2704e0e08344e4312064caf564a3c58ec669f37c349e6aab0c2f5997ee9888b5",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA36",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Dari 4 detik, sisihkan jeda 0,5 detik. Berapa milidetik untuk ucapan?",
+     "result": "match"
+    },
+    {
+     "question": "Kamus kelas menetapkan AI dibaca a-i, ID i-de, dan PDF pe-de-ef. Berapa bagian bunyi pada PDF?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "d9bafc702e256481b9e5f325969154e8ac3e7de61cb967cd44b9a342fe843823",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA37",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Musik A disetel ke −17 dan B ke −31 LUFS sebelum pencampuran. Berapa dB besar penurunannya?",
+     "result": "match"
+    },
+    {
+     "question": "Nada peringatan mulai 3,7 detik dan kata terakhir selesai 4,0 detik. Berapa milidetik nada perlu digeser agar mulai sesudah kata itu tanpa jeda?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "8fe56164bd17c21c49f8919e7102c4ba2fde5bc9f0a339341efc935f45763b92",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA38",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "A berakhir pada 3,2 detik. B mulai pada 3,0 detik. Berapa milidetik yang harus dipangkas dari A?",
+     "result": "match"
+    },
+    {
+     "question": "Tiga aksi tanpa ucapan butuh tiga petunjuk. Dua pertama berakhir pada 1.000 dan 2.500 ms. Kapan paling awal petunjuk ketiga bisa mulai, dalam ms?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "13409e3ec8dd19a58c783dcfea5195e2273720ff639e253837b00fe9690f67ec",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA39",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Video berdurasi enam detik dan trek suara tujuh detik. Berapa detik selisihnya?",
+     "result": "match"
+    },
+    {
+     "question": "Grafik presentasi masih memakai data v2. Tabel resmi sudah v3. Versi apa yang harus menjadi sumber grafik revisi?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "7e989d34b6937297aa422f7b944af710d9544c8f89fbcf6ecce00e3f08e84174",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA40",
+   "lang": "id",
+   "theme": "light",
+   "width": 1280,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "VC08 menerima 12,25 dan 0.55. Catat hasil benar dalam perseratus.",
+     "result": "match"
+    },
+    {
+     "question": "VC17 diuji dengan penyimpanan mati. Nilai 80 menghasilkan 100% saat ini. Apakah bukti itu cukup untuk menjamin persistensi? Tulis YA atau TIDAK.",
+     "result": "match"
+    }
+   ],
+   "export_sha": "f7a5d80714e2c34b3ce6fd6bb0a3dd12c0dbd6a48903ef61c1a86fca17e8b36e",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA01",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "What is the sentence limit for the invitation?",
+     "result": "match"
+    },
+    {
+     "question": "Parents receive a reminder on Thursday. Forms close on Friday. Which day is the return deadline?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "f672814f87dffe69a6c60ed2f7930126d1be9e6d81e561011e9191a064a62145",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA05",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Write compact JSON without spaces for two seats. Use the key seats.",
+     "result": "match"
+    },
+    {
+     "question": "An ISBN starts with zero. Which JSON type preserves it, string or number?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "138cba6499b5b42075f1150ae3e6b0ae62a39c64a7f2b727da710fc498c7af46",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA16",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "From a fresh VC14 session choose 10:00 twice. How many new selections are valid?",
+     "result": "match"
+    },
+    {
+     "question": "All three slots are full. Two people request the waitlist. How many new bookings can be confirmed?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "21adcb60214a86366d21d23a28cfe90ed965ce6e9bbecc01f7e5aa0f1dc01730",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA25",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Enter the test headline exactly as specified, including case.",
+     "result": "match"
+    },
+    {
+     "question": "A 320 px banner has 24 px margins on both sides. What is the content width in pixels?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "b93a56da8943cd82a4662caaa3d607a1abf8c6f0448cabaeecb44140cacc7ff0",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA27",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "How many north windows must remain after changing upholstery?",
+     "result": "match"
+    },
+    {
+     "question": "A 90 cm shelf sits against one side of a 120 cm recess. How many cm remain?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "07cdd36c0d301344fb4d145fae8daa126b76f21ce6c181fc1662ecc28d2ce021",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "How many green lenses belong to the robot even when one is occluded?",
+     "result": "match"
+    },
+    {
+     "question": "An object turns 90 degrees three times in the same direction. How many more degrees restore the start view?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "31019fe5c4ebc9c6d00240a118149a7c5e02d1d61e6d00dc58805d9202ef06b7",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA29",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Class A has 12 and B has 18. How many more students are in B?",
+     "result": "match"
+    },
+    {
+     "question": "Four equal cells represent one unit. How many cells show three quarters?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "2aa02c8ab6b2e9bb932e533a85e582d8aa487a0a0665a577177ec4e1f93fa0ea",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA30",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "The scene starts at 0. The establishing shot ends at 2 and the close starts at 5. How many seconds show action?",
+     "result": "match"
+    },
+    {
+     "question": "Cut to five seconds. Keep three seconds of action and a one-second close. How many seconds remain to establish the place?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "bc6819514240f09e9a628edd3b46e4882c8cbe0fa672b403e71b7dccfb5c1a9a",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA31",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "A courier moves 4 m while a parallel camera moves 4 m. How many metres of relative travel?",
+     "result": "match"
+    },
+    {
+     "question": "Lock the camera while the courier still moves 4 m. How many metres of relative travel?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "579d9879dc3a706e7c6f4523da8fcaaa379178c07cd7bb2a7270479aae241403",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA32",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Text path T and image path I each last two seconds. Which path receives IMG001?",
+     "result": "match"
+    },
+    {
+     "question": "A leaf on the terrace may shift 6 pixels. Its edge moves 9. How many pixels over the limit?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "2ddd08c8dce0ed24ea256b4f8cb8a5ceea31bff90e7d75ab199a3cbb99f3594e",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA33",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Cup on the left, handle to the right. After a cut without movement, should the handle point left or right?",
+     "result": "match"
+    },
+    {
+     "question": "A handoff ends with B holding a book cover up. Who holds it in the first continuation frame, A or B?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "4269caa148828842b0ddc69e69d24e85c253cabe0bef1b5221493319dae22676",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA35",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Weights are 50%, 25%, 25%. Scores are 4, 2, 3. Enter the average using a decimal point.",
+     "result": "match"
+    },
+    {
+     "question": "X earns 4 but lacks music clearance. After reversing presentation order, choose GO or HOLD for X.",
+     "result": "match"
+    }
+   ],
+   "export_sha": "d59076ce926e247d9b6c197beabc45f7ecea899027b1abad7e9ba87015cced4f",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA36",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Reserve 0.5 seconds of a four-second slot. How many milliseconds remain for speech?",
+     "result": "match"
+    },
+    {
+     "question": "An Indonesian pronunciation guide specifies AI as a-i, ID as i-de and PDF as pe-de-ef. How many sound units in PDF?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "4b13431b40f7a32c48e09298f579e7d9a644a1127876dc40254296d894a0d634",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA37",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Music A is set to −17 and B to −31 LUFS before mixing. How large is the reduction in dB?",
+     "result": "match"
+    },
+    {
+     "question": "A cue starts at 3.7 seconds. The last word ends at 4.0. How many milliseconds must the cue shift to start at the word boundary?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "a342ea9b230c37708b2a845f1a0e2d18e92ddb4bc27894d2bce62f945bbbed9d",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA38",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "A ends at 3.2 seconds. B starts at 3.0 seconds. How many milliseconds must be cut from A?",
+     "result": "match"
+    },
+    {
+     "question": "Three silent actions need three cues. The first two end at 1000 and 2500 ms. What is the earliest start in ms for cue three?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "b6a28fc5654f4c9d482f755d3b0682232a6ed9e55a9b5a2ec667b2a50c57e045",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA39",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "Video lasts six seconds and the sound track seven. How many seconds apart are they?",
+     "result": "match"
+    },
+    {
+     "question": "A chart still uses v2. The approved table is v3. Which version must supply the revised chart?",
+     "result": "match"
+    }
+   ],
+   "export_sha": "47301bc438a40bfc012980964ae74d651bb25eb0be9fbeec6602e3cc8fbc447b",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  },
+  {
+   "key": "PA40",
+   "lang": "en",
+   "theme": "dark",
+   "width": 320,
+   "negative": {
+    "guarded": true,
+    "results": [
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     },
+     {
+      "blank": true,
+      "wrong": true,
+      "reset": true
+     }
+    ]
+   },
+   "answer_status": [
+    {
+     "question": "VC08 accepts 12.25 and 0.55. Record the correct total in hundredths.",
+     "result": "match"
+    },
+    {
+     "question": "Test VC17 with storage off. Page 80 gives 100% now. Does this prove persistence? Enter YES or NO.",
+     "result": "match"
+    }
+   ],
+   "export_sha": "8e85d950354c031edc50449ec5b95dccc9f10174a54d58184b400b5f65d1fc90",
+   "open_work": "PENDING_REVIEW",
+   "passed": true
+  }
+ ],
+ "tools": [
+  {
+   "key": "PA25",
+   "lang": "id",
+   "theme": "light",
+   "before": "PAGI cocok persis. Teks dapat dipilih.",
+   "after": "PAGI cocok persis. Teks dapat dipilih.",
+   "passed": true
+  },
+  {
+   "key": "PA27",
+   "lang": "id",
+   "theme": "light",
+   "before": "Kain burgundi. Dua jendela utara dan satu pintu barat tetap di tempatnya.",
+   "after": "Kain biru. Dua jendela utara dan satu pintu barat tetap di tempatnya.",
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "id",
+   "theme": "light",
+   "before": "Syal burgundi. Lensa yang tampak dari kiri ke kanan berjumlah 2, 2 dan 1.",
+   "after": "Syal biru. Lensa yang tampak dari kiri ke kanan berjumlah 2, 2 dan 1.",
+   "passed": true
+  },
+  {
+   "key": "PA29",
+   "lang": "id",
+   "theme": "light",
+   "before": "A = 12 · B = 18 · Selisih absolut 6",
+   "after": "A = 12 · B = 24 · Selisih absolut 12",
+   "passed": true
+  },
+  {
+   "key": "PA30",
+   "lang": "id",
+   "theme": "light",
+   "before": "Durasi total 6 detik. Aksi tetap tiga detik.",
+   "after": "Durasi total 5 detik. Aksi tetap tiga detik.",
+   "passed": true
+  },
+  {
+   "key": "PA31",
+   "lang": "id",
+   "theme": "light",
+   "before": "2 s · perpindahan relatif 0 m",
+   "after": "4 s · perpindahan relatif 4 m",
+   "passed": true
+  },
+  {
+   "key": "PA32",
+   "lang": "id",
+   "theme": "light",
+   "before": "Kontrak siap diperiksa. Belum ada hasil pasangan T/I ini.",
+   "after": "Kontrak siap diperiksa. Belum ada hasil pasangan T/I ini.",
+   "passed": true
+  },
+  {
+   "key": "PA33",
+   "lang": "id",
+   "theme": "light",
+   "before": "Gagang kedua di kiri. Periksa perbedaan arah.",
+   "after": "Kedua gagang ke kanan, isi sejajar.",
+   "passed": true
+  },
+  {
+   "key": "PA35",
+   "lang": "id",
+   "theme": "light",
+   "before": "3.25 / 4 · Periksa bukti izin sebelum keputusan.",
+   "after": "4.00 / 4 · TAHAN · ada veto",
+   "passed": true
+  },
+  {
+   "key": "PA36",
+   "lang": "id",
+   "theme": "light",
+   "before": "Jeda 500 ms · sisa waktu ucapan 3500 ms",
+   "after": "Jeda 1500 ms · sisa waktu ucapan 2500 ms",
+   "passed": true
+  },
+  {
+   "key": "PA37",
+   "lang": "id",
+   "theme": "light",
+   "before": "",
+   "after": "",
+   "passed": true
+  },
+  {
+   "key": "PA38",
+   "lang": "id",
+   "theme": "light",
+   "before": "Tumpang tindih 200 ms",
+   "after": "Batas tepat bertemu.",
+   "passed": true
+  },
+  {
+   "key": "PA39",
+   "lang": "id",
+   "theme": "light",
+   "before": "7 s · TAHAN · minta revisi audio. Selisih 1 s",
+   "after": "6 s · Durasi cocok. Periksa isi.",
+   "passed": true
+  },
+  {
+   "key": "PA25",
+   "lang": "en",
+   "theme": "dark",
+   "before": "Exact match for PAGI. The type is selectable.",
+   "after": "Exact match for PAGI. The type is selectable.",
+   "passed": true
+  },
+  {
+   "key": "PA27",
+   "lang": "en",
+   "theme": "dark",
+   "before": "Burgundy upholstery. Both north windows and the west door remain fixed.",
+   "after": "Blue upholstery. Both north windows and the west door remain fixed.",
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "en",
+   "theme": "dark",
+   "before": "Burgundy scarf. Visible lenses from left to right are 2, 2 and 1.",
+   "after": "Blue scarf. Visible lenses from left to right are 2, 2 and 1.",
+   "passed": true
+  },
+  {
+   "key": "PA29",
+   "lang": "en",
+   "theme": "dark",
+   "before": "A = 12 · B = 18 · Absolute difference 6",
+   "after": "A = 12 · B = 24 · Absolute difference 12",
+   "passed": true
+  },
+  {
+   "key": "PA30",
+   "lang": "en",
+   "theme": "dark",
+   "before": "Runtime 6 seconds. The action still lasts three seconds.",
+   "after": "Runtime 5 seconds. The action still lasts three seconds.",
+   "passed": true
+  },
+  {
+   "key": "PA31",
+   "lang": "en",
+   "theme": "dark",
+   "before": "2 s · relative travel 0 m",
+   "after": "4 s · relative travel 4 m",
+   "passed": true
+  },
+  {
+   "key": "PA32",
+   "lang": "en",
+   "theme": "dark",
+   "before": "Contract ready for inspection. There are no outputs for this T/I pair yet.",
+   "after": "Contract ready for inspection. There are no outputs for this T/I pair yet.",
+   "passed": true
+  },
+  {
+   "key": "PA33",
+   "lang": "en",
+   "theme": "dark",
+   "before": "The second handle is on the left. Check the direction mismatch.",
+   "after": "Both handles point right. Levels align.",
+   "passed": true
+  },
+  {
+   "key": "PA35",
+   "lang": "en",
+   "theme": "dark",
+   "before": "3.25 / 4 · Check permissions before deciding.",
+   "after": "4.00 / 4 · HOLD · veto active",
+   "passed": true
+  },
+  {
+   "key": "PA36",
+   "lang": "en",
+   "theme": "dark",
+   "before": "Pause 500 ms · speech budget 3500 ms",
+   "after": "Pause 1500 ms · speech budget 2500 ms",
+   "passed": true
+  },
+  {
+   "key": "PA37",
+   "lang": "en",
+   "theme": "dark",
+   "before": "",
+   "after": "",
+   "passed": true
+  },
+  {
+   "key": "PA38",
+   "lang": "en",
+   "theme": "dark",
+   "before": "Overlap 200 ms",
+   "after": "The cues meet exactly.",
+   "passed": true
+  },
+  {
+   "key": "PA39",
+   "lang": "en",
+   "theme": "dark",
+   "before": "7 s · HOLD · request an audio revision. Difference 1 s",
+   "after": "6 s · Duration matches. Review content.",
+   "passed": true
+  }
+ ],
+ "axe": [
+  {
+   "key": "PA01",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA05",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA16",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA25",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA27",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 34
+  },
+  {
+   "key": "PA28",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 34
+  },
+  {
+   "key": "PA29",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 35
+  },
+  {
+   "key": "PA30",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 35
+  },
+  {
+   "key": "PA31",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [
+    [
+     "color-contrast",
+     [
+      [
+       "text[x=\"40\"]"
+      ],
+      [
+       "text[x=\"105\"]"
+      ],
+      [
+       "text[x=\"170\"]"
+      ],
+      [
+       "text[x=\"235\"]"
+      ],
+      [
+       "text[x=\"300\"]"
+      ]
+     ]
+    ]
+   ],
+   "checks": 34
+  },
+  {
+   "key": "PA32",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA33",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 34
+  },
+  {
+   "key": "PA35",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA36",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA37",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 35
+  },
+  {
+   "key": "PA38",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 35
+  },
+  {
+   "key": "PA39",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA40",
+   "lang": "id",
+   "theme": "light",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA01",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA05",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA16",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA25",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA27",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 34
+  },
+  {
+   "key": "PA28",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 34
+  },
+  {
+   "key": "PA29",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 35
+  },
+  {
+   "key": "PA30",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 35
+  },
+  {
+   "key": "PA31",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [
+    [
+     "color-contrast",
+     [
+      [
+       "text[x=\"40\"]"
+      ],
+      [
+       "text[x=\"105\"]"
+      ],
+      [
+       "text[x=\"170\"]"
+      ],
+      [
+       "text[x=\"235\"]"
+      ],
+      [
+       "text[x=\"300\"]"
+      ]
+     ]
+    ]
+   ],
+   "checks": 34
+  },
+  {
+   "key": "PA32",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA33",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 34
+  },
+  {
+   "key": "PA35",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA36",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA37",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 35
+  },
+  {
+   "key": "PA38",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 35
+  },
+  {
+   "key": "PA39",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  },
+  {
+   "key": "PA40",
+   "lang": "en",
+   "theme": "dark",
+   "violations": [],
+   "incomplete": [],
+   "checks": 33
+  }
+ ],
+ "playback": [
+  {
+   "lang": "id",
+   "theme": "light",
+   "before_click": 0,
+   "duration": 4,
+   "file": "voice.wav",
+   "ended": true,
+   "failed": 0
+  },
+  {
+   "lang": "id",
+   "theme": "light",
+   "before_click": 0,
+   "duration": 4,
+   "file": "mix-a.wav",
+   "ended": true,
+   "failed": 0
+  },
+  {
+   "lang": "id",
+   "theme": "light",
+   "before_click": 0,
+   "duration": 4,
+   "file": "mix-b.wav",
+   "ended": true,
+   "failed": 0
+  },
+  {
+   "lang": "en",
+   "theme": "dark",
+   "before_click": 0,
+   "duration": 4,
+   "file": "voice.wav",
+   "ended": true,
+   "failed": 0
+  },
+  {
+   "lang": "en",
+   "theme": "dark",
+   "before_click": 0,
+   "duration": 4,
+   "file": "mix-a.wav",
+   "ended": true,
+   "failed": 0
+  },
+  {
+   "lang": "en",
+   "theme": "dark",
+   "before_click": 0,
+   "duration": 4,
+   "file": "mix-b.wav",
+   "ended": true,
+   "failed": 0
+  }
+ ],
+ "errors": []
+}

@@ -1,0 +1,25 @@
+{
+ "utc": "2026-12-13T18:21:42.105299+00:00",
+ "parquet": "eecd341187bc91c07f5994ad0660d40228ea025616fd57a509bef8323677c68f",
+ "dataset_card": "d4e51a582f661d61647fbd74c7974b8dc1b59a47fed20aa5a9597100875dd38e",
+ "rows": 2000000,
+ "added": 46,
+ "old_image_assignments": 37,
+ "old_video_assignments": 5,
+ "matches": 47,
+ "CMP18": {
+  "first": "S017",
+  "second": "IMG018",
+  "author_hash_equal": true,
+  "seconds": 180,
+  "controls": {
+   "seed": 865280127,
+   "step": 40,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512
+  },
+  "limit": "Checkpoint, uploader intent and server internals absent. No causal attribution to a single edit."
+ }
+}

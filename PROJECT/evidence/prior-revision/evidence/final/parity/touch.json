@@ -1,0 +1,744 @@
+{
+ "website_sha256": "92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0",
+ "time": "2026-12-13T20:52:58.918436+00:00",
+ "states": [
+  {
+   "key": "VC01",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "VC02",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "VC03",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "VC04",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "VC05",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "VC06",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "VC07",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "VC08",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "VC09",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "VC10",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP01",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP02",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP03",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP04",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP05",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP06",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP07",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP08",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP09",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP10",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP11",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP12",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP13",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP14",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP15",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP16",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP17",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP18",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP19",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "LABP20",
+   "lang": "id",
+   "name": "Privasi dan lisensi",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 104.8125,
+   "height": 21.046875,
+   "href": "../../tentang/index.html#privacy",
+   "ok": true
+  },
+  {
+   "key": "library",
+   "lang": "en",
+   "name": "Explain a topic to a beginner",
+   "inside": true,
+   "neighbors": [],
+   "tag": "H3",
+   "width": 232.6875,
+   "height": 23,
+   "href": "../../en/prompts/p001/index.html",
+   "ok": true
+  },
+  {
+   "key": "library",
+   "lang": "en",
+   "name": "Map what AI can do for a given goal",
+   "inside": true,
+   "neighbors": [],
+   "tag": "H3",
+   "width": 290.671875,
+   "height": 23,
+   "href": "../../en/prompts/p003/index.html",
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 01",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "02Why write brainstorming.md yourself?",
+     "distance": 38.734375,
+     "center_distance": 263.81452587934086,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 235.09375,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 02",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "03How do Clean Code and Solid Architecture diffe",
+     "distance": 38.734375,
+     "center_distance": 262.36195216782573,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 238.015625,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 03",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "04Does modularity require many microservices?",
+     "distance": 38.734375,
+     "center_distance": 262.2637488994932,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 238.21875,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 04",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "05Do 100,000 registered users prove scalability?",
+     "distance": 38.734375,
+     "center_distance": 261.94649431009316,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 238.875,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 05",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "06Why is hiding a Premium button insufficient?",
+     "distance": 38.734375,
+     "center_distance": 262.2335330240684,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 238.28125,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 06",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "07Do passing unit tests prove the absence of bug",
+     "distance": 38.734375,
+     "center_distance": 262.33173550511384,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 238.078125,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 07",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "08How do lazy loading and lazy interaction diffe",
+     "distance": 38.734375,
+     "center_distance": 262.64146776238306,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 237.4375,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 08",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "09How does the direction ZIP differ from HASIL.Z",
+     "distance": 38.734375,
+     "center_distance": 262.1126719474092,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 238.53125,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 09",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "10An agent cannot run the sandbox payment test. ",
+     "distance": 38.734375,
+     "center_distance": 262.33173550511384,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 238.078125,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 10",
+   "inside": true,
+   "neighbors": [],
+   "tag": "DIV",
+   "width": 235.09375,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 11",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "12Should a static site without accounts, payment",
+     "distance": 38.734375,
+     "center_distance": 265.9972466347822,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 230.5,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 12",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "13A new feature works but sign-in now fails. Wha",
+     "distance": 38.734375,
+     "center_distance": 264.58353413091135,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 233.421875,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 13",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "14All local tests pass. The owner requested a ZI",
+     "distance": 38.734375,
+     "center_distance": 267.8159171492905,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 233.640625,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 14",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "15Of 50 gates, five are legitimately N/A, 44 PAS",
+     "distance": 38.734375,
+     "center_distance": 267.509902913403,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 234.28125,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 15",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "16AI proposes replacing a database and rebuildin",
+     "distance": 38.734375,
+     "center_distance": 267.79352472979446,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 233.6875,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 16",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "17There is a backup but no restore has run. Has ",
+     "distance": 38.734375,
+     "center_distance": 264.6213272553422,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 233.34375,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 17",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "18Only the report changed from FAIL to PASS. Doe",
+     "distance": 38.734375,
+     "center_distance": 264.8556528483074,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 232.859375,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 18",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "19Does using many tokens guarantee professional ",
+     "distance": 38.734375,
+     "center_distance": 264.32655067288454,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 233.953125,
+   "height": 19,
+   "href": null,
+   "ok": true
+  },
+  {
+   "key": "MC19",
+   "lang": "en",
+   "name": "I can explain this answer · 19",
+   "inside": true,
+   "neighbors": [
+    {
+     "label": "20When should a repair loop return to brainstorm",
+     "distance": 38.734375,
+     "center_distance": 264.5457413752585,
+     "overlap": false
+    }
+   ],
+   "tag": "DIV",
+   "width": 233.5,
+   "height": 19,
+   "href": null,
+   "ok": true
+  }
+ ]
+}

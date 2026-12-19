@@ -1,0 +1,2 @@
+refs 63919 errors 0 [] flagged 0 []
+1772 Counter({'variants': 1780, 'drafts': 130}) 4 [{'id': 'builder', 'shared': ['title', 'heading'], 'title': 'Prompt Builder · Jago Prompt', 'counts': [63, 63]}, {'id': 'academy', 'shared': ['title', 'heading'], 'title': 'Prompt Academy · Jago Prompt', 'counts': [2, 2]}]

@@ -1,0 +1,66 @@
+{
+ "verified_candidate": {
+  "crc": "OK",
+  "verified_manifest_rows": 5523,
+  "archive_entries": 5524,
+  "website_sha256": "83f20ad2c6225811501e90265da959d1cef23c64b26901f30bfe98281dd2f5e4",
+  "site_files": 2994,
+  "evidence_hashed": 1362,
+  "gate_totals": {
+   "PASS": 86,
+   "BLOCKED": 14
+  }
+ },
+ "candidate_extraction": {
+  "crc": "OK",
+  "verified_manifest_rows": 5523,
+  "archive_entries": 5524,
+  "website_sha256": "83f20ad2c6225811501e90265da959d1cef23c64b26901f30bfe98281dd2f5e4",
+  "site_files": 2994,
+  "evidence_hashed": 1362,
+  "gate_totals": {
+   "PASS": 86,
+   "BLOCKED": 14
+  },
+  "zip_sha256": "657fdaa78aa1eb00934031cc808cf897ce3b78b519ac66bbfb90516185e92d1d",
+  "extracted_build": "83f20ad2c6225811501e90265da959d1cef23c64b26901f30bfe98281dd2f5e4",
+  "visited": [
+   "id home",
+   "id methods",
+   "id PA05",
+   "id IMG002",
+   "id IMG003",
+   "id gallery",
+   "id D01",
+   "id V01",
+   "id rec:P098",
+   "id lesson:exercises",
+   "id PA27",
+   "id PA37",
+   "id VC08",
+   "id LABP04",
+   "en home",
+   "en methods",
+   "en PA05",
+   "en IMG002",
+   "en IMG003",
+   "en gallery",
+   "en D01",
+   "en V01",
+   "en rec:P098",
+   "en lesson:exercises",
+   "en PA27",
+   "en PA37",
+   "en VC08",
+   "en LABP04",
+   "en lesson:journal",
+   "en lesson:formulas"
+  ],
+  "errors": [],
+  "completed_utc": "2026-12-13T12:50:29.630003+00:00"
+ },
+ "reviewed": "2026-12-13T12:50:35.225128+00:00",
+ "procedure": "First close and verify candidate. Only then update artifact gates. Rebuild and close disk archive, read back every entry, compare SHA, CRC and evidence, then promote and re-read under delivery name. Candidate has two pending archive gates. Outer hash is external to avoid recursion.",
+ "command": "python -B -X utf8 tests/archive.py --seal",
+ "standalone": "python -B -X utf8 tests/archive.py <path-to-zip>"
+}

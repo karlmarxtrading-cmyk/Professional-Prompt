@@ -1,0 +1,46 @@
+{
+ "method": "Private editorial audit of DAIR applications, introduction and techniques. Exact-line, reference, cross-language and static instructional links only.",
+ "reviewed_digests": 1986,
+ "reviewed_files": 237,
+ "source_languages": {
+  "ca": 140,
+  "de": 284,
+  "es": 121,
+  "fi": 132,
+  "fr": 109,
+  "it": 121,
+  "jp": 139,
+  "kr": 218,
+  "pt": 133,
+  "ru": 198,
+  "tr": 175,
+  "zh": 213,
+  "ar": 3
+ },
+ "source_topics": 24,
+ "english_documents": 24,
+ "decisions": {
+  "existing": 1657,
+  "integrated": 55,
+  "duplicate": 18,
+  "irrelevant": 139,
+  "technical": 90,
+  "restricted": 27
+ },
+ "groups": 377,
+ "existing_or_integrated_with_paired_skill": 1712,
+ "english_source_anchors": 1958,
+ "localized_without_english_counterpart": 28,
+ "exercise_count": 18,
+ "exercise_reference_count": 56,
+ "rendered_case_language_pairs": 18,
+ "rendered_field_checks": 108,
+ "unique_skill_pairs": 66,
+ "files": {
+  "review.csv": "75f8e23eca08aa3a31b00f147a2023af71655ba16653783502b1eabddda7223b",
+  "alignment.csv": "abc62145b8f218f35dedfc7890696c1346a7f827f261e310100363ef612656cb",
+  "support.csv": "9f1474da311618d4cc5d14e0794c8ccdd1b3b437d8c897af643890361c89451d",
+  "exercise-links.csv": "9a132abfb8942a428fbcfa33880a5188cdc02769c21da5e50e5283b98ea63d01"
+ },
+ "scope": "Teaching links point to a transferable skill or the exact added exercise. They do not claim the full source text appears on that page. Browser behaviour, accessibility, rights, publication and human sign-off are outside this test."
+}

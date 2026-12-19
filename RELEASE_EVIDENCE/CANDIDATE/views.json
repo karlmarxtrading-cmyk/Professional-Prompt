@@ -1,0 +1,12789 @@
+{
+ "at": "2026-12-17T02:18:30+07:00",
+ "browser": "150.0.7871.129",
+ "results": [
+  {
+   "page": "home",
+   "lang": "id",
+   "path": "index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Apa yang ingin Anda ciptakan? Professional Academy · Jago Prompt",
+   "controls": 8
+  },
+  {
+   "page": "learn",
+   "lang": "id",
+   "path": "belajar/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kelas lengkap AI · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "library",
+   "lang": "id",
+   "path": "prompt/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Pustaka · Jago Prompt",
+   "controls": 60
+  },
+  {
+   "page": "practice",
+   "lang": "id",
+   "path": "praktik/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Studio praktik · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "case",
+   "lang": "id",
+   "path": "studi-kasus/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [
+    ""
+   ],
+   "title": "Studi kasus · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "glossary",
+   "lang": "id",
+   "path": "glosarium/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kamus AI · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "about",
+   "lang": "id",
+   "path": "tentang/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Tentang kelas · Jago Prompt",
+   "controls": 4
+  },
+  {
+   "page": "find",
+   "lang": "id",
+   "path": "cari/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Cari di Jago Prompt · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "404",
+   "lang": "id",
+   "path": "404.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Halaman tidak ditemukan · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "lesson:01",
+   "lang": "id",
+   "path": "belajar/01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Komputer Bukan Manusia Kecil di Dalam Layar · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:02",
+   "lang": "id",
+   "path": "belajar/02/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kamu adalah Supervisor, Auditor, Kreator, dan Pemasar · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:03",
+   "lang": "id",
+   "path": "belajar/03/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Data, Representasi, dan Algoritma · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:04",
+   "lang": "id",
+   "path": "belajar/04/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Bekal Pemrograman Secukupnya · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:05",
+   "lang": "id",
+   "path": "belajar/05/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Expert System: Pengetahuan yang Diubah Menjadi Aturan · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:06",
+   "lang": "id",
+   "path": "belajar/06/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Fuzzy Logic: Dunia Tidak Selalu Hitam-Putih · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:07",
+   "lang": "id",
+   "path": "belajar/07/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar) · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:08",
+   "lang": "id",
+   "path": "belajar/08/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Genetic Algorithm: Solusi yang Berevolusi · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:09",
+   "lang": "id",
+   "path": "belajar/09/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Reinforcement Learning: Belajar dari Hadiah dan Akibat · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:10",
+   "lang": "id",
+   "path": "belajar/10/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Peluang dan Statistik: Bahasa Ketidakpastian (boleh dipelajari setelah bab dasar) · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:11",
+   "lang": "id",
+   "path": "belajar/11/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Machine Learning: Mesin yang Mempelajari Pola · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:12",
+   "lang": "id",
+   "path": "belajar/12/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Klasifikasi dan Cara Jujur Mengukurnya · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:13",
+   "lang": "id",
+   "path": "belajar/13/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Neural Network: Angka, Bobot, dan Belajar · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:14",
+   "lang": "id",
+   "path": "belajar/14/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "NLP: Mengajari Komputer Membaca Bahasa · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:15",
+   "lang": "id",
+   "path": "belajar/15/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "LLM dan Transformer: Kenapa Chatbot Bisa Salah? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:16",
+   "lang": "id",
+   "path": "belajar/16/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Local LLM, Small Model, API, dan RAG · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:17",
+   "lang": "id",
+   "path": "belajar/17/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "AI Generatif: Gambar, Suara, dan Video (boleh dipelajari setelah bab dasar) · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:18",
+   "lang": "id",
+   "path": "belajar/18/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Fondasi Web, Git, dan Laravel · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:19",
+   "lang": "id",
+   "path": "belajar/19/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Vibe Coding yang Disiplin · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:20",
+   "lang": "id",
+   "path": "belajar/20/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Audit dan Quality Control: Bukti, Bukan Janji · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:21",
+   "lang": "id",
+   "path": "belajar/21/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Keamanan, Privasi, Etika, dan Hak Cipta · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:22",
+   "lang": "id",
+   "path": "belajar/22/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Iklan yang Jujur dan Efektif · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:23",
+   "lang": "id",
+   "path": "belajar/23/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Animasi 2D Affiliate: \"Si Produk Cerewet\" · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:24",
+   "lang": "id",
+   "path": "belajar/24/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Membaca Angka: Views Bukan Penjualan · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:25",
+   "lang": "id",
+   "path": "belajar/25/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Proyek Akhir: Laboratorium Guru AI Matematika · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:start",
+   "lang": "id",
+   "path": "belajar/start/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Panduan awal & rencana 16 pertemuan · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:field-guide",
+   "lang": "id",
+   "path": "belajar/field-guide/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Panduan praktik ChatGPT · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:exercises",
+   "lang": "id",
+   "path": "belajar/exercises/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Latihan akhir dan pembahasan A–E · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:formulas",
+   "lang": "id",
+   "path": "belajar/formulas/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Ringkasan rumus · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:terms",
+   "lang": "id",
+   "path": "belajar/terms/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kamus istilah ilmiah · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:journal",
+   "lang": "id",
+   "path": "belajar/journal/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Jurnal eksperimen dan log audit · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:skills",
+   "lang": "id",
+   "path": "belajar/skills/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Checklist kemampuan · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:references",
+   "lang": "id",
+   "path": "belajar/references/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Referensi dan penutup · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:library-guide",
+   "lang": "id",
+   "path": "prompt/library-guide/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Panduan, kamus dan lampiran perpustakaan · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "rec:P001",
+   "lang": "id",
+   "path": "prompt/p001/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "P001 · Jelaskan satu topik kepada pemula · Jago Prompt",
+   "controls": 12
+  },
+  {
+   "page": "rec:P098",
+   "lang": "id",
+   "path": "prompt/p098/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "P098 · Tipografi dokumen nyaman untuk siswa · Jago Prompt",
+   "controls": 12
+  },
+  {
+   "page": "rec:GM099",
+   "lang": "id",
+   "path": "prompt/gm099/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "GM099 · Rancang karakter dengan pilihan pemilik foto · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "rec:GM124",
+   "lang": "id",
+   "path": "prompt/gm124/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "GM124 · Ubah latar minuman bersoda menjadi dunia peri · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "rec:GM127",
+   "lang": "id",
+   "path": "prompt/gm127/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "GM127 · Spanduk Thanksgiving untuk Cymber Coffee · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "rec:GM128",
+   "lang": "id",
+   "path": "prompt/gm128/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "GM128 · Potret melalui busana · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "lab:expert",
+   "lang": "id",
+   "path": "praktik/lab/expert/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Mesin aturan · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "lab:fuzzy",
+   "lang": "id",
+   "path": "praktik/lab/fuzzy/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Keanggotaan fuzzy · Jago Prompt",
+   "controls": 6
+  },
+  {
+   "page": "lab:search",
+   "lang": "id",
+   "path": "praktik/lab/search/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Pencarian jalur · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "lab:genetic",
+   "lang": "id",
+   "path": "praktik/lab/genetic/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Evolusi enam bit · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "lab:rl",
+   "lang": "id",
+   "path": "praktik/lab/rl/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Belajar dari hadiah · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "lab:statistics",
+   "lang": "id",
+   "path": "praktik/lab/statistics/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Peluang dan sampel · Jago Prompt",
+   "controls": 8
+  },
+  {
+   "page": "lab:classifier",
+   "lang": "id",
+   "path": "praktik/lab/classifier/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Matriks kebingungan · Jago Prompt",
+   "controls": 6
+  },
+  {
+   "page": "lab:neuron",
+   "lang": "id",
+   "path": "praktik/lab/neuron/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Satu neuron · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "lab:nlp",
+   "lang": "id",
+   "path": "praktik/lab/nlp/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Membaca token · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "lab:attention",
+   "lang": "id",
+   "path": "praktik/lab/attention/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Perhatian dan token berikutnya · Jago Prompt",
+   "controls": 8
+  },
+  {
+   "page": "lab:rag",
+   "lang": "id",
+   "path": "praktik/lab/rag/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Pencarian bukti lokal · Jago Prompt",
+   "controls": 6
+  },
+  {
+   "page": "lab:media",
+   "lang": "id",
+   "path": "praktik/lab/media/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Merancang satu adegan · Jago Prompt",
+   "controls": 8
+  },
+  {
+   "page": "lab:audit",
+   "lang": "id",
+   "path": "praktik/lab/audit/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Audit sebuah prompt · Jago Prompt",
+   "controls": 6
+  },
+  {
+   "page": "lab:capstone",
+   "lang": "id",
+   "path": "praktik/lab/capstone/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Proyek akhir delapan langkah · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "builder",
+   "lang": "id",
+   "path": "praktik/builder/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Prompt Builder · Jago Prompt",
+   "controls": 63
+  },
+  {
+   "page": "page:2",
+   "lang": "id",
+   "path": "prompt/page/2/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Pustaka · Jago Prompt",
+   "controls": 60
+  },
+  {
+   "page": "studio",
+   "lang": "id",
+   "path": "studio/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Studio kreatif · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "academy",
+   "lang": "id",
+   "path": "academy/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Prompt Academy · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "prolabs",
+   "lang": "id",
+   "path": "prolabs/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Lab profesional · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "collection",
+   "lang": "id",
+   "path": "collection/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Koleksi praktik · Jago Prompt",
+   "controls": 74
+  },
+  {
+   "page": "compare",
+   "lang": "id",
+   "path": "compare/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Sebelum dan sesudah · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "methods",
+   "lang": "id",
+   "path": "methods/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Atlas metode · Jago Prompt",
+   "controls": 121
+  },
+  {
+   "page": "web",
+   "lang": "id",
+   "path": "studio/web/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Website & aplikasi · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "image",
+   "lang": "id",
+   "path": "studio/image/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Gambar profesional · Jago Prompt",
+   "controls": 435
+  },
+  {
+   "page": "video",
+   "lang": "id",
+   "path": "studio/video/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Video & animasi · Jago Prompt",
+   "controls": 91
+  },
+  {
+   "page": "write",
+   "lang": "id",
+   "path": "studio/write/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Tulisan & dokumen · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "ads",
+   "lang": "id",
+   "path": "studio/ads/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Iklan & pemasaran · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "edu",
+   "lang": "id",
+   "path": "studio/edu/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Media pendidikan · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "audio",
+   "lang": "id",
+   "path": "studio/audio/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Arahan audio · Jago Prompt",
+   "controls": 4
+  },
+  {
+   "page": "IMG001",
+   "lang": "id",
+   "path": "studio/image/img001/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Foto katalog · Jago Prompt",
+   "controls": 19
+  },
+  {
+   "page": "IMG002",
+   "lang": "id",
+   "path": "studio/image/img002/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Ruang untuk judul · Jago Prompt",
+   "controls": 19
+  },
+  {
+   "page": "IMG003",
+   "lang": "id",
+   "path": "studio/image/img003/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Detail sambungan · Jago Prompt",
+   "controls": 19
+  },
+  {
+   "page": "IMG133",
+   "lang": "id",
+   "path": "studio/image/img133/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Ubah warna enamel · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "IMG134",
+   "lang": "id",
+   "path": "studio/image/img134/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Ubah arah cahaya · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "VC01",
+   "lang": "id",
+   "path": "studio/web/vc01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Halaman kelas kopi · Jago Prompt",
+   "controls": 23
+  },
+  {
+   "page": "VC02",
+   "lang": "id",
+   "path": "studio/web/vc02/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kuis pilihan ganda · Jago Prompt",
+   "controls": 24
+  },
+  {
+   "page": "VC03",
+   "lang": "id",
+   "path": "studio/web/vc03/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kartu belajar · Jago Prompt",
+   "controls": 23
+  },
+  {
+   "page": "VC04",
+   "lang": "id",
+   "path": "studio/web/vc04/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Agenda belajar · Jago Prompt",
+   "controls": 25
+  },
+  {
+   "page": "VC05",
+   "lang": "id",
+   "path": "studio/web/vc05/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Portofolio studio · Jago Prompt",
+   "controls": 21
+  },
+  {
+   "page": "VC06",
+   "lang": "id",
+   "path": "studio/web/vc06/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Katalog kedai · Jago Prompt",
+   "controls": 25
+  },
+  {
+   "page": "VC07",
+   "lang": "id",
+   "path": "studio/web/vc07/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Keranjang belanja · Jago Prompt",
+   "controls": 35
+  },
+  {
+   "page": "VC08",
+   "lang": "id",
+   "path": "studio/web/vc08/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kalkulator anggaran · Jago Prompt",
+   "controls": 25
+  },
+  {
+   "page": "VC09",
+   "lang": "id",
+   "path": "studio/web/vc09/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Dasbor penjualan · Jago Prompt",
+   "controls": 21
+  },
+  {
+   "page": "VC10",
+   "lang": "id",
+   "path": "studio/web/vc10/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Editor Markdown · Jago Prompt",
+   "controls": 23
+  },
+  {
+   "page": "VC11",
+   "lang": "id",
+   "path": "studio/web/vc11/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Penyusun brief gambar · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "VC12",
+   "lang": "id",
+   "path": "studio/web/vc12/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Perencana storyboard · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "VC13",
+   "lang": "id",
+   "path": "studio/web/vc13/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Perancang formulir · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "VC14",
+   "lang": "id",
+   "path": "studio/web/vc14/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Simulasi reservasi · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "VC15",
+   "lang": "id",
+   "path": "studio/web/vc15/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Papan Kanban · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "VC16",
+   "lang": "id",
+   "path": "studio/web/vc16/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Pencarian lokal · Jago Prompt",
+   "controls": 13
+  },
+  {
+   "page": "VC17",
+   "lang": "id",
+   "path": "studio/web/vc17/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Catatan bacaan luring · Jago Prompt",
+   "controls": 13
+  },
+  {
+   "page": "VC18",
+   "lang": "id",
+   "path": "studio/web/vc18/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Generator notulen · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "VC19",
+   "lang": "id",
+   "path": "studio/web/vc19/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Komponen aksesibel · Jago Prompt",
+   "controls": 14
+  },
+  {
+   "page": "VC20",
+   "lang": "id",
+   "path": "studio/web/vc20/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Papan audit rilis · Jago Prompt",
+   "controls": 13
+  },
+  {
+   "page": "PA01",
+   "lang": "id",
+   "path": "academy/pa01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Tujuan, audiens dan definisi selesai · Jago Prompt",
+   "controls": 36
+  },
+  {
+   "page": "PA02",
+   "lang": "id",
+   "path": "academy/pa02/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Struktur instruksi dan batasan · Jago Prompt",
+   "controls": 36
+  },
+  {
+   "page": "PA03",
+   "lang": "id",
+   "path": "academy/pa03/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Peran ahli dan batas kewenangan · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA04",
+   "lang": "id",
+   "path": "academy/pa04/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Memisahkan data dan instruksi · Jago Prompt",
+   "controls": 36
+  },
+  {
+   "page": "PA05",
+   "lang": "id",
+   "path": "academy/pa05/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Output terstruktur dan format · Jago Prompt",
+   "controls": 40
+  },
+  {
+   "page": "PA06",
+   "lang": "id",
+   "path": "academy/pa06/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Zero-shot dan few-shot · Jago Prompt",
+   "controls": 40
+  },
+  {
+   "page": "PA07",
+   "lang": "id",
+   "path": "academy/pa07/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Konteks, referensi dan bukti · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA08",
+   "lang": "id",
+   "path": "academy/pa08/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Memecah tugas dan verifikasi · Jago Prompt",
+   "controls": 40
+  },
+  {
+   "page": "PA09",
+   "lang": "id",
+   "path": "academy/pa09/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Halusinasi, ketidakpastian dan sumber · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA10",
+   "lang": "id",
+   "path": "academy/pa10/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Metaprompt dan revisi terarah · Jago Prompt",
+   "controls": 42
+  },
+  {
+   "page": "PA11",
+   "lang": "id",
+   "path": "academy/pa11/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Prompt chaining dan handoff · Jago Prompt",
+   "controls": 42
+  },
+  {
+   "page": "PA12",
+   "lang": "id",
+   "path": "academy/pa12/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Tool use dan pembatasan aksi · Jago Prompt",
+   "controls": 42
+  },
+  {
+   "page": "PA13",
+   "lang": "id",
+   "path": "academy/pa13/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Retrieval, RAG dan context engineering · Jago Prompt",
+   "controls": 40
+  },
+  {
+   "page": "PA14",
+   "lang": "id",
+   "path": "academy/pa14/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Agent Skills dan prosedur reusable · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA15",
+   "lang": "id",
+   "path": "academy/pa15/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Audit prompt dan eksperimen terkontrol · Jago Prompt",
+   "controls": 44
+  },
+  {
+   "page": "PA16",
+   "lang": "id",
+   "path": "academy/pa16/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Vibe coding: kebutuhan menjadi PRD · Jago Prompt",
+   "controls": 36
+  },
+  {
+   "page": "PA17",
+   "lang": "id",
+   "path": "academy/pa17/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Arsitektur, data dan state · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA18",
+   "lang": "id",
+   "path": "academy/pa18/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Desain UI/UX profesional · Jago Prompt",
+   "controls": 36
+  },
+  {
+   "page": "PA19",
+   "lang": "id",
+   "path": "academy/pa19/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Eksekusi agen dan diff terkontrol · Jago Prompt",
+   "controls": 36
+  },
+  {
+   "page": "PA20",
+   "lang": "id",
+   "path": "academy/pa20/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Debugging, security dan pengujian · Jago Prompt",
+   "controls": 48
+  },
+  {
+   "page": "PA21",
+   "lang": "id",
+   "path": "academy/pa21/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Deployment dan release GO/HOLD · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA22",
+   "lang": "id",
+   "path": "academy/pa22/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Subjek, komposisi dan hierarki · Jago Prompt",
+   "controls": 52
+  },
+  {
+   "page": "PA23",
+   "lang": "id",
+   "path": "academy/pa23/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Cahaya, warna dan material · Jago Prompt",
+   "controls": 55
+  },
+  {
+   "page": "PA24",
+   "lang": "id",
+   "path": "academy/pa24/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kamera, lensa dan perspektif · Jago Prompt",
+   "controls": 50
+  },
+  {
+   "page": "PA25",
+   "lang": "id",
+   "path": "academy/pa25/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Identitas merek dan tipografi · Jago Prompt",
+   "controls": 62
+  },
+  {
+   "page": "PA26",
+   "lang": "id",
+   "path": "academy/pa26/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Produk, iklan dan e-commerce · Jago Prompt",
+   "controls": 51
+  },
+  {
+   "page": "PA27",
+   "lang": "id",
+   "path": "academy/pa27/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Desain interior dan arsitektur · Jago Prompt",
+   "controls": 67
+  },
+  {
+   "page": "PA28",
+   "lang": "id",
+   "path": "academy/pa28/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Konsistensi karakter dan editing · Jago Prompt",
+   "controls": 68
+  },
+  {
+   "page": "PA29",
+   "lang": "id",
+   "path": "academy/pa29/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Diagram, pendidikan dan infografik · Jago Prompt",
+   "controls": 59
+  },
+  {
+   "page": "PA30",
+   "lang": "id",
+   "path": "academy/pa30/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Cerita, shot dan storyboard · Jago Prompt",
+   "controls": 51
+  },
+  {
+   "page": "PA31",
+   "lang": "id",
+   "path": "academy/pa31/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Gerak kamera dan blocking · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA32",
+   "lang": "id",
+   "path": "academy/pa32/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Text-to-video dan image-to-video · Jago Prompt",
+   "controls": 37
+  },
+  {
+   "page": "PA33",
+   "lang": "id",
+   "path": "academy/pa33/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Continuity dan konsistensi temporal · Jago Prompt",
+   "controls": 39
+  },
+  {
+   "page": "PA34",
+   "lang": "id",
+   "path": "academy/pa34/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Iklan, tutorial dan screen recorder · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA35",
+   "lang": "id",
+   "path": "academy/pa35/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Evaluasi video dan optimasi · Jago Prompt",
+   "controls": 42
+  },
+  {
+   "page": "PA36",
+   "lang": "id",
+   "path": "academy/pa36/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Voice direction dan narasi · Jago Prompt",
+   "controls": 39
+  },
+  {
+   "page": "PA37",
+   "lang": "id",
+   "path": "academy/pa37/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Musik, ambience dan mixing · Jago Prompt",
+   "controls": 42
+  },
+  {
+   "page": "PA38",
+   "lang": "id",
+   "path": "academy/pa38/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Subtitle dan penyuntingan akhir · Jago Prompt",
+   "controls": 42
+  },
+  {
+   "page": "PA39",
+   "lang": "id",
+   "path": "academy/pa39/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Produksi multi-agen dan supervisi · Jago Prompt",
+   "controls": 39
+  },
+  {
+   "page": "PA40",
+   "lang": "id",
+   "path": "academy/pa40/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Capstone portofolio dan audit · Jago Prompt",
+   "controls": 40
+  },
+  {
+   "page": "LABP01",
+   "lang": "id",
+   "path": "prolabs/labp01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Tujuan dan batasan · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "LABP02",
+   "lang": "id",
+   "path": "prolabs/labp02/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Data atau instruksi · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "LABP03",
+   "lang": "id",
+   "path": "prolabs/labp03/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Validasi JSON · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "LABP04",
+   "lang": "id",
+   "path": "prolabs/labp04/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Contoh pembanding · Jago Prompt",
+   "controls": 20
+  },
+  {
+   "page": "LABP05",
+   "lang": "id",
+   "path": "prolabs/labp05/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Bukti dan ketidakpastian · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "LABP06",
+   "lang": "id",
+   "path": "prolabs/labp06/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kontrak serah terima · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "LABP07",
+   "lang": "id",
+   "path": "prolabs/labp07/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Izin alat · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "LABP08",
+   "lang": "id",
+   "path": "prolabs/labp08/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Pencarian konteks · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "LABP09",
+   "lang": "id",
+   "path": "prolabs/labp09/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Paket keterampilan · Jago Prompt",
+   "controls": 19
+  },
+  {
+   "page": "LABP10",
+   "lang": "id",
+   "path": "prolabs/labp10/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kritik dan revisi · Jago Prompt",
+   "controls": 21
+  },
+  {
+   "page": "LABP11",
+   "lang": "id",
+   "path": "prolabs/labp11/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Dari PRD ke tes · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "LABP12",
+   "lang": "id",
+   "path": "prolabs/labp12/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Tampilan dan keyboard · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "LABP13",
+   "lang": "id",
+   "path": "prolabs/labp13/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Audit perubahan · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "LABP14",
+   "lang": "id",
+   "path": "prolabs/labp14/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Komposisi gambar · Jago Prompt",
+   "controls": 17
+  },
+  {
+   "page": "LABP15",
+   "lang": "id",
+   "path": "prolabs/labp15/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Cahaya dan material · Jago Prompt",
+   "controls": 17
+  },
+  {
+   "page": "LABP16",
+   "lang": "id",
+   "path": "prolabs/labp16/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Penyuntingan dan kontinuitas · Jago Prompt",
+   "controls": 17
+  },
+  {
+   "page": "LABP17",
+   "lang": "id",
+   "path": "prolabs/labp17/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Waktu dan kamera · Jago Prompt",
+   "controls": 20
+  },
+  {
+   "page": "LABP18",
+   "lang": "id",
+   "path": "prolabs/labp18/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Mutu temporal · Jago Prompt",
+   "controls": 21
+  },
+  {
+   "page": "LABP19",
+   "lang": "id",
+   "path": "prolabs/labp19/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Audio dan takarir · Jago Prompt",
+   "controls": 21
+  },
+  {
+   "page": "LABP20",
+   "lang": "id",
+   "path": "prolabs/labp20/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Keputusan rilis · Jago Prompt",
+   "controls": 19
+  },
+  {
+   "page": "gallery",
+   "lang": "id",
+   "path": "studio/gallery/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Galeri gambar · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "experiments",
+   "lang": "id",
+   "path": "studio/experiments/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Uji gambar A/B · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "cinema",
+   "lang": "id",
+   "path": "studio/cinema/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Ruang film · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "credits",
+   "lang": "id",
+   "path": "studio/credits/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kredit dan gaya · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "shotguide",
+   "lang": "id",
+   "path": "studio/direction/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Teknik penyutradaraan · Jago Prompt",
+   "controls": 21
+  },
+  {
+   "page": "S002",
+   "lang": "id",
+   "path": "studio/gallery/s002/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Katak porselen · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "D01",
+   "lang": "id",
+   "path": "studio/experiments/d01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Pantulan di halaman · Jago Prompt",
+   "controls": 13
+  },
+  {
+   "page": "V01",
+   "lang": "id",
+   "path": "studio/cinema/v01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Bebek panggang dan arah sumpit · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "G30",
+   "lang": "id",
+   "path": "studio/credits/g30/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Pulau kota melayang · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "MC",
+   "lang": "id",
+   "path": "vibe-coding/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "PROFESSIONAL VIBE CODING — FROM IDEA TO PRODUCTION · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "MC01",
+   "lang": "id",
+   "path": "vibe-coding/01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Tujuan sebenarnya dari vibe coding · Vibe Coding · Jago Prompt",
+   "controls": 14
+  },
+  {
+   "page": "MC02",
+   "lang": "id",
+   "path": "vibe-coding/02/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Peran manusia, ChatGPT, agen eksekutor, dan auditor · Vibe Coding · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "MC03",
+   "lang": "id",
+   "path": "vibe-coding/03/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Tingkat kematangan: dari ide sampai production · Vibe Coding · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "MC04",
+   "lang": "id",
+   "path": "vibe-coding/04/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Enam belas standar tujuan vibe coding · Vibe Coding · Jago Prompt",
+   "controls": 29
+  },
+  {
+   "page": "MC05",
+   "lang": "id",
+   "path": "vibe-coding/05/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Prinsip desain arsitektur: SOLID, kesederhanaan, dan keputusan yang tepat · Vibe Coding · Jago Prompt",
+   "controls": 12
+  },
+  {
+   "page": "MC06",
+   "lang": "id",
+   "path": "vibe-coding/06/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Menjadikan produk mudah digunakan dan sulit disalahgunakan · Vibe Coding · Jago Prompt",
+   "controls": 11
+  },
+  {
+   "page": "MC07",
+   "lang": "id",
+   "path": "vibe-coding/07/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kesiapan operasional, kapasitas dan biaya · Vibe Coding · Jago Prompt",
+   "controls": 12
+  },
+  {
+   "page": "MC08",
+   "lang": "id",
+   "path": "vibe-coding/08/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kanon Mursofi — Delapan Langkah Vibe Coding · Vibe Coding · Jago Prompt",
+   "controls": 22
+  },
+  {
+   "page": "MC09",
+   "lang": "id",
+   "path": "vibe-coding/09/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Bagaimana delapan langkah menghasilkan enam belas standar · Vibe Coding · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "MC10",
+   "lang": "id",
+   "path": "vibe-coding/10/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "50 Production Readiness Gates · Vibe Coding · Jago Prompt",
+   "controls": 169
+  },
+  {
+   "page": "MC11",
+   "lang": "id",
+   "path": "vibe-coding/11/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Cara membuktikan kualitas: dari requirement sampai evidence · Vibe Coding · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "MC12",
+   "lang": "id",
+   "path": "vibe-coding/12/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Siklus pengujian, status, defect dan keputusan GO/HOLD · Vibe Coding · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "MC13",
+   "lang": "id",
+   "path": "vibe-coding/13/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Studi kasus: perbaikan kecil pada SaaS bank soal · Vibe Coding · Jago Prompt",
+   "controls": 14
+  },
+  {
+   "page": "MC14",
+   "lang": "id",
+   "path": "vibe-coding/14/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Simulasi audit dan keputusan release · Vibe Coding · Jago Prompt",
+   "controls": 13
+  },
+  {
+   "page": "MC15",
+   "lang": "id",
+   "path": "vibe-coding/15/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Template dokumen yang diperlukan · Vibe Coding · Jago Prompt",
+   "controls": 24
+  },
+  {
+   "page": "MC16",
+   "lang": "id",
+   "path": "vibe-coding/16/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Prompt profesional siap digunakan · Vibe Coding · Jago Prompt",
+   "controls": 25
+  },
+  {
+   "page": "MC17",
+   "lang": "id",
+   "path": "vibe-coding/17/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kebiasaan profesional yang membedakan vibe coder dari pengguna prompt biasa · Vibe Coding · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "MC18",
+   "lang": "id",
+   "path": "vibe-coding/18/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Proyek latihan terpadu · Vibe Coding · Jago Prompt",
+   "controls": 22
+  },
+  {
+   "page": "MC19",
+   "lang": "id",
+   "path": "vibe-coding/19/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Evaluasi pemahaman dan kunci jawaban · Vibe Coding · Jago Prompt",
+   "controls": 50
+  },
+  {
+   "page": "MC20",
+   "lang": "id",
+   "path": "vibe-coding/20/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kamus ringkas dan referensi · Vibe Coding · Jago Prompt",
+   "controls": 12
+  },
+  {
+   "page": "SX",
+   "lang": "id",
+   "path": "vibe-coding/systems/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Rekayasa Sistem AI · Jago Prompt",
+   "controls": 6
+  },
+  {
+   "page": "SX-start",
+   "lang": "id",
+   "path": "vibe-coding/systems/start/index.html",
+   "expected": 33,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Professional Vibe Coding dan AI Systems Engineering · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-systems",
+   "lang": "id",
+   "path": "vibe-coding/systems/systems/index.html",
+   "expected": 136,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "I · Keahlian manusia dan sistem AI · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-canon",
+   "lang": "id",
+   "path": "vibe-coding/systems/canon/index.html",
+   "expected": 28,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "II · Disiplin kerja Mursofi · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-instructions",
+   "lang": "id",
+   "path": "vibe-coding/systems/instructions/index.html",
+   "expected": 27,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "D02 · Memperbaiki instruksi tanpa mengubah maksud · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-knowledge",
+   "lang": "id",
+   "path": "vibe-coding/systems/knowledge/index.html",
+   "expected": 26,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "D03 · Pengayaan dan konsolidasi pengetahuan · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-context",
+   "lang": "id",
+   "path": "vibe-coding/systems/context/index.html",
+   "expected": 42,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Mengapa lebih banyak konteks kadang menghasilkan keputusan lebih buruk? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-milestones",
+   "lang": "id",
+   "path": "vibe-coding/systems/milestones/index.html",
+   "expected": 50,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Modular Specification dan Milestone-Based Execution · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-revisions",
+   "lang": "id",
+   "path": "vibe-coding/systems/revisions/index.html",
+   "expected": 30,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "D04 · Konflik Revisi dan pengendalian perubahan · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-cases",
+   "lang": "id",
+   "path": "vibe-coding/systems/cases/index.html",
+   "expected": 9,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "III · Kompetensi dan kasus terapan · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M01",
+   "lang": "id",
+   "path": "vibe-coding/systems/m01/index.html",
+   "expected": 18,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M01 · Siapa berhak menyatakan jawaban benar? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M02",
+   "lang": "id",
+   "path": "vibe-coding/systems/m02/index.html",
+   "expected": 23,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M02 · Dari aturan guru ke prosedur yang dapat diuji · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M03",
+   "lang": "id",
+   "path": "vibe-coding/systems/m03/index.html",
+   "expected": 14,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M03 · Kapan fitur menghasilkan nilai? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M24",
+   "lang": "id",
+   "path": "vibe-coding/systems/m24/index.html",
+   "expected": 8,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M24 · Delapan langkah untuk satu keputusan kecil · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M26",
+   "lang": "id",
+   "path": "vibe-coding/systems/m26/index.html",
+   "expected": 8,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M26 · Dari percakapan ke artikel yang dapat diwariskan · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M04",
+   "lang": "id",
+   "path": "vibe-coding/systems/m04/index.html",
+   "expected": 15,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M04 · Mengapa tombol Simpan terasa berhasil? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M07",
+   "lang": "id",
+   "path": "vibe-coding/systems/m07/index.html",
+   "expected": 17,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M07 · Mengubah permintaan menjadi instruksi yang tahan ambiguitas · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M06",
+   "lang": "id",
+   "path": "vibe-coding/systems/m06/index.html",
+   "expected": 23,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M06 · Masalah katalog yang tampak kurang lengkap · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M25",
+   "lang": "id",
+   "path": "vibe-coding/systems/m25/index.html",
+   "expected": 8,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M25 · Bagaimana menguji revisi instruksi? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M09",
+   "lang": "id",
+   "path": "vibe-coding/systems/m09/index.html",
+   "expected": 20,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M09 · Lima kebutuhan yang dapat diuji secara terpisah · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M19",
+   "lang": "id",
+   "path": "vibe-coding/systems/m19/index.html",
+   "expected": 14,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M19 · Versi yang dapat ditelusuri · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M08",
+   "lang": "id",
+   "path": "vibe-coding/systems/m08/index.html",
+   "expected": 27,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M08 · Dokumen benar, keputusan salah · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M10",
+   "lang": "id",
+   "path": "vibe-coding/systems/m10/index.html",
+   "expected": 32,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M10 · Campurkan prosedur tetap dengan keputusan agen · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M11",
+   "lang": "id",
+   "path": "vibe-coding/systems/m11/index.html",
+   "expected": 26,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M11 · Satu pelaksana atau tim agen? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M05",
+   "lang": "id",
+   "path": "vibe-coding/systems/m05/index.html",
+   "expected": 18,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M05 · Keputusan desain yang dapat ditinjau ulang · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M12",
+   "lang": "id",
+   "path": "vibe-coding/systems/m12/index.html",
+   "expected": 11,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M12 · Ketika pencarian menghasilkan layar kosong · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M13",
+   "lang": "id",
+   "path": "vibe-coding/systems/m13/index.html",
+   "expected": 17,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M13 · Mengapa menekan dua kali bisa menghasilkan dua catatan? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M14",
+   "lang": "id",
+   "path": "vibe-coding/systems/m14/index.html",
+   "expected": 14,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M14 · Mengapa jumlah data berubah setelah penggabungan? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M15",
+   "lang": "id",
+   "path": "vibe-coding/systems/m15/index.html",
+   "expected": 26,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M15 · Identitas, izin dan bukti minimum · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M16",
+   "lang": "id",
+   "path": "vibe-coding/systems/m16/index.html",
+   "expected": 24,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M16 · Tes yang lulus karena alasan yang salah · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M17",
+   "lang": "id",
+   "path": "vibe-coding/systems/m17/index.html",
+   "expected": 17,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M17 · Menemukan tempat pertama yang menyimpang · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M18",
+   "lang": "id",
+   "path": "vibe-coding/systems/m18/index.html",
+   "expected": 20,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M18 · Audit yang mampu membatalkan klaim sendiri · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M27",
+   "lang": "id",
+   "path": "vibe-coding/systems/m27/index.html",
+   "expected": 8,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M27 · Konflik revisi dalam satu tabel keputusan · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M20",
+   "lang": "id",
+   "path": "vibe-coding/systems/m20/index.html",
+   "expected": 24,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M20 · Mengapa satu kandidat memberi hasil berbeda? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M21",
+   "lang": "id",
+   "path": "vibe-coding/systems/m21/index.html",
+   "expected": 23,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M21 · Keandalan dan biaya per hasil · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M28",
+   "lang": "id",
+   "path": "vibe-coding/systems/m28/index.html",
+   "expected": 8,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M28 · Gerbang yang menentukan putusan · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M22",
+   "lang": "id",
+   "path": "vibe-coding/systems/m22/index.html",
+   "expected": 12,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M22 · Otomasi yang tahu kapan harus berhenti · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M23",
+   "lang": "id",
+   "path": "vibe-coding/systems/m23/index.html",
+   "expected": 11,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M23 · Siapa memperoleh manfaat dan siapa membayar? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M29",
+   "lang": "id",
+   "path": "vibe-coding/systems/m29/index.html",
+   "expected": 8,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M29 · Menyatukan keahlian, keputusan dan bukti · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-design",
+   "lang": "id",
+   "path": "vibe-coding/systems/design/index.html",
+   "expected": 41,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "IV · Desain, perubahan dan operasi · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-audit",
+   "lang": "id",
+   "path": "vibe-coding/systems/audit/index.html",
+   "expected": 46,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "V · Pengujian dan audit berbasis bukti · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-quality",
+   "lang": "id",
+   "path": "vibe-coding/systems/quality/index.html",
+   "expected": 34,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "VI · Kesiapan produksi dan 50 gerbang · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-G",
+   "lang": "id",
+   "path": "vibe-coding/systems/g/index.html",
+   "expected": 65,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Register 50 gerbang Jago Prompt · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-domains",
+   "lang": "id",
+   "path": "vibe-coding/systems/domains/index.html",
+   "expected": 43,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "VII · Penerapan lintas bidang · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-examples",
+   "lang": "id",
+   "path": "vibe-coding/systems/examples/index.html",
+   "expected": 21,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Contoh kerja dan batas kesimpulan · Jago Prompt",
+   "controls": 6
+  },
+  {
+   "page": "SX-seminars",
+   "lang": "id",
+   "path": "vibe-coding/systems/seminars/index.html",
+   "expected": 15,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Tiga seminar kasus dengan pembahasan · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-project",
+   "lang": "id",
+   "path": "vibe-coding/systems/project/index.html",
+   "expected": 9,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Praktikum akhir tanpa ketergantungan pada alat · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-index",
+   "lang": "id",
+   "path": "vibe-coding/systems/index/index.html",
+   "expected": 88,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "VIII · Indeks, glosarium dan rujukan · Jago Prompt",
+   "controls": 4
+  },
+  {
+   "page": "SX-terms",
+   "lang": "id",
+   "path": "vibe-coding/systems/terms/index.html",
+   "expected": 61,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Glosarium untuk membaca laporan teknis · Jago Prompt",
+   "controls": 4
+  },
+  {
+   "page": "SX-sources",
+   "lang": "id",
+   "path": "vibe-coding/systems/sources/index.html",
+   "expected": 55,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Sumber dan batas penggunaan · Jago Prompt",
+   "controls": 4
+  },
+  {
+   "page": "home",
+   "lang": "en",
+   "path": "en/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "What do you want to create? Professional Academy · Jago Prompt",
+   "controls": 8
+  },
+  {
+   "page": "learn",
+   "lang": "en",
+   "path": "en/learn/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "AI Learning Masterclass · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "library",
+   "lang": "en",
+   "path": "en/prompts/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Library · Jago Prompt",
+   "controls": 60
+  },
+  {
+   "page": "practice",
+   "lang": "en",
+   "path": "en/practice/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Practice studio · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "case",
+   "lang": "en",
+   "path": "en/case-studies/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [
+    ""
+   ],
+   "title": "Case studies · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "glossary",
+   "lang": "en",
+   "path": "en/glossary/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "AI glossary · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "about",
+   "lang": "en",
+   "path": "en/about/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "About the class · Jago Prompt",
+   "controls": 4
+  },
+  {
+   "page": "find",
+   "lang": "en",
+   "path": "en/search/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Search Jago Prompt · Jago Prompt",
+   "controls": 52
+  },
+  {
+   "page": "404",
+   "lang": "en",
+   "path": "en/404.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Page not found · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "lesson:01",
+   "lang": "en",
+   "path": "en/learn/01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Computers Are Not Little People Inside a Screen · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:02",
+   "lang": "en",
+   "path": "en/learn/02/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "You Are the Supervisor, Auditor, Creator and Marketer · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:03",
+   "lang": "en",
+   "path": "en/learn/03/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Data, Representation and Algorithms · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:04",
+   "lang": "en",
+   "path": "en/learn/04/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Just Enough Programming · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:05",
+   "lang": "en",
+   "path": "en/learn/05/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Expert Systems: Turning Knowledge into Rules · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:06",
+   "lang": "en",
+   "path": "en/learn/06/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Fuzzy Logic: Beyond Black and White · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:07",
+   "lang": "en",
+   "path": "en/learn/07/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Search: Finding a Route Like a Detective · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:08",
+   "lang": "en",
+   "path": "en/learn/08/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Genetic Algorithms: Evolving a Solution · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:09",
+   "lang": "en",
+   "path": "en/learn/09/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Reinforcement Learning: Rewards and Consequences · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:10",
+   "lang": "en",
+   "path": "en/learn/10/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Probability and Statistics: The Language of Uncertainty · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:11",
+   "lang": "en",
+   "path": "en/learn/11/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Machine Learning: Finding Patterns in Data · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:12",
+   "lang": "en",
+   "path": "en/learn/12/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Classification and Honest Measurement · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:13",
+   "lang": "en",
+   "path": "en/learn/13/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Neural Networks: Numbers, Weights and Learning · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:14",
+   "lang": "en",
+   "path": "en/learn/14/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "NLP: Teaching Computers to Read Language · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:15",
+   "lang": "en",
+   "path": "en/learn/15/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "LLMs and Transformers: Why Can a Chatbot Be Wrong? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:16",
+   "lang": "en",
+   "path": "en/learn/16/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Local LLMs, Small Models, APIs and RAG · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:17",
+   "lang": "en",
+   "path": "en/learn/17/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Generative AI: Images, Sound and Video · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:18",
+   "lang": "en",
+   "path": "en/learn/18/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Web, Git and Laravel Foundations · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:19",
+   "lang": "en",
+   "path": "en/learn/19/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Disciplined Vibe Coding · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:20",
+   "lang": "en",
+   "path": "en/learn/20/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Audit and Quality Control: Evidence Behind a Claim · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:21",
+   "lang": "en",
+   "path": "en/learn/21/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Security, Privacy, Ethics and Copyright · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:22",
+   "lang": "en",
+   "path": "en/learn/22/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Honest and Effective Advertising · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:23",
+   "lang": "en",
+   "path": "en/learn/23/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "2D Affiliate Animation: The Talkative Product · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:24",
+   "lang": "en",
+   "path": "en/learn/24/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Reading the Numbers: Views and Sales · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:25",
+   "lang": "en",
+   "path": "en/learn/25/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Final Project: A Mathematics Teacher’s AI Laboratory · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "lesson:start",
+   "lang": "en",
+   "path": "en/learn/start/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Getting started & 16-session plan · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:field-guide",
+   "lang": "en",
+   "path": "en/learn/field-guide/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "ChatGPT field guide · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:exercises",
+   "lang": "en",
+   "path": "en/learn/exercises/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Final exercises and worked answers A–E · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:formulas",
+   "lang": "en",
+   "path": "en/learn/formulas/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Formula reference · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:terms",
+   "lang": "en",
+   "path": "en/learn/terms/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Glossary of scientific terms · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:journal",
+   "lang": "en",
+   "path": "en/learn/journal/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Experiment journal and audit log · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:skills",
+   "lang": "en",
+   "path": "en/learn/skills/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Skills checklist · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:references",
+   "lang": "en",
+   "path": "en/learn/references/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "References and closing notes · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "lesson:library-guide",
+   "lang": "en",
+   "path": "en/prompts/library-guide/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Library guide, glossary and appendices · Jago Prompt",
+   "controls": 3
+  },
+  {
+   "page": "rec:P001",
+   "lang": "en",
+   "path": "en/prompts/p001/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "P001 · Explain a topic to a beginner · Jago Prompt",
+   "controls": 12
+  },
+  {
+   "page": "rec:P098",
+   "lang": "en",
+   "path": "en/prompts/p098/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "P098 · Improve student document typography · Jago Prompt",
+   "controls": 12
+  },
+  {
+   "page": "rec:GM099",
+   "lang": "en",
+   "path": "en/prompts/gm099/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "GM099 · Design a character with the subject’s input · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "rec:GM124",
+   "lang": "en",
+   "path": "en/prompts/gm124/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "GM124 · Transform a cola scene into a fairy world · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "rec:GM127",
+   "lang": "en",
+   "path": "en/prompts/gm127/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "GM127 · Design a Thanksgiving banner for Cymber Coffee · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "rec:GM128",
+   "lang": "en",
+   "path": "en/prompts/gm128/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "GM128 · A portrait through wardrobe · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "lab:expert",
+   "lang": "en",
+   "path": "en/practice/lab/expert/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Rule engine · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "lab:fuzzy",
+   "lang": "en",
+   "path": "en/practice/lab/fuzzy/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Fuzzy membership · Jago Prompt",
+   "controls": 6
+  },
+  {
+   "page": "lab:search",
+   "lang": "en",
+   "path": "en/practice/lab/search/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Pathfinding · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "lab:genetic",
+   "lang": "en",
+   "path": "en/practice/lab/genetic/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Six-bit evolution · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "lab:rl",
+   "lang": "en",
+   "path": "en/practice/lab/rl/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Learning from rewards · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "lab:statistics",
+   "lang": "en",
+   "path": "en/practice/lab/statistics/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Probability and samples · Jago Prompt",
+   "controls": 8
+  },
+  {
+   "page": "lab:classifier",
+   "lang": "en",
+   "path": "en/practice/lab/classifier/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Confusion matrix · Jago Prompt",
+   "controls": 6
+  },
+  {
+   "page": "lab:neuron",
+   "lang": "en",
+   "path": "en/practice/lab/neuron/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "A single neuron · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "lab:nlp",
+   "lang": "en",
+   "path": "en/practice/lab/nlp/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Inspecting tokens · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "lab:attention",
+   "lang": "en",
+   "path": "en/practice/lab/attention/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Attention and the next token · Jago Prompt",
+   "controls": 8
+  },
+  {
+   "page": "lab:rag",
+   "lang": "en",
+   "path": "en/practice/lab/rag/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Local evidence retrieval · Jago Prompt",
+   "controls": 6
+  },
+  {
+   "page": "lab:media",
+   "lang": "en",
+   "path": "en/practice/lab/media/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Design a scene · Jago Prompt",
+   "controls": 8
+  },
+  {
+   "page": "lab:audit",
+   "lang": "en",
+   "path": "en/practice/lab/audit/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Audit a prompt · Jago Prompt",
+   "controls": 6
+  },
+  {
+   "page": "lab:capstone",
+   "lang": "en",
+   "path": "en/practice/lab/capstone/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Eight-step capstone · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "builder",
+   "lang": "en",
+   "path": "en/practice/builder/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Prompt Builder · Jago Prompt",
+   "controls": 63
+  },
+  {
+   "page": "page:2",
+   "lang": "en",
+   "path": "en/prompts/page/2/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Library · Jago Prompt",
+   "controls": 62
+  },
+  {
+   "page": "studio",
+   "lang": "en",
+   "path": "en/studio/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Creative Studio · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "academy",
+   "lang": "en",
+   "path": "en/academy/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Prompt Academy · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "prolabs",
+   "lang": "en",
+   "path": "en/prolabs/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Professional Labs · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "collection",
+   "lang": "en",
+   "path": "en/collection/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Practice collection · Jago Prompt",
+   "controls": 74
+  },
+  {
+   "page": "compare",
+   "lang": "en",
+   "path": "en/compare/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Before and after · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "methods",
+   "lang": "en",
+   "path": "en/methods/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Method atlas · Jago Prompt",
+   "controls": 121
+  },
+  {
+   "page": "web",
+   "lang": "en",
+   "path": "en/studio/web/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Websites & apps · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "image",
+   "lang": "en",
+   "path": "en/studio/image/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Professional images · Jago Prompt",
+   "controls": 435
+  },
+  {
+   "page": "video",
+   "lang": "en",
+   "path": "en/studio/video/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Video & animation · Jago Prompt",
+   "controls": 91
+  },
+  {
+   "page": "write",
+   "lang": "en",
+   "path": "en/studio/write/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Writing & documents · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "ads",
+   "lang": "en",
+   "path": "en/studio/ads/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Marketing & ads · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "edu",
+   "lang": "en",
+   "path": "en/studio/edu/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Education · Jago Prompt",
+   "controls": 2
+  },
+  {
+   "page": "audio",
+   "lang": "en",
+   "path": "en/studio/audio/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Audio direction · Jago Prompt",
+   "controls": 4
+  },
+  {
+   "page": "IMG001",
+   "lang": "en",
+   "path": "en/studio/image/img001/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Catalogue packshot · Jago Prompt",
+   "controls": 19
+  },
+  {
+   "page": "IMG002",
+   "lang": "en",
+   "path": "en/studio/image/img002/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Room for a headline · Jago Prompt",
+   "controls": 19
+  },
+  {
+   "page": "IMG003",
+   "lang": "en",
+   "path": "en/studio/image/img003/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Material detail · Jago Prompt",
+   "controls": 19
+  },
+  {
+   "page": "IMG133",
+   "lang": "en",
+   "path": "en/studio/image/img133/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Recolour the enamel · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "IMG134",
+   "lang": "en",
+   "path": "en/studio/image/img134/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Redirect the light · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "VC01",
+   "lang": "en",
+   "path": "en/studio/web/vc01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Responsive landing page · Jago Prompt",
+   "controls": 23
+  },
+  {
+   "page": "VC02",
+   "lang": "en",
+   "path": "en/studio/web/vc02/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "MCQ quiz · Jago Prompt",
+   "controls": 24
+  },
+  {
+   "page": "VC03",
+   "lang": "en",
+   "path": "en/studio/web/vc03/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Flashcard app · Jago Prompt",
+   "controls": 23
+  },
+  {
+   "page": "VC04",
+   "lang": "en",
+   "path": "en/studio/web/vc04/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Study planner · Jago Prompt",
+   "controls": 25
+  },
+  {
+   "page": "VC05",
+   "lang": "en",
+   "path": "en/studio/web/vc05/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Portfolio site · Jago Prompt",
+   "controls": 21
+  },
+  {
+   "page": "VC06",
+   "lang": "en",
+   "path": "en/studio/web/vc06/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Product catalog · Jago Prompt",
+   "controls": 25
+  },
+  {
+   "page": "VC07",
+   "lang": "en",
+   "path": "en/studio/web/vc07/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Cart simulator · Jago Prompt",
+   "controls": 35
+  },
+  {
+   "page": "VC08",
+   "lang": "en",
+   "path": "en/studio/web/vc08/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Budget calculator · Jago Prompt",
+   "controls": 25
+  },
+  {
+   "page": "VC09",
+   "lang": "en",
+   "path": "en/studio/web/vc09/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Data dashboard · Jago Prompt",
+   "controls": 21
+  },
+  {
+   "page": "VC10",
+   "lang": "en",
+   "path": "en/studio/web/vc10/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Markdown editor · Jago Prompt",
+   "controls": 23
+  },
+  {
+   "page": "VC11",
+   "lang": "en",
+   "path": "en/studio/web/vc11/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Image brief builder · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "VC12",
+   "lang": "en",
+   "path": "en/studio/web/vc12/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Storyboard planner · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "VC13",
+   "lang": "en",
+   "path": "en/studio/web/vc13/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Form builder · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "VC14",
+   "lang": "en",
+   "path": "en/studio/web/vc14/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Booking prototype · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "VC15",
+   "lang": "en",
+   "path": "en/studio/web/vc15/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Kanban board · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "VC16",
+   "lang": "en",
+   "path": "en/studio/web/vc16/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Local search library · Jago Prompt",
+   "controls": 13
+  },
+  {
+   "page": "VC17",
+   "lang": "en",
+   "path": "en/studio/web/vc17/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Offline reading tracker · Jago Prompt",
+   "controls": 13
+  },
+  {
+   "page": "VC18",
+   "lang": "en",
+   "path": "en/studio/web/vc18/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Document template generator · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "VC19",
+   "lang": "en",
+   "path": "en/studio/web/vc19/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Accessible component library · Jago Prompt",
+   "controls": 14
+  },
+  {
+   "page": "VC20",
+   "lang": "en",
+   "path": "en/studio/web/vc20/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Release QA dashboard · Jago Prompt",
+   "controls": 13
+  },
+  {
+   "page": "PA01",
+   "lang": "en",
+   "path": "en/academy/pa01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Goals, audience and definition of done · Jago Prompt",
+   "controls": 36
+  },
+  {
+   "page": "PA02",
+   "lang": "en",
+   "path": "en/academy/pa02/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Instruction structure and constraints · Jago Prompt",
+   "controls": 36
+  },
+  {
+   "page": "PA03",
+   "lang": "en",
+   "path": "en/academy/pa03/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Expert roles and scope · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA04",
+   "lang": "en",
+   "path": "en/academy/pa04/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Separate data from instructions · Jago Prompt",
+   "controls": 36
+  },
+  {
+   "page": "PA05",
+   "lang": "en",
+   "path": "en/academy/pa05/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Structured outputs and formats · Jago Prompt",
+   "controls": 40
+  },
+  {
+   "page": "PA06",
+   "lang": "en",
+   "path": "en/academy/pa06/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Zero-shot and few-shot · Jago Prompt",
+   "controls": 40
+  },
+  {
+   "page": "PA07",
+   "lang": "en",
+   "path": "en/academy/pa07/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Context, references and evidence · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA08",
+   "lang": "en",
+   "path": "en/academy/pa08/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Task decomposition and verification · Jago Prompt",
+   "controls": 40
+  },
+  {
+   "page": "PA09",
+   "lang": "en",
+   "path": "en/academy/pa09/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Hallucination, uncertainty and sources · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA10",
+   "lang": "en",
+   "path": "en/academy/pa10/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Metaprompts and targeted revision · Jago Prompt",
+   "controls": 42
+  },
+  {
+   "page": "PA11",
+   "lang": "en",
+   "path": "en/academy/pa11/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Prompt chaining and handoffs · Jago Prompt",
+   "controls": 42
+  },
+  {
+   "page": "PA12",
+   "lang": "en",
+   "path": "en/academy/pa12/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Tool use and action permissions · Jago Prompt",
+   "controls": 42
+  },
+  {
+   "page": "PA13",
+   "lang": "en",
+   "path": "en/academy/pa13/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Retrieval, RAG and context engineering · Jago Prompt",
+   "controls": 40
+  },
+  {
+   "page": "PA14",
+   "lang": "en",
+   "path": "en/academy/pa14/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Agent Skills and reusable procedures · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA15",
+   "lang": "en",
+   "path": "en/academy/pa15/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Prompt auditing and controlled experiments · Jago Prompt",
+   "controls": 44
+  },
+  {
+   "page": "PA16",
+   "lang": "en",
+   "path": "en/academy/pa16/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Vibe coding: needs to PRD · Jago Prompt",
+   "controls": 36
+  },
+  {
+   "page": "PA17",
+   "lang": "en",
+   "path": "en/academy/pa17/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Architecture, data and state · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA18",
+   "lang": "en",
+   "path": "en/academy/pa18/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Professional UI/UX direction · Jago Prompt",
+   "controls": 36
+  },
+  {
+   "page": "PA19",
+   "lang": "en",
+   "path": "en/academy/pa19/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Agent execution and controlled diffs · Jago Prompt",
+   "controls": 36
+  },
+  {
+   "page": "PA20",
+   "lang": "en",
+   "path": "en/academy/pa20/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Debugging, security and testing · Jago Prompt",
+   "controls": 48
+  },
+  {
+   "page": "PA21",
+   "lang": "en",
+   "path": "en/academy/pa21/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Deployment and GO/HOLD release · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA22",
+   "lang": "en",
+   "path": "en/academy/pa22/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Subject, composition and hierarchy · Jago Prompt",
+   "controls": 52
+  },
+  {
+   "page": "PA23",
+   "lang": "en",
+   "path": "en/academy/pa23/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Light, color and material · Jago Prompt",
+   "controls": 55
+  },
+  {
+   "page": "PA24",
+   "lang": "en",
+   "path": "en/academy/pa24/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Camera, lens and perspective · Jago Prompt",
+   "controls": 50
+  },
+  {
+   "page": "PA25",
+   "lang": "en",
+   "path": "en/academy/pa25/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Brand identity and typography · Jago Prompt",
+   "controls": 62
+  },
+  {
+   "page": "PA26",
+   "lang": "en",
+   "path": "en/academy/pa26/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Product, ads and e-commerce · Jago Prompt",
+   "controls": 51
+  },
+  {
+   "page": "PA27",
+   "lang": "en",
+   "path": "en/academy/pa27/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Interior and architectural direction · Jago Prompt",
+   "controls": 67
+  },
+  {
+   "page": "PA28",
+   "lang": "en",
+   "path": "en/academy/pa28/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Character consistency and editing · Jago Prompt",
+   "controls": 68
+  },
+  {
+   "page": "PA29",
+   "lang": "en",
+   "path": "en/academy/pa29/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Diagrams, education and infographics · Jago Prompt",
+   "controls": 59
+  },
+  {
+   "page": "PA30",
+   "lang": "en",
+   "path": "en/academy/pa30/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Story, shots and storyboard · Jago Prompt",
+   "controls": 51
+  },
+  {
+   "page": "PA31",
+   "lang": "en",
+   "path": "en/academy/pa31/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Camera movement and blocking · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA32",
+   "lang": "en",
+   "path": "en/academy/pa32/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Text-to-video and image-to-video · Jago Prompt",
+   "controls": 37
+  },
+  {
+   "page": "PA33",
+   "lang": "en",
+   "path": "en/academy/pa33/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Continuity and temporal consistency · Jago Prompt",
+   "controls": 39
+  },
+  {
+   "page": "PA34",
+   "lang": "en",
+   "path": "en/academy/pa34/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Ads, tutorials and screen recording · Jago Prompt",
+   "controls": 38
+  },
+  {
+   "page": "PA35",
+   "lang": "en",
+   "path": "en/academy/pa35/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Video evaluation and optimization · Jago Prompt",
+   "controls": 42
+  },
+  {
+   "page": "PA36",
+   "lang": "en",
+   "path": "en/academy/pa36/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Voice direction and narration · Jago Prompt",
+   "controls": 39
+  },
+  {
+   "page": "PA37",
+   "lang": "en",
+   "path": "en/academy/pa37/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Music, ambience and mixing · Jago Prompt",
+   "controls": 42
+  },
+  {
+   "page": "PA38",
+   "lang": "en",
+   "path": "en/academy/pa38/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Subtitles and final editing · Jago Prompt",
+   "controls": 42
+  },
+  {
+   "page": "PA39",
+   "lang": "en",
+   "path": "en/academy/pa39/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Multi-agent production and supervision · Jago Prompt",
+   "controls": 39
+  },
+  {
+   "page": "PA40",
+   "lang": "en",
+   "path": "en/academy/pa40/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Portfolio capstone and audit · Jago Prompt",
+   "controls": 40
+  },
+  {
+   "page": "LABP01",
+   "lang": "en",
+   "path": "en/prolabs/labp01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Goal and constraints · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "LABP02",
+   "lang": "en",
+   "path": "en/prolabs/labp02/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Data vs instructions · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "LABP03",
+   "lang": "en",
+   "path": "en/prolabs/labp03/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Structured output · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "LABP04",
+   "lang": "en",
+   "path": "en/prolabs/labp04/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Few-shot comparison · Jago Prompt",
+   "controls": 20
+  },
+  {
+   "page": "LABP05",
+   "lang": "en",
+   "path": "en/prolabs/labp05/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Evidence and uncertainty · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "LABP06",
+   "lang": "en",
+   "path": "en/prolabs/labp06/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Chaining contracts · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "LABP07",
+   "lang": "en",
+   "path": "en/prolabs/labp07/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Tool permissions · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "LABP08",
+   "lang": "en",
+   "path": "en/prolabs/labp08/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Context retrieval · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "LABP09",
+   "lang": "en",
+   "path": "en/prolabs/labp09/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Skill package builder · Jago Prompt",
+   "controls": 19
+  },
+  {
+   "page": "LABP10",
+   "lang": "en",
+   "path": "en/prolabs/labp10/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Prompt critic and revision · Jago Prompt",
+   "controls": 21
+  },
+  {
+   "page": "LABP11",
+   "lang": "en",
+   "path": "en/prolabs/labp11/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "PRD to acceptance tests · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "LABP12",
+   "lang": "en",
+   "path": "en/prolabs/labp12/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "UI state and responsive QA · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "LABP13",
+   "lang": "en",
+   "path": "en/prolabs/labp13/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Vibe coding audit · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "LABP14",
+   "lang": "en",
+   "path": "en/prolabs/labp14/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Image composition · Jago Prompt",
+   "controls": 17
+  },
+  {
+   "page": "LABP15",
+   "lang": "en",
+   "path": "en/prolabs/labp15/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Lighting and material · Jago Prompt",
+   "controls": 17
+  },
+  {
+   "page": "LABP16",
+   "lang": "en",
+   "path": "en/prolabs/labp16/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Image edit and continuity · Jago Prompt",
+   "controls": 17
+  },
+  {
+   "page": "LABP17",
+   "lang": "en",
+   "path": "en/prolabs/labp17/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Shot and camera grammar · Jago Prompt",
+   "controls": 20
+  },
+  {
+   "page": "LABP18",
+   "lang": "en",
+   "path": "en/prolabs/labp18/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Video temporal QC · Jago Prompt",
+   "controls": 21
+  },
+  {
+   "page": "LABP19",
+   "lang": "en",
+   "path": "en/prolabs/labp19/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Audio and subtitles · Jago Prompt",
+   "controls": 21
+  },
+  {
+   "page": "LABP20",
+   "lang": "en",
+   "path": "en/prolabs/labp20/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Production release board · Jago Prompt",
+   "controls": 19
+  },
+  {
+   "page": "gallery",
+   "lang": "en",
+   "path": "en/studio/gallery/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Image gallery · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "experiments",
+   "lang": "en",
+   "path": "en/studio/experiments/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Image trials · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "cinema",
+   "lang": "en",
+   "path": "en/studio/cinema/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Screening room · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "credits",
+   "lang": "en",
+   "path": "en/studio/credits/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Credits and style · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "shotguide",
+   "lang": "en",
+   "path": "en/studio/direction/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Directing techniques · Jago Prompt",
+   "controls": 21
+  },
+  {
+   "page": "S002",
+   "lang": "en",
+   "path": "en/studio/gallery/s002/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Porcelain frog · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "D01",
+   "lang": "en",
+   "path": "en/studio/experiments/d01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Courtyard reflections · Jago Prompt",
+   "controls": 13
+  },
+  {
+   "page": "V01",
+   "lang": "en",
+   "path": "en/studio/cinema/v01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Roast duck and chopstick direction · Jago Prompt",
+   "controls": 16
+  },
+  {
+   "page": "G30",
+   "lang": "en",
+   "path": "en/studio/credits/g30/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Floating city island · Jago Prompt",
+   "controls": 10
+  },
+  {
+   "page": "MC",
+   "lang": "en",
+   "path": "en/vibe-coding/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "PROFESSIONAL VIBE CODING — FROM IDEA TO PRODUCTION · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "MC01",
+   "lang": "en",
+   "path": "en/vibe-coding/01/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "What professional vibe coding aims to achieve · Vibe Coding · Jago Prompt",
+   "controls": 14
+  },
+  {
+   "page": "MC02",
+   "lang": "en",
+   "path": "en/vibe-coding/02/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "People, advisers, executing agents and auditors · Vibe Coding · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "MC03",
+   "lang": "en",
+   "path": "en/vibe-coding/03/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Maturity from idea to production · Vibe Coding · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "MC04",
+   "lang": "en",
+   "path": "en/vibe-coding/04/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Sixteen standards for professional software · Vibe Coding · Jago Prompt",
+   "controls": 29
+  },
+  {
+   "page": "MC05",
+   "lang": "en",
+   "path": "en/vibe-coding/05/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "SOLID principles, simplicity and architectural judgement · Vibe Coding · Jago Prompt",
+   "controls": 12
+  },
+  {
+   "page": "MC06",
+   "lang": "en",
+   "path": "en/vibe-coding/06/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Designing for ease of use and responsible access · Vibe Coding · Jago Prompt",
+   "controls": 11
+  },
+  {
+   "page": "MC07",
+   "lang": "en",
+   "path": "en/vibe-coding/07/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Operating capacity, recovery and cost · Vibe Coding · Jago Prompt",
+   "controls": 12
+  },
+  {
+   "page": "MC08",
+   "lang": "en",
+   "path": "en/vibe-coding/08/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "The Mursofi Canon — eight steps for vibe coding · Vibe Coding · Jago Prompt",
+   "controls": 22
+  },
+  {
+   "page": "MC09",
+   "lang": "en",
+   "path": "en/vibe-coding/09/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Connecting eight steps to sixteen standards · Vibe Coding · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "MC10",
+   "lang": "en",
+   "path": "en/vibe-coding/10/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "50 Production Readiness Gates · Vibe Coding · Jago Prompt",
+   "controls": 169
+  },
+  {
+   "page": "MC11",
+   "lang": "en",
+   "path": "en/vibe-coding/11/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "From requirements to evidence · Vibe Coding · Jago Prompt",
+   "controls": 15
+  },
+  {
+   "page": "MC12",
+   "lang": "en",
+   "path": "en/vibe-coding/12/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Test cycles, status, defects and GO/HOLD · Vibe Coding · Jago Prompt",
+   "controls": 18
+  },
+  {
+   "page": "MC13",
+   "lang": "en",
+   "path": "en/vibe-coding/13/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Dynanca — a small repair to a question-bank SaaS · Vibe Coding · Jago Prompt",
+   "controls": 14
+  },
+  {
+   "page": "MC14",
+   "lang": "en",
+   "path": "en/vibe-coding/14/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Simulating a release audit · Vibe Coding · Jago Prompt",
+   "controls": 13
+  },
+  {
+   "page": "MC15",
+   "lang": "en",
+   "path": "en/vibe-coding/15/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Working document templates · Vibe Coding · Jago Prompt",
+   "controls": 24
+  },
+  {
+   "page": "MC16",
+   "lang": "en",
+   "path": "en/vibe-coding/16/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Professional prompts ready to use · Vibe Coding · Jago Prompt",
+   "controls": 25
+  },
+  {
+   "page": "MC17",
+   "lang": "en",
+   "path": "en/vibe-coding/17/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Professional habits · Vibe Coding · Jago Prompt",
+   "controls": 7
+  },
+  {
+   "page": "MC18",
+   "lang": "en",
+   "path": "en/vibe-coding/18/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Integrated practice project · Vibe Coding · Jago Prompt",
+   "controls": 22
+  },
+  {
+   "page": "MC19",
+   "lang": "en",
+   "path": "en/vibe-coding/19/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Knowledge check and answer key · Vibe Coding · Jago Prompt",
+   "controls": 50
+  },
+  {
+   "page": "MC20",
+   "lang": "en",
+   "path": "en/vibe-coding/20/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     390,
+     390
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Glossary and references · Vibe Coding · Jago Prompt",
+   "controls": 12
+  },
+  {
+   "page": "SX",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/index.html",
+   "expected": 0,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "AI Systems Engineering · Jago Prompt",
+   "controls": 6
+  },
+  {
+   "page": "SX-start",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/start/index.html",
+   "expected": 33,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Professional Vibe Coding and AI Systems Engineering · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-systems",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/systems/index.html",
+   "expected": 136,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "I · Human expertise and AI systems · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-canon",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/canon/index.html",
+   "expected": 28,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "II · Mursofi working practices · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-instructions",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/instructions/index.html",
+   "expected": 27,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "D02 · Improving instructions while preserving intent · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-knowledge",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/knowledge/index.html",
+   "expected": 26,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "D03 · Enriching and consolidating knowledge · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-context",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/context/index.html",
+   "expected": 42,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Why can more context make decisions worse? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-milestones",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/milestones/index.html",
+   "expected": 50,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Modular specification and milestone-based execution · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-revisions",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/revisions/index.html",
+   "expected": 30,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "D04 · Revision conflicts and change control · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-cases",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/cases/index.html",
+   "expected": 9,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "III · Skills and applied cases · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M01",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m01/index.html",
+   "expected": 18,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M01 · Who decides whether an answer is correct? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M02",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m02/index.html",
+   "expected": 23,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M02 · From a teacher's rules to a testable procedure · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M03",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m03/index.html",
+   "expected": 14,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M03 · When does a feature create value? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M24",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m24/index.html",
+   "expected": 8,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M24 · Eight steps for one small decision · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M26",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m26/index.html",
+   "expected": 8,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M26 · From chat to a reusable article · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M04",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m04/index.html",
+   "expected": 15,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M04 · Why does Save seem to work? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M07",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m07/index.html",
+   "expected": 17,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M07 · Turning requests into unambiguous instructions · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M06",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m06/index.html",
+   "expected": 23,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M06 · The apparently incomplete catalogue · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M25",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m25/index.html",
+   "expected": 8,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M25 · How do we test a revised instruction? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M09",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m09/index.html",
+   "expected": 20,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M09 · Five independently testable requirements · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M19",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m19/index.html",
+   "expected": 14,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M19 · Traceable versions · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M08",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m08/index.html",
+   "expected": 27,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M08 · Correct document, wrong decision · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M10",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m10/index.html",
+   "expected": 32,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M10 · Combining fixed procedures and agent decisions · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M11",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m11/index.html",
+   "expected": 26,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M11 · One executor or a team of agents? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M05",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m05/index.html",
+   "expected": 18,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M05 · Design decisions you can revisit · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M12",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m12/index.html",
+   "expected": 11,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M12 · When search leaves a blank screen · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M13",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m13/index.html",
+   "expected": 17,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M13 · Why can pressing twice create two records? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M14",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m14/index.html",
+   "expected": 14,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M14 · Why do counts change after joining data? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M15",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m15/index.html",
+   "expected": 26,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M15 · Identity, permissions and minimum evidence · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M16",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m16/index.html",
+   "expected": 24,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M16 · Tests that pass for the wrong reason · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M17",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m17/index.html",
+   "expected": 17,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M17 · Finding the first divergence · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M18",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m18/index.html",
+   "expected": 20,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M18 · An audit that can overturn its own claims · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M27",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m27/index.html",
+   "expected": 8,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M27 · Revision conflicts in a decision table · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M20",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m20/index.html",
+   "expected": 24,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M20 · Why does one candidate give different results? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M21",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m21/index.html",
+   "expected": 23,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M21 · Reliability and cost per outcome · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M28",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m28/index.html",
+   "expected": 8,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M28 · Gates that determine the decision · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M22",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m22/index.html",
+   "expected": 12,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M22 · Automation that knows when to stop · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M23",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m23/index.html",
+   "expected": 11,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M23 · Who benefits and who pays? · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-M29",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/m29/index.html",
+   "expected": 8,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "M29 · Combining expertise, decisions and evidence · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-design",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/design/index.html",
+   "expected": 41,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "IV · Design, change and operations · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-audit",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/audit/index.html",
+   "expected": 46,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "V · Evidence-based testing and auditing · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-quality",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/quality/index.html",
+   "expected": 34,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "VI · Production readiness and 50 gates · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-G",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/g/index.html",
+   "expected": 65,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Jago Prompt register of 50 gates · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-domains",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/domains/index.html",
+   "expected": 43,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "VII · Cross-domain applications · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-examples",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/examples/index.html",
+   "expected": 21,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Worked examples and limits of inference · Jago Prompt",
+   "controls": 6
+  },
+  {
+   "page": "SX-seminars",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/seminars/index.html",
+   "expected": 15,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Three case seminars with discussion · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-project",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/project/index.html",
+   "expected": 9,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Final practicum independent of any specific tool · Jago Prompt",
+   "controls": 5
+  },
+  {
+   "page": "SX-index",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/index/index.html",
+   "expected": 88,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "VIII · Index, glossary and references · Jago Prompt",
+   "controls": 4
+  },
+  {
+   "page": "SX-terms",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/terms/index.html",
+   "expected": 61,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Glossary for reading technical reports · Jago Prompt",
+   "controls": 4
+  },
+  {
+   "page": "SX-sources",
+   "lang": "en",
+   "path": "en/vibe-coding/systems/sources/index.html",
+   "expected": 55,
+   "sizes": [
+    [
+     320,
+     320
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     768,
+     768
+    ],
+    [
+     1024,
+     1024
+    ],
+    [
+     1440,
+     1440
+    ]
+   ],
+   "missing": [],
+   "checks": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "broken": [],
+   "title": "Sources and limits of use · Jago Prompt",
+   "controls": 4
+  }
+ ],
+ "findings": [
+  [
+   "case",
+   "id",
+   {
+    "missing": [],
+    "checks": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "broken": [
+     ""
+    ],
+    "title": "Studi kasus · Jago Prompt",
+    "controls": 15
+   }
+  ],
+  [
+   "case",
+   "en",
+   {
+    "missing": [],
+    "checks": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "broken": [
+     ""
+    ],
+    "title": "Case studies · Jago Prompt",
+    "controls": 15
+   }
+  ]
+ ],
+ "errors": []
+}

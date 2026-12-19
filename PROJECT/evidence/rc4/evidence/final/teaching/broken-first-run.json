@@ -1,0 +1,36 @@
+{
+ "initial": "c6c4150be1eb329bb8ea79dce0fe21d023714d35c21a1dd997034a22c226b6c0",
+ "errors": {
+  "links": [
+   [
+    "academy/pa36/index.html",
+    "soundvoice.wav"
+   ],
+   [
+    "academy/pa36/index.html",
+    "soundvoice.id.vtt"
+   ],
+   [
+    "academy/pa36/index.html",
+    "soundvoice.en.vtt"
+   ],
+   [
+    "academy/pa37/index.html",
+    "soundmix-a.wav"
+   ],
+   [
+    "academy/pa37/index.html",
+    "soundmix-b.wav"
+   ],
+   [
+    "academy/pa37/index.html",
+    "soundmix.id.vtt"
+   ],
+   [
+    "academy/pa37/index.html",
+    "soundmix.en.vtt"
+   ]
+  ]
+ },
+ "fix": "Append the directory separator after normalisation of the sound path. Rerun links, audio and browser checks."
+}

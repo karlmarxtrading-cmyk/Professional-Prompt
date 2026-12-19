@@ -1,0 +1,34 @@
+{
+ "website_sha256": "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b",
+ "utc": "2026-12-13T19:05:36.091597+00:00",
+ "root": "website/",
+ "canonical_pages": 1730,
+ "relative_placements": 77142,
+ "broken": [],
+ "mime": {
+  "image/png": 4,
+  "font/woff2": 5,
+  "image/webp": 792,
+  "text/vtt": 8,
+  "video/mp4": 90,
+  "audio/wav": 3
+ },
+ "files": 3136,
+ "max_bytes": 6551222,
+ "header_rules": {
+  "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+  "X-Content-Type-Options": "nosniff",
+  "Referrer-Policy": "no-referrer",
+  "X-Frame-Options": "DENY",
+  "X-Robots-Tag": "noindex, follow",
+  "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; frame-src 'none'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+  "Cache-Control": "public, max-age=0, must-revalidate"
+ },
+ "blocked_private_probes": 7,
+ "root_switch": [
+  "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b",
+  "2a8f15395225c01de91aa03a5221a50818c0b69c05e7407c38377610d8b6ac05",
+  "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b"
+ ],
+ "scope": "Local compatibility harness, all HTML read over loopback through a redirect. No Cloudflare, DNS, TLS, cache, CDN, public endpoint or account verification."
+}

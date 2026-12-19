@@ -1,0 +1,43 @@
+{
+  "original_text_changes": [],
+  "source_language_corrections": [
+    {
+      "id": "GM038",
+      "source_field": "prompt_original_en",
+      "supplied_label": "en",
+      "verified_language": "hi",
+      "action": "Original bytes and SHA-256 retained. Both Indonesian and English are editorial translations."
+    },
+    {
+      "id": "GM039",
+      "source_field": "prompt_original_en",
+      "supplied_label": "en",
+      "verified_language": "ko",
+      "action": "Original bytes and SHA-256 retained. Both Indonesian and English are editorial translations."
+    }
+  ],
+  "rendering_and_editorial_notes": [
+    {
+      "scope": "Source mathematical notation",
+      "action": "Removed duplicate presentation spans and retained semantic MathML. Executable code and original prompts remain verbatim."
+    },
+    {
+      "scope": "Prior claims, dates and product-plan language",
+      "action": "Retained the source edition; historical descriptions are identified in About. No paid service is needed for this site."
+    },
+    {
+      "scope": "Typed examples and source references",
+      "action": "Guide renderings and class exercises are labelled separately. Eight source input images remain inputs. Four documented outputs remain withheld."
+    },
+    {
+      "scope": "GM099, config/image_prompt_templates.json $[18]",
+      "source": "This historical prompt requests ethnicity inference from a portrait and ends with an ellipsis in the actual archive.",
+      "action": "Preserved original SHA and full archival translations in src/data/records.json. The site serves a separately credited class adaptation based on voluntary design choices. No missing continuation was invented.",
+      "basis": "Content migration brief requests exclusion of privacy-invasive directions; non-deployable archive retains the exact source."
+    },
+    {
+      "scope": "Curriculum translations",
+      "action": "Corrected the worked probability, F1, average and regression explanations against the Indonesian source; original equations and source text remain intact."
+    }
+  ]
+}

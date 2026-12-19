@@ -1,0 +1,25 @@
+{
+ "website_sha256": "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b",
+ "utc": "2026-12-13T19:13:30.211929+00:00",
+ "previous_open": 168,
+ "matched_since_rc3": 27,
+ "current": {
+  "IMG": {
+   "MATCH_LOCAL": 122,
+   "OPEN": 74,
+   "PARTIAL": 4
+  },
+  "VID": {
+   "OPEN": 32,
+   "MATCH_LOCAL": 16,
+   "PARTIAL": 2
+  },
+  "CMP": {
+   "MATCH_LOCAL": 21,
+   "OPEN": 29
+  }
+ },
+ "remaining": 141,
+ "all_orders": 300,
+ "scope": "One fixed CSV brief per ID. Draft subjects in direction files remain examples. Not a claim that archived outputs followed custom production prompts. Partial exercises, added controls and posters excluded."
+}

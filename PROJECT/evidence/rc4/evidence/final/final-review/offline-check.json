@@ -1,0 +1,298 @@
+{
+ "utc": "2026-12-13T19:08:14.397421+00:00",
+ "website_sha256": "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b",
+ "originals": [
+  {
+   "key": "IMG005",
+   "original": "cf87d85485f49471e8ee79e85697b9fde757c7c87bed7f4fe826b606cd5d82d9",
+   "derivative": "c2bbd07899e6b27d8befeda587ad4f463d2d9e2186821de5bb80ff2b2ba9081f",
+   "hash_d64": "0100101101001001010110011101111111001111100111100111001000100010",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG021",
+   "original": "e6c1b4710570290aa87f676d84b1025fda396f4cba1c2e16d5f72bbe47a8f4b3",
+   "derivative": "ef4d283376da7c63c8f72115b1ff5d66fd33cbc285aa4a7fc11d7ef3e94034f1",
+   "hash_d64": "1010011000001101100011101111000010110110101100101100001001100011",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG024",
+   "original": "1a2100d19e01bbaa711b0591344c5cc923838bcb00b7ae52a7f689ecbb47b8d6",
+   "derivative": "29c167bc4928673df34d0106edde0115529b255c606345402a37d34baa062c80",
+   "hash_d64": "0000000000000000010101100100101001101010111001100110011011000110",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG025",
+   "original": "c319ba4b04c9030c79c6c5f8eef228d1e260293409f7b95a02cd8d21c8a514f2",
+   "derivative": "cb6133b078e566b93ec3d78a494e6e9667f53241c9b69905943fbed166ead7a3",
+   "hash_d64": "0111100001101000111010001101100111000010101011001000110010001100",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG027",
+   "original": "e5a3cc1d4afcba2a389d45eba1b28fecfd029a4192b74482b6d403d2d5f5ca36",
+   "derivative": "8bfd664f6e4410a62332dfac4d7b537d8e6e035771767844978a1f3b32704cc8",
+   "hash_d64": "1000111000101110010101100010001100110111001111100010111100000100",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG045",
+   "original": "545654f8efb5fd72bbbb450b5693844ea7ab36bb902615751d14e2d95c0c84af",
+   "derivative": "66b801c95f95ae8be7a6c58ed0b16514bcc501a90765e79fb5d87e4954fa9158",
+   "hash_d64": "0110000100110101000101110010011000101110010010111100101011100110",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG056",
+   "original": "0e8c6a6a43940162c219824162a8ae84fd85e9e1854aab4b1af09085b96c31d2",
+   "derivative": "9af23b4130c9e345173d0f77ea9f41eb1582d9f610d36e8c89f4e684dd3c2202",
+   "hash_d64": "0001110101101100101111010011011101000111010110010110010100001101",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG059",
+   "original": "4db811a2979b945bd97dd4dada0064540923e984a0dd7cae908c277e45d5d17b",
+   "derivative": "7a828a852ce0914d475666ffdcdbbcb56e920cfec556214e10c9cf51474851d0",
+   "hash_d64": "1101000001101001011110000111010111110100111001001010100101100110",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG061",
+   "original": "5346788e633e0e2d7089eaaf253425c490b7927c04067d59bb651a8925d0f038",
+   "derivative": "b556c01cb46898caa912143c48b8df28cb71b60c07ffa2e20fc3754e87d4d7d3",
+   "hash_d64": "1010101000001101100011101100110010011110110011000110100001110001",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG063",
+   "original": "09e4f5491c1afd94ca11e660edb93f3abfe9497b4e85a808d46bddb7d6fc6375",
+   "derivative": "27fee2905b2511ed84a9759d2b6dca0fcd8f4073b00d692a29b733e295237a8b",
+   "hash_d64": "0111111011110111111011011101010101101110100111001001010010001100",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG072",
+   "original": "e731ba294ea696e5e4ae3b9eb428d4eab1d987e576f4fa1552902de262137c58",
+   "derivative": "5cf9d229e6535564a4420eea108d894cf34102389f5128ecc3faf2fad8d28538",
+   "hash_d64": "1011011010110110101101011011001110100011100010101000011110100001",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG078",
+   "original": "5be292826e304d4071830c916e3d3fdc15dd10b071fc42410183fd1ec99a52aa",
+   "derivative": "ad346a06ff21108630a18260d6bf44f8640bb0b4af22f3ac98d4deeaa0c06629",
+   "hash_d64": "0010011101000011000000110010001100100111100011111110011100011111",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG081",
+   "original": "9872491bd66b0389082dec6cad8f07f0b67d8ec08b977120d67b35662938d144",
+   "derivative": "3b32ac5a4d14777272a6d4ef29fd7739f2d6a667623a0f314b7a4ee512aa86c9",
+   "hash_d64": "0011001101001101011010010111010101111101011110010011000101111001",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG082",
+   "original": "7a13ac04390987b6dfd146d908ec67510e60a1e3ce6baf0de977f8b5b094d831",
+   "derivative": "d5d52190dbd3b7f68c77b46278516c97589a6cb52858003bc4f1e176ce151404",
+   "hash_d64": "0001001100010011000111000000110100001101000111010001111100001111",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG085",
+   "original": "ca5f3355b141db97d7248a6432979b517ab857efc7b853496d1b66341315112d",
+   "derivative": "6918ea1ecfa8f29912c1c2a7a6ce05eafb1350ba0ce09420763fb72b822af51e",
+   "hash_d64": "0001001101100000011000000110010000110100001101000010000101100001",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG086",
+   "original": "65ecf1214e071a59406415c39591c52e0e29d00ecc1a8947d8a93cbef43a794c",
+   "derivative": "01fa5ba4081d55b419f4c695ff1c5bfb0306a22a928d9822cde28a9da271dff9",
+   "hash_d64": "1011110000111110001111000011011100001110001011100011101000110101",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG087",
+   "original": "71ef39d30510c2ba1285eee48097346aa26860276f37151f6b61c197b2d07551",
+   "derivative": "6a2883584dfa68edee680a905fd8da5e9aff364bde9a794fc0e46cad2ed7ecf8",
+   "hash_d64": "1111011010110110100101101101011010010110000101100000011000000110",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG088",
+   "original": "894b1a1673b1fdac4cf43e30fcecfd56599fc306cb962e7e03d19c42e077f7d0",
+   "derivative": "163d69664be299f50a1a559cccdbc1da8de588f9d69214d29ea10f41c6081e13",
+   "hash_d64": "0110100010100100101001000010001000100001010010010101100001010000",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG089",
+   "original": "3b61aabecae9d308c15059e3a0694bd1d292de9c976b653c529f43f6db63922a",
+   "derivative": "7db61ecbcc148788a153e9bf2e583d0d1df9a711b2be0404cfba8a6228c42be8",
+   "hash_d64": "1000011011101101001010010010100100111001111100001100100011100000",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG091",
+   "original": "9497455e96045b4eb9520248978aac4dd92bb59283746b9273ff89ab3899c27f",
+   "derivative": "c7925d6f96d1fac4b537aa3bb1a64e4ae5665b4d91b560121b7c3520a109ba89",
+   "hash_d64": "1000001110000110100000100000101100011101100111011110101101110000",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG096",
+   "original": "4d294ccaaed5bcb8abfcdeff8d430385b2b2aba092a18c93d682a33e42ea0092",
+   "derivative": "9a3261e25ddd56e7051f7e056ac8a616b696a8b538e9402dcf1e89406577b62f",
+   "hash_d64": "1101110011011110101110100011011011001110000111110001111011111011",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG102",
+   "original": "dca23f76cc3808e4b90b78dbec83939b20b555bc2abb77318b2fabefdb09cf03",
+   "derivative": "8c5866cde4f3b1c45e5c0899e5732c983604fd0d7fd01346c7296a301a79ddbf",
+   "hash_d64": "0001011100110011001010110010100101101001011100111111001111100011",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG122",
+   "original": "9ec5fd07e61dd3d8d7c140433c83bef6ea59e2a0afcfc8bd6b0dab2606640d19",
+   "derivative": "e3b1c47f5be1f25ec1e375938b58da11a8bc030f5d57ddf8f1b0e188a79c171f",
+   "hash_d64": "0100111100010111100111001111110100001101101011000010001110100101",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG130",
+   "original": "edb76ce31e1ecb58fab3beb731f42ed885161b24fbd1f43acd08c2b5b82acd55",
+   "derivative": "02b5946c961884f580766a4d98c4566402f0230751674cbce6620d9c3e646205",
+   "hash_d64": "0110010011100110001101100111000010100100101001101110011001100111",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG150",
+   "original": "90c3a33f82627cbf27592b3a863dc6d3156092c148be015210d1cb8963b21e44",
+   "derivative": "d4b3163005c2e19d0fb74a84b0a46e5335a2acd342b5dede37d5748c772501c7",
+   "hash_d64": "1101000101010011100110110001110000011110101011010100110111001011",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG172",
+   "original": "6a5a588895b9de5654f4d5e2c6d6627228ab0fd04a74085588f56aa8085855da",
+   "derivative": "9f48a4006c3dd71c3fcc55c572b93a3c2a4373d793e2b142eb0e08d117af959a",
+   "hash_d64": "0110001101100001110000011110010111100110101001010111100111011111",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG173",
+   "original": "673ed739f4148585a4dd684776ad2fc1ff4d786c60467a8903bd965260a1170a",
+   "derivative": "68d735fc507adce9bed1948307e2fbfb944a97e871007eb897c29a6fc3f111e1",
+   "hash_d64": "0001011110001110111111001111110011111100111110001111100001111000",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG175",
+   "original": "174b5d2287709e6386a082f8dd5141fd97164fe14a373cb0cdfe87629fede2ef",
+   "derivative": "1e8ef57524f6e663437d87a1f50c72a7392aa47f893af7fd33f8d811e5b41a00",
+   "hash_d64": "0011000011100000110011001000111010001110110011001100110011110000",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG176",
+   "original": "973bef9c7393fe48b6f30ac7374922617e049045bc5d526b173838d01c57cccb",
+   "derivative": "a366eba3ea3e47c22ad962de5e5ab48865d0b4627ed3dfd66feffdf555337bed",
+   "hash_d64": "0001010010101011010100100110100111001010111000010000110100011010",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG184",
+   "original": "1e0e0b54064baea4229267e1dbd9f8d3aa800ea575b63bbfb782e0e1bd504fa8",
+   "derivative": "af3d2471b1b1fc2502404cc6ccee67941db12174d79603c0cf25a7c1f531925e",
+   "hash_d64": "0100101001101010110011101100111111010101011010100010101110001111",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG185",
+   "original": "a5a201591027ee09ef4df76bd859a882aa68e85c7d577eb0e51df460bab2233c",
+   "derivative": "c0c826500d013a8a53aa3913db9e31c9ad01acd8080fb47dcdd892aa9e56737d",
+   "hash_d64": "0101111100011001100111010011100011101001100000101010010010110100",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "IMG186",
+   "original": "2d7e5c5fe72819d0ef3c283f6474503712ec5afcd9c62bfc345cf55427996e37",
+   "derivative": "3cab95b3256bd4e6629213ceefb1834dfdb6e604f7f9e5a5439fca7e67fabb77",
+   "hash_d64": "0001111101011110001110110001111111000110001000110111001101101001",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "CMP21A",
+   "original": "3778cf9347328fb89148924b38903786539ab7143f2332df6a24fb634f5ccc33",
+   "derivative": "d2608cddf251398ed64c223f0a26aad665a2a93b1936dc48d9e2704c510e6a35",
+   "hash_d64": null,
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "CMP24A",
+   "original": "e893abcc0cc0d3c578127c386e2ae6fa3b7d717c08d47253e4c63875d8ee480a",
+   "derivative": "6d358b15de1966e73ed87d4fe8ace902f48de84ddcd9b0118d49fb4f86be88e8",
+   "hash_d64": "1001010010111000100101110100101101101010011001101110011011000110",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "CMP25A",
+   "original": "b949be2f808666b92986978ee2f6a38ea20e8518a1de30b34dcb1a051b8b1a79",
+   "derivative": "f383c8c07785563c5416dc4469d1cefbc86e4b336afcd065b166ee7304cee6f8",
+   "hash_d64": "0100101001101011011010001101101011010011110011011101010010010001",
+   "receipt": "evidence/final/acquisition/proof/DB-card.md"
+  },
+  {
+   "key": "VID003",
+   "original": "21842e4e73d95e1a307611a9bf395216d63020dc86a098dc1234696b98c714e2",
+   "derivative": "c1e0cab78b5a748b3da964ce2e5c0b44b700275dea16e4a4a5225b46105653c2",
+   "hash_d64": null,
+   "receipt": "evidence/final/final-review/proof/clock.json"
+  },
+  {
+   "key": "VID006",
+   "original": "eaac1d2f1baa675e622174d01e83acd978935f45271f764126480a132289e16d",
+   "derivative": "eaac1d2f1baa675e622174d01e83acd978935f45271f764126480a132289e16d",
+   "hash_d64": null,
+   "receipt": "evidence/final/final-review/proof/zen23072784.json"
+  },
+  {
+   "key": "VID011",
+   "original": "e0dfa4b1072fd694fbef0d6e53eed4cb6c28ca5c97cf17fb3204bf4ce6eb162c",
+   "derivative": "e0dfa4b1072fd694fbef0d6e53eed4cb6c28ca5c97cf17fb3204bf4ce6eb162c",
+   "hash_d64": null,
+   "receipt": "evidence/final/final-review/proof/zen23072784.json"
+  },
+  {
+   "key": "VID017",
+   "original": "823dab53452296124b8a15dc1c92cf05467e6cc2d32adbeb7ffefad7dcdd3f5f",
+   "derivative": "823dab53452296124b8a15dc1c92cf05467e6cc2d32adbeb7ffefad7dcdd3f5f",
+   "hash_d64": null,
+   "receipt": "evidence/final/final-review/proof/zen23072784.json"
+  },
+  {
+   "key": "VID018",
+   "original": "a4316abca25962bdfd929811981b7e2bcd0d98301669fc38ef51c7c1ec7fc28e",
+   "derivative": "a4316abca25962bdfd929811981b7e2bcd0d98301669fc38ef51c7c1ec7fc28e",
+   "hash_d64": null,
+   "receipt": "evidence/final/final-review/proof/zen23072784.json"
+  },
+  {
+   "key": "VID020",
+   "original": "60cab95b084f0aa5f1fc47426d951bb74bfd83b0e5043c14bf9b4d1cc220f481",
+   "derivative": "60cab95b084f0aa5f1fc47426d951bb74bfd83b0e5043c14bf9b4d1cc220f481",
+   "hash_d64": null,
+   "receipt": "evidence/final/final-review/proof/zen23072784.json"
+  }
+ ],
+ "existing_images": 293,
+ "new_images": 34,
+ "comparisons": 10523,
+ "method": "64 horizontal differences, 9 by 8 area-filtered gray. Flag at most six differing bits for review. Diagnostic only.",
+ "flags": []
+}

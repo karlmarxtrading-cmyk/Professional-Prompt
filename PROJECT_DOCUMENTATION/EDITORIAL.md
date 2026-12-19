@@ -1,0 +1,22 @@
+# Pemeriksaan internal / Internal checks
+
+ID · Naskah ID dari master utuh. Naskah Inggris disusun per blok dengan kalimat yang dipadatkan, contoh, syarat, angka dan kode asal. Judul kompetensi dan istilah industri dipertahankan. Pesan kode Python asli dipertahankan. G-A dan penghitungan katalog diperiksa secara lokal (examples.log). Versi A dan B sengaja salah. catalogue.cjs adalah fixture lokal yang telah diperiksa dari jp-work/test.cjs, bukan sumber kurikulum pengganti. Tidak ada akses ke sistem pelanggan. Jalur sumber J dipadankan dengan bab lokal, tanpa permintaan ke website aktif. PROMPT_REFINEMENT_METHODOLOGY merupakan nama rujukan sumber, substansi tersedia di D02. Situs menyajikan simulasi dan kerangka internal, tanpa klaim pengesahan eksternal.
+
+EN · Line-aligned English prose preserves the cases, caveats and terms. Error literals remain part of the original Python code. A and B are deliberately flawed catalogue variants. No live systems, no private records. J links resolve to local chapters. The named refinement document is a source mention, with the method taught under D02. Original review dates describe the source author. The list below records scoped checks of publicly available material on 17 December 2026, not a complete rereview of every cited work. Internal AI review only.
+
+- [R02](https://www.anthropic.com/research/building-effective-agents) · Perbedaan alur tetap dan pemilihan tindakan oleh agen. Panduan praktisi. / Fixed workflows versus agent action selection. Practitioner guidance.
+- [R03](https://asvs.owasp.org/) · Persyaratan verifikasi keamanan aplikasi. Gunakan versi kontrol yang sesuai. / Application security verification requirements. Choose the applicable control version.
+- [R05](https://csrc.nist.gov/pubs/sp/800/218/final) · Praktik pengembangan perangkat lunak yang aman sepanjang siklus hidup. / Secure software practices across the lifecycle.
+- [R06](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) · Jenis risiko dan pengelolaan risiko AI generatif. / Generative AI risk categories and management.
+- [R07](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) · Cakupan otorisasi transport pada revisi yang disebut. Periksa revisi implementasi sebelum menerapkan. / Transport authorization scope for the named revision. Check your implementation version.
+- [R09](https://aclanthology.org/2024.tacl-1.9/) · Eksperimen posisi informasi pada tugas konteks panjang. / Long-context experiments varying information position.
+- [R13](https://www.rfc-editor.org/rfc/rfc9110.html) · Makna idempotensi permintaan HTTP. / Meaning of HTTP request idempotency.
+- [R14](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) · Risiko instruksi dari sumber tak tepercaya dan mitigasi berlapis. / Untrusted instruction risks and layered mitigation.
+- [R15](https://www.postgresql.org/docs/current/tutorial-transactions.html) · Demonstrasi transaksi, pembatalan dan visibilitas hasil. / Transactions, rollback and result visibility.
+- [R18](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) · Tugas, percobaan, penilai dan hasil akhir. / Tasks, trials, graders and final outcomes.
+- [R21](https://www.w3.org/TR/WCAG22/) · Kriteria normatif aksesibilitas. Daftar cek ringkas tidak cukup untuk klaim kesesuaian. / Normative accessibility criteria. Short checklists cannot substantiate conformance.
+- [R22](https://arxiv.org/abs/1706.03762) · Transformer dan kompleksitas perhatian penuh. / Transformers and full attention complexity.
+- [R24](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final) · Konsep kontinuitas dan pemulihan. Sesuaikan dengan organisasi. / Continuity and recovery concepts. Adapt to the organization.
+- [R25](https://sre.google/sre-book/service-level-objectives/) · SLI, SLO dan hubungan dengan komitmen layanan. / SLIs, SLOs and service commitments.
+- [R27](https://dev.mysql.com/doc/refman/8.4/en/mysql-acid.html) · Hubungan sifat transaksi dan jaminan sistem tertentu. / Transaction properties and system-specific guarantees.
+- [R29](https://www.nist.gov/publications/de-identification-personal-information) · Risiko identifikasi ulang dan batas penyamaran identitas. / Re-identification risks and limits of de-identification.

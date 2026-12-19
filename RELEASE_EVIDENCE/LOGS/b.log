@@ -1,0 +1,80 @@
+Smoke id home
+390 dark id
+Smoke id academy
+Smoke id studio
+Smoke id learn
+Smoke id practice
+Smoke id library
+Smoke id find
+Smoke id MC
+Smoke id MC10
+Smoke id MC16
+Smoke id MC18
+Smoke id MC19
+Smoke id MC20
+Smoke id methods
+Smoke id PA05
+Smoke id IMG002
+Smoke id IMG003
+Smoke id gallery
+Smoke id D01
+Smoke id V01
+Smoke id rec:P098
+Smoke id lesson:exercises
+Smoke id PA27
+Smoke id PA37
+Smoke id image
+Smoke id video
+Smoke id VC08
+Smoke id LABP04
+Smoke en home
+1366 light en
+Smoke en academy
+Smoke en studio
+Smoke en learn
+Smoke en practice
+Smoke en library
+Smoke en find
+Smoke en MC
+Smoke en MC10
+Smoke en MC16
+Smoke en MC18
+Smoke en MC19
+Smoke en MC20
+Smoke en methods
+Smoke en PA05
+Smoke en IMG002
+Smoke en IMG003
+Smoke en gallery
+Smoke en D01
+Smoke en V01
+Smoke en rec:P098
+Smoke en lesson:exercises
+Smoke en PA27
+Smoke en PA37
+Smoke en image
+Smoke en video
+Smoke en VC08
+Smoke en LABP04
+Smoke en lesson:journal
+Smoke en lesson:formulas
+DONE legacy
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\browser.py", line 65, in <module>
+    validate.validate();validate.media()
+    ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\base\tests\validate.py", line 102, in validate
+    other=tree(P(temp));assert initial==other, list(initial.keys()^other.keys())[:20]
+                               ^^^^^^^^^^^^^^
+AssertionError: []
+390 home
+390 MC
+390 MC10
+390 image
+390 find
+1440 home
+1440 MC
+1440 MC10
+1440 image
+1440 find
+DONE perf

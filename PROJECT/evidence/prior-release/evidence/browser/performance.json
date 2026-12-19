@@ -1,0 +1,249 @@
+{
+ "checks": [
+  {
+   "gate": "ENG05",
+   "case": "Cold mobile lab median LCP ≤2500 ms, CLS ≤0.1 and home transfer ≤600 KB",
+   "pass": true,
+   "detail": {
+    "median_lcp_ms": 1936,
+    "median_cls": 0
+   }
+  }
+ ],
+ "browser_versions": {
+  "chromium": "159.0.8154.6"
+ },
+ "normal_console_errors": [],
+ "external_requests": [],
+ "measurements": {
+  "runs": [
+   {
+    "lcp": 2060,
+    "cls": 0,
+    "transfer": 294474,
+    "resources": [
+     [
+      "plus-jakarta-sans-latin-800-normal.woff2",
+      12196
+     ],
+     [
+      "theme.js?v=e288d3736f41",
+      1156
+     ],
+     [
+      "styles.css?v=6b9d0c1b057b",
+      39221
+     ],
+     [
+      "education.css?v=cf8cfe7e35e1",
+      13570
+     ],
+     [
+      "academy.css?v=286ed4ba6b91",
+      21582
+     ],
+     [
+      "demos.css?v=3cd3a168bd72",
+      2260
+     ],
+     [
+      "masterclass.css?v=3bec78553a4a",
+      13334
+     ],
+     [
+      "app.js?v=a78c179319da",
+      10982
+     ],
+     [
+      "academy.js?v=cf528175afcb",
+      5230
+     ],
+     [
+      "logo-jago-prompt-96.png",
+      11287
+     ],
+     [
+      "IMG001-960.webp",
+      16222
+     ],
+     [
+      "plus-jakarta-sans-latin-400-normal.woff2",
+      12116
+     ],
+     [
+      "plus-jakarta-sans-latin-700-normal.woff2",
+      12544
+     ],
+     [
+      "plus-jakarta-sans-latin-600-normal.woff2",
+      12488
+     ],
+     [
+      "VC01-id-dark.webp",
+      5508
+     ],
+     [
+      "screen-id.webp",
+      15024
+     ],
+     [
+      "IMG002-960.webp",
+      76338
+     ]
+    ]
+   },
+   {
+    "lcp": 1892,
+    "cls": 0,
+    "transfer": 294474,
+    "resources": [
+     [
+      "plus-jakarta-sans-latin-800-normal.woff2",
+      12196
+     ],
+     [
+      "theme.js?v=e288d3736f41",
+      1156
+     ],
+     [
+      "styles.css?v=6b9d0c1b057b",
+      39221
+     ],
+     [
+      "education.css?v=cf8cfe7e35e1",
+      13570
+     ],
+     [
+      "academy.css?v=286ed4ba6b91",
+      21582
+     ],
+     [
+      "demos.css?v=3cd3a168bd72",
+      2260
+     ],
+     [
+      "masterclass.css?v=3bec78553a4a",
+      13334
+     ],
+     [
+      "app.js?v=a78c179319da",
+      10982
+     ],
+     [
+      "academy.js?v=cf528175afcb",
+      5230
+     ],
+     [
+      "logo-jago-prompt-96.png",
+      11287
+     ],
+     [
+      "IMG001-960.webp",
+      16222
+     ],
+     [
+      "plus-jakarta-sans-latin-400-normal.woff2",
+      12116
+     ],
+     [
+      "plus-jakarta-sans-latin-700-normal.woff2",
+      12544
+     ],
+     [
+      "plus-jakarta-sans-latin-600-normal.woff2",
+      12488
+     ],
+     [
+      "VC01-id-dark.webp",
+      5508
+     ],
+     [
+      "screen-id.webp",
+      15024
+     ],
+     [
+      "IMG002-960.webp",
+      76338
+     ]
+    ]
+   },
+   {
+    "lcp": 1936,
+    "cls": 0,
+    "transfer": 294474,
+    "resources": [
+     [
+      "plus-jakarta-sans-latin-800-normal.woff2",
+      12196
+     ],
+     [
+      "theme.js?v=e288d3736f41",
+      1156
+     ],
+     [
+      "styles.css?v=6b9d0c1b057b",
+      39221
+     ],
+     [
+      "education.css?v=cf8cfe7e35e1",
+      13570
+     ],
+     [
+      "academy.css?v=286ed4ba6b91",
+      21582
+     ],
+     [
+      "demos.css?v=3cd3a168bd72",
+      2260
+     ],
+     [
+      "masterclass.css?v=3bec78553a4a",
+      13334
+     ],
+     [
+      "app.js?v=a78c179319da",
+      10982
+     ],
+     [
+      "academy.js?v=cf528175afcb",
+      5230
+     ],
+     [
+      "logo-jago-prompt-96.png",
+      11287
+     ],
+     [
+      "IMG001-960.webp",
+      16222
+     ],
+     [
+      "plus-jakarta-sans-latin-400-normal.woff2",
+      12116
+     ],
+     [
+      "plus-jakarta-sans-latin-700-normal.woff2",
+      12544
+     ],
+     [
+      "plus-jakarta-sans-latin-600-normal.woff2",
+      12488
+     ],
+     [
+      "VC01-id-dark.webp",
+      5508
+     ],
+     [
+      "screen-id.webp",
+      15024
+     ],
+     [
+      "IMG002-960.webp",
+      76338
+     ]
+    ]
+   }
+  ],
+  "median_lcp_ms": 1936,
+  "median_cls": 0
+ }
+}

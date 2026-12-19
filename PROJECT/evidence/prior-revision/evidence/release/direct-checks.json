@@ -1,0 +1,174 @@
+{
+ "SRC01": [
+  "evidence/static-results.json"
+ ],
+ "SRC02": [
+  "evidence/static-results.json"
+ ],
+ "SRC03": [
+  "evidence/static-results.json"
+ ],
+ "SRC04": [
+  "evidence/static-results.json"
+ ],
+ "SRC06": [
+  "evidence/static-results.json"
+ ],
+ "SRC07": [
+  "evidence/static-results.json"
+ ],
+ "SRC08": [
+  "evidence/static-results.json"
+ ],
+ "SRC05": [
+  "evidence/static-results.json"
+ ],
+ "SRC09": [
+  "evidence/static-results.json"
+ ],
+ "LOC01": [
+  "evidence/browser/interaction.json",
+  "evidence/browser/journeys.json",
+  "evidence/static-results.json"
+ ],
+ "LOC02": [
+  "evidence/static-results.json"
+ ],
+ "LOC03": [
+  "evidence/browser/interaction.json",
+  "evidence/static-results.json"
+ ],
+ "LOC04": [
+  "evidence/static-results.json"
+ ],
+ "LOC06": [
+  "evidence/static-results.json"
+ ],
+ "VIS04": [
+  "evidence/static-results.json"
+ ],
+ "ENG02": [
+  "evidence/static-results.json"
+ ],
+ "ENG10": [
+  "evidence/static-results.json"
+ ],
+ "ENG04": [
+  "evidence/browser/engines.json",
+  "evidence/browser/journeys.json",
+  "evidence/browser/layout.json",
+  "evidence/static-results.json"
+ ],
+ "MED01": [
+  "evidence/static-results.json"
+ ],
+ "MED02": [
+  "evidence/static-results.json"
+ ],
+ "MED03": [
+  "evidence/static-results.json"
+ ],
+ "MED04": [
+  "evidence/static-results.json"
+ ],
+ "A11Y01": [
+  "evidence/browser/axe.json"
+ ],
+ "A11Y03": [
+  "evidence/browser/axe.json",
+  "evidence/browser/contrast-zoom.json"
+ ],
+ "A11Y04": [
+  "evidence/browser/contrast-zoom.json",
+  "evidence/browser/layout.json"
+ ],
+ "FUN08": [
+  "evidence/browser/engines.json",
+  "evidence/browser/journeys.json"
+ ],
+ "FUN01": [
+  "evidence/browser/engines.json"
+ ],
+ "A11Y05": [
+  "evidence/browser/engines.json"
+ ],
+ "ENG06": [
+  "evidence/browser/engines.json"
+ ],
+ "ENG09": [
+  "evidence/browser/engines.json"
+ ],
+ "ENG07": [
+  "evidence/browser/engines.json"
+ ],
+ "ENG08": [
+  "evidence/browser/engines.json"
+ ],
+ "ENG03": [
+  "evidence/browser/engines.json",
+  "evidence/browser/journeys.json",
+  "evidence/browser/layout.json"
+ ],
+ "A11Y06": [
+  "evidence/browser/layout.json"
+ ],
+ "VIS05": [
+  "evidence/browser/layout.json"
+ ],
+ "VIS03": [
+  "evidence/browser/layout.json"
+ ],
+ "FUN05": [
+  "evidence/browser/copy-integrity.json",
+  "evidence/browser/journeys.json"
+ ],
+ "LOC05": [
+  "evidence/browser/copy-integrity.json",
+  "evidence/browser/journeys.json"
+ ],
+ "FUN04": [
+  "evidence/browser/copy-integrity.json",
+  "evidence/browser/journeys.json"
+ ],
+ "FUN02": [
+  "evidence/browser/journeys.json"
+ ],
+ "FUN03": [
+  "evidence/browser/journeys.json"
+ ],
+ "FUN06": [
+  "evidence/browser/journeys.json"
+ ],
+ "FUN09": [
+  "evidence/browser/interaction.json",
+  "evidence/browser/journeys.json"
+ ],
+ "FUN11": [
+  "evidence/browser/interaction.json",
+  "evidence/browser/journeys.json"
+ ],
+ "FUN07": [
+  "evidence/browser/journeys.json"
+ ],
+ "FUN12": [
+  "evidence/browser/interaction.json",
+  "evidence/browser/journeys.json"
+ ],
+ "FUN13": [
+  "evidence/browser/interaction.json",
+  "evidence/browser/journeys.json"
+ ],
+ "FUN10": [
+  "evidence/browser/interaction.json",
+  "evidence/browser/journeys.json"
+ ],
+ "FUN14": [
+  "evidence/browser/journeys.json"
+ ],
+ "A11Y02": [
+  "evidence/browser/interaction.json"
+ ],
+ "ENG05": [
+  "evidence/browser/performance.json"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "schema_version": "1.0",
+ "working_directory": "C:\\Users\\Administrator\\Documents\\VIBE CODING",
+ "workspace_directory": "C:\\Users\\Administrator\\Documents\\VIBE CODING\\v26",
+ "inputs": [
+  {
+   "role": "baseline",
+   "expected_filename": "HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RELEASE_CANDIDATE_FINAL.zip",
+   "actual_path": "C:\\Users\\Administrator\\Documents\\VIBE CODING\\HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RELEASE_CANDIDATE_FINAL.zip",
+   "size_bytes": 760856097,
+   "sha256_before": "fae872278da0985d0f92ee8f23cd52ef452fdc7b90fb3ab16578275fb9a87365",
+   "sha256_after": "fae872278da0985d0f92ee8f23cd52ef452fdc7b90fb3ab16578275fb9a87365",
+   "validation_status": "PASS",
+   "evidence": {
+    "count": 9371,
+    "unpacked": 1043837337,
+    "free_bytes": 84597301248,
+    "crc": "OK",
+    "names": "safe, unique"
+   },
+   "matches": [
+    {
+     "path": "C:\\Users\\Administrator\\Documents\\VIBE CODING\\HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RELEASE_CANDIDATE_FINAL.zip",
+     "bytes": 760856097,
+     "sha256": "fae872278da0985d0f92ee8f23cd52ef452fdc7b90fb3ab16578275fb9a87365",
+     "mtime": "2026-12-14T14:29:28.633138"
+    }
+   ],
+   "selection": "Root file as requested. contract/02_KNOWLEDGE is older, conceptual and from prior guidance. No merge.",
+   "relative": "HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RELEASE_CANDIDATE_FINAL.zip",
+   "checked_at": "2026-12-17T02:23:06+07:00"
+  },
+  {
+   "role": "master_knowledge",
+   "expected_filename": "MASTER_KNOWLEDGE_PROFESSIONAL_VIBE_CODING.md",
+   "actual_path": "C:\\Users\\Administrator\\Documents\\VIBE CODING\\MASTER_KNOWLEDGE_PROFESSIONAL_VIBE_CODING.md",
+   "size_bytes": 240141,
+   "sha256_before": "19d99d453b89f6b394e6fb33bd30840d3998cb8d17d957896d6caaa1136c20f8",
+   "sha256_after": "19d99d453b89f6b394e6fb33bd30840d3998cb8d17d957896d6caaa1136c20f8",
+   "validation_status": "PASS",
+   "evidence": [],
+   "matches": [
+    {
+     "path": "C:\\Users\\Administrator\\Documents\\VIBE CODING\\MASTER_KNOWLEDGE_PROFESSIONAL_VIBE_CODING.md",
+     "bytes": 240141,
+     "sha256": "19d99d453b89f6b394e6fb33bd30840d3998cb8d17d957896d6caaa1136c20f8",
+     "mtime": "2026-12-17T00:05:11.692326"
+    },
+    {
+     "path": "C:\\Users\\Administrator\\Documents\\VIBE CODING\\contract\\02_KNOWLEDGE\\MASTER_KNOWLEDGE_PROFESSIONAL_VIBE_CODING.md",
+     "bytes": 108318,
+     "sha256": "df5772b11734e25fac6551ca0a90dcf7361d23e2b6503d68e52a292d7ae7d969",
+     "mtime": "2026-12-16T16:12:34"
+    }
+   ],
+   "selection": "Root file as requested. contract/02_KNOWLEDGE is older, conceptual and from prior guidance. No merge.",
+   "relative": "MASTER_KNOWLEDGE_PROFESSIONAL_VIBE_CODING.md",
+   "checked_at": "2026-12-17T02:23:06+07:00"
+  },
+  {
+   "role": "guide",
+   "expected_filename": "PAKET_PENGARAHAN_CODEX_VIBE_CODING.zip",
+   "matches": [
+    {
+     "path": "C:\\Users\\Administrator\\Documents\\VIBE CODING\\PAKET_PENGARAHAN_CODEX_VIBE_CODING.zip",
+     "bytes": 65368,
+     "sha256": "6a9967dbd6d3c28a516682c4d596574a49106b4e96a509e84643b966a45cdd22",
+     "mtime": "2026-12-17T01:17:56.292256"
+    }
+   ],
+   "selection": "Root file as requested. contract/02_KNOWLEDGE is older, conceptual and from prior guidance. No merge.",
+   "actual_path": "C:\\Users\\Administrator\\Documents\\VIBE CODING\\PAKET_PENGARAHAN_CODEX_VIBE_CODING.zip",
+   "relative": "PAKET_PENGARAHAN_CODEX_VIBE_CODING.zip",
+   "sha256_before": "6a9967dbd6d3c28a516682c4d596574a49106b4e96a509e84643b966a45cdd22",
+   "size_bytes": 65368,
+   "validation_status": "PASS",
+   "evidence": {
+    "count": 32,
+    "unpacked": 131973,
+    "free_bytes": 84132597760,
+    "crc": "OK",
+    "names": "safe, unique"
+   },
+   "sequence_note": "Initial PowerShell extraction before manual inspection. Rechecked path safety, CRC and bytes, then extracted again after validation.",
+   "sha256_after": "6a9967dbd6d3c28a516682c4d596574a49106b4e96a509e84643b966a45cdd22",
+   "checked_at": "2026-12-17T02:23:06+07:00"
+  }
+ ],
+ "baseline_path": "C:\\Users\\Administrator\\Documents\\VIBE CODING\\v26\\base",
+ "candidate_path": "C:\\Users\\Administrator\\Documents\\VIBE CODING\\v26\\archive\\PROJECT",
+ "actual_publish_root": "PROJECT/website/ (private)",
+ "tool_versions": {
+  "OS": "Windows-10-10.0.19045-SP0",
+  "python": "3.12.16",
+  "node": "v24.18.0",
+  "playwright": "1.62.1",
+  "chrome": "150.0.7871.129",
+  "python_playwright": "1.66.0",
+  "markdown_it_py": "4.4.0",
+  "axe": "4.14.1"
+ },
+ "blockers": []
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "google/prompt-to-prompt",
+    "url": "https://github.com/google/prompt-to-prompt/blob/main/README.md",
+    "sha1": "34cff0a54747ad45978437b3ba19063cf6443267",
+    "role": "Compare a source prompt and edit, declare what must remain fixed. A method and code licence do not grant media rights."
+  },
+  {
+    "id": "thu-coai/VPO",
+    "url": "https://github.com/thu-coai/VPO/blob/main/README.md",
+    "sha1": "bd293abacd02232669564902974d7ae2051f9f0f",
+    "role": "Prompt preference and optimization. Independent media pair and control evidence required."
+  },
+  {
+    "id": "jiyt17/Prompt-A-Video",
+    "url": "https://github.com/jiyt17/Prompt-A-Video/blob/main/README.md",
+    "sha1": "348f7b0cc130f3bc28fc6ce7969ace52143df795",
+    "role": "A revised prompt is a proposal until the exact baseline, output, controls and distribution evidence match."
+  }
+]

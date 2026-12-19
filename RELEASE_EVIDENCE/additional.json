@@ -1,0 +1,11325 @@
+{
+ "runs": [
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:29:53+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 11.899999618530273,
+   "lcp": 656,
+   "cls": 0.0062642941133656885,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:29:53+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 7.799999237060547,
+   "lcp": 204,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:29:55+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 10.5,
+   "lcp": 320,
+   "cls": 0.0062642941133656885,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:29:55+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 7.899999618530273,
+   "lcp": 204,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:29:57+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 13.899999618530273,
+   "lcp": 440,
+   "cls": 0.0062642941133656885,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:29:57+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 8.200000762939453,
+   "lcp": 244,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:29:59+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 13.5,
+   "lcp": 428,
+   "cls": 0.0062642941133656885,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:00+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 9.700000762939453,
+   "lcp": 92,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:01+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 13.899999618530273,
+   "lcp": 396,
+   "cls": 0.0062642941133656885,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:02+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 9.5,
+   "lcp": 92,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:03+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 15,
+   "lcp": 396,
+   "cls": 0.0062642941133656885,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:04+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 8.899999618530273,
+   "lcp": 236,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:05+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 12.899999618530273,
+   "lcp": 388,
+   "cls": 0.0062642941133656885,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:06+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 8.600000381469727,
+   "lcp": 260,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:07+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 14,
+   "lcp": 372,
+   "cls": 0.0062642941133656885,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:08+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 8.80000114440918,
+   "lcp": 92,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:09+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 8.799999237060547,
+   "lcp": 336,
+   "cls": 0.0062642941133656885,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:10+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 11.5,
+   "lcp": 92,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:11+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 12.5,
+   "lcp": 380,
+   "cls": 0.0062642941133656885,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:11+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 8.599998474121094,
+   "lcp": 252,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:13+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "language to load",
+   "ms": 108,
+   "lcp": 500,
+   "cls": 0.011995909161853323,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:13+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "language to load",
+   "ms": 132,
+   "lcp": 180,
+   "cls": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:15+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "language to load",
+   "ms": 157,
+   "lcp": 448,
+   "cls": 0.004193109100343888,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:16+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "language to load",
+   "ms": 231,
+   "lcp": 112,
+   "cls": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:17+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "language to load",
+   "ms": 134,
+   "lcp": 508,
+   "cls": 0.004193109100343888,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:18+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "language to load",
+   "ms": 137,
+   "lcp": 160,
+   "cls": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:19+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "language to load",
+   "ms": 123,
+   "lcp": 444,
+   "cls": 0.011995909161853323,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:20+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "language to load",
+   "ms": 114,
+   "lcp": 100,
+   "cls": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:21+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "language to load",
+   "ms": 125,
+   "lcp": 444,
+   "cls": 0.011995909161853323,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:22+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "language to load",
+   "ms": 135,
+   "lcp": 108,
+   "cls": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:23+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "language to load",
+   "ms": 121,
+   "lcp": 432,
+   "cls": 0.004193109100343888,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:24+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "language to load",
+   "ms": 123,
+   "lcp": 124,
+   "cls": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:25+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "language to load",
+   "ms": 117,
+   "lcp": 400,
+   "cls": 0.004193109100343888,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:26+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "language to load",
+   "ms": 119,
+   "lcp": 136,
+   "cls": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:27+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "language to load",
+   "ms": 116,
+   "lcp": 400,
+   "cls": 0.011995909161853323,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:28+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "language to load",
+   "ms": 159,
+   "lcp": 116,
+   "cls": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:29+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "language to load",
+   "ms": 109,
+   "lcp": 376,
+   "cls": 0.004193109100343888,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:30+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "language to load",
+   "ms": 131,
+   "lcp": 104,
+   "cls": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:31+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "language to load",
+   "ms": 163,
+   "lcp": 340,
+   "cls": 0.004193109100343888,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:31+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "language to load",
+   "ms": 106,
+   "lcp": 112,
+   "cls": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:32+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 27.5,
+   "lcp": 548,
+   "cls": 0.0002861314249786474,
+   "requests": 20,
+   "transfer": 560551,
+   "payload": 554551,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     327118,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     8801,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     12612,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     11546,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     7074,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:33+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 16.30000114440918,
+   "lcp": 264,
+   "cls": 0,
+   "requests": 24,
+   "transfer": 0,
+   "payload": 750529,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     0,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     0,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     0,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     0,
+     6774
+    ],
+    [
+     "/assets/media/images/IMG134-480.webp",
+     0,
+     7152
+    ],
+    [
+     "/portfolio/IMG011.webp",
+     0,
+     50856
+    ],
+    [
+     "/portfolio/IMG014.webp",
+     0,
+     93006
+    ],
+    [
+     "/portfolio/IMG015.webp",
+     0,
+     44964
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     0,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:35+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 26.700000762939453,
+   "lcp": 576,
+   "cls": 0.0002861314249786474,
+   "requests": 20,
+   "transfer": 560893,
+   "payload": 554893,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     327118,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     8801,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     12612,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     11546,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     7074,
+     6774
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:35+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 19.700000762939453,
+   "lcp": 124,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 554893,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     0,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     0,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     0,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     0,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     0,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:37+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 25.100000381469727,
+   "lcp": 596,
+   "cls": 0.0002861314249786474,
+   "requests": 20,
+   "transfer": 560893,
+   "payload": 554893,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     327118,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     8801,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     12612,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     11546,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     7074,
+     6774
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:37+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 13.899999618530273,
+   "lcp": 120,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 554893,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     0,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     0,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     0,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     0,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     0,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:39+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 29.799999237060547,
+   "lcp": 360,
+   "cls": 0.0002861314249786474,
+   "requests": 20,
+   "transfer": 560551,
+   "payload": 554551,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     327118,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     8801,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     12612,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     11546,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     7074,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:39+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 13.899999618530273,
+   "lcp": 148,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 554551,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     0,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     0,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     0,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     0,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     0,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:41+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 29.399999618530273,
+   "lcp": 468,
+   "cls": 0.0002861314249786474,
+   "requests": 20,
+   "transfer": 560551,
+   "payload": 554551,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     327118,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     8801,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     12612,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     11546,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     7074,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:41+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 14.399999618530273,
+   "lcp": 124,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 554551,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     0,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     0,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     0,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     0,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     0,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:43+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 28,
+   "lcp": 476,
+   "cls": 0.0002861314249786474,
+   "requests": 20,
+   "transfer": 560893,
+   "payload": 554893,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     327118,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     8801,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     12612,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     11546,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     7074,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:43+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 14.799999237060547,
+   "lcp": 120,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 554893,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     0,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     0,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     0,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     0,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     0,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:44+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 26.299999237060547,
+   "lcp": 408,
+   "cls": 0.0002861314249786474,
+   "requests": 20,
+   "transfer": 560893,
+   "payload": 554893,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     327118,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     8801,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     12612,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     11546,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     7074,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:45+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 18.100000381469727,
+   "lcp": 100,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 554893,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     0,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     0,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     0,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     0,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     0,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:46+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 32.5,
+   "lcp": 372,
+   "cls": 0.0002861314249786474,
+   "requests": 20,
+   "transfer": 560551,
+   "payload": 554551,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     327118,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     8801,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     12612,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     11546,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     7074,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:47+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 12.30000114440918,
+   "lcp": 124,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 554551,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     0,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     0,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     0,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     0,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     0,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:48+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 27.700000762939453,
+   "lcp": 464,
+   "cls": 0.0002861314249786474,
+   "requests": 20,
+   "transfer": 560551,
+   "payload": 554551,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     327118,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     8801,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     12612,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     11546,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     7074,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:49+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 14.600000381469727,
+   "lcp": 104,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 554551,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     0,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     0,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     0,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     0,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     0,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:50+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 30.399999618530273,
+   "lcp": 420,
+   "cls": 0.0002861314249786474,
+   "requests": 20,
+   "transfer": 560893,
+   "payload": 554893,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     327118,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     8801,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     12612,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     11546,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     7074,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:51+07:00",
+   "route": "image",
+   "path": "studio/image/index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 15.19999885559082,
+   "lcp": 104,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 554893,
+   "resources": [
+    [
+     "/studio/image/index.html",
+     0,
+     326818
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/portfolio.js",
+     0,
+     8501
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/images/IMG003-480.webp",
+     0,
+     11246
+    ],
+    [
+     "/assets/media/images/IMG133-480.webp",
+     0,
+     6774
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+     0,
+     12312
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:52+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 10.600000381469727,
+   "lcp": 396,
+   "cls": 0.005415922397775741,
+   "requests": 16,
+   "transfer": 239580,
+   "payload": 234780,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     55673,
+     55373
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:53+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 8.700000762939453,
+   "lcp": 100,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 234780,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     0,
+     55373
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:54+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 10.399999618530273,
+   "lcp": 400,
+   "cls": 0.005415922397775741,
+   "requests": 16,
+   "transfer": 240046,
+   "payload": 235246,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     55797,
+     55497
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:54+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 8.600000381469727,
+   "lcp": 184,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 235246,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     0,
+     55497
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:56+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 13.299999237060547,
+   "lcp": 508,
+   "cls": 0.005415922397775741,
+   "requests": 16,
+   "transfer": 240046,
+   "payload": 235246,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     55797,
+     55497
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:57+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 8.5,
+   "lcp": 96,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 235246,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     0,
+     55497
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:58+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 12.100000381469727,
+   "lcp": 452,
+   "cls": 0.005415922397775741,
+   "requests": 16,
+   "transfer": 239580,
+   "payload": 234780,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     55673,
+     55373
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:30:59+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 10.899999618530273,
+   "lcp": 244,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 234780,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     0,
+     55373
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:00+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 12.200000762939453,
+   "lcp": 424,
+   "cls": 0.005415922397775741,
+   "requests": 16,
+   "transfer": 239580,
+   "payload": 234780,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     55673,
+     55373
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:01+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 14.799999237060547,
+   "lcp": 80,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 234780,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     0,
+     55373
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:02+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 12.200000762939453,
+   "lcp": 364,
+   "cls": 0.005415922397775741,
+   "requests": 16,
+   "transfer": 240046,
+   "payload": 235246,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     55797,
+     55497
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:03+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 9.399999618530273,
+   "lcp": 200,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 235246,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     0,
+     55497
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:04+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 11.100000381469727,
+   "lcp": 412,
+   "cls": 0.005415922397775741,
+   "requests": 16,
+   "transfer": 240046,
+   "payload": 235246,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     55797,
+     55497
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:05+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 12,
+   "lcp": 188,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 235246,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     0,
+     55497
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:06+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 10.200000762939453,
+   "lcp": 324,
+   "cls": 0.005415922397775741,
+   "requests": 16,
+   "transfer": 239580,
+   "payload": 234780,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     55673,
+     55373
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:06+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 10.600000381469727,
+   "lcp": 184,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 234780,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     0,
+     55373
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:08+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 14.899999618530273,
+   "lcp": 520,
+   "cls": 0.005415922397775741,
+   "requests": 16,
+   "transfer": 239580,
+   "payload": 234780,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     55673,
+     55373
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:09+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 9.900001525878906,
+   "lcp": 96,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 234780,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     0,
+     55373
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:10+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 9.69999885559082,
+   "lcp": 496,
+   "cls": 0.005415922397775741,
+   "requests": 16,
+   "transfer": 240046,
+   "payload": 235246,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     55797,
+     55497
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:11+07:00",
+   "route": "MC10",
+   "path": "en/vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 10.5,
+   "lcp": 216,
+   "cls": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 235246,
+   "resources": [
+    [
+     "/en/vibe-coding/10/index.html",
+     0,
+     55497
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:12+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "language to load",
+   "ms": 203,
+   "lcp": 484,
+   "cls": 0.0008963179641953875,
+   "requests": 20,
+   "transfer": 258753,
+   "payload": 252753,
+   "resources": [
+    [
+     "/en/index.html",
+     13479,
+     13179
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     5896,
+     5596
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     14274,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     18370,
+     18070
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:13+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "language to load",
+   "ms": 167,
+   "lcp": 164,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 252753,
+   "resources": [
+    [
+     "/en/index.html",
+     0,
+     13179
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     0,
+     5596
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     0,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     0,
+     18070
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:15+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "language to load",
+   "ms": 194,
+   "lcp": 472,
+   "cls": 0.0008963179641953876,
+   "requests": 20,
+   "transfer": 259211,
+   "payload": 253211,
+   "resources": [
+    [
+     "/en/index.html",
+     13595,
+     13295
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     5896,
+     5596
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     14274,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     18370,
+     18070
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:15+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "language to load",
+   "ms": 151,
+   "lcp": 124,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 253211,
+   "resources": [
+    [
+     "/en/index.html",
+     0,
+     13295
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     0,
+     5596
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     0,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     0,
+     18070
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:17+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "language to load",
+   "ms": 228,
+   "lcp": 352,
+   "cls": 0.0008963179641953876,
+   "requests": 20,
+   "transfer": 259211,
+   "payload": 253211,
+   "resources": [
+    [
+     "/en/index.html",
+     13595,
+     13295
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     5896,
+     5596
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     14274,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     18370,
+     18070
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:17+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "language to load",
+   "ms": 156,
+   "lcp": 100,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 253211,
+   "resources": [
+    [
+     "/en/index.html",
+     0,
+     13295
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     0,
+     5596
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     0,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     0,
+     18070
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:19+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "language to load",
+   "ms": 203,
+   "lcp": 376,
+   "cls": 0.001259105942965535,
+   "requests": 20,
+   "transfer": 258753,
+   "payload": 252753,
+   "resources": [
+    [
+     "/en/index.html",
+     13479,
+     13179
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     5896,
+     5596
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     14274,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     18370,
+     18070
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:19+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "language to load",
+   "ms": 262,
+   "lcp": 120,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 252753,
+   "resources": [
+    [
+     "/en/index.html",
+     0,
+     13179
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     0,
+     5596
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     0,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     0,
+     18070
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:21+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "language to load",
+   "ms": 252,
+   "lcp": 508,
+   "cls": 0.0009005617913558813,
+   "requests": 20,
+   "transfer": 258753,
+   "payload": 252753,
+   "resources": [
+    [
+     "/en/index.html",
+     13479,
+     13179
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     5896,
+     5596
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     14274,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     18370,
+     18070
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:22+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "language to load",
+   "ms": 204,
+   "lcp": 116,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 252753,
+   "resources": [
+    [
+     "/en/index.html",
+     0,
+     13179
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     0,
+     5596
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     0,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     0,
+     18070
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:23+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "language to load",
+   "ms": 203,
+   "lcp": 564,
+   "cls": 0.0008963179641953876,
+   "requests": 20,
+   "transfer": 259211,
+   "payload": 253211,
+   "resources": [
+    [
+     "/en/index.html",
+     13595,
+     13295
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     5896,
+     5596
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     14274,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     18370,
+     18070
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:24+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "language to load",
+   "ms": 161,
+   "lcp": 124,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 253211,
+   "resources": [
+    [
+     "/en/index.html",
+     0,
+     13295
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     0,
+     5596
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     0,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     0,
+     18070
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:25+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "language to load",
+   "ms": 192,
+   "lcp": 388,
+   "cls": 0.0008963179641953876,
+   "requests": 20,
+   "transfer": 259211,
+   "payload": 253211,
+   "resources": [
+    [
+     "/en/index.html",
+     13595,
+     13295
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     5896,
+     5596
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     14274,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     18370,
+     18070
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:26+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "language to load",
+   "ms": 176,
+   "lcp": 116,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 253211,
+   "resources": [
+    [
+     "/en/index.html",
+     0,
+     13295
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     0,
+     5596
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     0,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     0,
+     18070
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:28+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "language to load",
+   "ms": 184,
+   "lcp": 448,
+   "cls": 0.0011033445926033093,
+   "requests": 20,
+   "transfer": 258753,
+   "payload": 252753,
+   "resources": [
+    [
+     "/en/index.html",
+     13479,
+     13179
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     5896,
+     5596
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     14274,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     18370,
+     18070
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:28+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "language to load",
+   "ms": 152,
+   "lcp": 108,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 252753,
+   "resources": [
+    [
+     "/en/index.html",
+     0,
+     13179
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     0,
+     5596
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     0,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     0,
+     18070
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:29+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "language to load",
+   "ms": 182,
+   "lcp": 376,
+   "cls": 0.0012695611563893175,
+   "requests": 20,
+   "transfer": 258753,
+   "payload": 252753,
+   "resources": [
+    [
+     "/en/index.html",
+     13479,
+     13179
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     5896,
+     5596
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     14274,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     18370,
+     18070
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:30+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "language to load",
+   "ms": 165,
+   "lcp": 116,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 252753,
+   "resources": [
+    [
+     "/en/index.html",
+     0,
+     13179
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     0,
+     5596
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     0,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     0,
+     18070
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:31+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "language to load",
+   "ms": 186,
+   "lcp": 420,
+   "cls": 0.0009658267090513546,
+   "requests": 20,
+   "transfer": 259211,
+   "payload": 253211,
+   "resources": [
+    [
+     "/en/index.html",
+     13595,
+     13295
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     5896,
+     5596
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     14274,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     18370,
+     18070
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 1440,
+   "h": 900,
+   "lang": "en",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:31:32+07:00",
+   "route": "home",
+   "path": "en/index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "language to load",
+   "ms": 165,
+   "lcp": 100,
+   "cls": 0,
+   "requests": 20,
+   "transfer": 0,
+   "payload": 253211,
+   "resources": [
+    [
+     "/en/index.html",
+     0,
+     13295
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-en-dark.webp",
+     0,
+     5596
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-en.webp",
+     0,
+     13974
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/media/light.webp",
+     0,
+     18070
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  }
+ ],
+ "errors": []
+}

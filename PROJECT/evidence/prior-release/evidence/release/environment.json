@@ -1,0 +1,479 @@
+{
+ "website_sha256": "28224e71dc96e326d95b8285cdb69b81caeb3c3edd4938b995d4f3a1704d94cd",
+ "time": "2026-12-13T20:23:37.473634+00:00",
+ "http": [
+  {
+   "path": "",
+   "status": 200,
+   "mime": "text/html",
+   "ms": 633.42,
+   "size": 13116,
+   "content_range": null,
+   "hash": "7395fd430bd59243064632f20c12dbbd1c497c4ab9223f62762ffd4c3b4ef888"
+  },
+  {
+   "path": "en/",
+   "status": 200,
+   "mime": "text/html",
+   "ms": 8.41,
+   "size": 13179,
+   "content_range": null,
+   "hash": "c7332198c0bf518b6ae7568e368f574d772b3ecf8df316b09ab4955242c85d18"
+  },
+  {
+   "path": "vibe-coding/10/",
+   "status": 200,
+   "mime": "text/html",
+   "ms": 5.47,
+   "size": 57740,
+   "content_range": null,
+   "hash": "3c8857bf082df622d0b16bd871161117df0efadeb3c2d1872c41fe849bf05e61"
+  },
+  {
+   "path": "en/vibe-coding/10/",
+   "status": 200,
+   "mime": "text/html",
+   "ms": 4.41,
+   "size": 54827,
+   "content_range": null,
+   "hash": "b52bb2c6ced7dc071d62733ee9e21aaba9489ea9dabadcd0cd61d1f9a77a25ed"
+  },
+  {
+   "path": "missing",
+   "status": 404,
+   "mime": "text/html; charset=utf-8",
+   "ms": 6.79,
+   "size": 4970,
+   "content_range": null,
+   "hash": "9705076c579ac473cc4f6dd8c4ebd7d406b1e58c5e9f5d9269a5ab50c5f38ad5"
+  },
+  {
+   "path": "en/missing",
+   "status": 404,
+   "mime": "text/html; charset=utf-8",
+   "ms": 7.82,
+   "size": 5005,
+   "content_range": null,
+   "hash": "2b27dec7eb5cb93f283bbdd6f1537d07233622cf9b0e27c7da8300f90a2f5be3"
+  },
+  {
+   "path": "src/build.py",
+   "status": 404,
+   "mime": "text/html; charset=utf-8",
+   "ms": 4.05,
+   "size": 4970,
+   "content_range": null,
+   "hash": "9705076c579ac473cc4f6dd8c4ebd7d406b1e58c5e9f5d9269a5ab50c5f38ad5"
+  },
+  {
+   "path": "evidence/final/media-rights.csv",
+   "status": 404,
+   "mime": "text/html; charset=utf-8",
+   "ms": 4.15,
+   "size": 4970,
+   "content_range": null,
+   "hash": "9705076c579ac473cc4f6dd8c4ebd7d406b1e58c5e9f5d9269a5ab50c5f38ad5"
+  },
+  {
+   "path": ".env",
+   "status": 404,
+   "mime": "text/html; charset=utf-8",
+   "ms": 3.62,
+   "size": 4970,
+   "content_range": null,
+   "hash": "9705076c579ac473cc4f6dd8c4ebd7d406b1e58c5e9f5d9269a5ab50c5f38ad5"
+  },
+  {
+   "path": "qa/common.py",
+   "status": 404,
+   "mime": "text/html; charset=utf-8",
+   "ms": 5.18,
+   "size": 4970,
+   "content_range": null,
+   "hash": "9705076c579ac473cc4f6dd8c4ebd7d406b1e58c5e9f5d9269a5ab50c5f38ad5"
+  },
+  {
+   "path": "tests/serve.py",
+   "status": 404,
+   "mime": "text/html; charset=utf-8",
+   "ms": 4.16,
+   "size": 4970,
+   "content_range": null,
+   "hash": "9705076c579ac473cc4f6dd8c4ebd7d406b1e58c5e9f5d9269a5ab50c5f38ad5"
+  },
+  {
+   "path": "SHA256SUMS.txt",
+   "status": 404,
+   "mime": "text/html; charset=utf-8",
+   "ms": 3.76,
+   "size": 4970,
+   "content_range": null,
+   "hash": "9705076c579ac473cc4f6dd8c4ebd7d406b1e58c5e9f5d9269a5ab50c5f38ad5"
+  },
+  {
+   "path": "js/academy.js",
+   "status": 200,
+   "mime": "text/javascript",
+   "ms": 8.69,
+   "size": 4930,
+   "content_range": null,
+   "hash": "cf528175afcb13f774f9eab97d46e432e1f3bae7545fe0b3767db604bf4c85d2"
+  },
+  {
+   "path": "css/academy.css",
+   "status": 200,
+   "mime": "text/css",
+   "ms": 7.3,
+   "size": 21282,
+   "content_range": null,
+   "hash": "286ed4ba6b91d16c9cbb764a5d9c9d0d0dce47430f1cc165a3a3228b2c5bfe4c"
+  },
+  {
+   "path": "archive/D01A-s.webp",
+   "status": 200,
+   "mime": "image/webp",
+   "ms": 7.5,
+   "size": 28958,
+   "content_range": null,
+   "hash": "3d8db307a3d98deef77302d8720c65b94051d88a7a2ac473f5ab1483099a6a41"
+  },
+  {
+   "path": "archive/V01A.mp4",
+   "status": 200,
+   "mime": "video/mp4",
+   "ms": 4.84,
+   "size": 254148,
+   "content_range": null,
+   "hash": "119a294df5dfbcd082c1c6bc4f568459dc6693ab750cef7b43b080f85bb3a8bc"
+  },
+  {
+   "path": "archive/V01A.mp4",
+   "status": 206,
+   "mime": "video/mp4",
+   "ms": 5.07,
+   "size": 24,
+   "content_range": "bytes 0-23/254148",
+   "hash": "8b944488422dd965912c1a138567acbbd923860b0def6e4fbe01723e1ba1cf7b"
+  },
+  {
+   "path": "archive/V01A.mp4",
+   "status": 206,
+   "mime": "video/mp4",
+   "ms": 3.89,
+   "size": 2048,
+   "content_range": "bytes 127074-129121/254148",
+   "hash": "5ab10a461f45f85edcb417cc8d7f1009f399bcd38e008637f25a08acc273ae56"
+  },
+  {
+   "path": "archive/V01A.mp4",
+   "status": 206,
+   "mime": "video/mp4",
+   "ms": 3.57,
+   "size": 24,
+   "content_range": "bytes 254124-254147/254148",
+   "hash": "a55076a26d2ff1fe5e5d6b8c4c260d1df99ddb64f46c96e679e95960a51789d2"
+  },
+  {
+   "path": "archive/V01A.mp4",
+   "status": 416,
+   "mime": "text/html;charset=utf-8",
+   "ms": 3.88,
+   "size": 466,
+   "content_range": null,
+   "hash": "0fac6fd77332e4eba6c3b32aa1aae9b2e7ba040cff0aa79afda5bb722332d60b"
+  },
+  {
+   "path": "data/routes.json",
+   "status": 200,
+   "mime": "application/json",
+   "ms": 6.25,
+   "size": 71534,
+   "content_range": null,
+   "hash": "5334f2a3f0ccc8ce343e7eb8e227043b245260c08897722028d64fc61a29fde6"
+  },
+  {
+   "path": "assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+   "status": 200,
+   "mime": "font/woff2",
+   "ms": 4.94,
+   "size": 11816,
+   "content_range": null,
+   "hash": "221a4135d06a4b33abbd535e9a0da4e565d19545ddd9267c4e678a916d54d9b6"
+  },
+  {
+   "path": "sound/mix.en.vtt",
+   "status": 200,
+   "mime": "text/vtt",
+   "ms": 6.29,
+   "size": 127,
+   "content_range": null,
+   "hash": "d6979c66faeb3e5d8201de244d2eabdf1fcd1000d163a67d61983b8ce99c7d6c"
+  },
+  {
+   "path": "sound/mix-a.wav",
+   "status": 200,
+   "mime": "audio/wav",
+   "ms": 5.68,
+   "size": 384078,
+   "content_range": null,
+   "hash": "9c660b79aec53cf68cf5560976c494ba05966fb6ef3b9a4a6bad077563819a22"
+  },
+  {
+   "path": "downloads/VC01.zip",
+   "status": 200,
+   "mime": "application/x-zip-compressed",
+   "ms": 9.23,
+   "size": 9254,
+   "content_range": null,
+   "hash": "c3bab26cdff94aa539e213d5da9bebe618231d64d77b93487fd963f90a162b9d"
+  }
+ ],
+ "load": [
+  {
+   "clients": 1,
+   "total": 60,
+   "seconds": 0.4334145002067089,
+   "median_ms": 4.745,
+   "p95_ms": 14.59,
+   "max_ms": 32.43
+  },
+  {
+   "clients": 4,
+   "total": 60,
+   "seconds": 0.19915289990603924,
+   "median_ms": 11.615,
+   "p95_ms": 18.32,
+   "max_ms": 22.07
+  },
+  {
+   "clients": 8,
+   "total": 60,
+   "seconds": 0.4820031998679042,
+   "median_ms": 52.965,
+   "p95_ms": 112.84,
+   "max_ms": 124.37
+  }
+ ],
+ "heap": [
+  {
+   "route": "MC10",
+   "inputs": 50,
+   "used_heap": 1978368,
+   "documents": 1,
+   "nodes": 4879,
+   "jsEventListeners": 151
+  },
+  {
+   "route": "MC10",
+   "inputs": 100,
+   "used_heap": 1996800,
+   "documents": 1,
+   "nodes": 4879,
+   "jsEventListeners": 151
+  },
+  {
+   "route": "MC10",
+   "inputs": 150,
+   "used_heap": 2002044,
+   "documents": 1,
+   "nodes": 4879,
+   "jsEventListeners": 151
+  },
+  {
+   "route": "MC10",
+   "inputs": 200,
+   "used_heap": 2005988,
+   "documents": 1,
+   "nodes": 4879,
+   "jsEventListeners": 151
+  },
+  {
+   "route": "MC10",
+   "inputs": 250,
+   "used_heap": 2031680,
+   "documents": 1,
+   "nodes": 4879,
+   "jsEventListeners": 151
+  },
+  {
+   "route": "MC18",
+   "inputs": 50,
+   "used_heap": 1965688,
+   "documents": 1,
+   "nodes": 736,
+   "jsEventListeners": 58
+  },
+  {
+   "route": "MC18",
+   "inputs": 100,
+   "used_heap": 1961960,
+   "documents": 1,
+   "nodes": 736,
+   "jsEventListeners": 58
+  },
+  {
+   "route": "MC18",
+   "inputs": 150,
+   "used_heap": 1962800,
+   "documents": 1,
+   "nodes": 736,
+   "jsEventListeners": 58
+  },
+  {
+   "route": "MC18",
+   "inputs": 200,
+   "used_heap": 1969212,
+   "documents": 1,
+   "nodes": 736,
+   "jsEventListeners": 58
+  },
+  {
+   "route": "MC18",
+   "inputs": 250,
+   "used_heap": 1994648,
+   "documents": 1,
+   "nodes": 736,
+   "jsEventListeners": 58
+  },
+  {
+   "route": "MC20",
+   "inputs": 50,
+   "used_heap": 1961664,
+   "documents": 1,
+   "nodes": 665,
+   "jsEventListeners": 50
+  },
+  {
+   "route": "MC20",
+   "inputs": 100,
+   "used_heap": 1957980,
+   "documents": 1,
+   "nodes": 665,
+   "jsEventListeners": 50
+  },
+  {
+   "route": "MC20",
+   "inputs": 150,
+   "used_heap": 1958796,
+   "documents": 1,
+   "nodes": 665,
+   "jsEventListeners": 50
+  },
+  {
+   "route": "MC20",
+   "inputs": 200,
+   "used_heap": 1974688,
+   "documents": 1,
+   "nodes": 665,
+   "jsEventListeners": 50
+  },
+  {
+   "route": "MC20",
+   "inputs": 250,
+   "used_heap": 2000016,
+   "documents": 1,
+   "nodes": 665,
+   "jsEventListeners": 50
+  }
+ ],
+ "ax": [
+  {
+   "lang": "id",
+   "key": "MC",
+   "total": 59,
+   "empty": []
+  },
+  {
+   "lang": "id",
+   "key": "MC07",
+   "total": 69,
+   "empty": []
+  },
+  {
+   "lang": "id",
+   "key": "MC10",
+   "total": 231,
+   "empty": []
+  },
+  {
+   "lang": "id",
+   "key": "MC13",
+   "total": 72,
+   "empty": []
+  },
+  {
+   "lang": "id",
+   "key": "MC16",
+   "total": 84,
+   "empty": []
+  },
+  {
+   "lang": "id",
+   "key": "MC18",
+   "total": 78,
+   "empty": []
+  },
+  {
+   "lang": "id",
+   "key": "MC19",
+   "total": 106,
+   "empty": []
+  },
+  {
+   "lang": "id",
+   "key": "MC20",
+   "total": 71,
+   "empty": []
+  },
+  {
+   "lang": "en",
+   "key": "MC",
+   "total": 59,
+   "empty": []
+  },
+  {
+   "lang": "en",
+   "key": "MC07",
+   "total": 69,
+   "empty": []
+  },
+  {
+   "lang": "en",
+   "key": "MC10",
+   "total": 231,
+   "empty": []
+  },
+  {
+   "lang": "en",
+   "key": "MC13",
+   "total": 72,
+   "empty": []
+  },
+  {
+   "lang": "en",
+   "key": "MC16",
+   "total": 84,
+   "empty": []
+  },
+  {
+   "lang": "en",
+   "key": "MC18",
+   "total": 78,
+   "empty": []
+  },
+  {
+   "lang": "en",
+   "key": "MC19",
+   "total": 106,
+   "empty": []
+  },
+  {
+   "lang": "en",
+   "key": "MC20",
+   "total": 71,
+   "empty": []
+  }
+ ],
+ "errors": [],
+ "limits": "Loopback only. Browser heap after forced collection. Accessibility names are not human screen-reader validation. No live capacity estimate."
+}

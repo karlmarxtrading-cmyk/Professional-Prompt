@@ -1,0 +1,32 @@
+{
+ "website_sha256": "0fb9fd989b4ee3d187fbe753bd6a71506635e3480e34330a3680e2cb7bb787d8",
+ "date": "2026-12-13T14:40:22.617973+00:00",
+ "prior": "evidence/prior-verified/retries.json",
+ "rounds": [
+  {
+   "site": "40749701b30e72786a723aab29dbefc2a592f66bd5520d9acf0b8586c60941c5",
+   "finding": "Extra summary dash and stacked desktop filters. Export selector initially selected a file name.",
+   "fix": "Scoped disclosure style. Restored grid. Direct hash child selector."
+  },
+  {
+   "site": "f6b2b694071e58198811e25b915e3f226c77959b5805ec720298a8f9edd242f5",
+   "finding": "Filter visible without JS. Hidden gallery internals were incorrectly inventoried as 148 unreached tab stops. Empty alternate text did not meet prior review rules. Screenshot runner waited for hidden lazy images.",
+   "fix": "Hide script controls without JS. Closed contents have no layout boxes. Descriptive alternatives in both languages. Viewport capture decodes intersecting images, editor suite independently decodes each study."
+  },
+  {
+   "site": "0fb9fd989b4ee3d187fbe753bd6a71506635e3480e34330a3680e2cb7bb787d8",
+   "finding": "URL preflight initially treated escaped sample code as an image and failed to resolve clean 404 URLs.",
+   "fix": "HTMLParser collects actual element attributes and maps clean document aliases. Full rerun in closure/pages.json."
+  },
+  {
+   "site": "0fb9fd989b4ee3d187fbe753bd6a71506635e3480e34330a3680e2cb7bb787d8",
+   "finding": "Thirteen accelerated motion observations had frame-count or drop anomalies.",
+   "fix": "Normal-speed check of all 20 clips from affected pairs, no dropped frames or mismatched counters.",
+   "raw": [
+    "curated-browser/video.json",
+    "curated-browser/replay.json"
+   ]
+  }
+ ],
+ "omitted": "Preliminary exploratory sessions were interrupted after fixes. Only complete latest test groups determine the gates. Nonfatal fontconfig cache warnings retained in logs."
+}

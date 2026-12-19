@@ -1,0 +1,91 @@
+{
+ "verified_candidate": {
+  "crc": "OK",
+  "verified_manifest_rows": 5423,
+  "archive_entries": 5424,
+  "website_sha256": "567aa4ea3e226440aebfe3ddfdf8b1f12314772868642110521cc43a5deaa467",
+  "site_files": 2993,
+  "evidence_hashed": 1277,
+  "gate_totals": {
+   "BLOCKED": 18,
+   "PASS": 82
+  }
+ },
+ "candidate_extraction": {
+  "crc": "OK",
+  "verified_manifest_rows": 5423,
+  "archive_entries": 5424,
+  "website_sha256": "567aa4ea3e226440aebfe3ddfdf8b1f12314772868642110521cc43a5deaa467",
+  "site_files": 2993,
+  "evidence_hashed": 1277,
+  "gate_totals": {
+   "BLOCKED": 18,
+   "PASS": 82
+  },
+  "zip_sha256": "898b7c0c99cd7d8fc589ac9364ca9e9c834bd56279b916e75c312107039516fb",
+  "extracted_build": "567aa4ea3e226440aebfe3ddfdf8b1f12314772868642110521cc43a5deaa467",
+  "visited": [
+   "id home",
+   "id PA05",
+   "id IMG002",
+   "id IMG003",
+   "id gallery",
+   "id D01",
+   "id V01",
+   "id rec:P098",
+   "id lesson:exercises",
+   "id PA27",
+   "id PA37",
+   "id VC08",
+   "id LABP04",
+   "en home",
+   "en PA05",
+   "en IMG002",
+   "en IMG003",
+   "en gallery",
+   "en D01",
+   "en V01",
+   "en rec:P098",
+   "en lesson:exercises",
+   "en PA27",
+   "en PA37",
+   "en VC08",
+   "en LABP04",
+   "en lesson:journal",
+   "en lesson:formulas"
+  ],
+  "errors": [],
+  "completed_utc": "2026-12-13T11:52:59.133730+00:00"
+ },
+ "reviewed": "2026-12-13T11:53:08.218640+00:00",
+ "procedure": "First close and verify candidate. Only then update artifact gates. Rebuild and close disk archive, read back every entry, compare SHA, CRC and evidence, then promote and re-read under delivery name. Candidate has two pending archive gates. Outer hash is external to avoid recursion.",
+ "command": "python -B -X utf8 tests/archive.py --seal",
+ "standalone": "python -B -X utf8 tests/archive.py <path-to-zip>",
+ "editorial_followup": {
+  "first_seal_zip_sha256": "2b5c17abb28928276d65a88ca63f38c2b1aa7774350a0421d264222947d2cdaf",
+  "first_seal": {
+   "crc": "OK",
+   "verified_manifest_rows": 5423,
+   "archive_entries": 5424,
+   "website_sha256": "567aa4ea3e226440aebfe3ddfdf8b1f12314772868642110521cc43a5deaa467",
+   "site_files": 2993,
+   "evidence_hashed": 1277,
+   "gate_totals": {
+    "BLOCKED": 16,
+    "PASS": 84
+   }
+  },
+  "before": {
+   "RELEASE_STATUS.md": "4fa7954ae627ff9e2029e51dbe59a9f2deb50ac71f55d65da4ab46041978fa3d",
+   "evidence/final/RELEASE_STATUS.md": "4fa7954ae627ff9e2029e51dbe59a9f2deb50ac71f55d65da4ab46041978fa3d",
+   "tests/delivery.py": "61475d4ed9519bcf1dde82c7446e4b6981c59821c51442de31a6941d2df355a4"
+  },
+  "after": {
+   "RELEASE_STATUS.md": "0e32a863e565328c634d463d64573925887aa2ba79d8283d43e0a9b4db648374",
+   "evidence/final/RELEASE_STATUS.md": "0e32a863e565328c634d463d64573925887aa2ba79d8283d43e0a9b4db648374",
+   "tests/delivery.py": "c7628a29a36ff7ef77ae0dba73ce11955d55e68373996f869de6b6ac1ed5d1ec"
+  },
+  "reason": "Removed Markdown escapes causing a Python syntax warning in the report template. All 85 Python sources compiled with SyntaxWarning treated as an error. Site, tests, and gate outcomes unchanged. The revised file is promoted only after a new manifest, full ZIP verification, clean extraction, identical rebuild and all 28 smoke visits.",
+  "time": "2026-12-13T11:55:23.494954+00:00"
+ }
+}

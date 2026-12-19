@@ -1,0 +1,33 @@
+{
+  "backend": "node-llama-cpp",
+  "version": "3.22.4",
+  "weights": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "quantization": "Q4_K_M",
+  "source": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+  "sha_source": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/blob/main/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "license": "Apache-2.0 per publisher model card",
+  "template": "<|im_start|>system\nRespond directly in at most 36 words unless exact format takes priority. English unless a different language is requested. Text only. For visual or audio requests give short directions. Do not claim file, image or tool access. If evidence is missing, say so. No analysis, no questions about the task. Answer the request immediately.<|im_end|>\n<|im_start|>user\n{prompt}<|im_end|>\n<|im_start|>assistant\n",
+  "parameters": {
+    "temperature": 0,
+    "seed": 137
+  },
+  "settings": {
+    "contextSize": 512,
+    "batchSize": 96,
+    "threads": 4,
+    "sequences": 2
+  },
+  "opts": {
+    "gpu": false,
+    "build": "never",
+    "skipDownload": true,
+    "progressLogs": false,
+    "maxThreads": 4
+  },
+  "tokenLimit": 96,
+  "started": "2026-12-13T08:43:58.460Z",
+  "system": "Respond directly in at most 36 words unless exact format takes priority. English unless a different language is requested. Text only. For visual or audio requests give short directions. Do not claim file, image or tool access. If evidence is missing, say so. No analysis, no questions about the task. Answer the request immediately.",
+  "description": "Qwen2.5 0.5B Instruct Q4_K_M",
+  "scope": "Local CPU. Fresh context per answer. No files, images, credentials, network, tools or execution environment attached to prompts."
+}

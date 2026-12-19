@@ -1,0 +1,21 @@
+{
+ "website_sha256": "567aa4ea3e226440aebfe3ddfdf8b1f12314772868642110521cc43a5deaa467",
+ "date": "2026-12-13T11:30:32.896310+00:00",
+ "member_bytes_verified": 5560,
+ "canonical_counts": {
+  "Arabic route root": 115,
+  "locale suffix": 838,
+  "canonical": 134,
+  "historic course announcement": 12
+ },
+ "unique_forms": {
+  "line": 8546,
+  "heading": 1498,
+  "example": 1454,
+  "markup": 255,
+  "open fence": 4
+ },
+ "rows": 1099,
+ "unresolved_paths": 0,
+ "semantic_review": "BLOCKED"
+}

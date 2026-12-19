@@ -1,0 +1,66 @@
+[
+ {
+  "name": "rights_scope.py",
+  "start": "2026-12-13 18:57:34 UTC",
+  "end": "2026-12-13 18:57:48 UTC",
+  "code": 1,
+  "tail": "Traceback (most recent call last):\r\n  File \"rc4/tests\\rights_scope.py\", line 8, in <module>\r\n    assert len(reg)==len({r['path']for r in reg})==809+51+42\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError\r\n",
+  "note": "Before refreshing the extended rights register. Rebuilt the register and checked every row.",
+  "rerun": 0
+ },
+ {
+  "name": "teaching.py pilot",
+  "start": "2026-12-13 18:58:13 UTC",
+  "end": "2026-12-13 19:00:13 UTC",
+  "code": 1,
+  "tail": "nc(lambda: awaitable)\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\MASTER 137\\AppData\\Roaming\\Python\\Python315\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\r\n    return await func()\r\n           ^^^^^^^^^^^^\r\nplaywright._impl._errors.TimeoutError: Locator.wait_for: Timeout 7000ms exceeded.\r\nCall log:\r\n  - waiting for locator(\".jc-cues p\").first.locator(\"xpath=self::*[contains(@class,\\\"jc-said\\\")]\")\r\n\r\n",
+  "note": "Initial audio cue timing check exceeded limit. Same limit retained on rerun.",
+  "rerun": 0
+ },
+ {
+  "name": "teacher_review.py",
+  "start": "2026-12-13 19:05:12 UTC",
+  "end": "2026-12-13 19:05:25 UTC",
+  "code": 1,
+  "tail": " 137\\Documents\\ChatGPT\\JAGO PROMPT\\rc4\\tests\\teacher_review.py\", line 77, in <module>\r\n    t=audit(treeID(tree(W)));print(len(t),'module reviews')\r\n  File \"rc4/tests\\teacher_review.py\", line 48, in audit\r\n    assert doc['website_sha256']==identity and not doc['errors'] and len(doc['checks'])==n\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError\r\n",
+  "note": "Reviewed too early. Rebuilt lesson evidence before repeating.",
+  "rerun": 0
+ },
+ {
+  "name": "rc4_orders.py",
+  "start": "2026-12-13 19:10:29 UTC",
+  "end": "2026-12-13 19:10:36 UTC",
+  "code": 1,
+  "tail": "Traceback (most recent call last):\r\n  File \"rc4/tests\\rc4_orders.py\", line 51, in <module>\r\n    assert any(r['key']==entry for r in normal['checks'])\r\n           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError\r\n",
+  "note": "Joined a historical UI suffix to the work-order ID. Check both the ID and the actual described-by anchor.",
+  "rerun": 0
+ },
+ {
+  "name": "rc4_accessibility.py",
+  "start": "2026-12-13 19:17:14 UTC",
+  "end": "2026-12-13 19:17:21 UTC",
+  "code": 1,
+  "tail": "Traceback (most recent call last):\r\n  File \"rc4/tests\\rc4_accessibility.py\", line 30, in <module>\r\n    assert not p.locator('.pf-screen video').count()\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError\r\n",
+  "note": "Navigating between fragments preserved the preceding video element. Start with a fresh document to check each cold start.",
+  "rerun": 0
+ },
+ {
+  "name": "rc4_accessibility.py",
+  "start": "2026-12-13 19:17:35 UTC",
+  "end": "2026-12-13 19:17:50 UTC",
+  "code": 1,
+  "tail": "Traceback (most recent call last):\r\n  File \"rc4/tests\\rc4_accessibility.py\", line 40, in <module>\r\n    assert pos.is_enabled() and ax(session,'button',name) and pos.evaluate('x=>x===document.activeElement')\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError\r\n",
+  "note": "Wait for metadata and enabled state before keyboard use. No change to product code or assertion.",
+  "rerun": 0
+ },
+ {
+  "name": "touch_review.py",
+  "note": "First report found one 0 x 0 box in the English library out of 32, despite the later trial tap succeeding. Measured after actionability and two frames, kept the second trial tap, added an explicit failing exit for any empty or missed target. All 32 hit and spacing probes passed on rerun.",
+  "first": "touch-first.json",
+  "verified": "../parity/touch.json"
+ },
+ {
+  "name": "check_extraction.py",
+  "note": "Checked both original and new IMG018 targets. Cold video filter, mid-point pause and editor assertions added. A standalone exploratory harness first omitted an import. The corrected dry run visited 34 routes with no errors. Verification against the ZIP itself is required separately."
+ }
+]

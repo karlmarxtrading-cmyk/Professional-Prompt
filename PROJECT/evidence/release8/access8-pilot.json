@@ -1,0 +1,51 @@
+{
+ "start": "2026-12-14T05:48:35.514416+00:00",
+ "end": "2026-12-14T05:48:53.406109+00:00",
+ "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+ "proof": [
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 320,
+   "lang": "id",
+   "theme": "dark",
+   "case": "Escape and Tab past mobile navigation",
+   "target": "<a class=\"\" href=\"../../index.html\">Beranda</a>",
+   "expanded": "false"
+  },
+  {
+   "engine": "chromium",
+   "version": "159.0.8154.6",
+   "width": 320,
+   "lang": "id",
+   "theme": "dark",
+   "case": "Variant, error relationship and completion",
+   "languages": [
+    "en",
+    "en",
+    "en"
+   ],
+   "required": "Isi bidang: [FILE]"
+  }
+ ],
+ "variants": [],
+ "axe": [
+  {
+   "engine": "chromium",
+   "width": 320,
+   "lang": "id",
+   "case": "P098",
+   "passes": 28,
+   "incomplete": [
+    "color-contrast"
+   ],
+   "violations": []
+  }
+ ],
+ "violations": [],
+ "external": [],
+ "errors": [
+  "Evaluating a string as JavaScript violates the following Content Security Policy directive because 'unsafe-eval' is not an allowed source of script: script-src 'self'\".\n"
+ ],
+ "manual_screen_reader": false
+}

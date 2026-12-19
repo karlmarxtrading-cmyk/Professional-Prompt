@@ -1,0 +1,179 @@
+{
+ "schema_version": "1.0",
+ "input_snapshot": [
+  "fae872278da0985d0f92ee8f23cd52ef452fdc7b90fb3ab16578275fb9a87365",
+  "19d99d453b89f6b394e6fb33bd30840d3998cb8d17d957896d6caaa1136c20f8",
+  "6a9967dbd6d3c28a516682c4d596574a49106b4e96a509e84643b966a45cdd22"
+ ],
+ "candidate_snapshot": "e03a2ed871f8066e391b460d20f796fc9b44b2c449017fad9aa696c3d0fe4f63",
+ "decision": "GO",
+ "milestones": [
+  {
+   "id": "M00",
+   "status": "PASS",
+   "started_at": "2026-12-17T01:25:43+07:00",
+   "finished_at": "2026-12-17T01:32:06+07:00",
+   "candidate_snapshot": null,
+   "evidence_paths": [
+    "INPUT_MANIFEST.json",
+    "BASELINE/files.json"
+   ],
+   "blockers": [],
+   "next_action_id": "M01",
+   "next_action_en": "M01"
+  },
+  {
+   "id": "M01",
+   "status": "PASS",
+   "started_at": "2026-12-17T01:32:06+07:00",
+   "finished_at": "2026-12-17T01:34:47+07:00",
+   "candidate_snapshot": null,
+   "evidence_paths": [
+    "BASELINE_REPORT.md",
+    "BASELINE_FEATURES.csv",
+    "BASELINE/"
+   ],
+   "blockers": [],
+   "next_action_id": "M02",
+   "next_action_en": "M02"
+  },
+  {
+   "id": "M02",
+   "status": "PASS",
+   "started_at": "2026-12-17T01:34:47+07:00",
+   "finished_at": "2026-12-17T01:37:48+07:00",
+   "candidate_snapshot": null,
+   "evidence_paths": [
+    "SOURCE_BLOCK_INVENTORY.csv",
+    "frozen.json",
+    "SOURCE_AUDIT.md"
+   ],
+   "blockers": [],
+   "next_action_id": "M03",
+   "next_action_en": "M03"
+  },
+  {
+   "id": "M03",
+   "status": "PASS",
+   "started_at": "2026-12-17T01:37:48+07:00",
+   "finished_at": "2026-12-17T01:37:48+07:00",
+   "candidate_snapshot": null,
+   "evidence_paths": [
+    "CURRICULUM_MAP.csv",
+    "INTEGRATION_BLUEPRINT.md"
+   ],
+   "blockers": [],
+   "next_action_id": "M04",
+   "next_action_en": "M04"
+  },
+  {
+   "id": "M04",
+   "status": "PASS",
+   "started_at": "2026-12-17T01:37:48+07:00",
+   "finished_at": "2026-12-17T01:55:58+07:00",
+   "candidate_snapshot": null,
+   "evidence_paths": [
+    "practice.json",
+    "glossary.json",
+    "EDITORIAL.md",
+    "EDITORIAL_DECISIONS.csv",
+    "examples.log"
+   ],
+   "blockers": [],
+   "next_action_id": "M05",
+   "next_action_en": "M05"
+  },
+  {
+   "id": "M05",
+   "status": "PASS",
+   "started_at": "2026-12-17T01:55:58+07:00",
+   "finished_at": "2026-12-17T02:16:56+07:00",
+   "candidate_snapshot": "e03a2ed871f8066e391b460d20f796fc9b44b2c449017fad9aa696c3d0fe4f63",
+   "evidence_paths": [
+    "CANDIDATE/coverage.json",
+    "CANDIDATE/learn-chrome.json",
+    "../PROJECT_DOCUMENTATION/CURRICULUM_MAP.csv",
+    "../PROJECT/src/systems.py"
+   ],
+   "blockers": [],
+   "next_action_id": "M06",
+   "next_action_en": "M06",
+   "previous_snapshot": "674ddec25d5414e8ae5b8b3bdefbb7b0c034c964c0aa7f9555b7d4f51f44d9fe",
+   "reason": "Reopen for reflow and language corrections in second review."
+  },
+  {
+   "id": "M06",
+   "status": "PASS",
+   "started_at": "2026-12-17T02:16:56+07:00",
+   "finished_at": "2026-12-17T02:18:31+07:00",
+   "candidate_snapshot": "e03a2ed871f8066e391b460d20f796fc9b44b2c449017fad9aa696c3d0fe4f63",
+   "evidence_paths": [
+    "CANDIDATE/pair-checks.json",
+    "CANDIDATE/coverage.json",
+    "CANDIDATE/learn-msedge.json",
+    "CANDIDATE/learn-chrome.json",
+    "../PROJECT_DOCUMENTATION/KNOWLEDGE_TRACEABILITY.csv",
+    "../PROJECT_DOCUMENTATION/PEDAGOGY_REVIEW.csv"
+   ],
+   "blockers": [],
+   "next_action_id": "M07",
+   "next_action_en": "M07"
+  },
+  {
+   "id": "M07",
+   "status": "PASS",
+   "started_at": "2026-12-17T02:18:31+07:00",
+   "finished_at": "2026-12-17T02:44:11+07:00",
+   "candidate_snapshot": "e03a2ed871f8066e391b460d20f796fc9b44b2c449017fad9aa696c3d0fe4f63",
+   "evidence_paths": [
+    "CANDIDATE/",
+    "UX.md",
+    "PERFORMANCE_RUNS.csv",
+    "TEST_RESULTS.csv",
+    "DEFECT_LOG.csv",
+    "CANDIDATE/audit.json",
+    "medians.json"
+   ],
+   "blockers": [],
+   "next_action_id": "M08",
+   "next_action_en": "M08"
+  },
+  {
+   "id": "M08",
+   "status": "PASS",
+   "started_at": "2026-12-17T02:44:11+07:00",
+   "finished_at": "2026-12-17T02:45:14+07:00",
+   "candidate_snapshot": "e03a2ed871f8066e391b460d20f796fc9b44b2c449017fad9aa696c3d0fe4f63",
+   "evidence_paths": [
+    "CANDIDATE/reaudit.json",
+    "GATE_RESULTS.csv",
+    "FILE_DIFF.csv",
+    "PROJECT_FILE_MANIFEST_SHA256.txt",
+    "FINAL_REPORT.md",
+    "../START_HERE.md"
+   ],
+   "blockers": [],
+   "next_action_id": "M09",
+   "next_action_en": "M09"
+  },
+  {
+   "id": "M09",
+   "status": "PASS",
+   "started_at": "2026-12-17T02:45:14+07:00",
+   "finished_at": "2026-12-17T02:48:30+07:00",
+   "candidate_snapshot": "e03a2ed871f8066e391b460d20f796fc9b44b2c449017fad9aa696c3d0fe4f63",
+   "evidence_paths": [
+    "pack1-audit.json",
+    "pack1-journeys.json",
+    "pack1-learn.json",
+    "GATE_RESULTS.csv",
+    "FINAL_REPORT.md"
+   ],
+   "blockers": [],
+   "next_action_id": null,
+   "next_action_en": null
+  }
+ ],
+ "scope": "Local package and private preview only · Paket lokal dan pratinjau privat",
+ "delivery_condition": "Same snapshot must pass final archive extraction, hashes, rebuild and smoke before naming. See external receipt in response."
+}

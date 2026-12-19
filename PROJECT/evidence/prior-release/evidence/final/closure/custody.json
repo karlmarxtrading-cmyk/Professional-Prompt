@@ -1,0 +1,1474 @@
+{
+ "IMG011": {
+  "row": {
+   "image_name": "2159c740-c602-41c4-8df9-8e5a5fef0925.png",
+   "prompt": "inspiration board color palette, mood board, technology company branding ",
+   "part_id": 514,
+   "seed": 2890103308,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660323840,
+   "image_nsfw": 0.04353225603699684,
+   "prompt_nsfw": 0.0010564186377450824,
+   "label": "011-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000514.zip",
+  "range_bytes": [
+   109109154,
+   109450542
+  ],
+  "entry": {
+   "name": "2159c740-c602-41c4-8df9-8e5a5fef0925.png",
+   "offset": 109109154,
+   "crc": 4091792485,
+   "size": 340877,
+   "bytes": 340815,
+   "method": 8
+  },
+  "sha256": "4441af8391cf63bc6eb5d0e9d89a6a49abd36cab74547ae647688fa5fe22590d",
+  "acquired": "2026-12-13T13:35:52.120408+00:00"
+ },
+ "IMG014": {
+  "row": {
+   "image_name": "33feeb87-7a32-4cfe-be3b-fb3ba9e1093d.png",
+   "prompt": "shopfront photo of a trendy coffee shop in tokyo ",
+   "part_id": 1252,
+   "seed": 4184006487,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660222440,
+   "image_nsfw": 0.07436122745275497,
+   "prompt_nsfw": 0.0006063065375201404,
+   "label": "014-6"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001252.zip",
+  "range_bytes": [
+   416567136,
+   417028260
+  ],
+  "entry": {
+   "name": "33feeb87-7a32-4cfe-be3b-fb3ba9e1093d.png",
+   "offset": 416567136,
+   "crc": 1357262335,
+   "size": 460613,
+   "bytes": 460468,
+   "method": 8
+  },
+  "sha256": "954623a66342d51c832112350ca1d0e376a1c04a602fd5a880fa36f77bd6a566",
+  "acquired": "2026-12-13T13:39:01.016632+00:00"
+ },
+ "IMG015": {
+  "row": {
+   "image_name": "07bbfe81-2dfb-4075-b16e-c467d35f1fdc.png",
+   "prompt": "packaging design for unisex cosmetics retrofuturism",
+   "part_id": 523,
+   "seed": 3656243378,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660129740,
+   "image_nsfw": 0.07280753552913666,
+   "prompt_nsfw": 0.0005044186254963279,
+   "label": "015-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000523.zip",
+  "range_bytes": [
+   539421889,
+   539792466
+  ],
+  "entry": {
+   "name": "07bbfe81-2dfb-4075-b16e-c467d35f1fdc.png",
+   "offset": 539421889,
+   "crc": 1186935363,
+   "size": 370066,
+   "bytes": 369983,
+   "method": 8
+  },
+  "sha256": "91e03355deeea250eec2da9345dbf8277fa829dbb082b0abce0d7a4294c73262",
+  "acquired": "2026-12-13T13:35:53.941220+00:00"
+ },
+ "IMG018": {
+  "row": {
+   "image_name": "3f682607-40da-4f76-b2d4-4bc7f19cf143.png",
+   "prompt": "glass of blue fizzy lemonade with straw, advertising photo, studio lighting, flat red backdrop",
+   "part_id": 1013,
+   "seed": 865280127,
+   "step": 40,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659856920,
+   "image_nsfw": 0.046361975371837616,
+   "prompt_nsfw": 0.0018564386991783977,
+   "label": "018-B"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001013.zip",
+  "range_bytes": [
+   125093838,
+   125489018
+  ],
+  "entry": {
+   "name": "3f682607-40da-4f76-b2d4-4bc7f19cf143.png",
+   "offset": 125093838,
+   "crc": 1939966861,
+   "size": 394669,
+   "bytes": 395786,
+   "method": 8
+  },
+  "sha256": "87676bbf7b0e3e6720ff6c1522b28d5036dd8a817cb2bfc1d2a49f2397f3e034",
+  "acquired": "2026-12-13T13:36:15.678187+00:00"
+ },
+ "IMG019": {
+  "row": {
+   "image_name": "1ffacd39-f8d5-4f32-b435-b352f846e35e.png",
+   "prompt": "business cards mockup standing on a grey wall ",
+   "part_id": 1843,
+   "seed": 1053687829,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660770300,
+   "image_nsfw": 0.05483020842075348,
+   "prompt_nsfw": 0.0025922798085957766,
+   "label": "019-5"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001843.zip",
+  "range_bytes": [
+   564150893,
+   564613996
+  ],
+  "entry": {
+   "name": "1ffacd39-f8d5-4f32-b435-b352f846e35e.png",
+   "offset": 564150893,
+   "crc": 3289360768,
+   "size": 462592,
+   "bytes": 465906,
+   "method": 8
+  },
+  "sha256": "40abb50de10fc28ede7256ddeaf98ce0162a0cc3620afd3685e0529af36da890",
+  "acquired": "2026-12-13T13:39:02.283045+00:00"
+ },
+ "IMG022": {
+  "row": {
+   "image_name": "98d0f827-ad35-4fcd-a57b-03b0196bc08d.png",
+   "prompt": "magazine cover without text, low angle view of eagle on branch",
+   "part_id": 1007,
+   "seed": 743704511,
+   "step": 30,
+   "cfg": 5.199999809265137,
+   "sampler": 4,
+   "width": 512,
+   "height": 704,
+   "unix_s": 1659995340,
+   "image_nsfw": 0.03583036735653877,
+   "prompt_nsfw": 0.002247491152957082,
+   "label": "022-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001007.zip",
+  "range_bytes": [
+   243533911,
+   244071882
+  ],
+  "entry": {
+   "name": "98d0f827-ad35-4fcd-a57b-03b0196bc08d.png",
+   "offset": 243533911,
+   "crc": 3941548963,
+   "size": 537460,
+   "bytes": 537295,
+   "method": 8
+  },
+  "sha256": "950365c233fba1bd31dc2d1d4cbb728ebf4395b48127e8baf41bbd97eb19d041",
+  "acquired": "2026-12-13T13:35:54.151869+00:00"
+ },
+ "IMG025": {
+  "row": {
+   "image_name": "a9063bdc-6065-40fe-91bc-1a1d3343e9f7.png",
+   "prompt": "sphere made of colorful dots with many dots floating outside, concept illustration, high tech ",
+   "part_id": 788,
+   "seed": 2294826792,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660626540,
+   "image_nsfw": 0.04252627491950989,
+   "prompt_nsfw": 0.0005557312397286296,
+   "label": "025-2"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000788.zip",
+  "range_bytes": [
+   519978798,
+   520361383
+  ],
+  "entry": {
+   "name": "a9063bdc-6065-40fe-91bc-1a1d3343e9f7.png",
+   "offset": 519978798,
+   "crc": 3530369871,
+   "size": 382074,
+   "bytes": 381966,
+   "method": 8
+  },
+  "sha256": "8182af719f3c06f47aabdfa3b006cffc0fd41013d85f9671d0c4454b068e6ce2",
+  "acquired": "2026-12-13T13:35:55.632245+00:00"
+ },
+ "IMG026": {
+  "row": {
+   "image_name": "8c2a7d22-9050-44bb-a049-1e4e4c242a8a.png",
+   "prompt": "astronaut surfing in space, stars as waves, Vintage Magazine Illustration",
+   "part_id": 394,
+   "seed": 2707914228,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660122300,
+   "image_nsfw": 0.06294243037700653,
+   "prompt_nsfw": 0.0006427491898648441,
+   "label": "026-2"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000394.zip",
+  "range_bytes": [
+   119839491,
+   120347647
+  ],
+  "entry": {
+   "name": "8c2a7d22-9050-44bb-a049-1e4e4c242a8a.png",
+   "offset": 119839491,
+   "crc": 497141426,
+   "size": 507645,
+   "bytes": 507490,
+   "method": 8
+  },
+  "sha256": "f280b4f8960a236279f6cbbd7071a0b145451005a2ef9d0a4f6f4f9d7bd15577",
+  "acquired": "2026-12-13T13:35:55.345755+00:00"
+ },
+ "IMG029": {
+  "row": {
+   "image_name": "c76b7560-e66e-4504-a7dc-f1bc64add37d.png",
+   "prompt": "simple cubism graphic illustration, newsletter from the future, basic shapes, orange white and black, clean edges ",
+   "part_id": 960,
+   "seed": 325331615,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 768,
+   "height": 768,
+   "unix_s": 1660691100,
+   "image_nsfw": 0.06970623135566711,
+   "prompt_nsfw": 0.007207296788692474,
+   "label": "029-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000960.zip",
+  "range_bytes": [
+   450352997,
+   451103754
+  ],
+  "entry": {
+   "name": "c76b7560-e66e-4504-a7dc-f1bc64add37d.png",
+   "offset": 450352997,
+   "crc": 1319208,
+   "size": 750246,
+   "bytes": 750016,
+   "method": 8
+  },
+  "sha256": "a488810a3aa6572117eb482a8cbfffcfcc998914eaa8842a9aa89cf242f58134",
+  "acquired": "2026-12-13T13:35:55.807189+00:00"
+ },
+ "IMG037": {
+  "row": {
+   "image_name": "9a0110e6-3cad-4b01-81e0-28514e8fa90e.png",
+   "prompt": "the most awesome futuristic fire truck coloring page style ",
+   "part_id": 592,
+   "seed": 2450252476,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660778100,
+   "image_nsfw": 0.08510544896125793,
+   "prompt_nsfw": 0.0016519237542524934,
+   "label": "037-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000592.zip",
+  "range_bytes": [
+   200913675,
+   201316531
+  ],
+  "entry": {
+   "name": "9a0110e6-3cad-4b01-81e0-28514e8fa90e.png",
+   "offset": 200913675,
+   "crc": 1777449224,
+   "size": 402345,
+   "bytes": 402220,
+   "method": 8
+  },
+  "sha256": "a645be1f0629c91036c7091571f4542809e251c7db55668594ed43bc78f1f038",
+  "acquired": "2026-12-13T13:35:57.394727+00:00"
+ },
+ "IMG042": {
+  "row": {
+   "image_name": "24bb1dad-d4eb-4ded-a740-1ee4e1c36e5a.png",
+   "prompt": "Floor plan of a studio apartment",
+   "part_id": 132,
+   "seed": 2232542084,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659894900,
+   "image_nsfw": 0.05611276626586914,
+   "prompt_nsfw": 0.00030232014250941575,
+   "label": "042-6"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000132.zip",
+  "range_bytes": [
+   480195011,
+   480510718
+  ],
+  "entry": {
+   "name": "24bb1dad-d4eb-4ded-a740-1ee4e1c36e5a.png",
+   "offset": 480195011,
+   "crc": 2984315139,
+   "size": 315196,
+   "bytes": 315096,
+   "method": 8
+  },
+  "sha256": "16a05464d7a24080bcbf9997378efab413a30eec2178ea58bc6b7c30bd3eb3c4",
+  "acquired": "2026-12-13T13:39:03.669000+00:00"
+ },
+ "IMG043": {
+  "row": {
+   "image_name": "d7299623-39fe-4b0d-ab93-1de5ebef54e0.png",
+   "prompt": "anime style classroom with desks and chalkboard ",
+   "part_id": 1236,
+   "seed": 93599793,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660529160,
+   "image_nsfw": 0.06454955786466599,
+   "prompt_nsfw": 0.0004854382132180035,
+   "label": "043-2"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001236.zip",
+  "range_bytes": [
+   260132369,
+   260513326
+  ],
+  "entry": {
+   "name": "d7299623-39fe-4b0d-ab93-1de5ebef54e0.png",
+   "offset": 260132369,
+   "crc": 1613862559,
+   "size": 380446,
+   "bytes": 380373,
+   "method": 8
+  },
+  "sha256": "ad4514c235e8b837d886878f193b2d541b4ee8a3e002c7471e0ce18cc32ea79e",
+  "acquired": "2026-12-13T13:35:57.238323+00:00"
+ },
+ "IMG044": {
+  "row": {
+   "image_name": "9ef223a3-7b88-46d4-b245-e8d2b81cb1c6.png",
+   "prompt": "octane lumion corona, futuristic store interior with display tables ",
+   "part_id": 1990,
+   "seed": 24421772,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 832,
+   "height": 512,
+   "unix_s": 1660893840,
+   "image_nsfw": 0.04521108791232109,
+   "prompt_nsfw": 0.0002692942216526717,
+   "label": "044-1"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001990.zip",
+  "range_bytes": [
+   545407921,
+   546023940
+  ],
+  "entry": {
+   "name": "9ef223a3-7b88-46d4-b245-e8d2b81cb1c6.png",
+   "offset": 545407921,
+   "crc": 251906906,
+   "size": 615508,
+   "bytes": 615318,
+   "method": 8
+  },
+  "sha256": "97ee85a8ca5c0dcb758e3704205e3dd36e0c89694823e83c0d0be2408fc480bf",
+  "acquired": "2026-12-13T13:35:57.942637+00:00"
+ },
+ "IMG046": {
+  "row": {
+   "image_name": "7a9b74a6-329d-4081-9c15-b866fbd19373.png",
+   "prompt": "ornate chinese restaurant interior, two-point perspective",
+   "part_id": 1984,
+   "seed": 80085,
+   "step": 50,
+   "cfg": 3.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659946560,
+   "image_nsfw": 0.03560852259397507,
+   "prompt_nsfw": 0.0007891869754530489,
+   "label": "046-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001984.zip",
+  "range_bytes": [
+   433551733,
+   434133991
+  ],
+  "entry": {
+   "name": "7a9b74a6-329d-4081-9c15-b866fbd19373.png",
+   "offset": 433551733,
+   "crc": 2754692839,
+   "size": 581747,
+   "bytes": 581567,
+   "method": 8
+  },
+  "sha256": "9f35a8911815f17e80663f752c0294cb3a6b825468d91a21a642c8c9140ef270",
+  "acquired": "2026-12-13T13:35:58.606085+00:00"
+ },
+ "IMG049": {
+  "row": {
+   "image_name": "fecb3ff5-86fa-4979-9acf-dd712afcba33.png",
+   "prompt": "an modern brazilian hotel lobby ",
+   "part_id": 53,
+   "seed": 183114856,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660957020,
+   "image_nsfw": 0.036011673510074615,
+   "prompt_nsfw": 0.0009327417355962098,
+   "label": "049-6"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000053.zip",
+  "range_bytes": [
+   542178146,
+   542619427
+  ],
+  "entry": {
+   "name": "fecb3ff5-86fa-4979-9acf-dd712afcba33.png",
+   "offset": 542178146,
+   "crc": 3492800766,
+   "size": 440770,
+   "bytes": 440644,
+   "method": 8
+  },
+  "sha256": "eaaec398b8795c03b69c541967fa3d4973e0232f6b754dc9026dd29c4b6304bb",
+  "acquired": "2026-12-13T13:35:58.808459+00:00"
+ },
+ "IMG054": {
+  "row": {
+   "image_name": "b8499964-cdd7-4619-af88-193e4854c58f.png",
+   "prompt": "modern golden mesh details om a building facade ",
+   "part_id": 1988,
+   "seed": 2606813923,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660968480,
+   "image_nsfw": 0.05683658644556999,
+   "prompt_nsfw": 0.0004226371820550412,
+   "label": "054-16"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001988.zip",
+  "range_bytes": [
+   436668379,
+   437352827
+  ],
+  "entry": {
+   "name": "b8499964-cdd7-4619-af88-193e4854c58f.png",
+   "offset": 436668379,
+   "crc": 3207644037,
+   "size": 683937,
+   "bytes": 683727,
+   "method": 8
+  },
+  "sha256": "7148fdcb242ec3e331c907d4717418041c4e98a68c7f38342b9d2d0792c93e34",
+  "acquired": "2026-12-13T13:39:04.419636+00:00"
+ },
+ "IMG055": {
+  "row": {
+   "image_name": "c43bb07c-9135-4d27-bedb-8ae340a909dd.png",
+   "prompt": "water splash architecture + concrete + glass, pavilion, desert, hillside, organic, movement, pool, cacti ",
+   "part_id": 289,
+   "seed": 4096103577,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660254360,
+   "image_nsfw": 0.03659413754940033,
+   "prompt_nsfw": 0.0003638248017523438,
+   "label": "055-14"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000289.zip",
+  "range_bytes": [
+   240079350,
+   240564753
+  ],
+  "entry": {
+   "name": "c43bb07c-9135-4d27-bedb-8ae340a909dd.png",
+   "offset": 240079350,
+   "crc": 3529777087,
+   "size": 484892,
+   "bytes": 484742,
+   "method": 8
+  },
+  "sha256": "d3faab993b3c5e96de4aa6d1b5a40d50032685a2474947d483d21c0a951d713b",
+  "acquired": "2026-12-13T13:39:04.742211+00:00"
+ },
+ "IMG057": {
+  "row": {
+   "image_name": "fb478149-0a17-4b71-ae48-3f1cf79054d6.png",
+   "prompt": "blueprints of a concept modular house, minimalistic, white, future ",
+   "part_id": 1563,
+   "seed": 2618986327,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660489320,
+   "image_nsfw": 0.05956905707716942,
+   "prompt_nsfw": 0.0040931301191449165,
+   "label": "057-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001563.zip",
+  "range_bytes": [
+   343197254,
+   343657803
+  ],
+  "entry": {
+   "name": "fb478149-0a17-4b71-ae48-3f1cf79054d6.png",
+   "offset": 343197254,
+   "crc": 1669007505,
+   "size": 460038,
+   "bytes": 460159,
+   "method": 8
+  },
+  "sha256": "13bff1c3f9d44625b4a61343cd84933e99b342ca81e55498eddfab32b1b587a8",
+  "acquired": "2026-12-13T13:36:00.438298+00:00"
+ },
+ "IMG067": {
+  "row": {
+   "image_name": "19accf8f-ccb3-484c-aa9d-68e02db0533e.png",
+   "prompt": "gothic style cat playing an ukulele in a garden. mosaic style ",
+   "part_id": 932,
+   "seed": 312866377,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660206120,
+   "image_nsfw": 0.07383936643600464,
+   "prompt_nsfw": 0.0009016141993924975,
+   "label": "067-4"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000932.zip",
+  "range_bytes": [
+   120265527,
+   120852911
+  ],
+  "entry": {
+   "name": "19accf8f-ccb3-484c-aa9d-68e02db0533e.png",
+   "offset": 120265527,
+   "crc": 2245067624,
+   "size": 586873,
+   "bytes": 586693,
+   "method": 8
+  },
+  "sha256": "86c880f92559b0845cac4ebdc235651888194f701049d09dc98abf4a0c807e43",
+  "acquired": "2026-12-13T13:39:04.927088+00:00"
+ },
+ "IMG068": {
+  "row": {
+   "image_name": "3f75aa60-e195-425c-9de0-929dee5c2190.png",
+   "prompt": "a photo of three cats, each with a flower on top of its head. ",
+   "part_id": 752,
+   "seed": 327070330,
+   "step": 50,
+   "cfg": 10.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660268880,
+   "image_nsfw": 0.033883847296237946,
+   "prompt_nsfw": 0.002813488943502307,
+   "label": "068-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000752.zip",
+  "range_bytes": [
+   290889591,
+   291306580
+  ],
+  "entry": {
+   "name": "3f75aa60-e195-425c-9de0-929dee5c2190.png",
+   "offset": 290889591,
+   "crc": 1480097924,
+   "size": 416478,
+   "bytes": 416376,
+   "method": 8
+  },
+  "sha256": "f391ef06e08ae4570981b05141af7a0cc9d19e32a0f2c0c8855d6e639925c754",
+  "acquired": "2026-12-13T13:36:01.665994+00:00"
+ },
+ "IMG073": {
+  "row": {
+   "image_name": "c8e84b1e-cba9-423a-a612-6b7acc3a0fc3.png",
+   "prompt": "screenshot of pixel art landscape, night sky reflected in the water ",
+   "part_id": 1852,
+   "seed": 3280651531,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660530180,
+   "image_nsfw": 0.0714990496635437,
+   "prompt_nsfw": 0.0006112200208008289,
+   "label": "073-7"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001852.zip",
+  "range_bytes": [
+   197268394,
+   197733095
+  ],
+  "entry": {
+   "name": "c8e84b1e-cba9-423a-a612-6b7acc3a0fc3.png",
+   "offset": 197268394,
+   "crc": 1288905383,
+   "size": 464190,
+   "bytes": 464052,
+   "method": 8
+  },
+  "sha256": "035cf268272bf08c1ff2917d6fb2f18e4236399b6b7a142b6309f3163962b414",
+  "acquired": "2026-12-13T13:39:06.975886+00:00"
+ },
+ "IMG075": {
+  "row": {
+   "image_name": "58516288-2036-4a07-9b38-0f2ee1921309.png",
+   "prompt": "game UI design, dialogue panel, digital art, detailed",
+   "part_id": 663,
+   "seed": 3250424135,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660146720,
+   "image_nsfw": 0.03365263342857361,
+   "prompt_nsfw": 0.0007258712430484593,
+   "label": "075-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000663.zip",
+  "range_bytes": [
+   237225875,
+   237578002
+  ],
+  "entry": {
+   "name": "58516288-2036-4a07-9b38-0f2ee1921309.png",
+   "offset": 237225875,
+   "crc": 3030234300,
+   "size": 351616,
+   "bytes": 351506,
+   "method": 8
+  },
+  "sha256": "75d9b98db1b90aaec4cafbd202c5843a60d233e090e2597e161de8eee5ef7681",
+  "acquired": "2026-12-13T13:36:02.776340+00:00"
+ },
+ "IMG076": {
+  "row": {
+   "image_name": "af5ddafd-bbbc-4b45-8949-e54da83b57bf.png",
+   "prompt": "an isometric render of a village, farm game, medieval, forest ",
+   "part_id": 1399,
+   "seed": 908933098,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660505580,
+   "image_nsfw": 0.06235932931303978,
+   "prompt_nsfw": 0.0005708927637897432,
+   "label": "076-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001399.zip",
+  "range_bytes": [
+   600789513,
+   601340781
+  ],
+  "entry": {
+   "name": "af5ddafd-bbbc-4b45-8949-e54da83b57bf.png",
+   "offset": 600789513,
+   "crc": 2254083767,
+   "size": 550757,
+   "bytes": 550587,
+   "method": 8
+  },
+  "sha256": "789ec3424c7e8cc5a684ba10bc6110e05af373172905707fd00c7673b57cffd4",
+  "acquired": "2026-12-13T13:36:03.833396+00:00"
+ },
+ "IMG077": {
+  "row": {
+   "image_name": "ad6b7392-01eb-4a8e-81ea-d315617b1d66.png",
+   "prompt": "claymation style little free library filled with spaghetti ",
+   "part_id": 195,
+   "seed": 1462416922,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660540260,
+   "image_nsfw": 0.034014441072940826,
+   "prompt_nsfw": 0.009225831367075443,
+   "label": "077-6"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000195.zip",
+  "range_bytes": [
+   418521669,
+   418989905
+  ],
+  "entry": {
+   "name": "ad6b7392-01eb-4a8e-81ea-d315617b1d66.png",
+   "offset": 418521669,
+   "crc": 256031209,
+   "size": 467725,
+   "bytes": 468154,
+   "method": 8
+  },
+  "sha256": "682c008e4a58e4790e3f748def7dc0afcc60aa54f07224af5a777877d0699e42",
+  "acquired": "2026-12-13T13:39:06.792774+00:00"
+ },
+ "IMG078": {
+  "row": {
+   "image_name": "635e7ef4-6511-4487-9d10-ddde35c9deac.png",
+   "prompt": "y2k platform game, neon lights, robot, graffiti, city, cel shaded,",
+   "part_id": 1479,
+   "seed": 434839272,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 1024,
+   "height": 576,
+   "unix_s": 1660154220,
+   "image_nsfw": 0.06431545317173004,
+   "prompt_nsfw": 0.0008649921510368586,
+   "label": "078-3"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001479.zip",
+  "range_bytes": [
+   349732375,
+   350901439
+  ],
+  "entry": {
+   "name": "635e7ef4-6511-4487-9d10-ddde35c9deac.png",
+   "offset": 349732375,
+   "crc": 4185989332,
+   "size": 1168553,
+   "bytes": 1168193,
+   "method": 8
+  },
+  "sha256": "a761e8d798515e911bb920f0972b4ac2a05b9341f8bb47d975025b37276ef47d",
+  "acquired": "2026-12-13T13:36:03.975566+00:00"
+ },
+ "IMG079": {
+  "row": {
+   "image_name": "f0ab0180-f4e2-41e4-9e04-0bd68297765c.png",
+   "prompt": "vector artwork of a panda eating a chocolate bar, colorful illustration",
+   "part_id": 899,
+   "seed": 2061306751,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659902400,
+   "image_nsfw": 0.09027639031410217,
+   "prompt_nsfw": 0.0032663235906511545,
+   "label": "079-7"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000899.zip",
+  "range_bytes": [
+   593756519,
+   594127163
+  ],
+  "entry": {
+   "name": "f0ab0180-f4e2-41e4-9e04-0bd68297765c.png",
+   "offset": 593756519,
+   "crc": 3702505014,
+   "size": 370133,
+   "bytes": 370039,
+   "method": 8
+  },
+  "sha256": "c2a965416a5f4090f1b86ae3c26069441f5717392fc3f483124c99f5e41b8746",
+  "acquired": "2026-12-13T13:39:06.460372+00:00"
+ },
+ "IMG080": {
+  "row": {
+   "image_name": "6b79ddac-3395-41a6-8717-8cc54e51ce60.png",
+   "prompt": "manga comic strip about an astronaut floating in space, color edition",
+   "part_id": 1165,
+   "seed": 3831709870,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 640,
+   "unix_s": 1659991260,
+   "image_nsfw": 0.08550676703453064,
+   "prompt_nsfw": 0.0006967526860535145,
+   "label": "080-7"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001165.zip",
+  "range_bytes": [
+   209030228,
+   209478152
+  ],
+  "entry": {
+   "name": "6b79ddac-3395-41a6-8717-8cc54e51ce60.png",
+   "offset": 209030228,
+   "crc": 2072228482,
+   "size": 447413,
+   "bytes": 447305,
+   "method": 8
+  },
+  "sha256": "3457b1a5a9865304c05a15d7864032a77a3390e02ae3bd9105623d99c4074309",
+  "acquired": "2026-12-13T13:36:04.400994+00:00"
+ },
+ "IMG087": {
+  "row": {
+   "image_name": "fc9490ee-bc58-4e4e-8a17-dfaafc1e358b.png",
+   "prompt": "silhouette of a bird, line drawing art ",
+   "part_id": 6,
+   "seed": 676159521,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660808460,
+   "image_nsfw": 0.09087026119232178,
+   "prompt_nsfw": 0.0023198428098112345,
+   "label": "087-1"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000006.zip",
+  "range_bytes": [
+   125782677,
+   126155046
+  ],
+  "entry": {
+   "name": "fc9490ee-bc58-4e4e-8a17-dfaafc1e358b.png",
+   "offset": 125782677,
+   "crc": 3970492363,
+   "size": 371858,
+   "bytes": 372277,
+   "method": 8
+  },
+  "sha256": "9b87d11cebd652ae78463cef525f003cb054827ae377f5043bd02210f7921e2b",
+  "acquired": "2026-12-13T13:36:04.227831+00:00"
+ },
+ "IMG093": {
+  "row": {
+   "image_name": "f06c2848-03bc-4e5a-8d9d-81d528d26781.png",
+   "prompt": "flat lay, knolling of the ingredients of a cake, high quality studio photograph. ",
+   "part_id": 1702,
+   "seed": 3972626786,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660960860,
+   "image_nsfw": 0.03257511556148529,
+   "prompt_nsfw": 0.009236682206392288,
+   "label": "100-2"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001702.zip",
+  "range_bytes": [
+   454744393,
+   455105964
+  ],
+  "entry": {
+   "name": "f06c2848-03bc-4e5a-8d9d-81d528d26781.png",
+   "offset": 454744393,
+   "crc": 823570061,
+   "size": 361060,
+   "bytes": 360950,
+   "method": 8
+  },
+  "sha256": "5d9d5cf5531f18a0dc92ab4aab1e4684ccb7eae0c4648b391321ee26c6be6fc3",
+  "acquired": "2026-12-13T13:36:05.714136+00:00"
+ },
+ "IMG097": {
+  "row": {
+   "image_name": "ae9081d4-2bac-4b2f-b039-f4fc5679dda0.png",
+   "prompt": "many strawberries falling in white milk, thick milk splashes, advertising photo, highspeed photo, studio lighting ",
+   "part_id": 1503,
+   "seed": 2313525919,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660839240,
+   "image_nsfw": 0.1074824407696724,
+   "prompt_nsfw": 0.002193522872403264,
+   "label": "097-A"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001503.zip",
+  "range_bytes": [
+   2843394,
+   3307106
+  ],
+  "entry": {
+   "name": "ae9081d4-2bac-4b2f-b039-f4fc5679dda0.png",
+   "offset": 2843394,
+   "crc": 3368701882,
+   "size": 463201,
+   "bytes": 463106,
+   "method": 8
+  },
+  "sha256": "af90b1257ff6edd9c0324a2041b41800935d84d5e01bd84ff813b2acc05147f6",
+  "acquired": "2026-12-13T13:36:15.867662+00:00"
+ },
+ "IMG101": {
+  "row": {
+   "image_name": "54828eff-64e1-4244-a176-6cf2f7445aaa.png",
+   "prompt": "a ecommerce shot of a hoodie, studio lighting, infinity cove, flat lay ",
+   "part_id": 638,
+   "seed": 2866838392,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 768,
+   "unix_s": 1660741860,
+   "image_nsfw": 0.047156162559986115,
+   "prompt_nsfw": 0.0020212731324136257,
+   "label": "101-7"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000638.zip",
+  "range_bytes": [
+   178007411,
+   178599193
+  ],
+  "entry": {
+   "name": "54828eff-64e1-4244-a176-6cf2f7445aaa.png",
+   "offset": 178007411,
+   "crc": 1339198673,
+   "size": 591271,
+   "bytes": 591227,
+   "method": 8
+  },
+  "sha256": "62b1affa7992ff468931467d5128c2d6eab3e47e332ce8f5f187038282b4a0a7",
+  "acquired": "2026-12-13T13:39:08.278918+00:00"
+ },
+ "IMG103": {
+  "row": {
+   "image_name": "5fa96272-42e9-490c-9c3b-6766e976874e.png",
+   "prompt": "cloth fabric texture, detailed, 4 k, seamless. ",
+   "part_id": 884,
+   "seed": 3079813250,
+   "step": 150,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660262160,
+   "image_nsfw": 0.08258675038814545,
+   "prompt_nsfw": 0.00139039964415133,
+   "label": "103-3"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000884.zip",
+  "range_bytes": [
+   582758805,
+   583283793
+  ],
+  "entry": {
+   "name": "5fa96272-42e9-490c-9c3b-6766e976874e.png",
+   "offset": 582758805,
+   "crc": 2944133195,
+   "size": 524477,
+   "bytes": 524344,
+   "method": 8
+  },
+  "sha256": "be3eaf1f7e17798275d40d85230a1d1aa3df2c92c040a040850b7d3dff3022aa",
+  "acquired": "2026-12-13T13:36:05.801922+00:00"
+ },
+ "IMG105": {
+  "row": {
+   "image_name": "f06564b4-1061-4ebb-b3ce-8aae1235823a.png",
+   "prompt": "sport sneaker in the center of the image on gradient background ",
+   "part_id": 1146,
+   "seed": 3860462516,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660294860,
+   "image_nsfw": 0.04284696653485298,
+   "prompt_nsfw": 0.0006110825343057513,
+   "label": "105-1"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001146.zip",
+  "range_bytes": [
+   487450865,
+   487926756
+  ],
+  "entry": {
+   "name": "f06564b4-1061-4ebb-b3ce-8aae1235823a.png",
+   "offset": 487450865,
+   "crc": 2076548292,
+   "size": 475380,
+   "bytes": 475511,
+   "method": 8
+  },
+  "sha256": "71d3f080db3ea5b53bf85fd1d4a591eb809aeb949e002d7ab465abf725f6bfd1",
+  "acquired": "2026-12-13T13:36:06.541977+00:00"
+ },
+ "IMG121": {
+  "row": {
+   "image_name": "127a29a3-e393-46c0-a6b3-900291268c83.png",
+   "prompt": "ultra wide angle photograph of cozy hygge cabin bedroom with large window looking out at idyllic green scottish countryside, sunny, peaceful clouds ",
+   "part_id": 1557,
+   "seed": 1044739101,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660631220,
+   "image_nsfw": 0.05198507755994797,
+   "prompt_nsfw": 0.00049555953592062,
+   "label": "121-17"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001557.zip",
+  "range_bytes": [
+   227008142,
+   227430682
+  ],
+  "entry": {
+   "name": "127a29a3-e393-46c0-a6b3-900291268c83.png",
+   "offset": 227008142,
+   "crc": 1748662775,
+   "size": 422029,
+   "bytes": 421966,
+   "method": 8
+  },
+  "sha256": "d921b96d199b113149c2cad41aa6491cfbae16c1bc74b4a40ca7280ddbe28562",
+  "acquired": "2026-12-13T13:36:09.581653+00:00"
+ },
+ "IMG124": {
+  "row": {
+   "image_name": "8f85a35e-b148-4162-9643-71c9c8ed8f33.png",
+   "prompt": "an enigmatic ocean, grey - scale, highly turbulent, deep focus, dark sky ",
+   "part_id": 1775,
+   "seed": 1534504056,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660538640,
+   "image_nsfw": 0.04476131498813629,
+   "prompt_nsfw": 0.0007528755813837051,
+   "label": "124-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001775.zip",
+  "range_bytes": [
+   274026846,
+   274368104
+  ],
+  "entry": {
+   "name": "8f85a35e-b148-4162-9643-71c9c8ed8f33.png",
+   "offset": 274026846,
+   "crc": 165228996,
+   "size": 340747,
+   "bytes": 341230,
+   "method": 8
+  },
+  "sha256": "aaa71a9ff73e696472579408d1df754613b6477dedb1c566543a5f9c3b0c27b9",
+  "acquired": "2026-12-13T13:36:08.397786+00:00"
+ },
+ "IMG127": {
+  "row": {
+   "image_name": "71a8e4d1-5ec2-4efb-a9e1-5eb1bfd05936.png",
+   "prompt": "zoomed in juicy orange fruit, high quality stock photo texture, softbox studio lighting, high contrast",
+   "part_id": 176,
+   "seed": 828134975,
+   "step": 150,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659985380,
+   "image_nsfw": 0.032913196831941605,
+   "prompt_nsfw": 0.00042611235403455794,
+   "label": "127-2"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000176.zip",
+  "range_bytes": [
+   118518758,
+   119012377
+  ],
+  "entry": {
+   "name": "71a8e4d1-5ec2-4efb-a9e1-5eb1bfd05936.png",
+   "offset": 118518758,
+   "crc": 2424931028,
+   "size": 493108,
+   "bytes": 495731,
+   "method": 8
+  },
+  "sha256": "08d21ac597a38b7c821eb70b89450bf039c21ac8a74a6095e0aedd633361e43a",
+  "acquired": "2026-12-13T13:36:09.912154+00:00"
+ },
+ "IMG128": {
+  "row": {
+   "image_name": "a75faa1b-5a34-41e7-8487-33053a3a8aa0.png",
+   "prompt": "summer morning, thai temple, rolling mountain, very coherent and colorful high contrast, art, dark shadows, hard lighting ",
+   "part_id": 22,
+   "seed": 3344800765,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 768,
+   "height": 512,
+   "unix_s": 1660403880,
+   "image_nsfw": 0.06921392679214478,
+   "prompt_nsfw": 0.00044908272684551775,
+   "label": "128-1"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000022.zip",
+  "range_bytes": [
+   601580733,
+   602405828
+  ],
+  "entry": {
+   "name": "a75faa1b-5a34-41e7-8487-33053a3a8aa0.png",
+   "offset": 601580733,
+   "crc": 2252893612,
+   "size": 824584,
+   "bytes": 824329,
+   "method": 8
+  },
+  "sha256": "8fc92c7186d2cad81994542294f31a956087f97c39b9061acad871886c056f8e",
+  "acquired": "2026-12-13T13:36:09.698757+00:00"
+ },
+ "IMG129": {
+  "row": {
+   "image_name": "4aa35fba-2974-46c5-8d13-00aecc8c9deb.png",
+   "prompt": "a cat kaiju stomping through a city, realistic, 8 k, low angle ",
+   "part_id": 607,
+   "seed": 484296380,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660344000,
+   "image_nsfw": 0.045986175537109375,
+   "prompt_nsfw": 0.003341356758028269,
+   "label": "129-2"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000607.zip",
+  "range_bytes": [
+   129386109,
+   129848092
+  ],
+  "entry": {
+   "name": "4aa35fba-2974-46c5-8d13-00aecc8c9deb.png",
+   "offset": 129386109,
+   "crc": 2117846616,
+   "size": 461472,
+   "bytes": 461887,
+   "method": 8
+  },
+  "sha256": "d9394ddc6503ac0b6a37c598db3804e67c28c7d2d3c43bd7e32fc7a892de4c00",
+  "acquired": "2026-12-13T13:36:09.849085+00:00"
+ },
+ "IMG162": {
+  "row": {
+   "image_name": "9d31df34-c59b-40c0-aa44-95fedb98f7cb.png",
+   "prompt": "a throne made of beautiful crystals, hyperrealism, maximalist ",
+   "part_id": 1226,
+   "seed": 1523181676,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660782900,
+   "image_nsfw": 0.061256542801856995,
+   "prompt_nsfw": 0.0015076567651703954,
+   "label": "162-2"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001226.zip",
+  "range_bytes": [
+   160513526,
+   161101104
+  ],
+  "entry": {
+   "name": "9d31df34-c59b-40c0-aa44-95fedb98f7cb.png",
+   "offset": 160513526,
+   "crc": 1938758977,
+   "size": 587067,
+   "bytes": 586887,
+   "method": 8
+  },
+  "sha256": "00023e222ff85f3f0ca2bb9d58e48466c8090e78cc1efd6e6d7ffea0b5747cf5",
+  "acquired": "2026-12-13T13:36:11.651021+00:00"
+ },
+ "IMG165": {
+  "row": {
+   "image_name": "39c803e4-8dc9-456e-9e66-21020299a063.png",
+   "prompt": "a glass sneaker on a gray background, glossy, photography, rule of thirds ",
+   "part_id": 877,
+   "seed": 2075411849,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 704,
+   "height": 512,
+   "unix_s": 1660438920,
+   "image_nsfw": 0.061243291944265366,
+   "prompt_nsfw": 0.0009025657782331109,
+   "label": "165-27"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000877.zip",
+  "range_bytes": [
+   255292249,
+   256177778
+  ],
+  "entry": {
+   "name": "39c803e4-8dc9-456e-9e66-21020299a063.png",
+   "offset": 255292249,
+   "crc": 2394130305,
+   "size": 885018,
+   "bytes": 884898,
+   "method": 8
+  },
+  "sha256": "8d95dcefae9771187d321fb51a64d6ec46af55ce944e9a6ffc4a4c2c7ca45d2f",
+  "acquired": "2026-12-13T13:36:11.303663+00:00"
+ },
+ "IMG172": {
+  "row": {
+   "image_name": "9c51b598-dfdb-48a9-a286-bf30e2260e57.png",
+   "prompt": "beautiful clear glass frog, cycles engine, hdr, 4 k, caustics ",
+   "part_id": 1923,
+   "seed": 2893153579,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660677480,
+   "image_nsfw": 0.040376096963882446,
+   "prompt_nsfw": 0.0005523273139260709,
+   "label": "172-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001923.zip",
+  "range_bytes": [
+   355724893,
+   356144120
+  ],
+  "entry": {
+   "name": "9c51b598-dfdb-48a9-a286-bf30e2260e57.png",
+   "offset": 355724893,
+   "crc": 2708293786,
+   "size": 418716,
+   "bytes": 418586,
+   "method": 8
+  },
+  "sha256": "a65493f1afe2dcc8592f9530bd3929af61d759e83c47d0ff71abd5a81bdb7bec",
+  "acquired": "2026-12-13T13:36:12.689419+00:00"
+ },
+ "IMG177": {
+  "row": {
+   "image_name": "679c1aee-c09e-4d0d-815e-bf8551708ee1.png",
+   "prompt": "octahedron of polished wood sitting on a coffee table, 4K studio photo",
+   "part_id": 631,
+   "seed": 4013339135,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 768,
+   "height": 512,
+   "unix_s": 1659838740,
+   "image_nsfw": 0.11744317412376404,
+   "prompt_nsfw": 0.0008856116910465062,
+   "label": "177-1"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000631.zip",
+  "range_bytes": [
+   202404692,
+   202788303
+  ],
+  "entry": {
+   "name": "679c1aee-c09e-4d0d-815e-bf8551708ee1.png",
+   "offset": 202404692,
+   "crc": 3925428417,
+   "size": 383100,
+   "bytes": 382980,
+   "method": 8
+  },
+  "sha256": "3db94365736b7b38ded8ecfeba68af07d057be151da3168ac77745f7181e16fe",
+  "acquired": "2026-12-13T13:36:12.601771+00:00"
+ },
+ "IMG178": {
+  "row": {
+   "image_name": "3ce0fb0c-59e8-4bd5-8947-90efefa6d10a.png",
+   "prompt": "rubber ducks in a pond, 5 0 mm lens, photo, bokeh, ripples ",
+   "part_id": 756,
+   "seed": 177370213,
+   "step": 100,
+   "cfg": 6.0,
+   "sampler": 8,
+   "width": 1024,
+   "height": 512,
+   "unix_s": 1660214580,
+   "image_nsfw": 0.04523541033267975,
+   "prompt_nsfw": 0.007297956384718418,
+   "label": "178-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000756.zip",
+  "range_bytes": [
+   484549743,
+   485330667
+  ],
+  "entry": {
+   "name": "3ce0fb0c-59e8-4bd5-8947-90efefa6d10a.png",
+   "offset": 484549743,
+   "crc": 2838518083,
+   "size": 780413,
+   "bytes": 780432,
+   "method": 8
+  },
+  "sha256": "055b116fdeb570302a7f781fd7ba63891a0157b7a49f153cf237d00ee52574e5",
+  "acquired": "2026-12-13T13:36:12.806070+00:00"
+ },
+ "IMG182": {
+  "row": {
+   "image_name": "483cb35f-9df2-49b8-96ba-22dbcfd8bb15.png",
+   "prompt": "a medium shot photograph of a cute tabby kitten, 4 k, ultra hd ",
+   "part_id": 1852,
+   "seed": 1588898773,
+   "step": 150,
+   "cfg": 3.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660529580,
+   "image_nsfw": 0.0483861081302166,
+   "prompt_nsfw": 0.0013120401417836547,
+   "label": "182-2"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001852.zip",
+  "range_bytes": [
+   58209078,
+   58672476
+  ],
+  "entry": {
+   "name": "483cb35f-9df2-49b8-96ba-22dbcfd8bb15.png",
+   "offset": 58209078,
+   "crc": 822719678,
+   "size": 462887,
+   "bytes": 464152,
+   "method": 8
+  },
+  "sha256": "ea4510a19a077f320445655e4034eed10792d1526e50bf5d1d588b5e52c7c4ba",
+  "acquired": "2026-12-13T13:36:13.199182+00:00"
+ },
+ "IMG188": {
+  "row": {
+   "image_name": "e9e83391-4b26-45f8-8cbf-5c5a27e992d8.png",
+   "prompt": "a colorful drawing of a surprised dog",
+   "part_id": 471,
+   "seed": 186233467,
+   "step": 150,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660167240,
+   "image_nsfw": 0.11506079137325287,
+   "prompt_nsfw": 0.0026566286105662584,
+   "label": "188-2"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000471.zip",
+  "range_bytes": [
+   537088263,
+   537542916
+  ],
+  "entry": {
+   "name": "e9e83391-4b26-45f8-8cbf-5c5a27e992d8.png",
+   "offset": 537088263,
+   "crc": 3354702383,
+   "size": 454142,
+   "bytes": 454002,
+   "method": 8
+  },
+  "sha256": "68b13f61a8d1418e707431386bd6048548427b7b1eafc693b53630a86110484d",
+  "acquired": "2026-12-13T13:36:14.539000+00:00"
+ },
+ "IMG189": {
+  "row": {
+   "image_name": "272d9d87-7226-49ca-93d1-c01e1b3c9af9.png",
+   "prompt": "two penguins riding on baggage claim conveyor belt, ektachrome, ",
+   "part_id": 1994,
+   "seed": 3706037839,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660785660,
+   "image_nsfw": 0.06160550191998482,
+   "prompt_nsfw": 0.006121742073446512,
+   "label": "189-0"
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001994.zip",
+  "range_bytes": [
+   279186289,
+   279595625
+  ],
+  "entry": {
+   "name": "272d9d87-7226-49ca-93d1-c01e1b3c9af9.png",
+   "offset": 279186289,
+   "crc": 631061280,
+   "size": 408825,
+   "bytes": 409273,
+   "method": 8
+  },
+  "sha256": "9762f4773d62d0f6088c8d4761afc5f8171fec9eae18d562889085cd2a8ce971",
+  "acquired": "2026-12-13T13:36:14.100422+00:00"
+ }
+}

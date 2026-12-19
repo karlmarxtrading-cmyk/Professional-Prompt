@@ -1,0 +1,139 @@
+{
+ "public": "website/",
+ "files": 3136,
+ "bytes": 148014708,
+ "largest": [
+  [
+   "field/VID017.mp4",
+   6551222
+  ],
+  [
+   "field/VID006.mp4",
+   5711465
+  ],
+  [
+   "edition4/VID027.mp4",
+   2502540
+  ],
+  [
+   "edition4/VID004.mp4",
+   2414036
+  ],
+  [
+   "field/VID018.mp4",
+   2149225
+  ],
+  [
+   "edition4/VID021.mp4",
+   2091031
+  ],
+  [
+   "field/VID003.mp4",
+   1753466
+  ],
+  [
+   "field/VID020.mp4",
+   1728606
+  ],
+  [
+   "field/VID017-input.webp",
+   1673566
+  ],
+  [
+   "edition4/VID022.mp4",
+   1631501
+  ],
+  [
+   "edition4/IMG144.webp",
+   1554592
+  ],
+  [
+   "field/VID006-input.webp",
+   1319004
+  ]
+ ],
+ "engines": {
+  "chromium": "159.0.8154.6",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "range": "206 both screen captures",
+ "errors404": [
+  {
+   "gate": "ENG09",
+   "case": "chromium id styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "chromium id styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "chromium en styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "chromium en styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "firefox id styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "firefox id styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "firefox en styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "firefox en styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "webkit id styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "webkit id styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "webkit en styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG09",
+   "case": "webkit en styled deep HTTP 404",
+   "pass": true,
+   "detail": null
+  }
+ ],
+ "indexing": "User-agent: *\nDisallow: /\n",
+ "host_authorized": false,
+ "remote_requests": "none made to deploy or smoke-test",
+ "constraints": "3,136 files, largest 6,551,222 bytes. Static root with nested directory indexes, 404 rewrites retaining HTTP status and MP4 partial responses required. See closure/pages.json for a local compatibility and rollback test. Cloudflare Pages is proposed, no account authorized."
+}

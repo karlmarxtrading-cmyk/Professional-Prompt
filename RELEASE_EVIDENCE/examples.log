@@ -1,0 +1,6 @@
+score.py original assertions + 64 synthetic combinations, arithmetic checks OK
+20 ZIP contents identical. All other 41 file differences limited to hashes.
+A R1 FAIL R2 FAIL R3 PASS
+B R1 PASS R2 PASS R3 FAIL
+C R1 PASS R2 PASS R3 PASS
+C empty PASS | 27040 synthetic IDs PASS | page 271 = 40 | page 272 = 0

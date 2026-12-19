@@ -1,0 +1,87 @@
+1872 HTML pages · 444 legacy prompt records · 34 labs · 40 modules · 20 projects · 20 masterclass chapters e03a2ed871f8066e391b460d20f796fc9b44b2c449017fad9aa696c3d0fe4f63 150765716
+DONE validate
+Smoke id home
+390 dark id
+Smoke id academy
+Smoke id studio
+Smoke id learn
+Smoke id practice
+Smoke id library
+Smoke id find
+Smoke id MC
+Smoke id MC10
+Smoke id MC16
+Smoke id MC18
+Smoke id MC19
+Smoke id MC20
+Smoke id methods
+Smoke id PA05
+Smoke id IMG002
+Smoke id IMG003
+Smoke id gallery
+Smoke id D01
+Smoke id V01
+Smoke id rec:P098
+Smoke id lesson:exercises
+Smoke id PA27
+Smoke id PA37
+Smoke id image
+Smoke id video
+Smoke id VC08
+Smoke id LABP04
+Smoke en home
+1366 light en
+Smoke en academy
+Smoke en studio
+Smoke en learn
+Smoke en practice
+Smoke en library
+Smoke en find
+Smoke en MC
+Smoke en MC10
+Smoke en MC16
+Smoke en MC18
+Smoke en MC19
+Smoke en MC20
+Smoke en methods
+Smoke en PA05
+Smoke en IMG002
+Smoke en IMG003
+Smoke en gallery
+Smoke en D01
+Smoke en V01
+Smoke en rec:P098
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\browser.py", line 60, in <module>
+    write(out/'journeys.json',journeys.run(full=False))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\archive\PROJECT\qa\journeys.py", line 91, in run
+    visit('rec:P098')
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\archive\PROJECT\qa\journeys.py", line 23, in visit
+    r=p.goto(origin+routes[k][lang])
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\qa-local\playwright\sync_api\_generated.py", line 18793, in goto
+    self._sync(
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\qa-local\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\qa-local\playwright\_impl\page.py", line 600, in goto
+    return await self._main_frame.goto(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\qa-local\playwright\_impl\frame.py", line 217, in goto
+    await self._channel.goto(
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\qa-local\playwright\_impl\channel_owner.py", line 410, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\qa-local\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\qa-local\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\qa-local\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 14000ms exceeded.
+Call log:
+  - navigating to "http://127.0.0.1:54568/en/prompts/p098/index.html", waiting until "load"
+

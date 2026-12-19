@@ -1,0 +1,25 @@
+{
+ "errors": [
+  [
+   "id",
+   11,
+   "AssertionError()"
+  ],
+  [
+   "id",
+   15,
+   "AssertionError()"
+  ],
+  [
+   "en",
+   11,
+   "AssertionError()"
+  ],
+  [
+   "en",
+   15,
+   "AssertionError()"
+  ]
+ ],
+ "correction": "VC11 displays a specific duplicate warning. Require exact error strings. VC15 Undo follows the rows in DOM order. Verify disabled backwards at start and after Undo, and disabled Undo when history is empty."
+}

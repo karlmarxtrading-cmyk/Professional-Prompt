@@ -1,0 +1,563 @@
+{
+ "website_sha256": "28224e71dc96e326d95b8285cdb69b81caeb3c3edd4938b995d4f3a1704d94cd",
+ "time": "2026-12-13T20:04:33.882324+00:00",
+ "browser": "159.0.8154.6",
+ "checks": [
+  {
+   "key": "S002",
+   "language": "id",
+   "theme": "light",
+   "width": 1280,
+   "note_sha": "7f956e174cd158c509720f12beeba452fac15f0613d1537a296993ad94991f30",
+   "decoded": [
+    [
+     "S002.webp",
+     512,
+     512
+    ]
+   ],
+   "copy_hashes": [
+    "2e547d0ccca66297f50b8695b45e7aa932c8c81aa3416a856f23ec384df9ec90"
+   ],
+   "preload_mp4_count": 0,
+   "rubric": []
+  },
+  {
+   "key": "D01",
+   "language": "id",
+   "theme": "light",
+   "width": 1280,
+   "note_sha": "c3bb4a14bb64eaab62ecf367cd1785c8eaa722179e1fc95372db6f58e21616dc",
+   "decoded": [
+    [
+     "D01A.webp",
+     512,
+     512
+    ],
+    [
+     "D01B.webp",
+     512,
+     512
+    ]
+   ],
+   "copy_hashes": [
+    "1d1735f2f1468b8b72fe5c03d2f52003288e74e8d0d6b6d4011fe0d2be7564d9",
+    "43c70fc3a68844ddb1fa7e69951d0064a69dcc9f75da3a113fda55946c296cc6"
+   ],
+   "preload_mp4_count": 0,
+   "rubric": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    2,
+    4
+   ]
+  },
+  {
+   "key": "G30",
+   "language": "id",
+   "theme": "light",
+   "width": 1280,
+   "note_sha": "3a1462eb5eb164dd9e10a1b3c37878c2aa836ebff51b6cbf724dd9e75dca75c7",
+   "decoded": [
+    [
+     "G30.webp",
+     1400,
+     933
+    ]
+   ],
+   "copy_hashes": [
+    "d3fe515a1053230cb7aaa2afa9100f240bbff10480a972d035dd1bb41fd6c9db"
+   ],
+   "preload_mp4_count": 0,
+   "rubric": []
+  },
+  {
+   "key": "V01",
+   "language": "id",
+   "theme": "light",
+   "width": 1280,
+   "note_sha": "3d55ba3ead32ff162134eab485c96821af919d10595031a62bb5cd1eda39021d",
+   "decoded": [
+    [
+     "V01A.webp",
+     480,
+     320
+    ],
+    [
+     "V01B.webp",
+     480,
+     320
+    ]
+   ],
+   "copy_hashes": [
+    "96e0da0ff184bef5ea95d5b27e3d5175b2010df65d2c67b6a94b41a8e23c13ad",
+    "40ffcae1cf53627fb18b913b8bbe028985c4441abe8e12bc865fe3bb93f9790a"
+   ],
+   "preload_mp4_count": 0,
+   "rubric": [
+    2,
+    4,
+    3,
+    3,
+    3,
+    3,
+    1,
+    3
+   ]
+  },
+  {
+   "key": "S002",
+   "language": "en",
+   "theme": "dark",
+   "width": 360,
+   "note_sha": "62f5292c89e003d8e7bb3192b2d58055a8fac7df1da3703b99251e80a19792b4",
+   "decoded": [
+    [
+     "S002.webp",
+     512,
+     512
+    ]
+   ],
+   "copy_hashes": [
+    "2e547d0ccca66297f50b8695b45e7aa932c8c81aa3416a856f23ec384df9ec90"
+   ],
+   "preload_mp4_count": 0,
+   "rubric": []
+  },
+  {
+   "key": "D01",
+   "language": "en",
+   "theme": "dark",
+   "width": 360,
+   "note_sha": "d7807411650f589e0c254b06de9ec548d13bdb9d86cb2ee54819b0f53d57a3fc",
+   "decoded": [
+    [
+     "D01A.webp",
+     512,
+     512
+    ],
+    [
+     "D01B.webp",
+     512,
+     512
+    ]
+   ],
+   "copy_hashes": [
+    "1d1735f2f1468b8b72fe5c03d2f52003288e74e8d0d6b6d4011fe0d2be7564d9",
+    "43c70fc3a68844ddb1fa7e69951d0064a69dcc9f75da3a113fda55946c296cc6"
+   ],
+   "preload_mp4_count": 0,
+   "rubric": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    2,
+    4
+   ]
+  },
+  {
+   "key": "G30",
+   "language": "en",
+   "theme": "dark",
+   "width": 360,
+   "note_sha": "b7b66b1a8b804da642e5be4ba992ce167ee11f37603a9c7c9417412ad3a679c7",
+   "decoded": [
+    [
+     "G30.webp",
+     1400,
+     933
+    ]
+   ],
+   "copy_hashes": [
+    "3eb264c810fa8c7cd4f57fb2dfb1010fdaa3acf09c72254812d46e8d3f68ce73"
+   ],
+   "preload_mp4_count": 0,
+   "rubric": []
+  },
+  {
+   "key": "V01",
+   "language": "en",
+   "theme": "dark",
+   "width": 360,
+   "note_sha": "c6f10f8c8a94f4b9faf254ba390b2862b0f99317724ed159c0ff76d707f63f9e",
+   "decoded": [
+    [
+     "V01A.webp",
+     480,
+     320
+    ],
+    [
+     "V01B.webp",
+     480,
+     320
+    ]
+   ],
+   "copy_hashes": [
+    "96e0da0ff184bef5ea95d5b27e3d5175b2010df65d2c67b6a94b41a8e23c13ad",
+    "40ffcae1cf53627fb18b913b8bbe028985c4441abe8e12bc865fe3bb93f9790a"
+   ],
+   "preload_mp4_count": 0,
+   "rubric": [
+    2,
+    4,
+    3,
+    3,
+    3,
+    3,
+    1,
+    3
+   ]
+  }
+ ],
+ "journeys": [
+  {
+   "key": "S002",
+   "lang": "id",
+   "export_sha": "c095efb9774367c3838f7962ab6810ac54022966c4217b506dcbadfca6479219",
+   "bookmark": true,
+   "invalid_feedback": true
+  },
+  {
+   "key": "D01",
+   "lang": "id",
+   "export_sha": "9570192d01e2e641a6802f2c9b4749e370b0f57d31e2d5e9ce13da627f373da1",
+   "bookmark": true,
+   "invalid_feedback": true
+  },
+  {
+   "key": "G30",
+   "lang": "id",
+   "export_sha": "5cb4a424d5889b41354d156ead9ea35c1f056c1646aa5e8afbcb1797494f5aeb",
+   "bookmark": true,
+   "invalid_feedback": true
+  },
+  {
+   "key": "V01",
+   "lang": "id",
+   "export_sha": "2549190184c0523870a03c9d91154cb4c0fa3f3475f24f63ca9a0d268f4682b5",
+   "bookmark": true,
+   "invalid_feedback": true
+  },
+  {
+   "key": "V01",
+   "lang": "id",
+   "paired_seek_pause": true
+  },
+  {
+   "key": "gallery",
+   "lang": "id",
+   "filter": true,
+   "saved": "S002"
+  },
+  {
+   "key": "cinema",
+   "lang": "id",
+   "filter": true,
+   "saved": "V01"
+  },
+  {
+   "key": "experiments",
+   "lang": "id",
+   "filter": true,
+   "saved": "D01"
+  },
+  {
+   "key": "credits",
+   "lang": "id",
+   "filter": true,
+   "saved": "G30"
+  },
+  {
+   "key": "S002",
+   "lang": "en",
+   "export_sha": "0aa5ccda9b7db984c94ffd9dac85237a857be1a8cf51a802f1661d9b3c159d89",
+   "bookmark": true,
+   "invalid_feedback": true
+  },
+  {
+   "key": "D01",
+   "lang": "en",
+   "export_sha": "56ffc29ace52d3a11b9332d0a65c27b858e904d37c02a766f2834030c930501f",
+   "bookmark": true,
+   "invalid_feedback": true
+  },
+  {
+   "key": "G30",
+   "lang": "en",
+   "export_sha": "c47a1200e8eb966bf1f0ced8ac2934da20baad521bdee05613a28e01dd2689e7",
+   "bookmark": true,
+   "invalid_feedback": true
+  },
+  {
+   "key": "V01",
+   "lang": "en",
+   "export_sha": "133ecb095959f3b9aec548517b8d32e2dd5f373f34f5f32416fbf233f0197991",
+   "bookmark": true,
+   "invalid_feedback": true
+  },
+  {
+   "key": "V01",
+   "lang": "en",
+   "paired_seek_pause": true
+  },
+  {
+   "key": "gallery",
+   "lang": "en",
+   "filter": true,
+   "saved": "S002"
+  },
+  {
+   "key": "cinema",
+   "lang": "en",
+   "filter": true,
+   "saved": "V01"
+  },
+  {
+   "key": "experiments",
+   "lang": "en",
+   "filter": true,
+   "saved": "D01"
+  },
+  {
+   "key": "credits",
+   "lang": "en",
+   "filter": true,
+   "saved": "G30"
+  }
+ ],
+ "playback": [
+  {
+   "key": "V01A",
+   "lang": "id",
+   "initial_requests_mp4": 0,
+   "src": "V01A.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 1,
+   "error": null
+  },
+  {
+   "key": "V01B",
+   "lang": "id",
+   "initial_requests_mp4": 0,
+   "src": "V01B.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 1,
+   "error": null
+  },
+  {
+   "key": "V01A",
+   "lang": "en",
+   "initial_requests_mp4": 0,
+   "src": "V01A.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  },
+  {
+   "key": "V01B",
+   "lang": "en",
+   "initial_requests_mp4": 0,
+   "src": "V01B.mp4",
+   "duration": 5.125,
+   "width": 720,
+   "height": 480,
+   "ended": true,
+   "frames": 41,
+   "dropped": 0,
+   "error": null
+  }
+ ],
+ "range_tests": [
+  {
+   "key": "V01A",
+   "status": 206,
+   "content": "bytes 103-399/254148"
+  },
+  {
+   "key": "V01B",
+   "status": 206,
+   "content": "bytes 103-399/297461"
+  },
+  {
+   "key": "V01A",
+   "status": 206,
+   "content": "bytes 103-399/254148"
+  },
+  {
+   "key": "V01B",
+   "status": 206,
+   "content": "bytes 103-399/297461"
+  }
+ ],
+ "axe": [
+  {
+   "key": "S002",
+   "lang": "id",
+   "theme": "light",
+   "issues": [],
+   "incomplete": [],
+   "passes": 30
+  },
+  {
+   "key": "D01",
+   "lang": "id",
+   "theme": "light",
+   "issues": [],
+   "incomplete": [],
+   "passes": 32
+  },
+  {
+   "key": "G30",
+   "lang": "id",
+   "theme": "light",
+   "issues": [],
+   "incomplete": [],
+   "passes": 30
+  },
+  {
+   "key": "V01",
+   "lang": "id",
+   "theme": "light",
+   "issues": [],
+   "incomplete": [
+    "video-caption"
+   ],
+   "passes": 32
+  },
+  {
+   "key": "gallery",
+   "lang": "id",
+   "theme": "light",
+   "issues": [],
+   "incomplete": [],
+   "passes": 29
+  },
+  {
+   "key": "cinema",
+   "lang": "id",
+   "theme": "light",
+   "issues": [],
+   "incomplete": [],
+   "passes": 29
+  },
+  {
+   "key": "experiments",
+   "lang": "id",
+   "theme": "light",
+   "issues": [],
+   "incomplete": [],
+   "passes": 29
+  },
+  {
+   "key": "credits",
+   "lang": "id",
+   "theme": "light",
+   "issues": [],
+   "incomplete": [],
+   "passes": 29
+  },
+  {
+   "key": "shotguide",
+   "lang": "id",
+   "theme": "light",
+   "issues": [],
+   "incomplete": [],
+   "passes": 25
+  },
+  {
+   "key": "S002",
+   "lang": "en",
+   "theme": "dark",
+   "issues": [],
+   "incomplete": [],
+   "passes": 30
+  },
+  {
+   "key": "D01",
+   "lang": "en",
+   "theme": "dark",
+   "issues": [],
+   "incomplete": [],
+   "passes": 32
+  },
+  {
+   "key": "G30",
+   "lang": "en",
+   "theme": "dark",
+   "issues": [],
+   "incomplete": [],
+   "passes": 30
+  },
+  {
+   "key": "V01",
+   "lang": "en",
+   "theme": "dark",
+   "issues": [],
+   "incomplete": [
+    "video-caption"
+   ],
+   "passes": 32
+  },
+  {
+   "key": "gallery",
+   "lang": "en",
+   "theme": "dark",
+   "issues": [],
+   "incomplete": [],
+   "passes": 29
+  },
+  {
+   "key": "cinema",
+   "lang": "en",
+   "theme": "dark",
+   "issues": [],
+   "incomplete": [],
+   "passes": 29
+  },
+  {
+   "key": "experiments",
+   "lang": "en",
+   "theme": "dark",
+   "issues": [],
+   "incomplete": [],
+   "passes": 29
+  },
+  {
+   "key": "credits",
+   "lang": "en",
+   "theme": "dark",
+   "issues": [],
+   "incomplete": [],
+   "passes": 29
+  },
+  {
+   "key": "shotguide",
+   "lang": "en",
+   "theme": "dark",
+   "issues": [],
+   "incomplete": [],
+   "passes": 26
+  }
+ ],
+ "external": [],
+ "errors": []
+}

@@ -1,0 +1,59 @@
+{
+ "website_sha256": "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b",
+ "original_assignments": {
+  "IMG": {
+   "MATCH_LOCAL": 122,
+   "OPEN": 74,
+   "PARTIAL": 4
+  },
+  "VID": {
+   "OPEN": 32,
+   "MATCH_LOCAL": 16,
+   "PARTIAL": 2
+  },
+  "CMP": {
+   "MATCH_LOCAL": 21,
+   "OPEN": 29
+  }
+ },
+ "images": {
+  "pilots": 5,
+  "solo": 158,
+  "controlled_second_outputs": 37,
+  "additional_study_outputs": 46,
+  "rc3_study_outputs": 32,
+  "rc4_study_outputs": 21,
+  "counted": 299,
+  "excluded_from_count": {
+   "pilot_drafts": 3,
+   "archive_comparators": 37,
+   "reference_only": 10,
+   "rc3_new_baselines": 2,
+   "rc3_input_panels": 5,
+   "rc4_new_baselines": 5
+  }
+ },
+ "video": {
+  "generated": 88,
+  "archive": 74,
+  "additional": 14,
+  "paired_briefs": 37,
+  "silent": 88,
+  "screen_captures_excluded": 2
+ },
+ "comparisons": {
+  "original": 21,
+  "archive_image": 37,
+  "archive_motion": 37
+ },
+ "unfulfilled_specific_original_assignments": {
+  "IMG": 78,
+  "VID": 34,
+  "CMP": 29
+ },
+ "scope": "Study collection counts include diagnostics not credited to individual IDs. Controlled comparisons use actual paired outputs and the disclosed retrospective rubric.",
+ "distinct_prior_prompt_hashes_counted": 315,
+ "rc3_distinct_input_prompt_pairs": 38,
+ "rc4_studies": 29,
+ "public_release": false
+}

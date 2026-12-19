@@ -1,0 +1,430 @@
+{
+ "schema_version": 1,
+ "disclaimer": {
+  "id": "Contoh arahan kreatif yang disusun untuk aset proyek; bukan metadata atau hasil generasi baru.",
+  "en": "Creative direction examples prepared for supplied assets; not production metadata or newly generated output."
+ },
+ "products": [
+  {
+   "id": "cosmetics",
+   "label": {
+    "id": "Kosmetik",
+    "en": "Cosmetics"
+   },
+   "reference": "kosmetik-01",
+   "identity": {
+    "id": "Kemasan dan bentuk lip gloss, karakter peach, krem dan burgundi.",
+    "en": "Lip gloss packaging and form, peach, cream and burgundy character."
+   }
+  },
+  {
+   "id": "food",
+   "label": {
+    "id": "Kuliner",
+    "en": "Food"
+   },
+   "reference": "kuliner-01",
+   "identity": {
+    "id": "Kemasan merah-putih, bentuk sajian dimsum dan karakter produk.",
+    "en": "Red-and-white packaging, dim sum presentation and product character."
+   }
+  }
+ ],
+ "objectives": [
+  {
+   "id": "catalogue",
+   "label": {
+    "id": "Katalog",
+    "en": "Catalogue"
+   }
+  },
+  {
+   "id": "lifestyle",
+   "label": {
+    "id": "Keseharian",
+    "en": "Lifestyle"
+   }
+  },
+  {
+   "id": "campaign",
+   "label": {
+    "id": "Kampanye",
+    "en": "Campaign"
+   }
+  }
+ ],
+ "recipes": [
+  {
+   "product_id": "cosmetics",
+   "objective_id": "catalogue",
+   "asset": "kosmetik-07",
+   "subject": {
+    "id": "Seri lip gloss dengan kemasan peach.",
+    "en": "A peach-packaged lip gloss collection."
+   },
+   "action": {
+    "id": "Susun produk berdampingan.",
+    "en": "Arrange the products side by side."
+   },
+   "context": {
+    "id": "Bidang studio merah muda dan burgundi.",
+    "en": "A pink and burgundy studio set."
+   },
+   "composition": {
+    "id": "Susunan frontal, jarak serasi, label terbaca.",
+    "en": "Front-facing arrangement, balanced spacing, legible labels."
+   },
+   "camera": {
+    "id": "Saran: perspektif 85 mm, fokus merata.",
+    "en": "Suggestion: 85 mm perspective, even focus."
+   },
+   "lighting": {
+    "id": "Cahaya lembut dari samping depan.",
+    "en": "Soft light from the front-side."
+   },
+   "finish": {
+    "id": "Hangat, bersih, detail kemasan nyata.",
+    "en": "Warm, clean, authentic packaging detail."
+   },
+   "motion": {
+    "id": "Dorongan kamera perlahan, tanpa mengubah susunan.",
+    "en": "Slow push-in without changing the arrangement."
+   },
+   "keep": {
+    "id": "Pertahankan bentuk, proporsi, warna dan teks kemasan referensi.",
+    "en": "Keep the reference packaging shape, proportions, colors and text unchanged."
+   },
+   "brief": {
+    "id": "Tata seri lip gloss peach berdampingan pada bidang merah muda dan burgundi. Gunakan komposisi frontal dengan jarak serasi, perspektif 85 mm dan fokus merata. Cahaya lembut dari samping depan menjaga detail material dan teks. Pertahankan bentuk, proporsi, warna serta teks kemasan referensi.",
+    "en": "Arrange the peach lip gloss collection side by side on a pink and burgundy studio set. Use a front-facing composition, balanced spacing, an 85 mm perspective and even focus. Soft front-side light preserves material detail and text. Keep the reference packaging shape, proportions, colors and text unchanged."
+   }
+  },
+  {
+   "product_id": "cosmetics",
+   "objective_id": "lifestyle",
+   "asset": "kosmetik-06",
+   "subject": {
+    "id": "Lip gloss peach di tangan pengguna.",
+    "en": "Peach lip gloss held in a hand."
+   },
+   "action": {
+    "id": "Perlihatkan produk dalam momen santai.",
+    "en": "Show the product in a relaxed moment."
+   },
+   "context": {
+    "id": "Busana burgundi, suasana dalam ruangan yang hangat.",
+    "en": "Burgundy clothing in a warm indoor setting."
+   },
+   "composition": {
+    "id": "Close-up tangan dan produk, latar lembut.",
+    "en": "Close-up of hands and product with a soft background."
+   },
+   "camera": {
+    "id": "Saran: perspektif 50 mm, fokus pada kemasan.",
+    "en": "Suggestion: 50 mm perspective, focus on packaging."
+   },
+   "lighting": {
+    "id": "Cahaya jendela lembut dari satu sisi.",
+    "en": "Soft window light from one side."
+   },
+   "finish": {
+    "id": "Natural, tekstur kain dan kemasan terlihat.",
+    "en": "Natural finish with visible fabric and packaging textures."
+   },
+   "motion": {
+    "id": "Gerakan tangan halus dan kamera stabil.",
+    "en": "Gentle hand movement and a steady camera."
+   },
+   "keep": {
+    "id": "Pertahankan kemasan, warna produk, proporsi dan identitas referensi.",
+    "en": "Keep reference packaging, product color, proportions and identity unchanged."
+   },
+   "brief": {
+    "id": "Perlihatkan lip gloss peach di tangan pengguna dengan busana burgundi dalam momen santai. Gunakan close-up perspektif 50 mm dan fokus pada kemasan. Cahaya jendela lembut dari samping menonjolkan tekstur kain dan produk. Pertahankan kemasan, warna, proporsi dan identitas referensi.",
+    "en": "Show peach lip gloss held in a hand against burgundy clothing in a relaxed moment. Use a 50 mm close-up perspective and keep focus on the packaging. Soft side window light emphasizes fabric and product texture. Keep reference packaging, color, proportions and identity unchanged."
+   }
+  },
+  {
+   "product_id": "cosmetics",
+   "objective_id": "campaign",
+   "asset": "kosmetik-08",
+   "subject": {
+    "id": "Lip gloss peach dan kemasan hadiah.",
+    "en": "Peach lip gloss and gift packaging."
+   },
+   "action": {
+    "id": "Tata produk di samping kotak hadiah.",
+    "en": "Style the product beside a gift box."
+   },
+   "context": {
+    "id": "Dekorasi perayaan krem, burgundi dan cahaya hangat.",
+    "en": "Cream and burgundy festive decor with warm light."
+   },
+   "composition": {
+    "id": "Komposisi diagonal dengan ruang visual yang tenang.",
+    "en": "Diagonal composition with calm negative space."
+   },
+   "camera": {
+    "id": "Saran: perspektif 50–85 mm, fokus pada produk.",
+    "en": "Suggestion: 50–85 mm perspective, focus on the product."
+   },
+   "lighting": {
+    "id": "Cahaya lembut hangat, sorotan latar terkendali.",
+    "en": "Soft warm light and controlled background highlights."
+   },
+   "finish": {
+    "id": "Editorial perayaan, elegan, tanpa klaim promosi baru.",
+    "en": "Elegant festive editorial finish, no new sales claims."
+   },
+   "motion": {
+    "id": "Geser kamera perlahan ke produk; akhiri dengan frame stabil.",
+    "en": "Slow camera slide toward product; finish with a steady frame."
+   },
+   "keep": {
+    "id": "Pertahankan identitas dan ukuran relatif kemasan referensi.",
+    "en": "Keep the reference packaging identity and relative scale unchanged."
+   },
+   "brief": {
+    "id": "Tata lip gloss peach di samping kotak hadiah burgundi dan pita krem. Gunakan komposisi diagonal dengan ruang visual yang tenang, perspektif 50–85 mm dan fokus pada produk. Cahaya hangat lembut memberi nuansa perayaan. Pertahankan identitas dan ukuran relatif kemasan referensi.",
+    "en": "Style peach lip gloss beside a burgundy gift box and cream ribbon. Use a diagonal composition with calm negative space, a 50–85 mm perspective and focus on the product. Soft warm light gives a festive atmosphere. Keep the reference packaging identity and relative scale unchanged."
+   }
+  },
+  {
+   "product_id": "food",
+   "objective_id": "catalogue",
+   "asset": "kuliner-05",
+   "subject": {
+    "id": "Dimsum dan kemasan merah-putih.",
+    "en": "Dim sum and red-and-white packaging."
+   },
+   "action": {
+    "id": "Susun kemasan terbuka dan sajian.",
+    "en": "Arrange the open packaging and food."
+   },
+   "context": {
+    "id": "Bidang putih sederhana dengan sumpit dan saus.",
+    "en": "A clean white setting with chopsticks and sauce."
+   },
+   "composition": {
+    "id": "Komposisi frontal tiga perempat, kemasan mudah dikenali.",
+    "en": "Three-quarter frontal composition with recognizable packaging."
+   },
+   "camera": {
+    "id": "Saran: perspektif 50 mm, fokus cukup dalam.",
+    "en": "Suggestion: 50 mm perspective, moderately deep focus."
+   },
+   "lighting": {
+    "id": "Cahaya studio lembut, bayangan tipis.",
+    "en": "Soft studio light with subtle shadows."
+   },
+   "finish": {
+    "id": "Bersih, tekstur makanan dan kemasan jelas.",
+    "en": "Clean finish, visible food and packaging textures."
+   },
+   "motion": {
+    "id": "Dorongan kamera halus menuju kemasan terbuka.",
+    "en": "Gentle camera push toward the open packaging."
+   },
+   "keep": {
+    "id": "Pertahankan logo, warna, bentuk kemasan dan jenis sajian referensi.",
+    "en": "Keep reference logo, colors, packaging form and food type unchanged."
+   },
+   "brief": {
+    "id": "Susun kemasan dimsum merah-putih terbuka di bidang putih dengan sumpit dan saus. Gunakan komposisi tiga perempat, perspektif 50 mm dan fokus cukup dalam agar produk dan kemasan jelas. Cahaya studio lembut membentuk bayangan tipis. Pertahankan logo, warna, bentuk kemasan dan jenis sajian referensi.",
+    "en": "Arrange the open red-and-white dim sum packaging on a clean white surface with chopsticks and sauce. Use a three-quarter composition, a 50 mm perspective and moderately deep focus so the product and package stay clear. Soft studio light creates subtle shadows. Keep the reference logo, colors, packaging form and food type unchanged."
+   }
+  },
+  {
+   "product_id": "food",
+   "objective_id": "lifestyle",
+   "asset": "kuliner-11",
+   "subject": {
+    "id": "Dimsum dalam wadah merah.",
+    "en": "Dim sum in a red tray."
+   },
+   "action": {
+    "id": "Angkat satu dimsum dengan sumpit.",
+    "en": "Lift one piece of dim sum with chopsticks."
+   },
+   "context": {
+    "id": "Meja putih terang dalam suasana makan santai.",
+    "en": "A bright white table in a relaxed dining setting."
+   },
+   "composition": {
+    "id": "Close-up tiga perempat, tekstur sajian jadi fokus.",
+    "en": "Three-quarter close-up with food texture as the focus."
+   },
+   "camera": {
+    "id": "Saran: perspektif 85 mm, fokus pada dimsum.",
+    "en": "Suggestion: 85 mm perspective, focus on the dim sum."
+   },
+   "lighting": {
+    "id": "Cahaya siang lembut dari samping.",
+    "en": "Soft daylight from one side."
+   },
+   "finish": {
+    "id": "Hangat, natural, tekstur nyata tanpa klaim rasa.",
+    "en": "Warm, natural finish with realistic texture and no taste claims."
+   },
+   "motion": {
+    "id": "Ikuti gerak sumpit perlahan; jaga fokus pada sajian.",
+    "en": "Slowly follow the chopsticks, keeping focus on the food."
+   },
+   "keep": {
+    "id": "Pertahankan bentuk dimsum, warna wadah dan identitas referensi.",
+    "en": "Keep dim sum shape, tray color and reference identity unchanged."
+   },
+   "brief": {
+    "id": "Perlihatkan satu dimsum diangkat dengan sumpit dari wadah merah di atas meja putih terang. Gunakan close-up tiga perempat dengan perspektif 85 mm, fokus pada tekstur sajian. Cahaya siang lembut dari samping membangun suasana makan santai. Pertahankan bentuk dimsum, warna wadah dan identitas referensi.",
+    "en": "Show a piece of dim sum lifted with chopsticks from a red tray on a bright white table. Use a three-quarter close-up with an 85 mm perspective focused on food texture. Soft side daylight creates a relaxed dining mood. Keep dim sum shape, tray color and reference identity unchanged."
+   }
+  },
+  {
+   "product_id": "food",
+   "objective_id": "campaign",
+   "asset": "kuliner-14",
+   "subject": {
+    "id": "Dimsum, wadah merah, saus dan sumpit.",
+    "en": "Dim sum, red tray, sauce and chopsticks."
+   },
+   "action": {
+    "id": "Tata sajian untuk komposisi kampanye.",
+    "en": "Style the food for a campaign composition."
+   },
+   "context": {
+    "id": "Latar putih dengan alas bambu dan aksen merah.",
+    "en": "A white background with a bamboo mat and red accents."
+   },
+   "composition": {
+    "id": "Komposisi dari atas, garis dan ritme sajian.",
+    "en": "Overhead composition with rhythmic arrangement."
+   },
+   "camera": {
+    "id": "Saran: perspektif 35–50 mm dari atas, fokus merata.",
+    "en": "Suggestion: 35–50 mm overhead perspective, even focus."
+   },
+   "lighting": {
+    "id": "Cahaya lembut terarah dengan kontras terkendali.",
+    "en": "Directional soft light with controlled contrast."
+   },
+   "finish": {
+    "id": "Komersial, hangat, detail sajian terbaca.",
+    "en": "Commercial, warm finish with clear food detail."
+   },
+   "motion": {
+    "id": "Gerak kamera dari atas secara perlahan, lalu tahan komposisi.",
+    "en": "Slow overhead camera move, then hold the composition."
+   },
+   "keep": {
+    "id": "Pertahankan bentuk sajian, warna dan identitas produk referensi.",
+    "en": "Keep reference food shape, colors and product identity unchanged."
+   },
+   "brief": {
+    "id": "Tata dimsum, wadah merah, saus dan sumpit pada latar putih dengan alas bambu dan aksen merah. Gunakan komposisi dari atas, perspektif 35–50 mm dan fokus merata. Cahaya lembut terarah memperjelas detail sajian dengan kontras terkendali. Pertahankan bentuk sajian, warna dan identitas produk referensi.",
+    "en": "Style dim sum, a red tray, sauce and chopsticks on a white background with a bamboo mat and red accents. Use an overhead composition, a 35–50 mm perspective and even focus. Directional soft light reveals food detail with controlled contrast. Keep reference food shape, colors and product identity unchanged."
+   }
+  }
+ ],
+ "storyboard": [
+  {
+   "scene": 1,
+   "asset": "kosmetik-07",
+   "duration_s": 2,
+   "title": {
+    "id": "Kenalkan produk",
+    "en": "Introduce the product"
+   },
+   "purpose": {
+    "id": "Identitas produk terbaca.",
+    "en": "Make the product identity recognizable."
+   },
+   "still": {
+    "id": "Susunan frontal seri lip gloss.",
+    "en": "Front-facing lip gloss collection."
+   },
+   "motion": {
+    "id": "Dorongan kamera perlahan.",
+    "en": "Slow camera push-in."
+   },
+   "keep": {
+    "id": "Jaga identitas lip gloss dan kesinambungan palet peach, krem dan burgundi.",
+    "en": "Maintain lip gloss identity and continuity of peach, cream and burgundy palette."
+   }
+  },
+  {
+   "scene": 2,
+   "asset": "kosmetik-06",
+   "duration_s": 3,
+   "title": {
+    "id": "Dekat dengan keseharian",
+    "en": "Make it relatable"
+   },
+   "purpose": {
+    "id": "Konteks penggunaan.",
+    "en": "Show an everyday context."
+   },
+   "still": {
+    "id": "Close-up tangan dan produk dengan latar hangat.",
+    "en": "Close-up of hands and product against a warm background."
+   },
+   "motion": {
+    "id": "Gerakan tangan halus, kamera stabil.",
+    "en": "Gentle hand movement, steady camera."
+   },
+   "keep": {
+    "id": "Jaga identitas lip gloss dan kesinambungan palet peach, krem dan burgundi.",
+    "en": "Maintain lip gloss identity and continuity of peach, cream and burgundy palette."
+   }
+  },
+  {
+   "scene": 3,
+   "asset": "kosmetik-10",
+   "duration_s": 3,
+   "title": {
+    "id": "Sorot daya tarik",
+    "en": "Highlight the appeal"
+   },
+   "purpose": {
+    "id": "Tekankan karakter dan siluet kemasan.",
+    "en": "Emphasize packaging character and silhouette."
+   },
+   "still": {
+    "id": "Komposisi produk terpusat dengan aksen burgundi.",
+    "en": "Centered product composition with burgundy accents."
+   },
+   "motion": {
+    "id": "Gerak orbit terkendali atau pergerakan grafis halus.",
+    "en": "Controlled orbit or subtle graphic movement."
+   },
+   "keep": {
+    "id": "Jaga identitas lip gloss dan kesinambungan palet peach, krem dan burgundi.",
+    "en": "Maintain lip gloss identity and continuity of peach, cream and burgundy palette."
+   }
+  },
+  {
+   "scene": 4,
+   "asset": "kosmetik-08",
+   "duration_s": 2,
+   "title": {
+    "id": "Akhiri dengan momen",
+    "en": "Close with an occasion"
+   },
+   "purpose": {
+    "id": "Hubungkan produk dengan suasana perayaan.",
+    "en": "Connect the product to a festive occasion."
+   },
+   "still": {
+    "id": "Produk dan hadiah dalam komposisi hangat.",
+    "en": "Product and gift in a warm composition."
+   },
+   "motion": {
+    "id": "Kamera menetap pada frame akhir.",
+    "en": "Camera settles on the final frame."
+   },
+   "keep": {
+    "id": "Jaga identitas lip gloss dan kesinambungan palet peach, krem dan burgundi.",
+    "en": "Maintain lip gloss identity and continuity of peach, cream and burgundy palette."
+   }
+  }
+ ]
+}

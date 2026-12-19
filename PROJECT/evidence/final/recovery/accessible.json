@@ -1,0 +1,9747 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "time": "2026-12-14T07:12:07.740030+00:00",
+ "mode": "Native Chromium AX tree, print emulation and local controlled failed index. No speech engine or human AT test.",
+ "checks": [
+  {
+   "lang": "id",
+   "key": "methods",
+   "phase": "combobox",
+   "nodes": 1502,
+   "focus": [
+    [
+     "combobox",
+     "Tujuan belajar"
+    ]
+   ],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Atlas metode · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Tema tampilan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Atlas metode",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Catatan per modul",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Agent Skills",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Latihan memilih metode",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "status",
+     "",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "heading",
+     "PA01 · Tujuan, audiens dan definisi selesai",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA02 · Struktur instruksi dan batasan",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA03 · Peran ahli dan batas kewenangan",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA04 · Memisahkan data dan instruksi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Batas data",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA05 · Output terstruktur dan format",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Keluaran terstruktur",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA06 · Zero-shot dan few-shot",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Dari tanpa contoh ke beberapa contoh",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Memilih contoh yang paling informatif",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA07 · Konteks, referensi dan bukti",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Pengetahuan yang dihasilkan model",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA08 · Memecah tugas dan verifikasi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Penguraian tugas · PAL",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Penalaran bercabang dan graf",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA09 · Halusinasi, ketidakpastian dan sumber",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Ketepatan fakta",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA10 · Metaprompt dan revisi terarah",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Penilaian, penguraian dan penulisan ulang",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "APE · Reflexion",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA11 · Prompt chaining dan handoff",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Petunjuk kata kunci untuk ringkasan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Alur pencarian bukti",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA12 · Tool use dan pembatasan aksi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "ReAct · ART",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA13 · Retrieval, RAG dan context engineering",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "RAG",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA14 · Agent Skills dan prosedur reusable",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Anthropic 1P · Bedrock",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA15 · Audit prompt dan eksperimen terkontrol",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Konsistensi lintas jawaban",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Membandingkan dua versi instruksi",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA16 · Vibe coding: kebutuhan menjadi PRD",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA17 · Arsitektur, data dan state",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA18 · Desain UI/UX profesional",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA19 · Eksekusi agen dan diff terkontrol",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA20 · Debugging, security dan pengujian",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA21 · Deployment dan release GO/HOLD",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA22 · Subjek, komposisi dan hierarki",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Nano Banana · pembingkaian",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA23 · Cahaya, warna dan material",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA24 · Kamera, lensa dan perspektif",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA25 · Identitas merek dan tipografi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA26 · Produk, iklan dan e-commerce",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA27 · Desain interior dan arsitektur",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Desain interior",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA28 · Konsistensi karakter dan editing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Lembar karakter",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA29 · Diagram, pendidikan dan infografik",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Multimodal",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA30 · Cerita, shot dan storyboard",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Penyusun papan cerita",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA31 · Gerak kamera dan blocking",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Kelengkapan instruksi video",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA32 · Text-to-video dan image-to-video",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA33 · Continuity dan konsistensi temporal",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Memperpanjang video",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA34 · Iklan, tutorial dan screen recorder",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA35 · Evaluasi video dan optimasi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Mutu hasil akhir",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA36 · Voice direction dan narasi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA37 · Musik, ambience dan mixing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA38 · Subtitle dan penyuntingan akhir",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA39 · Produksi multi-agen dan supervisi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Sutradara iklan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA40 · Capstone portofolio dan audit",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "academy-guide",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "algorithmic-art",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "brand-guidelines",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "canvas-design",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "claude-api",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "discernment-nudge",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "doc-coauthoring",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "docx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "frontend-design",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "internal-comms",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "mcp-builder",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "pdf",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "pptx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "skill-creator",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "slack-gif-creator",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "theme-factory",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "web-artifacts-builder",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "webapp-testing",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "xlsx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "template",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "combobox",
+     "Tujuan belajar",
+     {
+      "focused": true,
+      "expanded": false
+     }
+    ],
+    [
+     "searchbox",
+     "Cari dalam tujuan ini",
+     {}
+    ],
+    [
+     "heading",
+     " Uji tanpa contoh",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Contoh pembatas kelas",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Pilih contoh yang perlu ditinjau",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Kerangka tugas",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Petunjuk arah untuk ringkasan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Pilih instruksi pada data validasi",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Negasi yang mengubah tugas",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Kalimat perintah di dalam ulasan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Nilai yang hilang dalam templat",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Urutan atau komposisi contoh?",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Informasi buatan yang saling menguatkan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Kesepakatan yang tetap salah",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Jawaban yang seharusnya kosong",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Kritik sebelum revisi",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Bukti yang hilang saat serah terima",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Permintaan aksi tanpa konfirmasi",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Lokasi kegagalan pencarian",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Prosedur yang terlalu sering aktif",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Akurasi yang menyembunyikan satu kelas",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Tanggal yang berbeda satu hari",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Pisahkan acuan dan hasil",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Batas perubahan ruang",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Identitas dari sudut lain",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Satu adegan berubah",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Satu produk, dua tahap",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Prompt jelas, hasil belum terbukti",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Siapa yang boleh mengubah klaim?",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Buka pembahasan · Uji tanpa contoh",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Buka pembahasan · Contoh pembatas kelas",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Buka pembahasan · Pilih contoh yang perlu ditinjau",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Buka pembahasan · Kerangka tugas",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Buka pembahasan · Petunjuk arah untuk ringkasan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Buka pembahasan · Pilih instruksi pada data validasi",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Negasi yang mengubah tugas",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Kalimat perintah di dalam ulasan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Nilai yang hilang dalam templat",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Urutan atau komposisi contoh?",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Informasi buatan yang saling menguatkan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Kesepakatan yang tetap salah",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Jawaban yang seharusnya kosong",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Kritik sebelum revisi",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Bukti yang hilang saat serah terima",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Permintaan aksi tanpa konfirmasi",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Lokasi kegagalan pencarian",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Prosedur yang terlalu sering aktif",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Akurasi yang menyembunyikan satu kelas",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Tanggal yang berbeda satu hari",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Pisahkan acuan dan hasil",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Batas perubahan ruang",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Identitas dari sudut lain",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Satu adegan berubah",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Satu produk, dua tahap",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Prompt jelas, hasil belum terbukti",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Siapa yang boleh mengubah klaim?",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "key": "methods",
+   "phase": "empty results",
+   "nodes": 1424,
+   "focus": [
+    [
+     "searchbox",
+     "Cari dalam tujuan ini"
+    ]
+   ],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Atlas metode · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Tema tampilan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Atlas metode",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Catatan per modul",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Agent Skills",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Latihan memilih metode",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "status",
+     "",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "heading",
+     "PA01 · Tujuan, audiens dan definisi selesai",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA02 · Struktur instruksi dan batasan",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA03 · Peran ahli dan batas kewenangan",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA04 · Memisahkan data dan instruksi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Batas data",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA05 · Output terstruktur dan format",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Keluaran terstruktur",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA06 · Zero-shot dan few-shot",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Dari tanpa contoh ke beberapa contoh",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Memilih contoh yang paling informatif",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA07 · Konteks, referensi dan bukti",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Pengetahuan yang dihasilkan model",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA08 · Memecah tugas dan verifikasi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Penguraian tugas · PAL",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Penalaran bercabang dan graf",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA09 · Halusinasi, ketidakpastian dan sumber",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Ketepatan fakta",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA10 · Metaprompt dan revisi terarah",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Penilaian, penguraian dan penulisan ulang",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "APE · Reflexion",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA11 · Prompt chaining dan handoff",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Petunjuk kata kunci untuk ringkasan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Alur pencarian bukti",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA12 · Tool use dan pembatasan aksi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "ReAct · ART",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA13 · Retrieval, RAG dan context engineering",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "RAG",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA14 · Agent Skills dan prosedur reusable",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Anthropic 1P · Bedrock",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA15 · Audit prompt dan eksperimen terkontrol",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Konsistensi lintas jawaban",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Membandingkan dua versi instruksi",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA16 · Vibe coding: kebutuhan menjadi PRD",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA17 · Arsitektur, data dan state",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA18 · Desain UI/UX profesional",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA19 · Eksekusi agen dan diff terkontrol",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA20 · Debugging, security dan pengujian",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA21 · Deployment dan release GO/HOLD",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA22 · Subjek, komposisi dan hierarki",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Nano Banana · pembingkaian",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA23 · Cahaya, warna dan material",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA24 · Kamera, lensa dan perspektif",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA25 · Identitas merek dan tipografi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA26 · Produk, iklan dan e-commerce",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA27 · Desain interior dan arsitektur",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Desain interior",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA28 · Konsistensi karakter dan editing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Lembar karakter",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA29 · Diagram, pendidikan dan infografik",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Multimodal",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA30 · Cerita, shot dan storyboard",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Penyusun papan cerita",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA31 · Gerak kamera dan blocking",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Kelengkapan instruksi video",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA32 · Text-to-video dan image-to-video",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA33 · Continuity dan konsistensi temporal",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Memperpanjang video",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA34 · Iklan, tutorial dan screen recorder",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA35 · Evaluasi video dan optimasi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Mutu hasil akhir",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA36 · Voice direction dan narasi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA37 · Musik, ambience dan mixing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA38 · Subtitle dan penyuntingan akhir",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA39 · Produksi multi-agen dan supervisi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Sutradara iklan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA40 · Capstone portofolio dan audit",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "academy-guide",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "algorithmic-art",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "brand-guidelines",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "canvas-design",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "claude-api",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "discernment-nudge",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "doc-coauthoring",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "docx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "frontend-design",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "internal-comms",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "mcp-builder",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "pdf",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "pptx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "skill-creator",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "slack-gif-creator",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "theme-factory",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "web-artifacts-builder",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "webapp-testing",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "xlsx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "template",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "combobox",
+     "Tujuan belajar",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "searchbox",
+     "Cari dalam tujuan ini",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Negasi yang mengubah tugas",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Kalimat perintah di dalam ulasan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Nilai yang hilang dalam templat",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Urutan atau komposisi contoh?",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Informasi buatan yang saling menguatkan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Kesepakatan yang tetap salah",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Jawaban yang seharusnya kosong",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Kritik sebelum revisi",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Bukti yang hilang saat serah terima",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Permintaan aksi tanpa konfirmasi",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Lokasi kegagalan pencarian",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Prosedur yang terlalu sering aktif",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Akurasi yang menyembunyikan satu kelas",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Tanggal yang berbeda satu hari",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Pisahkan acuan dan hasil",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Batas perubahan ruang",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Identitas dari sudut lain",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Satu adegan berubah",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Satu produk, dua tahap",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Prompt jelas, hasil belum terbukti",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Siapa yang boleh mengubah klaim?",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Negasi yang mengubah tugas",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Kalimat perintah di dalam ulasan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Nilai yang hilang dalam templat",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Urutan atau komposisi contoh?",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Informasi buatan yang saling menguatkan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Kesepakatan yang tetap salah",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Jawaban yang seharusnya kosong",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Kritik sebelum revisi",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Bukti yang hilang saat serah terima",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Permintaan aksi tanpa konfirmasi",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Lokasi kegagalan pencarian",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Prosedur yang terlalu sering aktif",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Akurasi yang menyembunyikan satu kelas",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Tanggal yang berbeda satu hari",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Pisahkan acuan dan hasil",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Batas perubahan ruang",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Identitas dari sudut lain",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Satu adegan berubah",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Satu produk, dua tahap",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Prompt jelas, hasil belum terbukti",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Siapa yang boleh mengubah klaim?",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "key": "methods",
+   "phase": "disclosure open",
+   "nodes": 1515,
+   "focus": [
+    [
+     "DisclosureTriangle",
+     "Buka pembahasan · Uji tanpa contoh"
+    ]
+   ],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Atlas metode · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Tema tampilan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Atlas metode",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Catatan per modul",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Agent Skills",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Latihan memilih metode",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "status",
+     "",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "heading",
+     "PA01 · Tujuan, audiens dan definisi selesai",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA02 · Struktur instruksi dan batasan",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA03 · Peran ahli dan batas kewenangan",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA04 · Memisahkan data dan instruksi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Batas data",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA05 · Output terstruktur dan format",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Keluaran terstruktur",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA06 · Zero-shot dan few-shot",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Dari tanpa contoh ke beberapa contoh",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Memilih contoh yang paling informatif",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA07 · Konteks, referensi dan bukti",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Pengetahuan yang dihasilkan model",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA08 · Memecah tugas dan verifikasi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Penguraian tugas · PAL",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Penalaran bercabang dan graf",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA09 · Halusinasi, ketidakpastian dan sumber",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Ketepatan fakta",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA10 · Metaprompt dan revisi terarah",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Penilaian, penguraian dan penulisan ulang",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "APE · Reflexion",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA11 · Prompt chaining dan handoff",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Petunjuk kata kunci untuk ringkasan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Alur pencarian bukti",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA12 · Tool use dan pembatasan aksi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "ReAct · ART",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA13 · Retrieval, RAG dan context engineering",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "RAG",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA14 · Agent Skills dan prosedur reusable",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Anthropic 1P · Bedrock",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA15 · Audit prompt dan eksperimen terkontrol",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Konsistensi lintas jawaban",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Membandingkan dua versi instruksi",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA16 · Vibe coding: kebutuhan menjadi PRD",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA17 · Arsitektur, data dan state",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA18 · Desain UI/UX profesional",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA19 · Eksekusi agen dan diff terkontrol",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA20 · Debugging, security dan pengujian",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA21 · Deployment dan release GO/HOLD",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA22 · Subjek, komposisi dan hierarki",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Nano Banana · pembingkaian",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA23 · Cahaya, warna dan material",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA24 · Kamera, lensa dan perspektif",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA25 · Identitas merek dan tipografi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA26 · Produk, iklan dan e-commerce",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA27 · Desain interior dan arsitektur",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Desain interior",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA28 · Konsistensi karakter dan editing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Lembar karakter",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA29 · Diagram, pendidikan dan infografik",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Multimodal",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA30 · Cerita, shot dan storyboard",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Penyusun papan cerita",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA31 · Gerak kamera dan blocking",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Kelengkapan instruksi video",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA32 · Text-to-video dan image-to-video",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA33 · Continuity dan konsistensi temporal",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Memperpanjang video",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA34 · Iklan, tutorial dan screen recorder",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA35 · Evaluasi video dan optimasi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Mutu hasil akhir",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA36 · Voice direction dan narasi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA37 · Musik, ambience dan mixing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA38 · Subtitle dan penyuntingan akhir",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA39 · Produksi multi-agen dan supervisi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Sutradara iklan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA40 · Capstone portofolio dan audit",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "academy-guide",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "algorithmic-art",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "brand-guidelines",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "canvas-design",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "claude-api",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "discernment-nudge",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "doc-coauthoring",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "docx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "frontend-design",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "internal-comms",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "mcp-builder",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "pdf",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "pptx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "skill-creator",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "slack-gif-creator",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "theme-factory",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "web-artifacts-builder",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "webapp-testing",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "xlsx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "template",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "combobox",
+     "Tujuan belajar",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "searchbox",
+     "Cari dalam tujuan ini",
+     {}
+    ],
+    [
+     "heading",
+     " Uji tanpa contoh",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Contoh pembatas kelas",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Pilih contoh yang perlu ditinjau",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Kerangka tugas",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Petunjuk arah untuk ringkasan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Pilih instruksi pada data validasi",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Negasi yang mengubah tugas",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Kalimat perintah di dalam ulasan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Nilai yang hilang dalam templat",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Urutan atau komposisi contoh?",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Informasi buatan yang saling menguatkan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Kesepakatan yang tetap salah",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Jawaban yang seharusnya kosong",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Kritik sebelum revisi",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Bukti yang hilang saat serah terima",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Permintaan aksi tanpa konfirmasi",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Lokasi kegagalan pencarian",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Prosedur yang terlalu sering aktif",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Akurasi yang menyembunyikan satu kelas",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Tanggal yang berbeda satu hari",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Pisahkan acuan dan hasil",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Batas perubahan ruang",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Identitas dari sudut lain",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Satu adegan berubah",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Satu produk, dua tahap",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Prompt jelas, hasil belum terbukti",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan · Siapa yang boleh mengubah klaim?",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Lokasi dalam sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Buka pembahasan · Uji tanpa contoh",
+     {
+      "focused": true,
+      "expanded": true
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Buka pembahasan · Contoh pembatas kelas",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Buka pembahasan · Pilih contoh yang perlu ditinjau",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Buka pembahasan · Kerangka tugas",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Buka pembahasan · Petunjuk arah untuk ringkasan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Buka pembahasan · Pilih instruksi pada data validasi",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Negasi yang mengubah tugas",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Kalimat perintah di dalam ulasan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Nilai yang hilang dalam templat",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Urutan atau komposisi contoh?",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Informasi buatan yang saling menguatkan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Kesepakatan yang tetap salah",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Jawaban yang seharusnya kosong",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Kritik sebelum revisi",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Bukti yang hilang saat serah terima",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Permintaan aksi tanpa konfirmasi",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Lokasi kegagalan pencarian",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Prosedur yang terlalu sering aktif",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Akurasi yang menyembunyikan satu kelas",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Tanggal yang berbeda satu hari",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Pisahkan acuan dan hasil",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Batas perubahan ruang",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Identitas dari sudut lain",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Satu adegan berubah",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Satu produk, dua tahap",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Prompt jelas, hasil belum terbukti",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Bandingkan jawaban · Siapa yang boleh mengubah klaim?",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "key": "rec:P001",
+   "phase": "missing input",
+   "nodes": 260,
+   "focus": [
+    [
+     "textbox",
+     "Topik [TOPIK]"
+    ]
+   ],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "P001 · Jelaskan satu topik kepada pemula · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Tema tampilan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Jelaskan satu topik kepada pemula",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Prompt asli",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Terjemahan",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Catatan lengkap dari edisi sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Sesuaikan prompt",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Pratinjau",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "status",
+     "",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Teknik dan kesalahan umum",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Cara menggunakan",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Yang perlu diperiksa",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Bukti visual",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "combobox",
+     "Versi awal",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "textbox",
+     "Teks yang dapat disunting",
+     {
+      "required": false
+     }
+    ],
+    [
+     "textbox",
+     "Topik [TOPIK]",
+     {
+      "focused": true,
+      "required": true
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Jejak sumber",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "key": "rec:P001",
+   "phase": "filled input",
+   "nodes": 259,
+   "focus": [
+    [
+     "textbox",
+     "Topik [TOPIK]"
+    ]
+   ],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "P001 · Jelaskan satu topik kepada pemula · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Tema tampilan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Jelaskan satu topik kepada pemula",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Prompt asli",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Terjemahan",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Catatan lengkap dari edisi sumber",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Sesuaikan prompt",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Pratinjau",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Teknik dan kesalahan umum",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Cara menggunakan",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Yang perlu diperiksa",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Bukti visual",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "combobox",
+     "Versi awal",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "textbox",
+     "Teks yang dapat disunting",
+     {
+      "required": false
+     }
+    ],
+    [
+     "textbox",
+     "Topik [TOPIK]",
+     {
+      "focused": true,
+      "required": true
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Jejak sumber",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "key": "V01",
+   "phase": "silent comparison",
+   "nodes": 310,
+   "focus": [],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Bebek panggang dan arah sumpit · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Tema tampilan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Bebek panggang dan arah sumpit",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Apa yang Anda lihat?",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Catatan pengamatan",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "status",
+     "",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "Video",
+     "A · Bebek panggang dan arah sumpit",
+     {}
+    ],
+    [
+     "Video",
+     "B · Bebek panggang dan arah sumpit",
+     {}
+    ],
+    [
+     "status",
+     "Bingkai 0",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Prompt dan jejak sumber",
+     {
+      "expanded": true
+     }
+    ],
+    [
+     "heading",
+     "V01A · Prompt asli",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "V01B · Prompt asli",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "combobox",
+     "Contoh yang paling mendukung tujuan Anda",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "textbox",
+     "Bukti yang terlihat",
+     {
+      "required": false
+     }
+    ],
+    [
+     "textbox",
+     "Satu perubahan untuk uji selanjutnya",
+     {
+      "required": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Buka ulasan visual",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Sidik berkas",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Sidik berkas",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "key": "PA34",
+   "phase": "screen demo",
+   "nodes": 341,
+   "focus": [],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Iklan, tutorial dan screen recorder · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Tema tampilan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Iklan, tutorial dan screen recorder",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Titik awal · GEX0034",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Prompt eksekusi",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Latihan terpandu",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Coba pada masalah lain",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Tinjau bukti Anda",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Buktikan lewat karya",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "Video",
+     "Unable to play media.",
+     {}
+    ],
+    [
+     "DisclosureTriangle",
+     "Transkrip dan keterangan bunyi",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Terjemahan Indonesia",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Sesuaikan dan unduh",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Jawaban model dari arsip",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Uji keputusan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "textbox",
+     "Total VC12 enam detik. Tambah Macro dua detik lalu pindahkan. Berapa total tepat sebelum penghapusan?",
+     {
+      "required": false
+     }
+    ],
+    [
+     "textbox",
+     "Revisi Anda",
+     {
+      "required": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Periksa jawaban",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "textbox",
+     "Hasil dan alasan memilihnya",
+     {
+      "required": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Beri nilai dengan bukti",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Terapkan di situasi lain",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "textbox",
+     "Koreksi anggaran dengan batas 100 dan pengeluaran 12,80. Berapa sisa dalam perseratus?",
+     {
+      "required": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Pedoman skor untuk kasus ini",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "textbox",
+     "Refleksi · Apa yang berubah saat satu syarat diganti? Tunjukkan bukti dan alasan untuk menahan atau menerima hasil.",
+     {
+      "required": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Sumber dan batas penggunaan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Bandingkan hasil A dan B",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "key": "404",
+   "phase": "404 actions",
+   "nodes": 125,
+   "focus": [],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Halaman tidak ditemukan · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Tema tampilan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Halaman tidak ditemukan",
+     {
+      "level": 1
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "key": "library",
+   "phase": "offline index error",
+   "nodes": 629,
+   "focus": [],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Pustaka · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Tema tampilan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Pustaka",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Daftar prompt",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "status",
+     "",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "heading",
+     "Professional Vibe Coding",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "searchbox",
+     "Cari prompt, kata kunci, atau ID",
+     {}
+    ],
+    [
+     "DisclosureTriangle",
+     "Filter dan urutan",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Jelaskan satu topik kepada pemula",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Mengubah pertanyaan kabur menjadi jelas",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Peta kemampuan AI berdasarkan tujuan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Belajar dengan contoh salah dan benar",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Mengurai jawaban AI yang sulit",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Kamus dari percakapan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Latihan bertahap tanpa berhenti",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Bandingkan aplikasi AI tanpa fanatisme",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Belajar melalui eksperimen kecil",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Membuat catatan setelah kelas",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Brainstorming website satu halaman",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Dari masalah nyata menjadi tiga solusi",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Menemukan produk pendidikan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Menyaring 30 ide tanpa membuang gagasan",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Riset benchmark dan pembeda produk",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Peta perjalanan pengguna pemula",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Menguji ide sebelum membangun",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Rencana produk tanpa akun",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Mencari fitur unggulan dari karya sendiri",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Menyusun pitch dalam 30 detik",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Membuat brainstorming.md rapi",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Mengubah brainstorming menjadi PRD.md",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Membuat acceptance criteria dari kalimat kabur",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Mengunci source of truth",
+     {
+      "level": 3
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "methods",
+   "phase": "combobox",
+   "nodes": 1479,
+   "focus": [
+    [
+     "combobox",
+     "Learning goal"
+    ]
+   ],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Method atlas · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Display theme",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Method atlas",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Notes by module",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Agent Skills",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Choosing a method",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "status",
+     "",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "heading",
+     "PA01 · Goals, audience and definition of done",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA02 · Instruction structure and constraints",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA03 · Expert roles and scope",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA04 · Separate data from instructions",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Data boundaries",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA05 · Structured outputs and formats",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Structured output",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA06 · Zero-shot and few-shot",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Zero-shot → few-shot",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Active prompting",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA07 · Context, references and evidence",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Generated knowledge",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA08 · Task decomposition and verification",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Decomposition · PAL",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Tree of Thoughts · Graph",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA09 · Hallucination, uncertainty and sources",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Factuality",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA10 · Metaprompts and targeted revision",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Critic · deconstructor · rewriter",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "APE · Reflexion",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA11 · Prompt chaining and handoffs",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Directional Stimulus Prompting",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Retrieval pipeline",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA12 · Tool use and action permissions",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "ReAct · ART",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA13 · Retrieval, RAG and context engineering",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "RAG",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA14 · Agent Skills and reusable procedures",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Anthropic 1P · Bedrock",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA15 · Prompt auditing and controlled experiments",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Self-consistency",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Pairwise metaprompt",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA16 · Vibe coding: needs to PRD",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA17 · Architecture, data and state",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA18 · Professional UI/UX direction",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA19 · Agent execution and controlled diffs",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA20 · Debugging, security and testing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA21 · Deployment and GO/HOLD release",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA22 · Subject, composition and hierarchy",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Nano Banana · framing",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA23 · Light, color and material",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA24 · Camera, lens and perspective",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA25 · Brand identity and typography",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA26 · Product, ads and e-commerce",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA27 · Interior and architectural direction",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Interior design",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA28 · Character consistency and editing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Character sheet",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA29 · Diagrams, education and infographics",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Multimodal",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA30 · Story, shots and storyboard",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Storyboarder",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA31 · Camera movement and blocking",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Video prompt health",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA32 · Text-to-video and image-to-video",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA33 · Continuity and temporal consistency",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Extend video",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA34 · Ads, tutorials and screen recording",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA35 · Video evaluation and optimization",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Realization quality",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA36 · Voice direction and narration",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA37 · Music, ambience and mixing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA38 · Subtitles and final editing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA39 · Multi-agent production and supervision",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Ad director",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA40 · Portfolio capstone and audit",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "academy-guide",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "algorithmic-art",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "brand-guidelines",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "canvas-design",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "claude-api",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "discernment-nudge",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "doc-coauthoring",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "docx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "frontend-design",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "internal-comms",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "mcp-builder",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "pdf",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "pptx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "skill-creator",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "slack-gif-creator",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "theme-factory",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "web-artifacts-builder",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "webapp-testing",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "xlsx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "template",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "combobox",
+     "Learning goal",
+     {
+      "focused": true,
+      "expanded": false
+     }
+    ],
+    [
+     "searchbox",
+     "Search within this goal",
+     {}
+    ],
+    [
+     "heading",
+     " Zero-shot baseline",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Few-shot boundaries",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Active-Prompt",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Meta prompting",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Directional Stimulus Prompting",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Automatic Prompt Engineer",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A negative that changes the task",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · An instruction inside a review",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A missing template value",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Order or class balance?",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · When generated notes agree",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Consensus can still be wrong",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · When an answer should be absent",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Critique before revision",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Evidence lost at handoff",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · An action without confirmation",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Locate the retrieval failure",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A procedure that triggers too often",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Accuracy hides a missing class",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A one-day discrepancy",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Separate reference and output",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Boundaries of a room edit",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Identity from another angle",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · One shot changes",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · One product across two stages",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A clear prompt with an unverified result",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Who can change a claim?",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Show discussion · Zero-shot baseline",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Show discussion · Few-shot boundaries",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Show discussion · Active-Prompt",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Show discussion · Meta prompting",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Show discussion · Directional Stimulus Prompting",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Show discussion · Automatic Prompt Engineer",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A negative that changes the task",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · An instruction inside a review",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A missing template value",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Order or class balance?",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · When generated notes agree",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Consensus can still be wrong",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · When an answer should be absent",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Critique before revision",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Evidence lost at handoff",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · An action without confirmation",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Locate the retrieval failure",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A procedure that triggers too often",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Accuracy hides a missing class",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A one-day discrepancy",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Separate reference and output",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Boundaries of a room edit",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Identity from another angle",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · One shot changes",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · One product across two stages",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A clear prompt with an unverified result",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Who can change a claim?",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "methods",
+   "phase": "empty results",
+   "nodes": 1402,
+   "focus": [
+    [
+     "searchbox",
+     "Search within this goal"
+    ]
+   ],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Method atlas · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Display theme",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Method atlas",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Notes by module",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Agent Skills",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Choosing a method",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "status",
+     "",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "heading",
+     "PA01 · Goals, audience and definition of done",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA02 · Instruction structure and constraints",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA03 · Expert roles and scope",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA04 · Separate data from instructions",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Data boundaries",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA05 · Structured outputs and formats",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Structured output",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA06 · Zero-shot and few-shot",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Zero-shot → few-shot",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Active prompting",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA07 · Context, references and evidence",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Generated knowledge",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA08 · Task decomposition and verification",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Decomposition · PAL",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Tree of Thoughts · Graph",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA09 · Hallucination, uncertainty and sources",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Factuality",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA10 · Metaprompts and targeted revision",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Critic · deconstructor · rewriter",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "APE · Reflexion",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA11 · Prompt chaining and handoffs",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Directional Stimulus Prompting",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Retrieval pipeline",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA12 · Tool use and action permissions",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "ReAct · ART",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA13 · Retrieval, RAG and context engineering",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "RAG",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA14 · Agent Skills and reusable procedures",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Anthropic 1P · Bedrock",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA15 · Prompt auditing and controlled experiments",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Self-consistency",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Pairwise metaprompt",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA16 · Vibe coding: needs to PRD",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA17 · Architecture, data and state",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA18 · Professional UI/UX direction",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA19 · Agent execution and controlled diffs",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA20 · Debugging, security and testing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA21 · Deployment and GO/HOLD release",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA22 · Subject, composition and hierarchy",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Nano Banana · framing",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA23 · Light, color and material",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA24 · Camera, lens and perspective",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA25 · Brand identity and typography",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA26 · Product, ads and e-commerce",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA27 · Interior and architectural direction",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Interior design",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA28 · Character consistency and editing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Character sheet",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA29 · Diagrams, education and infographics",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Multimodal",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA30 · Story, shots and storyboard",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Storyboarder",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA31 · Camera movement and blocking",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Video prompt health",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA32 · Text-to-video and image-to-video",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA33 · Continuity and temporal consistency",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Extend video",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA34 · Ads, tutorials and screen recording",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA35 · Video evaluation and optimization",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Realization quality",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA36 · Voice direction and narration",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA37 · Music, ambience and mixing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA38 · Subtitles and final editing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA39 · Multi-agent production and supervision",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Ad director",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA40 · Portfolio capstone and audit",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "academy-guide",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "algorithmic-art",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "brand-guidelines",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "canvas-design",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "claude-api",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "discernment-nudge",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "doc-coauthoring",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "docx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "frontend-design",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "internal-comms",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "mcp-builder",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "pdf",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "pptx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "skill-creator",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "slack-gif-creator",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "theme-factory",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "web-artifacts-builder",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "webapp-testing",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "xlsx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "template",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "combobox",
+     "Learning goal",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "searchbox",
+     "Search within this goal",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A negative that changes the task",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · An instruction inside a review",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A missing template value",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Order or class balance?",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · When generated notes agree",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Consensus can still be wrong",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · When an answer should be absent",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Critique before revision",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Evidence lost at handoff",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · An action without confirmation",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Locate the retrieval failure",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A procedure that triggers too often",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Accuracy hides a missing class",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A one-day discrepancy",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Separate reference and output",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Boundaries of a room edit",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Identity from another angle",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · One shot changes",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · One product across two stages",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A clear prompt with an unverified result",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Who can change a claim?",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A negative that changes the task",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · An instruction inside a review",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A missing template value",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Order or class balance?",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · When generated notes agree",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Consensus can still be wrong",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · When an answer should be absent",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Critique before revision",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Evidence lost at handoff",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · An action without confirmation",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Locate the retrieval failure",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A procedure that triggers too often",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Accuracy hides a missing class",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A one-day discrepancy",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Separate reference and output",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Boundaries of a room edit",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Identity from another angle",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · One shot changes",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · One product across two stages",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A clear prompt with an unverified result",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Who can change a claim?",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "methods",
+   "phase": "disclosure open",
+   "nodes": 1492,
+   "focus": [
+    [
+     "DisclosureTriangle",
+     "Show discussion · Zero-shot baseline"
+    ]
+   ],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Method atlas · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Display theme",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Method atlas",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Notes by module",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Agent Skills",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Choosing a method",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "status",
+     "",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "heading",
+     "PA01 · Goals, audience and definition of done",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA02 · Instruction structure and constraints",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA03 · Expert roles and scope",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA04 · Separate data from instructions",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Data boundaries",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA05 · Structured outputs and formats",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Structured output",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA06 · Zero-shot and few-shot",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Zero-shot → few-shot",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Active prompting",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA07 · Context, references and evidence",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Generated knowledge",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA08 · Task decomposition and verification",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Decomposition · PAL",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Tree of Thoughts · Graph",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA09 · Hallucination, uncertainty and sources",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Factuality",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA10 · Metaprompts and targeted revision",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Critic · deconstructor · rewriter",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "APE · Reflexion",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA11 · Prompt chaining and handoffs",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Directional Stimulus Prompting",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Retrieval pipeline",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA12 · Tool use and action permissions",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "ReAct · ART",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA13 · Retrieval, RAG and context engineering",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "RAG",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA14 · Agent Skills and reusable procedures",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Anthropic 1P · Bedrock",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA15 · Prompt auditing and controlled experiments",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Self-consistency",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Pairwise metaprompt",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA16 · Vibe coding: needs to PRD",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA17 · Architecture, data and state",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA18 · Professional UI/UX direction",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA19 · Agent execution and controlled diffs",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA20 · Debugging, security and testing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA21 · Deployment and GO/HOLD release",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA22 · Subject, composition and hierarchy",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Nano Banana · framing",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA23 · Light, color and material",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA24 · Camera, lens and perspective",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA25 · Brand identity and typography",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA26 · Product, ads and e-commerce",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA27 · Interior and architectural direction",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Interior design",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA28 · Character consistency and editing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Character sheet",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA29 · Diagrams, education and infographics",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Multimodal",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA30 · Story, shots and storyboard",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Storyboarder",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA31 · Camera movement and blocking",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Video prompt health",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA32 · Text-to-video and image-to-video",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA33 · Continuity and temporal consistency",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Extend video",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA34 · Ads, tutorials and screen recording",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA35 · Video evaluation and optimization",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Realization quality",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA36 · Voice direction and narration",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA37 · Music, ambience and mixing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA38 · Subtitles and final editing",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "PA39 · Multi-agent production and supervision",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Ad director",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "PA40 · Portfolio capstone and audit",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "academy-guide",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "algorithmic-art",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "brand-guidelines",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "canvas-design",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "claude-api",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "discernment-nudge",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "doc-coauthoring",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "docx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "frontend-design",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "internal-comms",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "mcp-builder",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "pdf",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "pptx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "skill-creator",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "slack-gif-creator",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "theme-factory",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "web-artifacts-builder",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "webapp-testing",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "xlsx",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "template",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "combobox",
+     "Learning goal",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "searchbox",
+     "Search within this goal",
+     {}
+    ],
+    [
+     "heading",
+     " Zero-shot baseline",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Few-shot boundaries",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Active-Prompt",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Meta prompting",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Directional Stimulus Prompting",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     " Automatic Prompt Engineer",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A negative that changes the task",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · An instruction inside a review",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A missing template value",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Order or class balance?",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · When generated notes agree",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Consensus can still be wrong",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · When an answer should be absent",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Critique before revision",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Evidence lost at handoff",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · An action without confirmation",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Locate the retrieval failure",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A procedure that triggers too often",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Accuracy hides a missing class",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A one-day discrepancy",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Separate reference and output",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Boundaries of a room edit",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Identity from another angle",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · One shot changes",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · One product across two stages",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · A clear prompt with an unverified result",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Decision check · Who can change a claim?",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source locations",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Show discussion · Zero-shot baseline",
+     {
+      "focused": true,
+      "expanded": true
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Show discussion · Few-shot boundaries",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Show discussion · Active-Prompt",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Show discussion · Meta prompting",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Show discussion · Directional Stimulus Prompting",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Show discussion · Automatic Prompt Engineer",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A negative that changes the task",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · An instruction inside a review",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A missing template value",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Order or class balance?",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · When generated notes agree",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Consensus can still be wrong",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · When an answer should be absent",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Critique before revision",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Evidence lost at handoff",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · An action without confirmation",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Locate the retrieval failure",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A procedure that triggers too often",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Accuracy hides a missing class",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A one-day discrepancy",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Separate reference and output",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Boundaries of a room edit",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Identity from another angle",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · One shot changes",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · One product across two stages",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · A clear prompt with an unverified result",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "+ Compare your answer · Who can change a claim?",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "rec:P001",
+   "phase": "missing input",
+   "nodes": 260,
+   "focus": [
+    [
+     "textbox",
+     "Topic [TOPIK]"
+    ]
+   ],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "P001 · Explain a topic to a beginner · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Display theme",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Explain a topic to a beginner",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Original prompt",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Translation",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Full notes from the source edition",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Customize the prompt",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Preview",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "status",
+     "",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Technique and common mistakes",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "How to use it",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "What to check",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Visual evidence",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "combobox",
+     "Starting version",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "textbox",
+     "Editable text",
+     {
+      "required": false
+     }
+    ],
+    [
+     "textbox",
+     "Topic [TOPIK]",
+     {
+      "focused": true,
+      "required": true
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source trace",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "rec:P001",
+   "phase": "filled input",
+   "nodes": 259,
+   "focus": [
+    [
+     "textbox",
+     "Topic [TOPIK]"
+    ]
+   ],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "P001 · Explain a topic to a beginner · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Display theme",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Explain a topic to a beginner",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Original prompt",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Translation",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Full notes from the source edition",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Customize the prompt",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Preview",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Technique and common mistakes",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "How to use it",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "What to check",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Visual evidence",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "combobox",
+     "Starting version",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "textbox",
+     "Editable text",
+     {
+      "required": false
+     }
+    ],
+    [
+     "textbox",
+     "Topic [TOPIK]",
+     {
+      "focused": true,
+      "required": true
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Source trace",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "V01",
+   "phase": "silent comparison",
+   "nodes": 309,
+   "focus": [],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Roast duck and chopstick direction · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Display theme",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Roast duck and chopstick direction",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "What do you see?",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Observation notes",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "status",
+     "",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "Video",
+     "A · Roast duck and chopstick direction",
+     {}
+    ],
+    [
+     "Video",
+     "B · Roast duck and chopstick direction",
+     {}
+    ],
+    [
+     "status",
+     "Frame 0",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Prompts and provenance",
+     {
+      "expanded": true
+     }
+    ],
+    [
+     "heading",
+     "V01A · Original prompt",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "V01B · Original prompt",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "combobox",
+     "Which serves your goal best?",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "textbox",
+     "Visible evidence",
+     {
+      "required": false
+     }
+    ],
+    [
+     "textbox",
+     "One change to test next",
+     {
+      "required": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Reveal visual review",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "File checksums",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "File checksums",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "PA34",
+   "phase": "screen demo",
+   "nodes": 340,
+   "focus": [],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Ads, tutorials and screen recording · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Display theme",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Ads, tutorials and screen recording",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Starting point · GEX0034",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Execution prompt",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Guided exercise",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Transfer task",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Review your evidence",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Check against real work",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "Video",
+     "Unable to play media.",
+     {}
+    ],
+    [
+     "DisclosureTriangle",
+     "Transcript and sound notes",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Indonesian translation",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Customize and download",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Archived model replies",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "heading",
+     "Check a decision",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "textbox",
+     "VC12 totals six seconds. Add two seconds of Macro and reorder. What is the total just before deletion?",
+     {
+      "required": false
+     }
+    ],
+    [
+     "textbox",
+     "Your revision",
+     {
+      "required": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Check your answer",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "textbox",
+     "Result and rationale",
+     {
+      "required": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Score with evidence",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Apply in a new setting",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "textbox",
+     "Correct a budget with a limit of 100 and spending of 12.80. What remains in hundredths?",
+     {
+      "required": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Scoring anchors for this case",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "textbox",
+     "Reflection · What changed when you varied one constraint? Cite evidence and explain whether to accept or hold.",
+     {
+      "required": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Sources and limits",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "DisclosureTriangle",
+     "Compare outputs A and B",
+     {
+      "expanded": false
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "404",
+   "phase": "404 actions",
+   "nodes": 125,
+   "focus": [],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Page not found · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Display theme",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Page not found",
+     {
+      "level": 1
+     }
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "library",
+   "phase": "offline index error",
+   "nodes": 623,
+   "focus": [],
+   "landmarks": [
+    [
+     "RootWebArea",
+     "Library · Jago Prompt",
+     {
+      "focused": true
+     }
+    ],
+    [
+     "main",
+     "",
+     {}
+    ],
+    [
+     "combobox",
+     "Display theme",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Library",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "heading",
+     "Prompt list",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "status",
+     "",
+     {
+      "live": "polite",
+      "atomic": true
+     }
+    ],
+    [
+     "heading",
+     "Professional Vibe Coding",
+     {
+      "level": 2
+     }
+    ],
+    [
+     "searchbox",
+     "Search prompts, keywords or IDs",
+     {}
+    ],
+    [
+     "DisclosureTriangle",
+     "Filters and sorting",
+     {
+      "expanded": false
+     }
+    ],
+    [
+     "heading",
+     "Explain a topic to a beginner",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Turn a vague question into a clear request",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Map what AI can do for a given goal",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Learn from a correct answer and a plausible mistake",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Unpack a difficult AI answer",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Build a glossary from a conversation",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Practice one question at a time",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Compare AI tools for a specific job",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Learn through a small experiment",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Make a one-page class note",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Brainstorm a one-page website",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Find three solutions to a real problem",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Identify an educational product students need",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Sort 30 ideas and keep the backlog",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Research benchmarks and product differences",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Map a first-time user’s journey",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Test an idea before building",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Plan a product that works without an account",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Choose features to demonstrate",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Write a 30-second pitch",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Organize brainstorming.md",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Turn brainstorming into PRD.md",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Make a vague requirement testable",
+     {
+      "level": 3
+     }
+    ],
+    [
+     "heading",
+     "Establish the source of truth",
+     {
+      "level": 3
+     }
+    ]
+   ]
+  }
+ ],
+ "print": [
+  {
+   "route": "home",
+   "lang": "id",
+   "h1": "Apa yang ingin Anda ciptakan?",
+   "print_sha": "cd038f4b1c3bc8dc42a204affd720b9766ffe030f3fd41e6dc969636d677bf52",
+   "start": "JAGO PROMPT · PROFESSIONAL ACADEMY\n\nApa yang ingin Anda ciptakan?\n\nAI itu jenius, manusia itu ahli\nPilih karya, periksa hasilnya, lalu coba sendiri.\n\nWebsite & aplikasi\n↗\nGambar profesional\n↗\n▶   VC12\nVideo & animasi\n↗\nNOTULEN   /   02\nKirim naskah\nRani   /   Jumat\nTulisan & doku"
+  },
+  {
+   "route": "methods",
+   "lang": "id",
+   "h1": "Atlas metode",
+   "print_sha": "10ecdf5b29b12d7f152072eed2fb08588f2be42cfa91c0db0b7dbd9b7c14faba",
+   "start": "Atlas metode\n\nKapan memilih suatu teknik dan bagaimana menemukan kelemahannya.\n\nLatihan memilih metode\n\nPilih satu situasi. Putuskan apa yang akan Anda uji sebelum membuka pembahasan.\n\n01 Uji tanpa contoh\n\nAda tiga label tiket dan sepuluh aduan baru. Apa yang perlu dicatat sebelu"
+  },
+  {
+   "route": "rec:P001",
+   "lang": "id",
+   "h1": "Jelaskan satu topik kepada pemula",
+   "print_sha": "9e3b1e14ded10bde89747cdddb424d3b47686720868ec00c9087fff533c49269",
+   "start": "P001 · PROMPT PRAKTIS\n\nJelaskan satu topik kepada pemula\n\n01 — Mulai memakai ChatGPT dengan benar · Praktik terpandu\n\nPrompt asli\nBAHASA INDONESIA\nSaya murid pemula. Jelaskan [TOPIK] dengan urutan: arti dalam satu kalimat, analogi dekat kehidupan, satu contoh nyata, satu kesalaha"
+  },
+  {
+   "route": "lesson:19",
+   "lang": "id",
+   "h1": "Vibe Coding yang Disiplin",
+   "print_sha": "23fc22b6008b8e0264c53483c5e0334303ebc9141b31f238bad1c9389f0367f8",
+   "start": "TAHAP 5 · BAB 19\n\nVibe Coding yang Disiplin\n\nUbah satu ide menjadi spesifikasi dan periksa perubahan terhadap ruang lingkupnya.\n\nVibe coding = membuat program dengan menjelaskan kebutuhan memakai bahasa sehari-hari, lalu AI membantu menulis kodenya. Di kelas ini ChatGPT Premium a"
+  },
+  {
+   "route": "PA34",
+   "lang": "id",
+   "h1": "Iklan, tutorial dan screen recorder",
+   "print_sha": "73398e816a55660b9cd7369bf38573b300e6ed8a2f7b803fa66235c586e95ff2",
+   "start": "PA34 · VIDEO · PERKIRAAN 25 MIN\n\nIklan, tutorial dan screen recorder\n\nPilih bukti untuk tutorial\n\nPembuat tutorial\n\nRekaman layar merekam perubahan keadaan aplikasi sesudah tindakan pengguna.\n\nUji keputusan\nRekaman browser VC12 dengan dua nada penanda. Tanpa narasi. Buka MP4\nTran"
+  },
+  {
+   "route": "V01",
+   "lang": "id",
+   "h1": "Bebek panggang dan arah sumpit",
+   "print_sha": "e98eb00243eb4dac72b7fa24824c649ae456ac8cb0283477c108a1bdea357377",
+   "start": "V01 / MAKAN · 1 / 37\n\nBebek panggang dan arah sumpit\n\nBandingkan kedua hasil sebelum membuka ulasan.\n\nA · BASE · 8 fps · Tanpa audio\nB · SA · 8 fps · Tanpa audio\n\nKlip tanpa suara. Buka ulasan untuk deskripsi. Label budaya dalam prompt tidak membuktikan identitas atau keaslian tr"
+  },
+  {
+   "route": "404",
+   "lang": "id",
+   "h1": "Halaman tidak ditemukan",
+   "print_sha": "6b19a7e3ea862054d273da23987f5252006d300fd24ed3f9c9052741ecc2d7bb",
+   "start": "404\n\nHalaman tidak ditemukan\n\nAlamat ini belum memiliki halaman. Lanjutkan melalui peta belajar atau cari judul yang Anda ingat."
+  },
+  {
+   "route": "home",
+   "lang": "en",
+   "h1": "What do you want to create?",
+   "print_sha": "4ae06effdcef8fafc1d42a14692322e58b35478490f5a891bb81602bf76a72af",
+   "start": "JAGO PROMPT · PROFESSIONAL ACADEMY\n\nWhat do you want to create?\n\nAI is brilliant. Humans are the experts.\nChoose a project, inspect the result and try it yourself.\n\nWebsites & apps\n↗\nProfessional images\n↗\n▶   VC12\nVideo & animation\n↗\nMINUTES   /   02\nSend draft\nRani   /   Friday\n"
+  },
+  {
+   "route": "methods",
+   "lang": "en",
+   "h1": "Method atlas",
+   "print_sha": "de5fa91de0fb2342dc365cc9c25c77b59b603179310aa7d4e75860457b3e2f0a",
+   "start": "Method atlas\n\nWhen to choose a method and how to test its limitations.\n\nChoosing a method\n\nChoose a situation. Decide what you would test before revealing the discussion.\n\n01 Zero-shot baseline\n\nYou have three ticket labels and ten new complaints. What should you save before addi"
+  },
+  {
+   "route": "rec:P001",
+   "lang": "en",
+   "h1": "Explain a topic to a beginner",
+   "print_sha": "0b1eb2e3a2d29e5765dd8eb81210a0bbc61429a32f60090cdd44ba04e24b9e25",
+   "start": "P001 · PRACTICAL TEXT\n\nExplain a topic to a beginner\n\n01 — Getting started with ChatGPT · Guided practice\n\nOriginal prompt\nBAHASA INDONESIA\nSaya murid pemula. Jelaskan [TOPIK] dengan urutan: arti dalam satu kalimat, analogi dekat kehidupan, satu contoh nyata, satu kesalahan umum,"
+  },
+  {
+   "route": "lesson:19",
+   "lang": "en",
+   "h1": "Disciplined Vibe Coding",
+   "print_sha": "a32c87d5e150af5d3e2c87643af75e0c863f6a7f323e03c3e5f332633e871948",
+   "start": "STAGE 5 · CHAPTER 19\n\nDisciplined Vibe Coding\n\nTurn an idea into a specification and check changes against its scope.\n\nVibe coding = create a program by explaining the needs of everyday language, then AI helps write the code. In this class ChatGPT Premium is the center of ideas a"
+  },
+  {
+   "route": "PA34",
+   "lang": "en",
+   "h1": "Ads, tutorials and screen recording",
+   "print_sha": "d7c292c8a379124b58eb46b89cf49e8ecba38d70dbaa6189d96f4f37ef589fa1",
+   "start": "PA34 · VIDEO · ESTIMATE 25 MIN\n\nAds, tutorials and screen recording\n\nChoose evidence for a tutorial\n\nTutorial authors\n\nA screen recording captures application state after user actions.\n\nCheck a decision\nVC12 browser capture with two timing tones and no narration. Open MP4\nTranscr"
+  },
+  {
+   "route": "V01",
+   "lang": "en",
+   "h1": "Roast duck and chopstick direction",
+   "print_sha": "c65bf9772e724f967fbe3b5b32e93f8a87daf14d13c44987e38a57e71ef0d7d5",
+   "start": "V01 / EATING · 1 / 37\n\nRoast duck and chopstick direction\n\nCompare the two outputs before revealing the review.\n\nA · BASE · 8 fps · Silent\nB · SA · 8 fps · Silent\n\nSilent clips. Open the review for a description. Cultural labels in the prompts cannot establish identities or authe"
+  },
+  {
+   "route": "404",
+   "lang": "en",
+   "h1": "Page not found",
+   "print_sha": "ba1cc7e0c5f5bc71ac659239cdc26ad14e614475f13e948d63a4c218d3fcd173",
+   "start": "404\n\nPage not found\n\nThere is no page at this address. Open the learning map or search for the title you remember."
+  }
+ ],
+ "external": [],
+ "errors": []
+}

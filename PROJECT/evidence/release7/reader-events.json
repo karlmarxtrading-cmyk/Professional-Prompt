@@ -1,0 +1,1959 @@
+{
+ "started": "2026-12-13T22:42:38.717633+00:00",
+ "ended": "2026-12-13T22:51:45.455426+00:00",
+ "website_sha256": "ef35adf54592aed2977e5854748cf7c79ba7ab5bedff5c2fa393106bbd81d915",
+ "events": [
+  {
+   "time": "2026-12-13T22:42:45.305805+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:42:45.422004+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:42:51.610979+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:42:51.657122+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:42:57.702077+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:42:57.709256+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:03.616339+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:43:03.631604+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:09.688570+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": " "
+  },
+  {
+   "time": "2026-12-13T22:43:09.698713+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": false,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:15.462603+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:15.466838+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:43:15.475247+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:21.654300+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:43:21.657558+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": false,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:27.739639+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:32.061371+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-A12",
+   "lang": "id",
+   "state": null,
+   "name": "Tiga jawaban, satu kekeliruan",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:32.171550+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-A12",
+   "lang": "id",
+   "state": true,
+   "name": "Tiga jawaban, satu kekeliruanDalam tiga percobaan, dua jawaban menyebut jumlah 46 dan satu meny",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:33.450686+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-A12",
+   "lang": "id",
+   "state": null,
+   "name": "Tiga jawaban, satu kekeliruan",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:43:33.461291+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-A12",
+   "lang": "id",
+   "state": false,
+   "name": "Tiga jawaban, satu kekeliruanDalam tiga percobaan, dua jawaban menyebut jumlah 46 dan satu meny",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:35.701744+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-A12",
+   "lang": "id",
+   "state": true,
+   "name": "Tiga jawaban, satu kekeliruanDalam tiga percobaan, dua jawaban menyebut jumlah 46 dan satu meny",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:39.419284+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-A12",
+   "lang": "id",
+   "state": null,
+   "name": "Tiga jawaban, satu kekeliruan",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:43:39.421789+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-A12",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Tiga jawaban, satu kekeliruan",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:41.463876+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-A12",
+   "lang": "id",
+   "state": true,
+   "name": "Bandingkan jawaban · Tiga jawaban, satu kekeliruanPilih 41. Sisihkan 32 dan 82. Pasangkan 15 de",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:45.162237+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:45.280935+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": true,
+   "name": "Uji batas sebelum meminta buktiUntuk bilangan riil a, seseorang meminta pembuktian bahwa a + |a",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:45.701782+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:43:45.718927+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": false,
+   "name": "Uji batas sebelum meminta buktiUntuk bilangan riil a, seseorang meminta pembuktian bahwa a + |a",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:51.661678+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": " "
+  },
+  {
+   "time": "2026-12-13T22:43:51.670988+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": true,
+   "name": "Uji batas sebelum meminta buktiUntuk bilangan riil a, seseorang meminta pembuktian bahwa a + |a",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:57.165671+00:00",
+   "kind": "focusin",
+   "control": "a",
+   "anchor": "main",
+   "lang": "id",
+   "state": null,
+   "name": "Uji keputusan",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:57.597611+00:00",
+   "kind": "keydown",
+   "control": "body",
+   "anchor": null,
+   "lang": "id",
+   "state": null,
+   "name": "Lewati ke isi\nJago PromptStudio kreatifPrompt AcademyBelajarPustakaPraktikKamus AIIDENTema tamp",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:43:57.605853+00:00",
+   "kind": "keydown",
+   "control": "body",
+   "anchor": null,
+   "lang": "id",
+   "state": null,
+   "name": "Lewati ke isi\nJago PromptStudio kreatifPrompt AcademyBelajarPustakaPraktikKamus AIIDENTema tamp",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:43:57.607815+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "experiment",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan hasil A dan B",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:03.637855+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "experiment",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan hasil A dan B",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:44:03.683054+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "experiment",
+   "lang": "id",
+   "state": true,
+   "name": "Bandingkan hasil A dan BModel hanya menerima teks bahasa Inggris. Jawaban dapat salah. Model ti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:09.867863+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:15.557115+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:44:15.573196+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:21.508673+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:44:21.511750+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:27.435884+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:44:27.449186+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:30.220751+00:00",
+   "kind": "focusin",
+   "control": "a",
+   "anchor": null,
+   "lang": "en",
+   "state": null,
+   "name": "ID · Bahasa Indonesia",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:33.659057+00:00",
+   "kind": "keydown",
+   "control": "body",
+   "anchor": null,
+   "lang": "id",
+   "state": null,
+   "name": "Lewati ke isi\nJago PromptStudio kreatifPrompt AcademyBelajarPustakaPraktikKamus AIIDENTema tamp",
+   "key": " "
+  },
+  {
+   "time": "2026-12-13T22:44:39.006300+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "main",
+   "lang": "id",
+   "state": null,
+   "name": "Terjemahan Indonesia",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:39.097158+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "main",
+   "lang": "id",
+   "state": true,
+   "name": "Terjemahan IndonesiaAda 4 kotak berisi 6 pena. Bagikan 5 pena. Laporkan jumlah awal, sisa dan s",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:39.628557+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "main",
+   "lang": "id",
+   "state": null,
+   "name": "Terjemahan Indonesia",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:39.631959+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "main",
+   "lang": "id",
+   "state": null,
+   "name": "Terjemahan Indonesia",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:44:39.633333+00:00",
+   "kind": "focusin",
+   "control": "button",
+   "anchor": "main",
+   "lang": "id",
+   "state": null,
+   "name": "Simpan",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:42.641915+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "main",
+   "lang": "id",
+   "state": null,
+   "name": "Sesuaikan dan unduh",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:42.765207+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "main",
+   "lang": "id",
+   "state": true,
+   "name": "Sesuaikan dan unduhVersi AndaFour boxes contain six pens each. Give away five pens. Report star",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:45.504281+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "main",
+   "lang": "id",
+   "state": null,
+   "name": "Sesuaikan dan unduh",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:44:45.510683+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "main",
+   "lang": "id",
+   "state": false,
+   "name": "Sesuaikan dan unduhVersi AndaFour boxes contain six pens each. Give away five pens. Report star",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:48.121142+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "experiment",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan hasil A dan B",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:48.239299+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "experiment",
+   "lang": "id",
+   "state": true,
+   "name": "Bandingkan hasil A dan BModel hanya menerima teks bahasa Inggris. Jawaban dapat salah. Model ti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:51.492652+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:44:57.498848+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:44:57.505309+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": true,
+   "name": "Uji batas sebelum meminta buktiUntuk bilangan riil a, seseorang meminta pembuktian bahwa a + |a",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:45:03.487574+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:45:03.488476+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:45:09.642399+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:45:09.649834+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": true,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta buktiCoba nol. Persamaan benar saat a = 0 sehing",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:45:15.605707+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": " "
+  },
+  {
+   "time": "2026-12-13T22:45:15.612787+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": false,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta buktiCoba nol. Persamaan benar saat a = 0 sehing",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:45:21.601753+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:45:21.602955+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:45:21.604020+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:45:27.597962+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:45:27.603638+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": false,
+   "name": "Uji batas sebelum meminta buktiUntuk bilangan riil a, seseorang meminta pembuktian bahwa a + |a",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:45:33.698892+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:45:39.693380+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:45:39.703045+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:45:45.656526+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:45:45.658390+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:45:51.653505+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:45:51.662757+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:45:57.663405+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": " "
+  },
+  {
+   "time": "2026-12-13T22:45:57.668807+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": false,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:46:03.661055+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:46:03.662549+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:46:03.663564+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:46:09.584525+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:46:09.592079+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": false,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:46:15.728600+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:46:21.690725+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:46:21.700115+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": true,
+   "name": "Uji batas sebelum meminta buktiUntuk bilangan riil a, seseorang meminta pembuktian bahwa a + |a",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:46:27.653274+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:46:27.654498+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:46:33.601310+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:46:33.608759+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": true,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta buktiCoba nol. Persamaan benar saat a = 0 sehing",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:46:39.520946+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": " "
+  },
+  {
+   "time": "2026-12-13T22:46:39.525586+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": false,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta buktiCoba nol. Persamaan benar saat a = 0 sehing",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:46:45.411326+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:46:45.412473+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:46:45.413807+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:46:51.646405+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:46:51.653613+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": false,
+   "name": "Uji batas sebelum meminta buktiUntuk bilangan riil a, seseorang meminta pembuktian bahwa a + |a",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:46:51.906457+00:00",
+   "kind": "focusin",
+   "control": "a",
+   "anchor": "main",
+   "lang": "id",
+   "state": null,
+   "name": "Beranda",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:46:57.728646+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:47:03.428151+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:47:03.434064+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:47:09.409795+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:47:09.411142+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:47:15.394840+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:47:15.402085+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:47:21.402017+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": " "
+  },
+  {
+   "time": "2026-12-13T22:47:21.407614+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": false,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:47:27.698906+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:47:27.699860+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:47:27.701246+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:47:33.694962+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:47:33.700613+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": false,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:47:39.752499+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:47:45.441056+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:47:45.449699+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": true,
+   "name": "Uji batas sebelum meminta buktiUntuk bilangan riil a, seseorang meminta pembuktian bahwa a + |a",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:47:51.405704+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:47:51.407154+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:47:57.647709+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:47:57.654113+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": true,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta buktiCoba nol. Persamaan benar saat a = 0 sehing",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:48:03.660969+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": " "
+  },
+  {
+   "time": "2026-12-13T22:48:03.666076+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": false,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta buktiCoba nol. Persamaan benar saat a = 0 sehing",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:48:09.579572+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:48:09.580602+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:48:09.582077+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:48:15.471711+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:48:15.477627+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": false,
+   "name": "Uji batas sebelum meminta buktiUntuk bilangan riil a, seseorang meminta pembuktian bahwa a + |a",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:48:21.527067+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:48:27.516210+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:48:27.522885+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:48:33.513546+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:48:33.514319+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:48:39.460419+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:48:39.469151+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:48:45.393788+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": " "
+  },
+  {
+   "time": "2026-12-13T22:48:45.401748+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": false,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:48:51.625511+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:48:51.628580+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:48:51.639088+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:48:57.616600+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:48:57.623561+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": false,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:49:03.818264+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:49:09.509262+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:49:09.518001+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": true,
+   "name": "Uji batas sebelum meminta buktiUntuk bilangan riil a, seseorang meminta pembuktian bahwa a + |a",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:49:15.441476+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:49:15.443445+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:49:21.435593+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:49:21.442976+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": true,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta buktiCoba nol. Persamaan benar saat a = 0 sehing",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:49:27.541852+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": " "
+  },
+  {
+   "time": "2026-12-13T22:49:27.550391+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": false,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta buktiCoba nol. Persamaan benar saat a = 0 sehing",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:49:33.512848+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:49:33.514148+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:49:33.515175+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:49:39.476579+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:49:39.482760+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": false,
+   "name": "Uji batas sebelum meminta buktiUntuk bilangan riil a, seseorang meminta pembuktian bahwa a + |a",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:49:45.849837+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:49:51.514787+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:49:51.527572+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:49:57.546036+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:49:57.553098+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:50:03.583848+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:50:03.596925+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:50:09.579224+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": " "
+  },
+  {
+   "time": "2026-12-13T22:50:09.587769+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": false,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:50:15.508612+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:50:15.511589+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:50:15.512774+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:50:21.425130+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:50:21.432900+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": false,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:50:27.656154+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:50:33.683475+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:50:33.692127+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": true,
+   "name": "Uji batas sebelum meminta buktiUntuk bilangan riil a, seseorang meminta pembuktian bahwa a + |a",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:50:39.664529+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:50:39.666304+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:50:45.611076+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:50:45.621363+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": true,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta buktiCoba nol. Persamaan benar saat a = 0 sehing",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:50:51.560244+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": " "
+  },
+  {
+   "time": "2026-12-13T22:50:51.566813+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": false,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta buktiCoba nol. Persamaan benar saat a = 0 sehing",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:50:57.503732+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:50:57.505039+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Bandingkan jawaban · Uji batas sebelum meminta bukti",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:50:57.506650+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:51:03.452334+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": null,
+   "name": "Uji batas sebelum meminta bukti",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:51:03.460319+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "id",
+   "state": false,
+   "name": "Uji batas sebelum meminta buktiUntuk bilangan riil a, seseorang meminta pembuktian bahwa a + |a",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:51:09.645645+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:51:15.613888+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:51:15.621588+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:51:21.578520+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:51:21.580180+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:51:27.588385+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Enter"
+  },
+  {
+   "time": "2026-12-13T22:51:27.597047+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:51:33.597250+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": " "
+  },
+  {
+   "time": "2026-12-13T22:51:33.602714+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": false,
+   "name": "Compare your answer · Check the boundary before asking for a proofTry zero. The equation holds ",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:51:39.544368+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-13T22:51:39.547788+00:00",
+   "kind": "keydown",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Compare your answer · Check the boundary before asking for a proof",
+   "key": "Tab"
+  },
+  {
+   "time": "2026-12-13T22:51:39.549079+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  }
+ ],
+ "errors": [],
+ "scope": "DOM events only. Confirm spoken output separately. No microphone."
+}

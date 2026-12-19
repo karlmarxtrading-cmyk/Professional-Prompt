@@ -1,0 +1,15 @@
+{
+ "crc": "OK",
+ "verified_manifest_rows": 5423,
+ "archive_entries": 5424,
+ "website_sha256": "567aa4ea3e226440aebfe3ddfdf8b1f12314772868642110521cc43a5deaa467",
+ "site_files": 2993,
+ "evidence_hashed": 1277,
+ "gate_totals": {
+  "BLOCKED": 16,
+  "PASS": 84
+ },
+ "sha256": "74b408137f769e6b9bd2a4af62468ee6aaa6d6c99bc63954382628817a528890",
+ "archive": "HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_REVISI_FINAL.zip",
+ "checked": "2026-12-13T11:58:47.021739+00:00"
+}

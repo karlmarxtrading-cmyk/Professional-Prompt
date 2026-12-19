@@ -1,0 +1,616 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "scope": "Final observed commands from the monitored local runs. Exit codes alone do not grant a gate. Repeated names refer to their final run. Instrumentation pilots, non-timed scripts, manual attempts, media retests, package checks and their scope are documented separately.",
+ "finished": [
+  {
+   "name": "build.py",
+   "start": "2026-12-14 06:40:32 UTC",
+   "end": "2026-12-14 06:40:42 UTC",
+   "cmd": "python -B -X utf8 sealed/src/build.py",
+   "code": 0
+  },
+  {
+   "name": "qa/race8.py after",
+   "start": "2026-12-14 06:40:42 UTC",
+   "end": "2026-12-14 06:41:16 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/race8.py after",
+   "code": 0
+  },
+  {
+   "name": "validate",
+   "start": "2026-12-14 06:40:57 UTC",
+   "end": "2026-12-14 06:42:30 UTC",
+   "cmd": "$Env:FFMPEG='C:\\Program Files\\ShareX\\ffmpeg.exe'; python -B -X utf8 sealed/tests/validate.py",
+   "code": 0
+  },
+  {
+   "name": "qa/panel8.py",
+   "start": "2026-12-14 06:41:04 UTC",
+   "end": "2026-12-14 06:42:14 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/panel8.py",
+   "code": 0
+  },
+  {
+   "name": "qa/source_reconciliation.py raw",
+   "start": "2026-12-14 06:41:16 UTC",
+   "end": "2026-12-14 06:41:51 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/source_reconciliation.py raw",
+   "code": 0
+  },
+  {
+   "name": "qa/spans.py raw",
+   "start": "2026-12-14 06:41:51 UTC",
+   "end": "2026-12-14 06:45:11 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/spans.py raw",
+   "code": 0
+  },
+  {
+   "name": "qa/seek8.py emergency/website",
+   "start": "2026-12-14 06:42:14 UTC",
+   "end": "2026-12-14 06:43:18 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/seek8.py emergency/website",
+   "code": 0
+  },
+  {
+   "name": "qa/nonreg8.py Final/Release/HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RELEASE_CANDIDATE.zip",
+   "start": "2026-12-14 06:42:21 UTC",
+   "end": "2026-12-14 06:42:53 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/nonreg8.py Final/Release/HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RELEASE_CANDIDATE.zip",
+   "code": 0
+  },
+  {
+   "name": "static",
+   "start": "2026-12-14 06:42:30 UTC",
+   "end": "2026-12-14 06:43:09 UTC",
+   "cmd": "& \"$HOME\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe\" -B -X utf8 sealed/tests/static.py",
+   "code": 0
+  },
+  {
+   "name": "qa/headings8.py Final/Release/HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RELEASE_CANDIDATE.zip",
+   "start": "2026-12-14 06:42:53 UTC",
+   "end": "2026-12-14 06:43:07 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/headings8.py Final/Release/HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RELEASE_CANDIDATE.zip",
+   "code": 0
+  },
+  {
+   "name": "qa/review_test.py",
+   "start": "2026-12-14 06:43:07 UTC",
+   "end": "2026-12-14 06:43:25 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/review_test.py",
+   "code": 0
+  },
+  {
+   "name": "model",
+   "start": "2026-12-14 06:43:09 UTC",
+   "end": "2026-12-14 06:43:12 UTC",
+   "cmd": "node sealed/tests/model-tests.cjs | Set-Content -Encoding utf8 sealed/evidence/final/tests/legacy-models.json",
+   "code": 0
+  },
+  {
+   "name": "projects.py",
+   "start": "2026-12-14 06:43:12 UTC",
+   "end": "2026-12-14 06:43:40 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/projects.py",
+   "code": 0
+  },
+  {
+   "name": "qa/checkpoints_test.py cross",
+   "start": "2026-12-14 06:43:18 UTC",
+   "end": "2026-12-14 06:45:13 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/checkpoints_test.py cross",
+   "code": 0
+  },
+  {
+   "name": "qa/semantics8.py",
+   "start": "2026-12-14 06:43:25 UTC",
+   "end": "2026-12-14 06:43:31 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/semantics8.py",
+   "code": 0
+  },
+  {
+   "name": "qa/trial.py",
+   "start": "2026-12-14 06:43:31 UTC",
+   "end": "2026-12-14 06:46:10 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/trial.py",
+   "code": 0
+  },
+  {
+   "name": "probe",
+   "start": "2026-12-14 06:43:40 UTC",
+   "end": "2026-12-14 06:43:45 UTC",
+   "cmd": "$Env:FFMPEG='C:\\Program Files\\ShareX\\ffmpeg.exe'; $Env:FFPROBE=\"$PWD\\tools-local\\node_modules\\@ffprobe-installer\\win32-x64\\ffprobe.exe\"; python -B -X utf8 sealed/tests/probe.py",
+   "code": 0
+  },
+  {
+   "name": "interaction.py",
+   "start": "2026-12-14 06:43:45 UTC",
+   "end": "2026-12-14 06:44:32 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/interaction.py",
+   "code": 0
+  },
+  {
+   "name": "browser.py layout",
+   "start": "2026-12-14 06:44:32 UTC",
+   "end": "2026-12-14 06:46:10 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/browser.py layout",
+   "code": 0
+  },
+  {
+   "name": "qa/archive_check.py recovered-inputs",
+   "start": "2026-12-14 06:45:11 UTC",
+   "end": "2026-12-14 06:45:37 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/archive_check.py recovered-inputs",
+   "code": 0
+  },
+  {
+   "name": "qa/fieldwork_test.py",
+   "start": "2026-12-14 06:45:13 UTC",
+   "end": "2026-12-14 06:59:21 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/fieldwork_test.py",
+   "code": 0
+  },
+  {
+   "name": "qa/symbols.py raw",
+   "start": "2026-12-14 06:45:37 UTC",
+   "end": "2026-12-14 06:45:41 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/symbols.py raw",
+   "code": 0
+  },
+  {
+   "name": "qa/dair_review.py raw",
+   "start": "2026-12-14 06:45:41 UTC",
+   "end": "2026-12-14 06:46:20 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/dair_review.py raw",
+   "code": 0
+  },
+  {
+   "name": "qa/operational7.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe \"C:/Program Files/ShareX/ffmpeg.exe\"",
+   "start": "2026-12-14 06:46:06 UTC",
+   "end": "2026-12-14 06:47:18 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/operational7.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe \"C:/Program Files/ShareX/ffmpeg.exe\"",
+   "code": 0
+  },
+  {
+   "name": "browser.py axe",
+   "start": "2026-12-14 06:46:10 UTC",
+   "end": "2026-12-14 06:47:55 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/browser.py axe",
+   "code": 0
+  },
+  {
+   "name": "qa/members.py raw",
+   "start": "2026-12-14 06:46:20 UTC",
+   "end": "2026-12-14 06:47:00 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/members.py raw",
+   "code": 0
+  },
+  {
+   "name": "qa/readability.py",
+   "start": "2026-12-14 06:46:34 UTC",
+   "end": "2026-12-14 06:49:16 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/readability.py",
+   "code": 0
+  },
+  {
+   "name": "qa/source_release.py raw",
+   "start": "2026-12-14 06:47:00 UTC",
+   "end": "2026-12-14 06:48:09 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/source_release.py raw",
+   "code": 0
+  },
+  {
+   "name": "qa/rights8.py",
+   "start": "2026-12-14 06:47:18 UTC",
+   "end": "2026-12-14 06:47:31 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/rights8.py",
+   "code": 0
+  },
+  {
+   "name": "security-static",
+   "start": "2026-12-14 06:47:31 UTC",
+   "end": "2026-12-14 06:49:16 UTC",
+   "cmd": "python -B -X utf8 sealed/evidence/release7/gen/security/public_surface.py sealed/website --output sealed/evidence/release7/gen/security/static-final.json",
+   "code": 0
+  },
+  {
+   "name": "browser.py journeys",
+   "start": "2026-12-14 06:47:55 UTC",
+   "end": "2026-12-14 06:49:16 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/browser.py journeys",
+   "code": 0
+  },
+  {
+   "name": "curated_browser.py pilot",
+   "start": "2026-12-14 06:48:09 UTC",
+   "end": "2026-12-14 06:49:16 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/curated_browser.py pilot",
+   "code": 0
+  },
+  {
+   "name": "pro.py demos",
+   "start": "2026-12-14 06:49:16 UTC",
+   "end": "2026-12-14 06:51:01 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/pro.py demos",
+   "code": 0
+  },
+  {
+   "name": "qa/interactions.py",
+   "start": "2026-12-14 06:49:16 UTC",
+   "end": "2026-12-14 06:53:42 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/interactions.py",
+   "code": 0
+  },
+  {
+   "name": "curated_browser.py pages",
+   "start": "2026-12-14 06:49:16 UTC",
+   "end": "2026-12-14 06:55:14 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/curated_browser.py pages",
+   "code": 0
+  },
+  {
+   "name": "security-chromium",
+   "start": "2026-12-14 06:49:16 UTC",
+   "end": "2026-12-14 06:49:38 UTC",
+   "cmd": "python -B -X utf8 sealed/evidence/release7/gen/security/storage_check.py sealed/website --output sealed/evidence/release7/gen/security/after.json",
+   "code": 0
+  },
+  {
+   "name": "storage-firefox",
+   "start": "2026-12-14 06:49:38 UTC",
+   "end": "2026-12-14 06:50:43 UTC",
+   "cmd": "$Env:PLAYWRIGHT_BROWSERS_PATH=\"$PWD\\engines\"; python -B -X utf8 sealed/evidence/release7/gen/security/storage_check.py sealed/website --engine firefox --output sealed/evidence/release7/gen/security/after-firefox.json",
+   "code": 0
+  },
+  {
+   "name": "storage-webkit",
+   "start": "2026-12-14 06:50:43 UTC",
+   "end": "2026-12-14 06:51:50 UTC",
+   "cmd": "$Env:PLAYWRIGHT_BROWSERS_PATH=\"$PWD\\engines\"; python -B -X utf8 sealed/evidence/release7/gen/security/storage_check.py sealed/website --engine webkit --output sealed/evidence/release7/gen/security/after-webkit.json",
+   "code": 0
+  },
+  {
+   "name": "pro.py labs",
+   "start": "2026-12-14 06:51:02 UTC",
+   "end": "2026-12-14 06:55:20 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/pro.py labs",
+   "code": 0
+  },
+  {
+   "name": "qa/journeys.py full",
+   "start": "2026-12-14 06:53:42 UTC",
+   "end": "2026-12-14 07:01:35 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/journeys.py full",
+   "code": 0
+  },
+  {
+   "name": "curated_browser.py video",
+   "start": "2026-12-14 06:55:14 UTC",
+   "end": "2026-12-14 06:57:54 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/curated_browser.py video",
+   "code": 0
+  },
+  {
+   "name": "pro.py journeys",
+   "start": "2026-12-14 06:55:20 UTC",
+   "end": "2026-12-14 06:56:33 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/pro.py journeys",
+   "code": 0
+  },
+  {
+   "name": "pro.py copy",
+   "start": "2026-12-14 06:56:33 UTC",
+   "end": "2026-12-14 06:58:25 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/pro.py copy",
+   "code": 0
+  },
+  {
+   "name": "portfolio_test.py",
+   "start": "2026-12-14 06:57:54 UTC",
+   "end": "2026-12-14 07:08:28 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/portfolio_test.py",
+   "code": 0
+  },
+  {
+   "name": "copy-integrity.py",
+   "start": "2026-12-14 06:58:25 UTC",
+   "end": "2026-12-14 07:04:13 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/copy-integrity.py",
+   "code": 0
+  },
+  {
+   "name": "curated_browser.py replay all",
+   "start": "2026-12-14 06:58:28 UTC",
+   "end": "2026-12-14 07:02:55 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/curated_browser.py replay all",
+   "code": 0
+  },
+  {
+   "name": "browser.py engines",
+   "start": "2026-12-14 06:59:21 UTC",
+   "end": "2026-12-14 07:02:00 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/browser.py engines",
+   "code": 0
+  },
+  {
+   "name": "qa/early_search.py",
+   "start": "2026-12-14 07:01:35 UTC",
+   "end": "2026-12-14 07:02:14 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/early_search.py",
+   "code": 0
+  },
+  {
+   "name": "extras.py",
+   "start": "2026-12-14 07:02:00 UTC",
+   "end": "2026-12-14 07:04:50 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/extras.py",
+   "code": 0
+  },
+  {
+   "name": "qa/environment.py",
+   "start": "2026-12-14 07:02:14 UTC",
+   "end": "2026-12-14 07:03:27 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/environment.py",
+   "code": 0
+  },
+  {
+   "name": "decisions.py",
+   "start": "2026-12-14 07:03:27 UTC",
+   "end": "2026-12-14 07:04:57 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/decisions.py",
+   "code": 0
+  },
+  {
+   "name": "control_review.py",
+   "start": "2026-12-14 07:04:13 UTC",
+   "end": "2026-12-14 07:05:39 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/control_review.py",
+   "code": 0
+  },
+  {
+   "name": "rc4_player.py",
+   "start": "2026-12-14 07:04:13 UTC",
+   "end": "2026-12-14 07:05:24 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/rc4_player.py",
+   "code": 0
+  },
+  {
+   "name": "contrast-zoom.py",
+   "start": "2026-12-14 07:04:50 UTC",
+   "end": "2026-12-14 07:06:06 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/contrast-zoom.py",
+   "code": 0
+  },
+  {
+   "name": "qa/atlas_navigation.py",
+   "start": "2026-12-14 07:04:57 UTC",
+   "end": "2026-12-14 07:05:52 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/atlas_navigation.py",
+   "code": 0
+  },
+  {
+   "name": "qa/replay7.py",
+   "start": "2026-12-14 07:05:24 UTC",
+   "end": "2026-12-14 07:05:51 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/replay7.py",
+   "code": 0
+  },
+  {
+   "name": "touch_review.py",
+   "start": "2026-12-14 07:05:39 UTC",
+   "end": "2026-12-14 07:06:21 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/touch_review.py",
+   "code": 0
+  },
+  {
+   "name": "teaching.py pilot",
+   "start": "2026-12-14 07:05:52 UTC",
+   "end": "2026-12-14 07:07:47 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/teaching.py pilot",
+   "code": 0
+  },
+  {
+   "name": "qa/engines.py",
+   "start": "2026-12-14 07:06:06 UTC",
+   "end": "2026-12-14 07:07:10 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/engines.py",
+   "code": 0
+  },
+  {
+   "name": "keyboard_trace.py",
+   "start": "2026-12-14 07:06:21 UTC",
+   "end": "2026-12-14 07:10:03 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/keyboard_trace.py",
+   "code": 0
+  },
+  {
+   "name": "qa/access8.py",
+   "start": "2026-12-14 07:07:10 UTC",
+   "end": "2026-12-14 07:08:45 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/access8.py",
+   "code": 0
+  },
+  {
+   "name": "teaching.py",
+   "start": "2026-12-14 07:07:47 UTC",
+   "end": "2026-12-14 07:11:38 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/teaching.py",
+   "code": 0
+  },
+  {
+   "name": "package_limits.py",
+   "start": "2026-12-14 07:08:28 UTC",
+   "end": "2026-12-14 07:09:33 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/package_limits.py",
+   "code": 0
+  },
+  {
+   "name": "rc4_offline.py",
+   "start": "2026-12-14 07:09:33 UTC",
+   "end": "2026-12-14 07:11:06 UTC",
+   "cmd": "$Env:FFMPEG='C:\\Program Files\\ShareX\\ffmpeg.exe'; $Env:FFPROBE=\"$PWD\\tools-local\\node_modules\\@ffprobe-installer\\win32-x64\\ffprobe.exe\"; python -B -X utf8 sealed/tests/rc4_offline.py",
+   "code": 0
+  },
+  {
+   "name": "keyboard_scope.py",
+   "start": "2026-12-14 07:10:03 UTC",
+   "end": "2026-12-14 07:10:25 UTC",
+   "cmd": "& \"$HOME\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe\" -B -X utf8 sealed/tests/keyboard_scope.py",
+   "code": 0
+  },
+  {
+   "name": "keyboard_work.py",
+   "start": "2026-12-14 07:10:25 UTC",
+   "end": "2026-12-14 07:10:45 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/keyboard_work.py",
+   "code": 0
+  },
+  {
+   "name": "parity.py",
+   "start": "2026-12-14 07:10:45 UTC",
+   "end": "2026-12-14 07:11:18 UTC",
+   "cmd": "& \"$HOME\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe\" -B -X utf8 sealed/tests/parity.py",
+   "code": 0
+  },
+  {
+   "name": "rights_scope.py",
+   "start": "2026-12-14 07:11:06 UTC",
+   "end": "2026-12-14 07:11:14 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/rights_scope.py",
+   "code": 0
+  },
+  {
+   "name": "qa/integrity.py Final/HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RC4.zip",
+   "start": "2026-12-14 07:11:14 UTC",
+   "end": "2026-12-14 07:12:01 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/integrity.py Final/HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RC4.zip",
+   "code": 0
+  },
+  {
+   "name": "continuity.py raw/JAGO",
+   "start": "2026-12-14 07:11:18 UTC",
+   "end": "2026-12-14 07:12:05 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/continuity.py raw/JAGO",
+   "code": 0
+  },
+  {
+   "name": "teacher_review.py",
+   "start": "2026-12-14 07:11:38 UTC",
+   "end": "2026-12-14 07:11:44 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/teacher_review.py",
+   "code": 0
+  },
+  {
+   "name": "rc4_orders.py",
+   "start": "2026-12-14 07:11:38 UTC",
+   "end": "2026-12-14 07:11:45 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/rc4_orders.py",
+   "code": 0
+  },
+  {
+   "name": "learners.py",
+   "start": "2026-12-14 07:11:44 UTC",
+   "end": "2026-12-14 07:14:55 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/learners.py",
+   "code": 0
+  },
+  {
+   "name": "rc4_accessibility.py",
+   "start": "2026-12-14 07:11:45 UTC",
+   "end": "2026-12-14 07:12:37 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/rc4_accessibility.py",
+   "code": 0
+  },
+  {
+   "name": "accessible_review.py",
+   "start": "2026-12-14 07:12:05 UTC",
+   "end": "2026-12-14 07:12:33 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/accessible_review.py",
+   "code": 0
+  },
+  {
+   "name": "actions.py",
+   "start": "2026-12-14 07:12:33 UTC",
+   "end": "2026-12-14 07:14:10 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/actions.py",
+   "code": 0
+  },
+  {
+   "name": "figure_contrast.py",
+   "start": "2026-12-14 07:14:55 UTC",
+   "end": "2026-12-14 07:15:01 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/figure_contrast.py",
+   "code": 0
+  },
+  {
+   "name": "qa/visual8.py emergency/website",
+   "start": "2026-12-14 07:15:01 UTC",
+   "end": "2026-12-14 07:15:55 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/visual8.py emergency/website",
+   "code": 0
+  },
+  {
+   "name": "contrast_open.py",
+   "start": "2026-12-14 07:15:01 UTC",
+   "end": "2026-12-14 07:15:27 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/contrast_open.py",
+   "code": 0
+  },
+  {
+   "name": "field_player.py",
+   "start": "2026-12-14 07:15:59 UTC",
+   "end": "2026-12-14 07:16:40 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/field_player.py",
+   "code": 0
+  },
+  {
+   "name": "qa/frames7.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe",
+   "start": "2026-12-14 07:16:40 UTC",
+   "end": "2026-12-14 07:18:01 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/frames7.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe",
+   "code": 0
+  },
+  {
+   "name": "qa/visual_detail8.py emergency/website",
+   "start": "2026-12-14 07:18:45 UTC",
+   "end": "2026-12-14 07:18:56 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/visual_detail8.py emergency/website",
+   "code": 0
+  },
+  {
+   "name": "browser.py performance",
+   "start": "2026-12-14 07:19:02 UTC",
+   "end": "2026-12-14 07:19:18 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/browser.py performance",
+   "code": 0
+  },
+  {
+   "name": "latency.py",
+   "start": "2026-12-14 07:19:18 UTC",
+   "end": "2026-12-14 07:19:29 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/latency.py",
+   "code": 0
+  },
+  {
+   "name": "qa/performance.py sealed/website after",
+   "start": "2026-12-14 07:19:29 UTC",
+   "end": "2026-12-14 07:20:35 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/performance.py sealed/website after",
+   "code": 0
+  },
+  {
+   "name": "qa/atlas8.py emergency/website",
+   "start": "2026-12-14 07:20:35 UTC",
+   "end": "2026-12-14 07:21:32 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/atlas8.py emergency/website",
+   "code": 0
+  },
+  {
+   "name": "qa/evaluate.py",
+   "start": "2026-12-14 07:21:32 UTC",
+   "end": "2026-12-14 07:21:35 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/evaluate.py",
+   "code": 0
+  }
+ ],
+ "nonzero": []
+}

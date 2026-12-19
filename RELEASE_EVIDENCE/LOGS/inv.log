@@ -1,0 +1,13 @@
+refs 58962 errors 0 [] flagged 0 []
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\inventory.py", line 53, in <module>
+    import locale8
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\base\qa\locale8.py", line 62, in <module>
+    table(out/'language-structure.csv',records)
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\base\qa\common.py", line 31, in table
+    with path.open('w',encoding='utf-8-sig',newline='')as stream:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'archive\\RELEASE_EVIDENCE\\BASELINE\\legacy\\release8\\language-structure.csv'

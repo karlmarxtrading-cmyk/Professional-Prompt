@@ -1,0 +1,191 @@
+{
+ "utc": "2026-12-13T20:22:46.285089+00:00",
+ "website_sha256": "28224e71dc96e326d95b8285cdb69b81caeb3c3edd4938b995d4f3a1704d94cd",
+ "checks": [
+  {
+   "key": "VID004",
+   "locale": "id",
+   "width": 390,
+   "result": {
+    "src": "VID004.mp4",
+    "width": 832,
+    "height": 480,
+    "muted": false,
+    "duration": 3.88,
+    "rate": 1,
+    "ended": true,
+    "frames": 97,
+    "dropped": 0,
+    "error": false,
+    "controls": true,
+    "desc": "observe-VID004C"
+   },
+   "requests": [
+    "edition4/VID004.mp4"
+   ],
+   "full_decode": 97
+  },
+  {
+   "key": "VID013",
+   "locale": "en",
+   "width": 1280,
+   "result": {
+    "src": "VID013.mp4",
+    "width": 992,
+    "height": 544,
+    "muted": false,
+    "duration": 3.4,
+    "rate": 1,
+    "ended": true,
+    "frames": 85,
+    "dropped": 0,
+    "error": false,
+    "controls": true,
+    "desc": "observe-VID013"
+   },
+   "requests": [
+    "edition4/VID013.mp4"
+   ],
+   "full_decode": 85
+  },
+  {
+   "key": "VID014",
+   "locale": "id",
+   "width": 390,
+   "result": {
+    "src": "VID014.mp4",
+    "width": 992,
+    "height": 544,
+    "muted": false,
+    "duration": 3.4,
+    "rate": 1,
+    "ended": true,
+    "frames": 85,
+    "dropped": 0,
+    "error": false,
+    "controls": true,
+    "desc": "observe-VID014"
+   },
+   "requests": [
+    "edition4/VID014.mp4"
+   ],
+   "full_decode": 85
+  },
+  {
+   "key": "VID021",
+   "locale": "en",
+   "width": 1280,
+   "result": {
+    "src": "VID021.mp4",
+    "width": 1408,
+    "height": 768,
+    "muted": false,
+    "duration": 4,
+    "rate": 1,
+    "ended": true,
+    "frames": 96,
+    "dropped": 0,
+    "error": false,
+    "controls": true,
+    "desc": "observe-VID021"
+   },
+   "requests": [
+    "edition4/VID021.mp4"
+   ],
+   "full_decode": 96
+  },
+  {
+   "key": "VID022",
+   "locale": "id",
+   "width": 390,
+   "result": {
+    "src": "VID022.mp4",
+    "width": 1408,
+    "height": 768,
+    "muted": false,
+    "duration": 4,
+    "rate": 1,
+    "ended": true,
+    "frames": 96,
+    "dropped": 0,
+    "error": false,
+    "controls": true,
+    "desc": "observe-VID022"
+   },
+   "requests": [
+    "edition4/VID022.mp4"
+   ],
+   "full_decode": 96
+  },
+  {
+   "key": "VID024",
+   "locale": "en",
+   "width": 1280,
+   "result": {
+    "src": "VID024.mp4",
+    "width": 1024,
+    "height": 640,
+    "muted": false,
+    "duration": 2,
+    "rate": 1,
+    "ended": true,
+    "frames": 16,
+    "dropped": 0,
+    "error": false,
+    "controls": true,
+    "desc": "observe-VID024"
+   },
+   "requests": [
+    "edition4/VID024.mp4"
+   ],
+   "full_decode": 16
+  },
+  {
+   "key": "VID027",
+   "locale": "id",
+   "width": 390,
+   "result": {
+    "src": "VID027.mp4",
+    "width": 1408,
+    "height": 768,
+    "muted": false,
+    "duration": 4,
+    "rate": 1,
+    "ended": true,
+    "frames": 96,
+    "dropped": 0,
+    "error": false,
+    "controls": true,
+    "desc": "observe-VID027"
+   },
+   "requests": [
+    "edition4/VID027.mp4"
+   ],
+   "full_decode": 96
+  },
+  {
+   "key": "VID032",
+   "locale": "en",
+   "width": 1280,
+   "result": {
+    "src": "VID032.mp4",
+    "width": 1024,
+    "height": 640,
+    "muted": false,
+    "duration": 2,
+    "rate": 1,
+    "ended": true,
+    "frames": 16,
+    "dropped": 0,
+    "error": false,
+    "controls": true,
+    "desc": "observe-VID032"
+   },
+   "requests": [
+    "edition4/VID032.mp4"
+   ],
+   "full_decode": 16
+  }
+ ],
+ "errors": []
+}

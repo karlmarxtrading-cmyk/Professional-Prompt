@@ -1,0 +1,54 @@
+{
+ "utc": "2026-12-13T21:24:45.229880+00:00",
+ "website_sha256": "92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0",
+ "archives": [
+  {
+   "corpus": "SKILL",
+   "name": "skills-main.zip",
+   "sha256": "0031f5a994c21902d6b7213f6acc817ae4df09c8bab3615220b1d4d6d278dbaf",
+   "bytes": 12726107,
+   "crc_and_hash": 469,
+   "contents": "a0bfc36669f7b8211b612172c182ae5744ee8bdd7e6002ecb9948d9dab8be49d"
+  },
+  {
+   "corpus": "NANO",
+   "name": "Awesome-Nano-Banana-images-main.zip",
+   "sha256": "78df4656a61d204240eed24e40a96bb5d02d94d3dd15b1fdba8da32ec19c52c7",
+   "bytes": 309846375,
+   "crc_and_hash": 267,
+   "contents": "a9f45ef3bb36d34c8b82401933dd7e3ca28632a061371ed88d06bcd40a3f935f"
+  },
+  {
+   "corpus": "GEN",
+   "name": "genmedia-creative-studio-main(4).zip",
+   "sha256": "63d35b6bf70eea396d246b070597ad0f619d101e8d5091f2d2d442f53ac48847",
+   "bytes": 191749529,
+   "crc_and_hash": 1410,
+   "contents": "a29e3b16f62bd297921a7772b4c9c7104ddc2cb11e53c830f7a9a06dfebefe33"
+  },
+  {
+   "corpus": "ANTH",
+   "name": "prompt-eng-interactive-tutorial-master.zip",
+   "sha256": "529e3a665d00301df91fa436d90857137f1199b752fe9a0525be63cef7dea330",
+   "bytes": 1359560,
+   "crc_and_hash": 51,
+   "contents": "a18f9f59f0e416ac0fb4588264a28586aedbfa1db37c481da6576a73d40b1d47"
+  },
+  {
+   "corpus": "DAIR",
+   "name": "Prompt-Engineering-Guide-main.zip",
+   "sha256": "d045995b1762eadbec23b39b0fd003e2159ab732d4a4137c6768bd28f1c2ca8e",
+   "bytes": 79891088,
+   "crc_and_hash": 1559,
+   "contents": "ecbc16f7660dd20823867268cc57e5ec19f41f059ccce8a61059744649034b2e"
+  },
+  {
+   "corpus": "JAGO",
+   "name": "HASIL_JAGO_PROMPT_AI_EDUCATION.zip",
+   "sha256": "469e8513505c8eab012fd48fa5005b5e64d95b066ba28e04e011fcdf93d1ca09",
+   "bytes": 25786983,
+   "crc_and_hash": 1804,
+   "contents": "8b9f25130a5d75710f06c6b96c8c8da36a857d4832d7b7cd4115709ec1475e83"
+  }
+ ]
+}

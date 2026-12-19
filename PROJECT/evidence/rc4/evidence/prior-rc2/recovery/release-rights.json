@@ -1,0 +1,27 @@
+{
+ "website_sha256": "0fb9fd989b4ee3d187fbe753bd6a71506635e3480e34330a3680e2cb7bb787d8",
+ "time": "2026-12-13T14:24:19.128564+00:00",
+ "items": 809,
+ "unique_hashes": 807,
+ "resolved_local_evidence": 809,
+ "unresolved": [],
+ "public_authorized": 0,
+ "by_role": {
+  "brand": 4,
+  "font": 5,
+  "illustrative_new": 3,
+  "screenshot": 80,
+  "thumbnail": 16,
+  "generated_output": 8,
+  "caption": 8,
+  "screen_recording": 2,
+  "poster": 76,
+  "listening_mix": 2,
+  "narration_excerpt": 1,
+  "full": 242,
+  "card": 242,
+  "generated_video": 74,
+  "brief_output": 46
+ },
+ "scope": "Local study. An attribution record cannot grant permission for publicity, voice, brand or indexing. No item was published."
+}

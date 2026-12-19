@@ -1,0 +1,20 @@
+{
+ "review_date": "2026-12-13T08:46:34.137289+00:00",
+ "reviewer": "Codex internal",
+ "sections": 773,
+ "english": 141,
+ "other_topics": 21,
+ "asset_mentions": 1295,
+ "missing_local": 0,
+ "source_roles": {
+  "claimed output": 143,
+  "claimed input": 81,
+  "unverified illustration": 5
+ },
+ "published_third_party_assets": 0,
+ "license_sha": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+ "readme_sha": "3e42a7618c052c32715471531aea9cea08024b2fca3d6da65db2ac2930329083",
+ "license_conflict": "CC BY 4.0 badge, Apache License 2.0 file. Individual third-party permissions and authentic output lineage not established. All examples and media withheld.",
+ "policy": "Keep the whole source collection off the public site. No examples or picture assets republished. Alternatives VD001–162 are original teaching tasks, not generated outputs. Cross-language grouping based on common image paths is not semantic equivalence. No external links followed.",
+ "drills": 162
+}

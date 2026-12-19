@@ -1,0 +1,522 @@
+{
+ "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+ "utc": "2026-12-14T06:13:31.437764+00:00",
+ "completed_artifacts": [
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release8/baseline.json",
+   "check": "Original hashes and CRC",
+   "measured": 1,
+   "artifact_sha256": "0e4bd79ee23759b2c46071b20796d4ef8be2bf756ae0030f4cb6a35b761a7c9e",
+   "command": "Review original text, hash and scope",
+   "observed_utc": "2026-12-14T05:29:11.885619+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/source-coverage.json",
+   "check": "Review decisions and source reconciliation",
+   "measured": 5560,
+   "artifact_sha256": "66d219ed33e5deac022ce05f3edd226ad3d37b85efbb94a1b206f725409c4885",
+   "command": "qa/source_release.py raw",
+   "observed_utc": "2026-12-14T05:46:14.218634+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/semantic-unit-ledger.csv",
+   "check": "Source hashes, spans and scope",
+   "measured": 97140,
+   "artifact_sha256": "98b3d2e0989a314a985102fb9c1c8be70e7e323e4e50a314290d263b665bb32b",
+   "command": "qa/spans.py raw and qa/source_release.py raw",
+   "observed_utc": "2026-12-14T05:46:13.281701+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/source-member-ledger.csv",
+   "check": "Member-level reasons and exact aliases",
+   "measured": 5560,
+   "artifact_sha256": "e2aff5948f32856a0e6d83821285e8d65240e44cfbdeb2972570589a61cd1c24",
+   "command": "qa/source_release.py raw",
+   "observed_utc": "2026-12-14T05:45:55.631323+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/locale-review.csv",
+   "check": "Localized decisions",
+   "measured": 11757,
+   "artifact_sha256": "7de91eae7a65f0b1fd13db02a785fdda71a485418bfa0905ff59e5d9eecf4ac7",
+   "command": "qa/source_release.py raw",
+   "observed_utc": "2026-12-14T05:45:24.558452+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/baseline-regression.json",
+   "check": "Chapter, glossary, prompts, labs, private records",
+   "measured": 1040,
+   "artifact_sha256": "99683c63f18301db98b1147a3ea831df564d8cfd5a856ec3292f301d7f83f05b",
+   "command": "tests/validate.py",
+   "observed_utc": "2026-12-14T05:34:32.148777+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/build_identity.json",
+   "check": "Deterministic rebuild",
+   "measured": 3180,
+   "artifact_sha256": "c7dc78d2cd6c5c5e843be833f45f503c198d200a952eb93756c379c8f41b1ac0",
+   "command": "src/build.py then tests/validate.py",
+   "observed_utc": "2026-12-14T05:34:25.220444+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release8/nonreg.json",
+   "check": "Path, text and anchor continuity",
+   "measured": 27600,
+   "artifact_sha256": "51024632b1e1e54759c2637135c9a8a310b737aee65195b711359b33b92e5850",
+   "command": "qa/nonreg8.py RELEASE_CANDIDATE.zip",
+   "observed_utc": "2026-12-14T05:36:21.962775+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release/clean-install.json",
+   "check": "Extracted rebuild and 58 browser visits",
+   "measured": 3180,
+   "artifact_sha256": "4f57069de2ff3a6a0a249d48ff7addbe09dcd4144c5bfedf72f3c62847759aa1",
+   "command": "qa/trial.py",
+   "observed_utc": "2026-12-14T06:03:23.727230+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release7/operational.json",
+   "check": "FFmpeg full decode, MIME, Range, VTT and 404",
+   "measured": 93,
+   "artifact_sha256": "76b0350c1bbf5bd48edcde20dcd230eac0b4bc14156550936bdff7157b99ee73",
+   "command": "qa/operational7.py <ffprobe> <ffmpeg>",
+   "observed_utc": "2026-12-14T05:52:26.110554+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release7/gen/security/static-final.json",
+   "check": "Script, ZIP, CSP and URL surface",
+   "measured": 3180,
+   "artifact_sha256": "67287f13fe2b11d3942a66f6e2d3c6d33d17b2bfa2b877eda29cfb27d62754e1",
+   "command": "evidence/release7/gen/security/public_surface.py website",
+   "observed_utc": "2026-12-14T05:58:31.256864+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release7/gen/security/after.json",
+   "check": "Storage, VC04 and transfer chromium",
+   "measured": 60,
+   "artifact_sha256": "7d2b43584e9a9c43569cf9ba6a8bba5763fe91c240caa09873f44389d5ef3d4a",
+   "command": "storage_check.py website --engine chromium",
+   "observed_utc": "2026-12-14T05:59:00.730703+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release7/gen/security/after-firefox.json",
+   "check": "Storage, VC04 and transfer firefox",
+   "measured": 60,
+   "artifact_sha256": "3c4767b72c86649fc27fa8db41aef2296d1592c45d75c7d7c899ca79e5685b07",
+   "command": "storage_check.py website --engine firefox",
+   "observed_utc": "2026-12-14T06:00:15.376972+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release7/gen/security/after-webkit.json",
+   "check": "Storage, VC04 and transfer webkit",
+   "measured": 60,
+   "artifact_sha256": "c36dc70fd4952e3b565c10edbd6a48f3af419f6412a123a0eb6730692adc007b",
+   "command": "storage_check.py website --engine webkit",
+   "observed_utc": "2026-12-14T06:00:51.630842+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/static-results.json",
+   "check": "Original gate assertions",
+   "measured": 22,
+   "artifact_sha256": "d39f7931ebf607ed3fcb69cfbcbfa5d0bd3f589cf32ef932f8f0c81969d8a47a",
+   "command": "tests/static.py",
+   "observed_utc": "2026-12-14T05:36:15.061825+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/browser/interaction.json",
+   "check": "Original gate assertions",
+   "measured": 112,
+   "artifact_sha256": "f70f0e0ffee2f87bd879fdfdb83887f5f08c590babc8459af7f932282621c8bd",
+   "command": "tests/interaction.py",
+   "observed_utc": "2026-12-14T05:38:37.380431+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/browser/journeys.json",
+   "check": "Original gate assertions",
+   "measured": 132,
+   "artifact_sha256": "62d3fbda643fc9a299b0733687b157c107efbabece22896d548563e321ab0b91",
+   "command": "tests/browser.py journeys",
+   "observed_utc": "2026-12-14T05:48:23.677519+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/browser/layout.json",
+   "check": "Original gate assertions",
+   "measured": 24,
+   "artifact_sha256": "01c85fc88950441a1ddfa972925576dbb27a30333e836c15d7b62ea93be9e462",
+   "command": "tests/browser.py layout",
+   "observed_utc": "2026-12-14T05:43:50.180197+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/browser/axe.json",
+   "check": "Original gate assertions",
+   "measured": 2,
+   "artifact_sha256": "13866cb74dc255978a9eadb4bd6e122d38ffa8798859236a581cdfdb6d270535",
+   "command": "tests/browser.py axe",
+   "observed_utc": "2026-12-14T05:46:42.544829+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/browser/contrast-zoom.json",
+   "check": "Original gate assertions",
+   "measured": 7,
+   "artifact_sha256": "5e30a706e24b2dd1a63e7042eaf2904b17eae65f4546341107d7da1e2f203926",
+   "command": "tests/contrast-zoom.py",
+   "observed_utc": "2026-12-14T05:55:15.672628+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/browser/engines.json",
+   "check": "Original gate assertions",
+   "measured": 56,
+   "artifact_sha256": "8a9d09888105ec352a2690de862bf15974b60f5a798a5eb946d2c36c6f402614",
+   "command": "tests/browser.py engines",
+   "observed_utc": "2026-12-14T05:50:56.211285+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/browser/copy-integrity.json",
+   "check": "Browser assertions",
+   "measured": 5,
+   "artifact_sha256": "69a9461ad1a88e980c1016d57409dafdec74f8e8571d5ca5c9bb1f19a8b1621b",
+   "command": "tests/copy-integrity.py",
+   "observed_utc": "2026-12-14T06:00:48.525622+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/browser/performance.json",
+   "check": "Original gate assertions",
+   "measured": 1,
+   "artifact_sha256": "babade752379527ed2d6b2e9daefdb09a97d032af6a3c62aefa99b8c01e90333",
+   "command": "tests/browser.py performance",
+   "observed_utc": "2026-12-14T06:11:03.433087+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release/journeys.json",
+   "check": "visited",
+   "measured": 348,
+   "artifact_sha256": "0b927ff2c76c24a6bafbc917dafc295d1dba015b508b81e203550a2339cfa398",
+   "command": "qa/journeys.py full",
+   "observed_utc": "2026-12-14T05:47:12.057564+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release/interactions.json",
+   "check": "log",
+   "measured": 80,
+   "artifact_sha256": "ff3b4b8b6ff0703f3fd3395099a7e29484a72fe850ba3b971285b7ec4dba5f0f",
+   "command": "qa/interactions.py",
+   "observed_utc": "2026-12-14T05:39:13.540107+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release/readability.json",
+   "check": "checks",
+   "measured": 210,
+   "artifact_sha256": "35e70b13a824d04e0fdfe7db5339cad510170631d1a4f3c46742a8a34a04604b",
+   "command": "qa/readability.py",
+   "observed_utc": "2026-12-14T05:36:30.657459+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release/environment.json",
+   "check": "ax",
+   "measured": 16,
+   "artifact_sha256": "435543966bd49bd118fea13ac62b70f95e8c42f4626f8a9d5a70e0168a10f69d",
+   "command": "qa/environment.py",
+   "observed_utc": "2026-12-14T05:48:42.616460+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/revision/checks.json",
+   "check": "states",
+   "measured": 336,
+   "artifact_sha256": "7d7383dc118fd6793a0b371ef9573f33c478b8dcd6fecfd30dff34e0e8b928e6",
+   "command": "qa/checkpoints_test.py cross",
+   "observed_utc": "2026-12-14T05:35:41.762549+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/revision/navigation.json",
+   "check": "states",
+   "measured": 42,
+   "artifact_sha256": "b6089f69487f73b6561404f07c58f6a5eb98f1efc70d431ccb3f26ffb5eb2b73",
+   "command": "qa/atlas_navigation.py",
+   "observed_utc": "2026-12-14T05:52:13.633660+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release7/fieldwork.json",
+   "check": "Bilingual disclosures, AX and language",
+   "measured": 752,
+   "artifact_sha256": "33cb459fc1ba1dda2ef25d4452ea209a3f5107b239b586e8c4d945e196123bee",
+   "command": "qa/fieldwork_test.py",
+   "observed_utc": "2026-12-14T05:48:23.638974+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/closure/portfolio-qa.json",
+   "check": "Portfolio",
+   "measured": 310,
+   "artifact_sha256": "63a622b76324bdcb6b86676fcf63cf5fdca210e1e2e49474838dd740cc47a0d5",
+   "command": "tests/portfolio_test.py",
+   "observed_utc": "2026-12-14T06:08:01.820932+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/curated-browser/pages.json",
+   "check": "checks",
+   "measured": 484,
+   "artifact_sha256": "2d46922c84f6f2952aa9b117c7360739aec24c97120af166fa54ea2b7bb8858e",
+   "command": "tests/curated_browser.py pages",
+   "observed_utc": "2026-12-14T06:01:38.824851+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/teaching/results.json",
+   "check": "checks",
+   "measured": 160,
+   "artifact_sha256": "c2b249bd19f2641db28675c0371d20591f1f5bb2a0a1862758375a46716537e5",
+   "command": "tests/teaching.py",
+   "observed_utc": "2026-12-14T06:00:33.561749+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/learners/results.json",
+   "check": "tests",
+   "measured": 168,
+   "artifact_sha256": "3b0636ac9398a8755b97205091a857bdd16b2567897dd276de96194638442e57",
+   "command": "tests/learners.py",
+   "observed_utc": "2026-12-14T06:04:08.366676+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/recovery/accessible.json",
+   "check": "checks",
+   "measured": 18,
+   "artifact_sha256": "39da512582afb245bdcc6014dc5f20b9e2ca9f3e1eacda8d268cebf827f45041",
+   "command": "tests/accessible_review.py",
+   "observed_utc": "2026-12-14T06:01:36.335767+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/parity/keyboard.json",
+   "check": "Tab reachability",
+   "measured": 324,
+   "artifact_sha256": "355b6e655cafb6ab561c12cb3db6d082e82933f4923cfcc4e732717c56e65059",
+   "command": "tests/keyboard_trace.py",
+   "observed_utc": "2026-12-14T05:57:07.450398+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/parity/touch.json",
+   "check": "Touch targets",
+   "measured": 51,
+   "artifact_sha256": "dbe79aa05fdc60054f1fef3c9963e2572a91757123d72c6f4815a75cf57be491",
+   "command": "tests/touch_review.py",
+   "observed_utc": "2026-12-14T05:48:57.821579+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/parity/counts.json",
+   "check": "Bilingual structure",
+   "measured": 444,
+   "artifact_sha256": "dc22c59cf4b3387e2938c9a42d11c6aad4efb3b2fd2250e21913de58d3d2ea5e",
+   "command": "tests/parity.py",
+   "observed_utc": "2026-12-14T05:59:22.636107+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/browser/demos.json",
+   "check": "Browser assertions",
+   "measured": 80,
+   "artifact_sha256": "bc6dab18a483137842fcf5bd0bd64b66ccaa7dbd6d5fc6199ea2d730a0cd0fe6",
+   "command": "tests/pro.py demos",
+   "observed_utc": "2026-12-14T05:50:32.156241+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/browser/labs.json",
+   "check": "Browser assertions",
+   "measured": 80,
+   "artifact_sha256": "d2c1e6de3f03ff31805c6792b9ea339dee3af7528b91c52e065af5940e8e4bf5",
+   "command": "tests/pro.py labs",
+   "observed_utc": "2026-12-14T05:54:10.099981+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/browser/extras.json",
+   "check": "Browser assertions",
+   "measured": 14,
+   "artifact_sha256": "f996d4a36bccd607dfe0b0b3152cb4a98932ef12617925d5072fdd3ccc1c34c1",
+   "command": "tests/extras.py",
+   "observed_utc": "2026-12-14T05:53:43.369797+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/browser/copy.json",
+   "check": "Browser assertions",
+   "measured": 130,
+   "artifact_sha256": "968387b88ed46f26988c0f7ab6fb8bde147254adf93772ca0f68230fe4e179d3",
+   "command": "tests/pro.py copy",
+   "observed_utc": "2026-12-14T05:57:16.613426+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/browser/journeys.json",
+   "check": "Browser assertions",
+   "measured": 8,
+   "artifact_sha256": "a62835c7e670c37cb0f1217f2f7b84e2b221cc0dc494fd51895360d91808e82c",
+   "command": "tests/pro.py journeys",
+   "observed_utc": "2026-12-14T05:55:24.869280+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/tests/projects.json",
+   "check": "Standalone project ZIPs",
+   "measured": 20,
+   "artifact_sha256": "f62bc6f2b48f0dd30791fbb22d88bcea9f2e839d6a7d52a1e1f0ba9f99e2ca9f",
+   "command": "tests/projects.py",
+   "observed_utc": "2026-12-14T05:36:58.385108+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release8/atlas.json",
+   "check": "Cold and repeat Atlas observations",
+   "measured": 48,
+   "artifact_sha256": "a4cf99d90bb87775c8716e22928be70e959c6661ba2ba1e413ff27f45f520d9a",
+   "command": "qa/atlas8.py emergency/website",
+   "observed_utc": "2026-12-14T06:13:12.980682+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/performance/requests.json",
+   "check": "No premature MP4 requests",
+   "measured": 16,
+   "artifact_sha256": "80e38a5800ba069ae9961658bee3d1b6741bc5427e8a453fc088ad4eb6e2f1f9",
+   "command": "tests/latency.py",
+   "observed_utc": "2026-12-14T06:01:04.051766+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/revision/frames.json",
+   "check": "Frame counts and isolated playback",
+   "measured": 90,
+   "artifact_sha256": "b7886635105a06814eb903fab37750b2e981278d09e57d0335806f7767e4d03c",
+   "command": "qa/frames7.py <ffprobe>",
+   "observed_utc": "2026-12-14T06:07:18.621515+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release7/paired-retest.json",
+   "check": "Retry affected pairs",
+   "measured": 74,
+   "artifact_sha256": "8ca36ce3a060d62e2fe93ca55b00b052fe99935af05583240a553aad6f958036",
+   "command": "qa/replay7.py",
+   "observed_utc": "2026-12-14T06:06:27.644687+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/final-review/normal-playback.json",
+   "check": "Playback normal speed",
+   "measured": 6,
+   "artifact_sha256": "280b3ee69b629420598f17d26b52bc11f15bbecb73bebf96e5c1a90bb750fc6f",
+   "command": "tests/field_player.py",
+   "observed_utc": "2026-12-14T06:05:37.106930+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/final/rc4/normal-playback.json",
+   "check": "Playback normal speed",
+   "measured": 8,
+   "artifact_sha256": "75fa4c46e2ff29ad50f20d5614d87e568c04392af80fce45a0b693e3ee5cfe84",
+   "command": "tests/rc4_player.py",
+   "observed_utc": "2026-12-14T06:08:37.094923+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release/engines.json",
+   "check": "checks",
+   "measured": 36,
+   "artifact_sha256": "283c1409587ff50ca00d0e85888afffb0effa4c16e338da3b21b80b8608e71d0",
+   "command": "qa/engines.py",
+   "observed_utc": "2026-12-14T05:57:03.758549+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/revision/archives.json",
+   "check": "CRC six archives",
+   "measured": 5560,
+   "artifact_sha256": "b262885360d85ada724a2415d7ff1dadb8c4e3842be05687a09ba21c880dd75d",
+   "command": "qa/archive_check.py recovered-inputs",
+   "observed_utc": "2026-12-14T05:41:39.763017+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release8/access8.json",
+   "check": "Mobile focus, languages, G33, B13, announcements and headings",
+   "measured": 48,
+   "artifact_sha256": "738a172e72c4bdae2fb8bca7ebf846c4af580175605112894114d99499f2f441",
+   "command": "qa/access8.py",
+   "observed_utc": "2026-12-14T05:56:38.187246+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release8/locale8.json",
+   "check": "Labels, languages, prompt variants, metadata",
+   "measured": 1772,
+   "artifact_sha256": "16384d5b7a65c670e2dfd253225ea096a78f6e94d1743910aa733fb939cfd883",
+   "command": "qa/locale8.py",
+   "observed_utc": "2026-12-14T05:54:57.675318+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release8/desk-test.json",
+   "check": "Local review utility",
+   "measured": 2,
+   "artifact_sha256": "148a2aa0a1ae977742b94d213fb8058c7cf92b9f87f67009eca52367170a21be",
+   "command": "qa/review_test.py",
+   "observed_utc": "2026-12-14T05:53:18.815379+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "MEDIA_RIGHTS_REGISTER.csv",
+   "check": "Rights and hash review",
+   "measured": 902,
+   "artifact_sha256": "07993dc488243adae1a8cd6a89f6a650ba2351199f7c3190946ad437542e720b",
+   "command": "qa/candidate8.py",
+   "observed_utc": "2026-12-14T06:13:33.405914+00:00"
+  },
+  {
+   "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+   "artifact": "evidence/release/visual.json",
+   "check": "pairs",
+   "measured": 28,
+   "artifact_sha256": "e6db4271cd91ccdbc2732985da0bd3f68e25527dca8c6a699369f44184dfeb86",
+   "command": "qa/visual8.py emergency/website",
+   "observed_utc": "2026-12-14T06:05:21.685053+00:00"
+  }
+ ],
+ "unconfirmed": [],
+ "direct_failures": {},
+ "scope": "UTC times of actual output files. Commands are relative to package root. Scripts beside qa/ are in tests/ unless a path is given. Use original input ZIPs, local FFmpeg and FFprobe and Playwright."
+}

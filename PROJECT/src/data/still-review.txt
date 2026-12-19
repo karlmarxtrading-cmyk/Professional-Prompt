@@ -1,0 +1,158 @@
+2|Katak porselen|Porcelain frog|Kilau pada punggung biru memperkuat kesan glasir. Ujung jari masih menyatu.|A highlight on the blue back suggests glaze. Some toes still merge.
+3|Axolotl dan kopi|Axolotl and coffee|Cangkir dilihat dari atas. Kepala merah muda muncul di belakang, bukan di dalamnya.|The cup is seen from above. The pink head appears behind the rim.
+4|Fraktal dalam teh|Fractal in tea|Pola radial memenuhi bidang hingga batas cangkir tidak terbaca.|The radial pattern fills the frame and loses the cup boundary.
+7|Faset cangkir|Faceted mug|Lipatan merah muda membentuk volume. Bandingkan sudut badan dan gagang.|Pink facets build volume. Compare body angles with the handle.
+9|Hitung teko|Count the kettles|Tiga benda logam berjajar meski jumlah yang diminta hanya satu.|Three metal objects form a row despite the singular request.
+10|Mawar dan langit|Rose and sky|Mawar menonjol di kanan tetapi vas terpotong oleh bingkai.|The rose stands out at right but the vase extends beyond the crop.
+11|Cangkir raku|Raku cup|Gajah terlihat sebagai ornamen kecil pada dinding cangkir. Bedakan bentuk dari hiasan.|The elephant becomes a small ornament. Distinguish vessel shape from decoration.
+12|Liontin gelap|Dark pendant|Tepi hitam terlihat berkat latar abu-abu. Nilai pemisahan tepi sebelum menggelapkan latar.|Grey separates the dark edges. Check separation before darkening the background.
+13|Kepiting merah|Red crab|Warna menonjol tetapi badan mengilap belum terasa seperti boneka kain.|The colour stands out but the glossy body barely suggests plush fabric.
+14|Headphone simetris|Symmetrical headphones|Mikrofon melengkung memecah keseimbangan dua bantalan. Lihat apakah kabel tersambung.|A curved microphone breaks the balance of the ear pads. Trace the cable connection.
+15|Kacamata neon|Neon glasses|Cincin merah muda mudah terlihat di atas bulu putih. Periksa jembatan antarlensa.|Pink rings stand out against white fur. Inspect the bridge between lenses.
+17|Limun biru|Blue lemonade|Irisan lemon memberi skala pada gelas tinggi. Gelembung belum jelas.|The lemon slice gives the tall glass scale. Bubbles remain unclear.
+19|Jam saku|Pocket watch|Kilau emas meyakinkan dari jauh. Periksa urutan angka sebelum memakai gambar katalog.|Gold reads well at a distance. Check numeral order before catalogue use.
+20|Kastel dalam botol|Castle in a bottle|Pantulan kaca menunjukkan wadah tetapi leher botol terpotong. Status segel tidak terlihat.|Reflections suggest glass but the neck is cropped. The seal cannot be verified.
+21|Permata merah|Red gemstone|Pantulan putih di permata membantu membaca faset. Bentuk pita Möbius belum jelas.|White highlights reveal facets. The requested Möbius loop is unclear.
+22|Tas berpola|Patterned handbag|Motif emas terpusat di bidang depan. Pola saja belum memastikan teknik batik.|Gold shapes occupy the front panel. Pattern alone cannot verify a batik process.
+23|Penampang lemon|Lemon cross section|Serat buah jelas tetapi latar menjadi gelap meski putih diminta.|The fruit segments are clear but the requested white background turns dark.
+24|Warna yang berpindah|Colour changes sides|Biru jatuh ke latar sementara buah tetap merah dan hijau. Ikat warna ke objek tertentu.|Blue lands on the backdrop while fruit stays red and green. Bind colour to an object.
+25|Remah roti|Bread crumb|Cahaya dari kanan memperlihatkan kulit dan bagian dalam. Uji apakah yang terlihat satu iris.|Light from the right separates crust from crumb. Check whether this is a single slice.
+26|Tekstur madu|Honey texture|Permukaan keemasan memenuhi bidang. Cari kontur jamur yang seharusnya menjadi fokus.|Golden texture fills the frame. Look for the requested mushroom outline.
+27|Alpukat atau kursi|Avocado or chair|Buah dan bijinya terbaca jelas. Sandaran dan dudukan tidak terbentuk.|The fruit and pit read clearly. A seat and backrest do not emerge.
+28|Huruf yang hilang|Missing lettering|Daun hijau menggantikan peran warna teks. Kata yang diminta tidak terbaca.|Green appears in the leaves. The requested word is missing.
+29|Lapisan pelangi|Rainbow layers|Lingkar warna membuat kue mudah dikenali, tetapi putih tidak lagi dominan.|Colour rings define the cake while white loses dominance.
+30|Donat bersayap|Winged doughnut|Lubang tengah terbaca. Periksa apakah dua bentuk cokelat benar-benar menyerupai sayap.|The central hole reads clearly. Do the chocolate shapes read as wings?
+32|Stroberi dan cokelat|Berry and chocolate|Cahaya atas menegaskan biji stroberi, sedangkan lapisan cokelat sulit ditelusuri.|Top light brings out seeds while the chocolate coating is hard to trace.
+33|Pohon sushi|Sushi tree|Garis cabang mengatur pola merah. Periksa apakah setiap unit dapat dikenali sebagai makanan.|Branches organise red motifs. Check whether each unit reads as food.
+34|Apel hijau|Green apple|Sorotan kiri dan bayangan bawah mempertahankan volume pada latar senada.|Left highlights and a base shadow preserve volume against similar hues.
+35|Irisan semangka|Watermelon slice|Diagonal memberi ruang kosong tetapi latar menjadi hijau kebiruan.|The diagonal leaves breathing room but the backdrop shifts to teal.
+36|Labu dan bidang biru|Pumpkin on blue|Biru dan jingga saling memisahkan. Labu besar di kiri keluar bingkai.|Blue separates the orange shapes. The large pumpkin crosses the left edge.
+37|Remah bluberi|Blueberry crumble|Tepi mangkuk biru membingkai remah. Periksa apakah bayangan cukup kuat untuk kesan dramatis.|A blue bowl frames the crumbs. Check shadow depth against the requested drama.
+38|Lemon biru|Blue lemons|Piring menjadi biru, lemon tetap kuning. Ini contoh salah pengikatan atribut.|The plate turns blue and lemons stay yellow, a clear attribute-binding error.
+39|Dapur stroberi|Strawberry kitchen|Pola putih di panel merah mengisyaratkan buah tanpa menampilkan stroberi utuh.|White dots on a red panel suggest the fruit without showing a whole berry.
+40|Nanas kristal|Crystal pineapple|Faset berulang dan perubahan warna menguatkan kesan mineral dalam bentuk buah.|Repeated facets and colour shifts lend mineral qualities to a fruit silhouette.
+41|Pohon dalam cahaya|Palms in sunlight|Sorot matahari memisahkan daun, tetapi beberapa pohon muncul saat satu diminta.|Sunlight separates the leaves but several trees appear instead of one.
+42|Potongan mangga|Mango pieces|Fokus sempit menonjolkan satu potongan. Diorama dan wadah yoghurt tidak terbaca.|Shallow focus isolates one piece. The diorama and yoghurt container are missing.
+43|Jeruk dua warna|Two-tone citrus|Buah berada di depan balok dua warna. Batas hijau dan merah muda jatuh pada balok.|A fruit sits against a two-tone block. The colour break belongs to the block.
+44|Kolam dan buah beri|Pool and berries|Kolam serta taman terbentuk tetapi permukaan air tidak berisi beri yang diminta.|The pool and garden appear but the requested berries are absent from the water.
+45|Bunga di bawah bintang|Flowers under stars|Barisan bunga gelap membentuk garis dasar bagi pita bintang di langit.|Dark flower heads anchor a band of stars above the horizon.
+46|Awan merah muda|Pink clouds|Kelopak dan awan berbagi bentuk lembut. Pisahkan keduanya dengan jarak yang tegas.|Petals and clouds share soft forms. Specify distance to keep them distinct.
+47|Bonsai bertinta|Ink bonsai|Batang gelap melengkung di atas sapuan ungu, menjaga siluet mudah terbaca.|A curved dark trunk stays legible across a purple wash.
+48|Hamparan tulip|Tulip field|Ukuran bunga mengecil ke arah horizon sehingga pola datar terasa dalam.|Flowers shrink toward the horizon, adding depth to a flat pattern.
+49|Kaktus saat senja|Cacti at dusk|Bola hijau terlihat pada pasir merah. Cari bukti permukaan kristal di tepinya.|Green globes stand out on red sand. Look for crystalline edges.
+50|Ruang di sekitar buket|Space around a bouquet|Batang dan bunga membentuk diagonal longgar. Latar mendekati abu-abu, bukan putih murni.|Stems and flowers form a loose diagonal. The background reads as light grey.
+51|Pola lavender|Lavender pattern|Bentuk ungu mendominasi. Cari warna jingga yang juga tercantum dalam prompt.|Purple shapes dominate. Check for the orange also specified in the prompt.
+52|Bunga emas|Gold blossoms|Kontras emas dan hitam kuat. Untuk pola ubin, masih perlu uji sambungan antartepi.|Gold contrasts strongly with black. A tile still needs an edge continuity test.
+53|Anggrek kontras|Contrasting orchids|Bidang hijau mempertegas kelopak ungu. Arah sinar belum sejelas kontras warna.|Green emphasises purple petals. Light direction is less clear than colour contrast.
+54|Titik tengah meja|Table centre|Serat kayu mengisi tengah dan bunga bergeser ke kanan. Periksa pusat massa objek.|Wood grain fills the middle and flowers shift right. Check the subject’s visual centre.
+56|Mata rubah|Fox eye|Iris hijau tajam di antara bulu jingga. Potongan dekat menghilangkan konteks tubuh.|A green iris stands out amid orange fur. The tight crop removes body context.
+57|Permata untuk gim|Game jewel|Bayangan lebar memberi bobot. Aset perlu diuji kembali di ukuran ikon.|A broad shadow adds weight. Retest this asset at icon size.
+60|Bola kosmik|Cosmic sphere|Sorotan kuning berpindah ke tepi bola. Periksa apakah latar bersaing dengan isi.|A yellow highlight sits near the sphere edge. Check competition from the background.
+62|Gelembung fraktal|Fractal bubble|Motif melingkar berulang memberi kesan ekspansi. Satu gambar tidak mengukur kecepatan.|Circular repetition suggests expansion. A still cannot measure speed.
+63|Tetes air pada arang|Water on charcoal|Sorotan putih kecil menjaga batas tetes terlihat di atas butir hitam.|A small white highlight defines the droplet over dark grains.
+64|Antara embun dan kumbang|Dew or beetle|Titik kuning pada bentuk ungu sulit dipisahkan menjadi embun dan serangga.|Yellow dots on a purple form do not clearly separate droplets from insects.
+65|Tetes di jendela|Drops on glass|Garis warna vertikal menjadi acuan untuk melihat distorsi di dalam tetes.|Vertical colour bands help expose distortion inside each droplet.
+66|Percikan berlawanan cahaya|Backlit splash|Sinar di sela air membentuk tepi tajam. Bedakan percikan dari pecahan kaca.|Light through the water creates crisp edges. Distinguish spray from glass shards.
+68|Lorong toko buku|Bookshop aisle|Dua sisi rak mengarah ke lorong pusat. Hitung titik lenyap yang benar-benar tampak.|Shelves lead into a central aisle. Count only vanishing points you can locate.
+69|Perpustakaan berwarna|A colourful library|Kursi merah dan kuning memberi aksen kuat pada rak melengkung.|Red and yellow seats punctuate curved shelving.
+71|Bola dan kubus|Spheres and a cube|Dua bola tampak merah. Kubus bergeser menjadi bidang datar. Periksa objek penerima warna.|Two spheres appear red. The cube becomes flat. Check which object received the colour.
+73|Menara buku|A tower of books|Gedung menjulang berkat garis vertikal yang bertemu. Fungsi toko buku belum terbukti.|Converging verticals imply height. There is little evidence of a bookshop.
+74|Terowongan rak|Shelf tunnel|Pola lantai dan deret rak membangun satu titik perhatian gelap di ujung lorong.|Floor pattern and shelves converge on a dark point at the far end.
+76|Kursi dan buku|Chair and books|Tumpukan buku tumbuh lebih tinggi dari kursi. Periksa hubungan di atas dan di samping.|The book stack towers over the chair. Check on versus beside.
+78|Ruang temaram|A room at dusk|Beberapa titik cahaya hangat mengangkat sofa dari bayangan. Temukan sumber terkuat.|Small warm lights lift the sofa out of shadow. Identify the strongest source.
+81|Tempat tidur pisang|Banana bed|Kelopak kuning menjadi alas tipis di bawah kasur. Cari lengkung yang menjelaskan metafora.|Yellow becomes a narrow base beneath the mattress. Look for a banana-like curve.
+83|Kursi biru|Blue chair|Bentuk kotak dan kain biru terbaca. Roda samping yang diminta sulit ditemukan.|Blue fabric and a boxy seat read clearly. The requested side wheels are elusive.
+84|Kantor kuning|Yellow office|Partisi kuning membagi ruangan kosong menjadi beberapa lapis kedalaman.|Yellow partitions divide an empty office into planes of depth.
+85|Kamar menjelang senja|Bedroom near dusk|Bahan putih mempertahankan detail lipatan. Sinar jingga yang diminta hanya samar.|White fabrics retain fold detail. The desired amber light is subtle.
+86|Batas interior|Interior boundaries|Pintu kaca memisahkan kamar dan balkon. Unsur meja yang tidak biasa belum terlihat.|Glass doors separate room and balcony. The unusual table is missing.
+88|Aksen warna ruang|Interior accents|Sofa hijau dan bangku magenta menarik perhatian bersamaan. Tentukan satu warna utama.|Green sofa and magenta stools compete. Choose one primary accent.
+90|Mercusuar dalam kabut|Lighthouse in fog|Satu titik terang tetap terbaca di antara lapisan abu-abu dan ranting gelap.|A single bright point survives layers of grey and dark branches.
+91|Gedung dan pepohonan|Towers and trees|Dedauanan menutupi kaki gedung. Bandingkan garis pandang dengan permintaan sudut tinggi.|Foliage masks the bases of towers. Compare sight lines to the requested high angle.
+92|Fasad rumah putih|White cottage façade|Dua kolom menegaskan pintu tengah. Periksa apakah garis atap tetap simetris.|Two columns frame a central door. Check roofline symmetry.
+94|Rumah pohon|Treehouse|Cahaya jingga menonjolkan tangga dan jendela. Telusuri penopang rumah.|Amber light outlines stairs and windows. Trace what supports the house.
+95|Atap rumah kaca|Greenhouse roof|Struktur kisi mendominasi pemandangan. Tanpa pembanding, skala bangunan sulit dibaca.|A lattice dominates the view. Without a reference, building scale is hard to judge.
+96|Turbin saat senja|Turbines at sunset|Siluet hitam mudah dihitung di depan langit jingga. Periksa bilah yang bertumpuk.|Dark silhouettes are easy to count against orange sky. Check overlapping blades.
+97|Pagoda merah|Red pagoda|Bentuk atap berlapis terlihat dari warna merah. Lonceng kecil sulit dibedakan dari daun.|Red marks the roof tiers. Small chimes are hard to separate from leaves.
+99|Pantulan kabin|Cabin reflection|Jendela terang terulang di air. Cocokkan garis vertikal rumah dan pantulannya.|Bright windows repeat in water. Match vertical edges with their reflections.
+100|Lentera di taman|Garden lantern|Lentera besar di tengah lebih gelap dari kabut. Kata lentera belum menjamin nyala.|The central lantern is darker than the mist. Naming a lantern does not ensure a flame.
+101|Kota malam|Nocturnal skyline|Titik-titik pucat menguraikan massa gedung. Detail hitam berisiko hilang pada layar redup.|Pale dots outline buildings. Shadow detail may disappear on a dim display.
+102|Cakram di atas kota|Disc above a town|Cakram kuning melayang di atas lembah. Kontras tinggi mengarahkan mata ke langit.|A yellow disc floats over a valley. High contrast leads the eye upward.
+103|Bulan di atas desa|Moon over a village|Daun palem membingkai bulan terang. Ciri visual ini belum memastikan lokasi geografis.|Palms frame a bright moon. These cues cannot establish the geographic location.
+104|Batu jalan|Paving texture|Celah gelap memisahkan batu. Nilai apakah arah bayangan sesuai pencahayaan rata.|Dark seams separate stones. Check if shadows match a flat-light brief.
+105|Gang neon|Neon alley|Pantulan merah muda memanjang di jalan. Periksa apakah sumber cahaya berada di sisi yang sesuai.|Pink reflections stretch down the road. Check the position of the light sources.
+107|Jalan simetris|Symmetrical street|Dua deret lampu dan garis jalan membawa mata ke satu titik. Sudut dekat belum jelas.|Two rows of lights and road edges converge. A close-up is less evident.
+108|Stasiun monokrom|Monochrome station|Atap lengkung dan lampu pucat memberi kesan stasiun. Penanda ruang angkasa masih lemah.|A curved roof and pale lights suggest a station. Space cues are weak.
+109|Patung saat senja|Sculpture at sunset|Garis tipis menyatu dengan cabang di cakrawala. Coba pisahkan siluet dari latar.|Fine lines merge with branches at the horizon. Try isolating the silhouette.
+110|Pola bunga kota|Urban flower beds|Jalur kuning berkelok di halaman hijau. Periksa apakah jalur dapat diikuti sampai ujung.|Yellow paths curl through green lawn. Trace whether a path reaches an endpoint.
+111|Kuda laut pensil|Pencil seahorse|Garis merah mengikuti ruas badan, tetapi ekor keluar bingkai. Tentukan batas bawah.|Red lines trace body segments but the tail leaves the frame. Set a lower margin.
+112|Origami kucing|Origami cat|Lipatan telinga tajam dan simetris. Setelan biru yang diminta berpindah menjadi latar.|The ears have crisp symmetrical folds. Blue moves from the requested suit to the background.
+113|Geometri kaca patri|Stained-glass geometry|Bingkai hitam memisahkan tiap keping warna. Ikuti satu lingkar untuk menguji simetri.|Black borders separate coloured panes. Trace one ring to check symmetry.
+116|Matahari kapur|Chalk sunset|Pantulan memanjang mempertegas posisi matahari. Goresan kapur belum menonjol.|A long reflection places the sun. Chalk marks are less apparent.
+117|Bidang kertas|Paper planes|Lapisan merah dan biru bertemu tanpa garis tepi tegas. Cari bayangan potongan.|Red and blue planes overlap with soft boundaries. Look for cut-paper shadows.
+118|Cukil bulan|Moon woodcut|Bulan sabit dan bintang memakai ruang negatif. Uji kejelasan pada ukuran kecil.|A crescent and stars use negative space. Check readability at small size.
+120|Bola menjadi faset|Spheres become facets|Lipatan merah dan perak menegaskan bahan kertas. Bola tidak lagi bulat.|Red and silver folds suggest paper. The spheres lose their round shape.
+121|Siluet alat musik|Instrument silhouette|Bentuk putih menyerupai pipa bersudut. Periksa arah corong sebelum menyebutnya saksofon.|A white angular tube suggests an instrument. Check the bell before naming a saxophone.
+123|Panda merah dari kaca|Glass red panda|Cahaya menerangi badan jingga dari dalam. Cari bagian yang membiaskan latar.|Light glows through the orange body. Look for background refraction.
+125|Motif pada dinding|Pattern on a wall|Motif kecil merah muda berulang di belakang tempat tidur. Tepi kain tidak tampak.|Small pink flowers repeat behind a bed. Fabric edges are not visible.
+126|Sulaman pita|Ribbon embroidery|Benang terang memberi arah diagonal pada latar biru. Cek bayangan setiap helai.|Bright thread crosses a blue base diagonally. Inspect the shadow under each strand.
+131|Keranjang berdaun|Leafy basket|Daun berkumpul di atas anyaman cokelat. Periksa bahan dinding keranjang secara terpisah.|Leaves gather above brown weaving. Check the basket wall material separately.
+132|Ukiran kayu|Wood relief|Alur gelap mengikuti simpul. Bentuk hewan yang diminta harus dicari di tengah pola.|Dark grooves follow knots. Look for the requested animal inside the pattern.
+133|Panda poligonal|Polygonal panda|Kepala tersusun dari bidang datar. Sudut frontal berbeda dari proyeksi isometrik.|Flat facets shape the head. The front view differs from an isometric projection.
+134|Bola berlapis|A layered orb|Lingkar emas menuntun mata ke inti merah. Pusat subjek lebih jelas daripada skalanya.|Golden rings lead to a red core. The centre is easier to judge than scale.
+135|Topi piksel|Pixel cap|Tepi bertangga memperjelas piksel, sedangkan latar tetap abu-abu.|Stepped edges bring out pixels while the background remains grey.
+136|Kota putih|White block city|Bayangan antargedung memisahkan massa putih. Periksa kesejajaran garis atap.|Shadows separate white buildings. Check parallel roof edges.
+137|Terarium tanpa wadah|Terrarium without walls|Detail hijau menutupi bidang. Batas kaca hilang akibat pembingkaian dekat.|Green detail fills the frame. The tight crop loses the glass container.
+138|Miniatur gedung|Buildings in miniature|Bidang tajam di tengah dan tepi kabur memberi kesan model kecil.|A sharp central band and blurred edges suggest a miniature.
+140|Mobil mainan|Toy cars|Tiga mobil terlihat dengan warna mengilap. Cari bukti serat kayu sebelum menerima bahan.|Three glossy cars appear. Look for grain before accepting the wood requirement.
+141|Potongan teka-teki|Puzzle pieces|Celah putih memecah gambar menjadi kepingan. Uji apakah sambungan bisa dipasangkan.|White gaps divide the image into pieces. Check whether the edges could actually fit.
+142|Rumah berwarna jamur|Mushroom colours|Atap merah dan dinding putih mengikuti palet jamur, tetapi rumah berbentuk kotak.|Red roof and white walls borrow a mushroom palette while the house stays boxy.
+144|Sepeda putih|White bicycle|Bingkai putih menyatu dengan dinding. Ban gelap menjadi petunjuk utama bentuk.|The white frame blends into the wall. Dark tyres carry the shape.
+146|Kapal dan langit merah muda|Ship and pink sky|Layar kecil berada di bawah bentuk merah muda yang terpotong. Periksa posisi kapal terhadap horizon.|A small sail sits beneath a cropped pink form. Locate the vessel relative to the horizon.
+147|Pelangi dan air terjun|Rainbow waterfall|Garis pelangi miring mengimbangi aliran air vertikal. Komponen mekanis sulit ditemukan.|A diagonal rainbow balances falling water. Mechanical elements are elusive.
+148|Kapal dalam lampu|Ship inside a bulb|Garis bohlam terbaca, tetapi isi kecil menyerupai lampu kedua. Perbesar ruang objek di dalam.|The bulb outline reads clearly but the core resembles another bulb. Enlarge the inner subject.
+152|Mobil antik|Antique motorcar|Monokrom dan roda berjari memberi kesan lama. Mekanisme pegas belum terbukti.|Monochrome spokes suggest age. A clockwork mechanism is unconfirmed.
+153|Burung di udara|Bird in flight|Bulu terpisah di ujung sayap. Bukti roda gigi atau sambungan mekanis minim.|Feathers separate at the tips. Gears or mechanical joints are hard to find.
+154|Kereta di salju|Train in snow|Asap putih membuat jalur terbaca walau lokomotif kecil. Ikuti arah jalur dengan mata.|White smoke reveals the path of a small train. Trace its travel direction.
+155|Kupu-kupu air|Water butterfly|Sayap terlihat biru pekat dan padat. Minta distorsi latar jika ingin menunjukkan air bening.|Deep blue wings look solid. Ask for background distortion to convey clear water.
+156|Merpati dalam fokus|Pigeon in focus|Fokus pada bulu dan mata membuat burung mudah dikenali. Kondisi lelah masih ambigu.|Sharp feathers and eyes identify the bird. Exhaustion remains ambiguous.
+158|Capung dan bokeh|Dragonfly and bokeh|Tubuh kecil terpisah dari latar hijau kabur. Periksa jangkauan sayap transparan.|The tiny body separates from green blur. Check the span of its transparent wings.
+160|Kilat tanpa elang|Lightning without the eagle|Kilat menguasai komposisi dan hanya sedikit bagian burung tampak di tepi kiri.|Lightning takes over the composition. Only a fragment of the bird survives at left.
+161|Bulu berwarna|Colourful plumage|Mata dan paruh terpotong di tepi atas. Tentukan seberapa dekat bidikan boleh masuk.|Eye and beak reach the upper edge. Define the closest acceptable crop.
+163|Kolibri senja|Hummingbird at dusk|Paruh membentuk garis tajam, sedangkan sayap kabur menyiratkan gerak.|The bill forms a crisp line while wing blur suggests movement.
+164|Burung dan cakrawala|Birds on the horizon|Siluet tersebar di langit hangat. Cari burung yang menyatu dengan garis laut.|Silhouettes scatter across warm sky. Check for birds merging into the sea line.
+165|Gagak di atas kain|Raven on fabric|Burung menjadi motif pada permukaan persegi. Periksa apakah kain benar-benar membungkusnya.|The bird becomes a rectangular textile motif. Check whether fabric wraps around it.
+166|Paus di luar bingkai|Whale beyond the frame|Badan biru berhadapan dengan latar ungu. Mangkuk kaca yang memberi skala belum tampak.|Blue contrasts with purple. The fishbowl needed for scale is missing.
+168|Leher jerapah|Giraffe necks|Dua kepala bertumpuk di latar putih meski satu hewan diminta. Hitung titik mata dan telinga.|Two heads overlap on white despite a single subject request. Count eyes and ears.
+171|Ikan dan bola kaca|Goldfish and glass|Ikan besar berada di luar bola kecil yang juga berisi ikan. Batas pakaian antariksa tidak jelas.|A large fish floats outside a small globe containing another fish. A spacesuit is unclear.
+172|Bulu kucing dalam matahari|A sunlit coat|Bercak cahaya mempertegas perbedaan bulu hitam dan jingga. Periksa detail sisi gelap.|Sun patches distinguish black and orange fur. Inspect shadow detail.
+173|Cangkang siput|Snail shell|Garis spiral tajam pada permukaan kayu. Tubuh siput hampir tidak terlihat.|A crisp spiral rests on wood. Little of the snail body is visible.
+174|Kelinci dalam sorotan|Rabbit in a spotlight|Sorotan tunggal dan bayangan dasar membuat telinga terbaca pada latar kelabu.|A single light and base shadow separate ears from grey.
+176|Tepi sungai pagi|Morning riverbank|Bentuk gelap berdiri di air. Pada jarak ini, jenis hewan dan kegiatan memancing sulit dibuktikan.|A dark form stands in water. At this distance neither species nor fishing is certain.
+178|Geometri rapat|Dense geometry|Titik warna terang nyaris memenuhi bidang hitam. Uji apakah pola bertahan saat diperkecil.|Bright dots nearly fill black space. Test whether the pattern survives reduction.
+181|Ikon semut|Ant icon|Siluet hitam mudah terlihat, namun jumlah kaki harus dihitung sebelum dipakai untuk belajar.|A dark silhouette stands out. Count legs before using it in a lesson.
+183|Ubin permen|Candy tiles|Pengulangan warna membentuk pusat hitam. Cek keempat sisi sebelum menyebut pola mulus.|Repeated colours surround dark centres. Check all four edges before calling it seamless.
+184|Sampul minimal|Minimal book cover|Bidang jingga besar dan punggung gelap membangun hierarki. Periksa ejaan judul sendiri.|Orange field and dark spine establish hierarchy. Verify title spelling separately.
+186|Huruf kayu|Wood lettering|Goresan putih saling terkait, tetapi kata BALLO tidak dapat dibaca dengan pasti.|White strokes interlock but the word BALLO cannot be read reliably.
+188|Sistem enam planet|Six-planet system|Bola besar membingkai beberapa titik kecil. Tentukan apakah pusat dihitung sebagai planet.|A large orb contains smaller dots. Decide whether the centre counts as a planet.
+189|Kapal merah|Red spacecraft|Bentuk merah keluar dari sisi kiri menghadap bintang. Bedakan kesan bergerak dari bukti gerak.|A red shape enters from left toward the stars. Distinguish implied motion from real motion.
+191|Nebula dalam cawan|Nebula in a dish|Cincin merah dan biru mengisi seluruh bidang. Batas cawan dan skala masih hilang.|Red and blue rings fill the frame. Dish edges and scale are missing.
+192|Tebing dan bulan|Cliff and moon|Cakram terang di cakrawala memberi pantulan hangat. Uji apakah suasana terbaca sebagai tengah malam.|A bright disc gives the horizon a warm glow. Does the scene read as midnight?
+193|Aurora di perbukitan|Aurora above hills|Pita hijau berbelok di atas tanah gelap. Lokasi spesifik tidak terverifikasi dari warna.|A green band bends above dark ground. Colour cannot verify the named location.
+194|Bumi rajutan|Crocheted Earth|Tusuk rajut terlihat pada bola putih. Tanpa benua, bentuk planet belum spesifik.|Stitches are visible on a white ball. Without continents the planet is ambiguous.
+195|Pendar orbit|Orbital glow|Garis merah membentuk pusaran. Batas planet dan sudut pandang stasiun sulit dikenali.|Red lines form a swirl. The planetary edge and station viewpoint are unclear.
+197|Spiral hitam putih|Monochrome spiral|Garis putih tebal bertahan saat diperkecil. Bingkai luar dapat mengganggu penggunaan sebagai stensil.|Bold white lines survive reduction. The outer frame complicates stencil use.
+198|Cakram di atas kota|Disc above the city|Cakram penuh di kiri tidak memperlihatkan bagian tertutup. Periksa geometri gerhana.|The full disc at left shows no obstruction. Check the geometry of an eclipse.
+199|Pantulan senja|Sunset reflection|Garis jingga mempertemukan matahari dan pantulan pada sumbu yang sama.|An amber axis aligns the sun and its reflection.
+200|Laut keemasan|Golden sea|Air menerima warna emas, sedangkan langit tetap terang. Uji syarat gelap secara mandiri.|Water catches gold while the sky remains bright. Check the darkness constraint separately.
+201|Kabut merah|Red mist|Kabut menutup bagian bawah gambar. Bentuk bangunan dan air terjun tidak terbaca jelas.|Fog obscures the lower frame. Architecture and falling water are hard to read.
+202|Langit di atas danau|Sky over a lake|Pita bintang ungu diseimbangkan oleh air tenang. Periksa apakah pantulan memperkuat atau mengulang fokus.|Still water balances a purple star band. Check whether the reflection strengthens or duplicates the focus.
+204|Bangkai kapal senja|A wreck at dusk|Bentuk lengkung di kiri memotong bidang air. Tentukan batas bagian yang seharusnya tenggelam.|A curved form at left cuts across water. Specify how much should be submerged.
+206|Buih dan batu|Foam and rocks|Gelombang putih pecah pada batu. Spiral serat menuju langit belum terbentuk.|White water breaks on rocks. The requested upward spiral has not formed.
+207|Arus sungai|River current|Aliran putih membentuk jalur diagonal di bawah tepi pepohonan. Lokasi tepat tidak dapat dipastikan.|White currents lead diagonally beneath trees. The exact location is unverified.
+210|Jembatan malam|Bridge at night|Lengkung gelap memisahkan bidang cahaya emas. Cocokkan setiap lengkung dengan pantulannya.|Dark arches separate golden fields. Match each opening with its reflection.
+211|Dua jalan|Two roads|Komposisi jalan berulang pada dua bidang mendatar. Tentukan apakah keluaran seharusnya satu foto.|Roads repeat in two horizontal panels. Specify whether a single photograph is required.
+212|Desa merah muda|A pink hillside town|Gunung di kanan membingkai atap kota di bawahnya. Periksa posisi desa terhadap puncak.|A mountain frames roofs below it. Check village position relative to the summit.
+214|Gunung dari udara|Volcano from above|Asap mengarah keluar dari kawah, tetapi kota di dalam kawah tidak tampak.|Smoke rises from the crater but the requested city inside is missing.
+215|Badai di lembah|Storm in a valley|Batu gelap di tepi cahaya menjadi patokan skala awan badai.|Dark rock against a flash of light gives the storm clouds scale.
+216|Garis bukit|Rolling hills|Lapisan hijau dan awan putih melebar di atas horizon. Tentukan proporsi langit sebelum memotong.|Green layers spread beneath white clouds. Choose a sky proportion before cropping.
+220|Kursi di lokasi keliru|Chairs in the wrong place|Dua kursi merah mengapit jendela dalam ruangan. Tandai kegagalan jumlah dan lokasi secara terpisah.|Two red chairs flank an indoor window. Mark count and setting failures separately.

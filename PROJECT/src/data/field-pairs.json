@@ -1,0 +1,68 @@
+{
+  "CMP21": {
+    "before": "aP1700",
+    "scores": [
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        2,
+        2
+      ]
+    ],
+    "code": "digital art",
+    "lesson": [
+      "Untuk kolom literasi berita, A belum menentukan medium. B menambah “digital art”. Kacamata dan koran tetap terlihat, sementara bidang biru dan tepi tebal menjauhkan B dari kesan foto. Bingkai kacamata A sulit dipisahkan dari bulu. Di B pertemuan kertas dengan bingkai masih canggung. Kriteria keempat menilai seberapa jelas ini terbaca sebagai ilustrasi redaksi.",
+      "For a news literacy column, A leaves the medium open. B adds “digital art”. Glasses and newspaper remain, while blue fields and thick edges move B away from a photographic look. The glasses in A blend with fur. In B the paper meets the frame awkwardly. The fourth score measures how clearly this reads as an editorial illustration."
+    ]
+  },
+  "CMP24": {
+    "before": "aP00",
+    "scores": [
+      [
+        1,
+        2,
+        2,
+        0
+      ],
+      [
+        2,
+        2,
+        1,
+        2
+      ]
+    ],
+    "code": "grey color",
+    "lesson": [
+      "Untuk sisipan artikel satu tinta, A belum membatasi palet. B menambah “grey color”. Ngarai merah berubah menjadi gugus punggung abu-abu yang rapat. Bidang jauh dan langit menyatu lebih cepat di B. Tak tampak retakan bentuk besar pada keduanya. Nilai keempat mengukur kecocokan palet, tanpa menganggap reproduksi cetak sudah diuji.",
+      "For a one-ink article inset, A leaves the palette open. B adds “grey color”. Red cliffs give way to a dense set of grey ridges. Distant planes and sky merge sooner in B. Neither has a major break in form. The fourth score rates palette fit. No press proof was made."
+    ]
+  },
+  "CMP25": {
+    "before": "aP500",
+    "scores": [
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        2,
+        1
+      ]
+    ],
+    "code": "sketch of",
+    "lesson": [
+      "Kolom tentang hewan penghibur membutuhkan tafsir visual. A tidak menentukan teknik. B menambah “sketch of”. Jalinan cakar dan senar di A dan garis leher alat musik di B perlu diperiksa. Wajah dan alat musik tetap jelas. Nilai keempat menilai kesan sketsa. Garis B lebih kentara tetapi masih ada warna datar yang padat.",
+      "A column about animal performers calls for a visual interpretation. A leaves technique open. B adds “sketch of”. Inspect the paw and strings in A and the neck of the instrument in B. Both keep face and instrument legible. The fourth score rates sketch quality. B has more obvious linework but still uses strong flat colour."
+    ]
+  }
+}

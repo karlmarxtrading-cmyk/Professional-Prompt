@@ -1,0 +1,31 @@
+{
+ "timestamp": "2026-12-13T10:35:33.657089+00:00",
+ "build": "f24ee97bc094f87369aa23c21404a00e90f20532a5b9a50c7bc6cbf81e8a36aa",
+ "counts": {
+  "technical": {
+   "PASS": 45,
+   "BLOCKED": 5
+  },
+  "product": {
+   "BLOCKED": 12,
+   "PASS": 31,
+   "FAIL": 1
+  },
+  "publication": {
+   "BLOCKED": 6
+  },
+  "all": {
+   "BLOCKED": 23,
+   "PASS": 76,
+   "FAIL": 1
+  }
+ },
+ "decisions": {
+  "technical": "HOLD",
+  "product": "HOLD",
+  "publication": "HOLD",
+  "all": "HOLD"
+ },
+ "status_time": "timestamp records review date in UTC. Raw run times where embedded in individual reports.",
+ "baseline_classes": "P0 legacy source, media, translation and design mapped to product. PUB mapped to publication. Other legacy P0 mapped to technical. No change to individual priority."
+}

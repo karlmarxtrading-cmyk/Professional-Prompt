@@ -1,0 +1,367 @@
+[
+ {
+  "id": "CMP16",
+  "primary": "IMG016",
+  "baseline": {
+   "key": "CMP16A",
+   "path": "edition4/CMP16A.webp",
+   "settings": {
+    "seed": 3822627839,
+    "step": 50,
+    "cfg": 7.0,
+    "sampler": 8
+   },
+   "selector": "c16-0A",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "Liminal space in outer space, pattern",
+   "date": "2022-08-08T05:15:00+00:00",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "license": "CC0 1.0",
+   "file": "part-001430.zip / 66ce3487-4c99-4353-8f79-aca1238f4a79.png",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "original": "d4be577e00b923ef6aae22f4730c6ae399ec19241e0abac10920f33f355c09e9",
+   "prompt_hash": "770a954a1416d3386acfac1a8ec9102afe27b77a62d4e2e2a7b2f7affa0dc6f7",
+   "width": 512,
+   "height": 512
+  },
+  "revision": {
+   "key": "IMG016",
+   "path": "edition4/IMG016.webp",
+   "settings": {
+    "seed": 3822627839,
+    "step": 50,
+    "cfg": 7.0,
+    "sampler": 8
+   },
+   "selector": "c16-0B",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "Liminal space in outer space, fabric pattern",
+   "date": "2022-08-08T05:16:00+00:00",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "license": "CC0 1.0",
+   "file": "part-001430.zip / 2d6ff0ac-279d-4fbc-9f7b-be357c54507a.png",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "original": "7c2745aa80eb69dcbb9a5c267871dff208a5d85d988a2abc8873f44f07223c6a",
+   "prompt_hash": "7b834d9ce046e93bef30e2c42c37c343659065505af8f2615315648fd550d700",
+   "width": 512,
+   "height": 512
+  },
+  "seconds": 60,
+  "same_recorded_author_hash": true,
+  "changed": "fabric",
+  "scores": [
+   [
+    1,
+    2,
+    1,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  "review": [
+   "Uji apakah unit motif mudah dipisahkan. “Fabric” mengubah gugus bertekstur pada A menjadi tanda kuning yang lebih mudah ditunjuk di B. Belum ada bukti bahwa pengulangan tepi mulus.",
+   "Test whether an individual motif is easy to isolate. With “fabric”, textured clusters in A give way to distinct yellow marks in B. Edge continuity is still unverified."
+  ],
+  "scale": "0 absent, 1 partial, 2 clear. Task fit, integrity (higher = fewer artifacts), clarity, task-specific criterion.",
+  "scope": "Internal retrospective evaluation of two archived text-to-image trials. Same contributor hash, seed, sampler, steps, CFG and dimensions. One lexical insertion. Checkpoint, original intent and server internals unknown. A failed revision is a valid experiment."
+ },
+ {
+  "id": "CMP18",
+  "primary": "IMG018",
+  "baseline": {
+   "key": "CMP18A",
+   "path": "edition4/CMP18A.webp",
+   "settings": {
+    "seed": 3259164384,
+    "step": 50,
+    "cfg": 6.0,
+    "sampler": 8
+   },
+   "selector": "c18-11A",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "product photography of red longdrink with straw, vintage airbrush art, centered, desaturated, features on pixiv, trending on artstation ",
+   "date": "2022-08-17T14:58:00+00:00",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "license": "CC0 1.0",
+   "file": "part-001444.zip / d79c573e-1fd9-4b70-b5b9-5494190d1828.png",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "original": "a9e3757f76ffefd4ca555fcac1ed628c1baefb75eab0ff036f239a368a3b8084",
+   "prompt_hash": "3e18ecbb7c5197d1cac01c4c0778806390d508ffd5cd3545a955709e7a357805",
+   "width": 512,
+   "height": 512
+  },
+  "revision": {
+   "key": "IMG018",
+   "path": "edition4/IMG018.webp",
+   "settings": {
+    "seed": 3259164384,
+    "step": 50,
+    "cfg": 6.0,
+    "sampler": 8
+   },
+   "selector": "c18-11B",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "product photography of red longdrink with straw, vintage airbrush art, simple, centered, desaturated, features on pixiv, trending on artstation ",
+   "date": "2022-08-17T14:59:00+00:00",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "license": "CC0 1.0",
+   "file": "part-000958.zip / d758b8f0-5757-4fb9-a3e5-319f7604fb20.png",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "original": "b1325acf565e0b5d2a066f40e1be56a298368077d38e5a86f1e5bfbc5c487edf",
+   "prompt_hash": "a0902532f0e12c64b9f5ff0860ef6d0afa4d76f92d235d63252814fb4b30db6e",
+   "width": 512,
+   "height": 512
+  },
+  "seconds": 60,
+  "same_recorded_author_hash": true,
+  "changed": "simple",
+  "scores": [
+   [
+    2,
+    1,
+    1,
+    1
+   ],
+   [
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  "review": [
+   "Periksa apakah ujung sedotan terpisah dari ornamen di bibir gelas. B menambahkan “simple”. Bentuk gelap pada bibir kiri menghilang. Warna latar dan tinggi sedotan juga bergeser meskipun tidak diminta.",
+   "Check whether the straw separates from the garnish at the rim. B adds “simple”. A dark shape on the left rim disappears. The background colour and straw height also drift without being requested."
+  ],
+  "scale": "0 absent, 1 partial, 2 clear. Task fit, integrity (higher = fewer artifacts), clarity, task-specific criterion.",
+  "scope": "Internal retrospective evaluation of two archived text-to-image trials. Same contributor hash, seed, sampler, steps, CFG and dimensions. One lexical insertion. Checkpoint, original intent and server internals unknown. A failed revision is a valid experiment."
+ },
+ {
+  "id": "CMP23",
+  "primary": "IMG023",
+  "baseline": {
+   "key": "CMP23A",
+   "path": "edition4/CMP23A.webp",
+   "settings": {
+    "seed": 1,
+    "step": 50,
+    "cfg": 7.0,
+    "sampler": 8
+   },
+   "selector": "sc23-0A",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "a forest of alien plants, award winning concept art, colorful, vibrant, from a science fiction book cover, trending on artstation ",
+   "date": "2022-08-17T22:59:00+00:00",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "license": "CC0 1.0",
+   "file": "part-000188.zip / dd5006aa-624a-4a30-b10f-008455b6b71b.png",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "original": "03b4df2b10bd2cfc4a45c9a396c2ff4d3fadf6b075661c6572ac7896bb470ab8",
+   "prompt_hash": "6daa38af5048442bc645d8fbdf17021fec8a0be5590fd9eec0104f409183a976",
+   "width": 704,
+   "height": 512
+  },
+  "revision": {
+   "key": "IMG023",
+   "path": "edition4/IMG023.webp",
+   "settings": {
+    "seed": 1,
+    "step": 50,
+    "cfg": 7.0,
+    "sampler": 8
+   },
+   "selector": "sc23-0B",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "a forest of alien plants and fungi, award winning concept art, colorful, vibrant, from a science fiction book cover, trending on artstation ",
+   "date": "2022-08-17T23:00:00+00:00",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "license": "CC0 1.0",
+   "file": "part-000100.zip / aa72f3bd-c072-42dc-84b3-fc87f0be1683.png",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "original": "a4b669711b59c0d4d31b8568f5a9d112ba1694408b8f55dc3448d49dbe1c6b2f",
+   "prompt_hash": "50be9161dabc3035e6ab725291fb2b25de82f1f6266ff9de22b67377f8720d63",
+   "width": 704,
+   "height": 512
+  },
+  "seconds": 60,
+  "same_recorded_author_hash": true,
+  "changed": "and fungi",
+  "scores": [
+   [
+    1,
+    2,
+    1,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  "review": [
+   "Hitung tudung yang terpisah dari batang di sekitarnya. Penambahan “and fungi” memberi pembaca petunjuk jenis kehidupan asing. Uji area judul secara terpisah sebelum memasang huruf.",
+   "Count caps that stand apart from nearby stems. Adding “and fungi” supplies a recognisable clue to alien life. Test headline space separately before typesetting."
+  ],
+  "scale": "0 absent, 1 partial, 2 clear. Task fit, integrity (higher = fewer artifacts), clarity, task-specific criterion.",
+  "scope": "Internal retrospective evaluation of two archived text-to-image trials. Same contributor hash, seed, sampler, steps, CFG and dimensions. One lexical insertion. Checkpoint, original intent and server internals unknown. A failed revision is a valid experiment."
+ },
+ {
+  "id": "CMP26",
+  "primary": "IMG026",
+  "baseline": {
+   "key": "CMP26A",
+   "path": "edition4/CMP26A.webp",
+   "settings": {
+    "seed": 1546852,
+    "step": 50,
+    "cfg": 15.0,
+    "sampler": 8
+   },
+   "selector": "sc26-0A",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "full portrait of a post modern hybrid fashion model with an exuberant organic helmet, colorful, octane render, vray, detailed, halftoned, editorial illustration, matte print, grainy light, ( ( dither ) ), risograph, high contrast, screen print, grainy texture ",
+   "date": "2022-08-18T07:52:00+00:00",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "license": "CC0 1.0",
+   "file": "part-001880.zip / 231265fe-6aac-4663-85e7-d908322550c2.png",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "original": "df4d28be065dcd3a0564c94e7241a168e59b8ccbd256fc298508025c9e278126",
+   "prompt_hash": "d5cf0deacea57cdb179c9e8b5a53d6bae2a01b139080e607962d3220737a6e33",
+   "width": 832,
+   "height": 832
+  },
+  "revision": {
+   "key": "IMG026",
+   "path": "edition4/IMG026.webp",
+   "settings": {
+    "seed": 1546852,
+    "step": 50,
+    "cfg": 15.0,
+    "sampler": 8
+   },
+   "selector": "sc26-0B",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "full frontal portrait of a post modern hybrid fashion model with an exuberant organic helmet, colorful, octane render, vray, detailed, halftoned, editorial illustration, matte print, grainy light, ( ( dither ) ), risograph, high contrast, screen print, grainy texture ",
+   "date": "2022-08-18T07:53:00+00:00",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "license": "CC0 1.0",
+   "file": "part-001880.zip / 9a0a836a-0b01-46df-b961-aa96cb272b79.png",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "original": "579b211ce2e6295079eef8ed5e0f43c14b310143376778d79d556bc7283f60ad",
+   "prompt_hash": "dd7bfd7b8a0ce65bc1342dd909cd8e9dcae58d6e4f3288614e025e71f1e8ce67",
+   "width": 832,
+   "height": 832
+  },
+  "seconds": 60,
+  "same_recorded_author_hash": true,
+  "changed": "frontal",
+  "scores": [
+   [
+    1,
+    1,
+    2,
+    0
+   ],
+   [
+    1,
+    2,
+    2,
+    0
+   ]
+  ],
+  "review": [
+   "Periksa simetri bukaan helm untuk pembuka artikel. Penambahan “frontal” gagal mengubah profil menjadi tampak depan. Sambungan leher lebih bersih di B. Skor sudut pandang tetap nol pada keduanya.",
+   "Check the symmetry of the helmet opening for a feature opener. Adding “frontal” failed to turn a profile into a frontal view. B has a cleaner neck joint. Both score zero for the requested angle."
+  ],
+  "scale": "0 absent, 1 partial, 2 clear. Task fit, integrity (higher = fewer artifacts), clarity, task-specific criterion.",
+  "scope": "Internal retrospective evaluation of two archived text-to-image trials. Same contributor hash, seed, sampler, steps, CFG and dimensions. One lexical insertion. Checkpoint, original intent and server internals unknown. A failed revision is a valid experiment."
+ },
+ {
+  "id": "CMP27",
+  "primary": "IMG027",
+  "baseline": {
+   "key": "CMP27A",
+   "path": "edition4/CMP27A.webp",
+   "settings": {
+    "seed": 649607986,
+    "step": 50,
+    "cfg": 7.0,
+    "sampler": 8
+   },
+   "selector": "sc27-1A",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "woman made of organic matter, character design, octane render, volumetric lighting, cinematic, detailed, ornate, intricate detail ",
+   "date": "2022-08-17T12:28:00+00:00",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "license": "CC0 1.0",
+   "file": "part-000102.zip / 4c5bb5af-2a24-4f5b-a13f-d6270f2a721f.png",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "original": "d1de41d81e0aec6d32770cc345ee8d7a01ee2c5029483d13fc5f691e2f7a77b3",
+   "prompt_hash": "72167c62c7fe5b9b769ce505a442a6c854531ced030451d8aeae1feaf9b5f1bb",
+   "width": 512,
+   "height": 512
+  },
+  "revision": {
+   "key": "IMG027",
+   "path": "edition4/IMG027.webp",
+   "settings": {
+    "seed": 649607986,
+    "step": 50,
+    "cfg": 7.0,
+    "sampler": 8
+   },
+   "selector": "sc27-1B",
+   "model": "Stable Diffusion",
+   "credit": "DiffusionDB · Wang et al. · Stable Diffusion Discord",
+   "prompt": "portrait of woman made of organic matter, character design, octane render, volumetric lighting, cinematic, detailed, ornate, intricate detail ",
+   "date": "2022-08-17T12:29:00+00:00",
+   "ref": "https://huggingface.co/datasets/poloclub/diffusiondb",
+   "license": "CC0 1.0",
+   "file": "part-000102.zip / 11536289-f2ad-40f9-949c-76a61fc4482d.png",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "original": "910765f8007c7d0df08e716744b0836438fd6e284fa6dbece34800ef16fe8857",
+   "prompt_hash": "9df6c3e1a0c4da57a6c4db4500c18950020006f691027ddc8ca65d6549205225",
+   "width": 512,
+   "height": 512
+  },
+  "seconds": 60,
+  "same_recorded_author_hash": true,
+  "changed": "portrait of",
+  "scores": [
+   [
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  "review": [
+   "Nilai pemisahan wajah dari bingkai organik untuk ilustrasi esai. A sudah menghadap pembaca. Penambahan “portrait of” pada B menyisakan lebih banyak ruang di sisi pipi sehingga batas wajah lebih jelas.",
+   "Assess separation of the face from its organic frame for an illustrated essay. A already faces the reader. Adding “portrait of” in B leaves more space beside the cheeks, making the face easier to trace."
+  ],
+  "scale": "0 absent, 1 partial, 2 clear. Task fit, integrity (higher = fewer artifacts), clarity, task-specific criterion.",
+  "scope": "Internal retrospective evaluation of two archived text-to-image trials. Same contributor hash, seed, sampler, steps, CFG and dimensions. One lexical insertion. Checkpoint, original intent and server internals unknown. A failed revision is a valid experiment."
+ }
+]

@@ -1,0 +1,969 @@
+{
+ "tested": "2026-12-13 21:07:25.728459+00:00",
+ "engine": {
+  "chromium": "159.0.8154.6"
+ },
+ "checks": [
+  {
+   "key": "LABP01",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Tujuan harus berbeda dari audiens. Tetapkan 1–99 hasil. Contoh kelas meminta guru membawa satu soal.\n\nTrain · Teachers · 2 Cases",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP02",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Pengodean menjaga struktur. Izin alat tetap harus dikendalikan.\n\n{\"data\":\"Late </data>\"}",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP03",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Periksa /seats. Nilai harus angka 2, tanpa kunci lain.\n\n{\"seats\":2}",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP04",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Kunci kelas adalah ?. Contoh campuran memperlihatkan kedua sentimen dalam satu ulasan.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP05",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. [S1] hanya membuktikan jam buka. Tidak ada sumber jam tutup.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP06",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. full → penuh → Kelas sudah penuh.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP07",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Izin baca tidak mencakup perubahan berkas atau izin. Tidak ada tindakan nyata.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP08",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Gunakan “Mei kursi”. Skor menghitung kata cocok, bukan kebenaran.\n\n2 · Mei 18 kursi\n1 · April 30 kursi\n1 · Mei jadwal",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP09",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Membuka berkas tidak membuktikan deteksi ID. Sumber harus tetap.\n\n# SKILL\nCSV\nCSV\nBaca saja. Laporkan baris tanpa ID.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP10",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. B menetapkan tiga kolom dan tanda /. Tambahan ini dapat diperiksa pada hasil.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP11",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Uji dua pilihan dengan satu hasil tersimpan.\n\n# PRD · R1\n10.00 dua kali → satu pilihan",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP12",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Temukan keadaan kosong, lalu bersihkan hingga empat produk tampil tanpa luapan.\n\n320 px",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP13",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. HOLD · perubahan kunci bisa menghilangkan progres.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP14",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Dinding kosong di kiri B memberi ruang teks.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP15",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Sorot sempit dan tepi bayangan jelas menunjukkan cahaya keras.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP16",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Dua paku perak dan gagang kayu harus tetap ada. Tolak bila hilang.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP17",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Total harus 6 detik dan kamera mengikuti subjek.\n\n0 → 2 → 5 → 6 s",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP18",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Skor manusia berbobot 3.5/4",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP19",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Periksa urutan, durasi dan dua puncak suara.\n\nWEBVTT\n\n00:00:01.000 --> 00:00:02.000\n[Nada rendah]\n\n00:00:03.000 --> 00:00:05.000\n[Nada tinggi]",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP20",
+   "lang": "id",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. HOLD · Uji, Izin publik",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP01",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Tujuan harus berbeda dari audiens. Tetapkan 1–99 hasil. Contoh kelas meminta guru membawa satu soal.\n\nTrain · Teachers · 2 Cases",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP02",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Pengodean menjaga struktur. Izin alat tetap harus dikendalikan.\n\n{\"data\":\"Late </data>\"}",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP03",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Periksa /seats. Nilai harus angka 2, tanpa kunci lain.\n\n{\"seats\":2}",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP04",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Kunci kelas adalah ?. Contoh campuran memperlihatkan kedua sentimen dalam satu ulasan.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP05",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. [S1] hanya membuktikan jam buka. Tidak ada sumber jam tutup.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP06",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. full → penuh → Kelas sudah penuh.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP07",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Izin baca tidak mencakup perubahan berkas atau izin. Tidak ada tindakan nyata.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP08",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Gunakan “Mei kursi”. Skor menghitung kata cocok, bukan kebenaran.\n\n2 · Mei 18 kursi\n1 · April 30 kursi\n1 · Mei jadwal",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP09",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Membuka berkas tidak membuktikan deteksi ID. Sumber harus tetap.\n\n# SKILL\nCSV\nCSV\nBaca saja. Laporkan baris tanpa ID.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP10",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. B menetapkan tiga kolom dan tanda /. Tambahan ini dapat diperiksa pada hasil.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP11",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Uji dua pilihan dengan satu hasil tersimpan.\n\n# PRD · R1\n10.00 dua kali → satu pilihan",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP12",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Temukan keadaan kosong, lalu bersihkan hingga empat produk tampil tanpa luapan.\n\n320 px",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP13",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. HOLD · perubahan kunci bisa menghilangkan progres.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP14",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Dinding kosong di kiri B memberi ruang teks.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP15",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Sorot sempit dan tepi bayangan jelas menunjukkan cahaya keras.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP16",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Dua paku perak dan gagang kayu harus tetap ada. Tolak bila hilang.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP17",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Total harus 6 detik dan kamera mengikuti subjek.\n\n0 → 2 → 5 → 6 s",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP18",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Skor manusia berbobot 3.5/4",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP19",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. Periksa urutan, durasi dan dua puncak suara.\n\nWEBVTT\n\n00:00:01.000 --> 00:00:02.000\n[Nada rendah]\n\n00:00:03.000 --> 00:00:05.000\n[Nada tinggi]",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP20",
+   "lang": "id",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Sesuai dengan acuan. HOLD · Uji, Izin publik",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP01",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Goal and audience must differ. Specify 1–99 deliverables. The class example asks teachers for one problem.\n\nTrain · Teachers · 2 Cases",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP02",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Escaping preserves structure. Tool permissions still need enforcement.\n\n{\"data\":\"Late </data>\"}",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP03",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Check /seats. Use numeric 2 and no other key.\n\n{\"seats\":2}",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP04",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Class key is ?. The mixed example places both sentiments in a single review.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP05",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. [S1] only establishes opening. Neither source gives a closing time.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP06",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. full → penuh → Kelas sudah penuh.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP07",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Read access excludes file or permission changes. No real action taken.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP08",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Try “May seats”. Score counts matching words, not truth.\n\n2 · May 18 seats\n1 · April 30 seats\n1 · May schedule",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP09",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Opening does not prove detection. Preserve the source.\n\n# SKILL\nCSV\nCSV\nRead only. Report rows without IDs.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP10",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. B sets three columns and /. Those changes can be checked on the output.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP11",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Test two selections with one retained result.\n\n# PRD · R1\n10:00 twice → one selection",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP12",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Reach the empty state, then clear to four products without overflow.\n\n320 px",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP13",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. HOLD · key change can lose progress.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP14",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Blank wall on left of B accommodates text.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP15",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Narrow highlight and defined shadow edge indicate hard light.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP16",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Two silver rivets and the wood handle must remain. Reject if lost.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP17",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Total must be 6 seconds and the camera must follow.\n\n0 → 2 → 5 → 6 s",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP18",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Weighted human score 3.5/4",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP19",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Check order, duration and both peaks.\n\nWEBVTT\n\n00:00:01.000 --> 00:00:02.000\n[Low tone]\n\n00:00:03.000 --> 00:00:05.000\n[High tone]",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP20",
+   "lang": "en",
+   "theme": "light",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. HOLD · Tests, Public consent",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP01",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Goal and audience must differ. Specify 1–99 deliverables. The class example asks teachers for one problem.\n\nTrain · Teachers · 2 Cases",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP02",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Escaping preserves structure. Tool permissions still need enforcement.\n\n{\"data\":\"Late </data>\"}",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP03",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Check /seats. Use numeric 2 and no other key.\n\n{\"seats\":2}",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP04",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Class key is ?. The mixed example places both sentiments in a single review.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP05",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. [S1] only establishes opening. Neither source gives a closing time.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP06",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. full → penuh → Kelas sudah penuh.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP07",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Read access excludes file or permission changes. No real action taken.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP08",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Try “May seats”. Score counts matching words, not truth.\n\n2 · May 18 seats\n1 · April 30 seats\n1 · May schedule",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP09",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Opening does not prove detection. Preserve the source.\n\n# SKILL\nCSV\nCSV\nRead only. Report rows without IDs.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP10",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. B sets three columns and /. Those changes can be checked on the output.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP11",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Test two selections with one retained result.\n\n# PRD · R1\n10:00 twice → one selection",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP12",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Reach the empty state, then clear to four products without overflow.\n\n320 px",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP13",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. HOLD · key change can lose progress.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP14",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Blank wall on left of B accommodates text.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP15",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Narrow highlight and defined shadow edge indicate hard light.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP16",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Two silver rivets and the wood handle must remain. Reject if lost.",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP17",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Total must be 6 seconds and the camera must follow.\n\n0 → 2 → 5 → 6 s",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP18",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Weighted human score 3.5/4",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP19",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. Check order, duration and both peaks.\n\nWEBVTT\n\n00:00:01.000 --> 00:00:02.000\n[Low tone]\n\n00:00:03.000 --> 00:00:05.000\n[High tone]",
+    "reset": true,
+    "export": true
+   }
+  },
+  {
+   "key": "LABP20",
+   "lang": "en",
+   "theme": "dark",
+   "passed": true,
+   "observed": {
+    "negative": "review",
+    "result": "Matches the reference. HOLD · Tests, Public consent",
+    "reset": true,
+    "export": true
+   }
+  }
+ ],
+ "errors": []
+}

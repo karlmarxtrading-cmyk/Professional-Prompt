@@ -1,0 +1,11 @@
+- main:
+  - navigation "Jejak navigasi":
+    - link "Beranda":
+      - /url: /index.html
+  - paragraph: "404"
+  - heading "Halaman tidak ditemukan" [level=1]
+  - paragraph: Alamat ini belum memiliki halaman. Lanjutkan melalui peta belajar atau cari judul yang Anda ingat.
+  - link "Beranda":
+    - /url: /index.html
+  - link "Cari":
+    - /url: /cari/index.html

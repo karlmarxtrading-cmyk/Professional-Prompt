@@ -1,0 +1,3420 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "utc": "2026-12-14T07:09:36.840643+00:00",
+ "old_verified": 860,
+ "new_verified": 42,
+ "distinct_originals": [
+  {
+   "id": "IMG007",
+   "path": "edition4/IMG007.webp",
+   "original": "09cb3f70af50b6b2b4340df45a986f3c81a8e720fc06215d225b3aafef8d50d8",
+   "web": "9d7caf345eb5aa71a084d266ae32e6a7c054541c08210d87d1f0781288dbd3e8",
+   "prompt_sha256": "05700a0693c244a1f6f67d256440b67ea8fc91e78338e0c911c3227387b06c73",
+   "proof": "evidence/final/rc4/proof/card0.md",
+   "rgb_sha256": "89274ae6677a83d4f4f4c4165cdf6c71b736510286920ac9f1cd68b6f25d2562"
+  },
+  {
+   "id": "IMG009",
+   "path": "edition4/IMG009.webp",
+   "original": "36e924ec33014949785f8cacbb115b35972537328eeaf04168f083b64bad2407",
+   "web": "6ac4b24226fdc8d067f9c2def4c559e7d593b0bd9fef6d5cca90a83ccbd4054b",
+   "prompt_sha256": "51296b52a0540d944c888af24232e16d115eddd6ab6a5bdfd4910930ba9d070d",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "782fe4c6885869618e81b3e9d21e8cafdb27b4dfaf13abbd840233ed88903517"
+  },
+  {
+   "id": "IMG016",
+   "path": "edition4/IMG016.webp",
+   "original": "7c2745aa80eb69dcbb9a5c267871dff208a5d85d988a2abc8873f44f07223c6a",
+   "web": "3b812185860f622b4d7466d1e0dc5d5a594c294977150479ea4bdbff8457c5b2",
+   "prompt_sha256": "7b834d9ce046e93bef30e2c42c37c343659065505af8f2615315648fd550d700",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "9791779bcd09a36fc481caaa618c54bf104e2b127e35fbfa324dbd9fe3cb0833"
+  },
+  {
+   "id": "IMG018",
+   "path": "edition4/IMG018.webp",
+   "original": "b1325acf565e0b5d2a066f40e1be56a298368077d38e5a86f1e5bfbc5c487edf",
+   "web": "028629f9fd84adeedf50d2f77b8dbeb22cc53126beda77ac16d20a02b978abc8",
+   "prompt_sha256": "a0902532f0e12c64b9f5ff0860ef6d0afa4d76f92d235d63252814fb4b30db6e",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "3fa9751d28428fc93e68040d74eeda0fa6aee8de60058446d84038f02ac0d3f9"
+  },
+  {
+   "id": "IMG023",
+   "path": "edition4/IMG023.webp",
+   "original": "a4b669711b59c0d4d31b8568f5a9d112ba1694408b8f55dc3448d49dbe1c6b2f",
+   "web": "540ec504066fa1cd2437bcb6ab520861165cbbbd1f1f1319ecd69a78ff2fb689",
+   "prompt_sha256": "50be9161dabc3035e6ab725291fb2b25de82f1f6266ff9de22b67377f8720d63",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "bd8a152cbcfff06657d21a94d3e51d99b3bfe33526f0816971539e59267423d0"
+  },
+  {
+   "id": "IMG026",
+   "path": "edition4/IMG026.webp",
+   "original": "579b211ce2e6295079eef8ed5e0f43c14b310143376778d79d556bc7283f60ad",
+   "web": "13ba07d920aac795ea613de55ba1f50e317ad7d86d5eb436458367239f85addb",
+   "prompt_sha256": "dd7bfd7b8a0ce65bc1342dd909cd8e9dcae58d6e4f3288614e025e71f1e8ce67",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "59bcb1882094f330b6edf168ef2ea448e7a20819c5b918a8631edc5f1b67c17c"
+  },
+  {
+   "id": "IMG027",
+   "path": "edition4/IMG027.webp",
+   "original": "910765f8007c7d0df08e716744b0836438fd6e284fa6dbece34800ef16fe8857",
+   "web": "69e6a164089d1e734e48d26e64c5934c2f12a79c00eff5f34d07f16a67d80623",
+   "prompt_sha256": "9df6c3e1a0c4da57a6c4db4500c18950020006f691027ddc8ca65d6549205225",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "0b0090fc03b620e46207965ae5a437ca6ff3f0446f0a9155b5861098175ca55f"
+  },
+  {
+   "id": "IMG030",
+   "path": "edition4/IMG030.webp",
+   "original": "c09364773f6ff7b9695cbc396a224439559fdb6988ab9452e6c5050770f7df76",
+   "web": "8c89d3b87979d0fa689269a76a4c6229075710aaa3c4cd81a1b510379e46dbb6",
+   "prompt_sha256": "59e7e129cab38a942b444924c3b8a5ad9394324d6b8d88b55320675e159c44b4",
+   "proof": "evidence/final/rc4/proof/card0.md",
+   "rgb_sha256": "fe6d34dc83543268ce882676bbb5c878edc554d4954327e9f0ec924bcce6f78e"
+  },
+  {
+   "id": "IMG037",
+   "path": "edition4/IMG037.webp",
+   "original": "c2ec0685a386f8403b78819dbe6ecec674df09a206559415705b7d2ba6a68e67",
+   "web": "519f55117e9827a9e810160e2b4f65da0246d2a0c32572e0d596371f29f2957d",
+   "prompt_sha256": "8233c06dc5dcd1b1e84f2bda2c4aa295a758c9267cfaf93ae370d20a110cc9ab",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "d4ec7c9df335dd82e9b24a398cf8b81d6286e3b85580d17a9203ae039a9bc66f"
+  },
+  {
+   "id": "IMG064",
+   "path": "edition4/IMG064.webp",
+   "original": "eaa8db52ef332ab5b432c85b1428e5437078f00fd07e08e6baf4b36e82c509f7",
+   "web": "ee68704bdd00a410b99283baa651a82931244f351e2298ff1dd00e763f708981",
+   "prompt_sha256": "43ee0ae7ba299e24aa4276ae2c9b11fec8f641cf5c700cc4f1e052bae72e453f",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "09dbe181b2b2afbb543d72eae869ff976cc505b9a87c1077fea510e604035a51"
+  },
+  {
+   "id": "IMG084",
+   "path": "edition4/IMG084.webp",
+   "original": "e569e1d2b914cf02c4846215a9eb45c66639f94f0b908f87d2fd7e031baa5795",
+   "web": "0ec3d3445fc74645cebb6d81865afa8bbb11667b5cd58e6065100363f960d8d2",
+   "prompt_sha256": "65764fb39cd81ad3fa6b4d3e218d1265f3dd47048207b4255e2935b0efa03df9",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "b55012f242636b3a318dccb6ebc18591213fda38162e199752c44bf26c5e759b"
+  },
+  {
+   "id": "IMG094",
+   "path": "edition4/IMG094.webp",
+   "original": "0c3ab511fed8d5968b820903dddc2fccd554b4969040fa52335928e1045174ac",
+   "web": "dfeef20bf317d0e5e3826030883471aae3797bd93e9eb13e8918c73dda245e52",
+   "prompt_sha256": "991f669b00d4f30c78987f5a4d7b22123862b5f576f22df62b84a5819781d54e",
+   "proof": "evidence/final/rc4/proof/card0.md",
+   "rgb_sha256": "2b2613dc93b537d164d75de13476b1149b922e4510ac26717822fb76fd8012bf"
+  },
+  {
+   "id": "IMG095",
+   "path": "edition4/IMG095.webp",
+   "original": "7df2cd528df244b7fd2ec87f5a4812c1e7a91a56b4abc042b06861e683602aec",
+   "web": "7fa59cbc74ff20e1251fbad9f54efab8735ae478aff55e81a66f35ada8df7487",
+   "prompt_sha256": "7f2a7f988ebc602ef40ef8551d0ca07fec6419cecc5c0532ca28b9c8cfcbe3c3",
+   "proof": "evidence/final/rc4/proof/card0.md",
+   "rgb_sha256": "22093a349c9a21dcd29fe9d7c0d5ef09f6a585d1a51e58261b3ec155c8a1761c"
+  },
+  {
+   "id": "IMG098",
+   "path": "edition4/IMG098.webp",
+   "original": "611cf48f7aae51433a5005447fb3ff3fc6bd8342d24a3209b4620e07055cf15f",
+   "web": "03a323d5da1f6145848052f284d5535cc70aaf708d49dede015ab9361365badc",
+   "prompt_sha256": "4ba694350cdf340ebbe2887dc3aec9a4240167b7c8e573910dbadfc465b3e10e",
+   "proof": "evidence/final/rc4/proof/card0.md",
+   "rgb_sha256": "b9cf980771e37fdcbdd4eb84fdef6a34a97f150375d07f7ff504307ce5318d3b"
+  },
+  {
+   "id": "IMG107",
+   "path": "edition4/IMG107.webp",
+   "original": "aa709c55936a0326da5891f212578a1572a7b4349d322b0c08ddf7b4fc370f16",
+   "web": "1ac587b6d499900539d9b0191b512789810bbc78879444ce9be7d82df18a9497",
+   "prompt_sha256": "3aab958139db17ff94c9e0e5f73f1126c726b30b2289e2e1533f3c07315cedc7",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "a8716fc02716b7021cb97e78f80c82aed41a1a8f57573cbabf801a09d320d296"
+  },
+  {
+   "id": "IMG108",
+   "path": "edition4/IMG108.webp",
+   "original": "01b00b1a5c4c0887e1ebe4f0a7deb119a9aa6ed63c9ad7dd44eaabf765997f70",
+   "web": "9656ba98fbab2c6c300bec21b55d89276c0554ecfbe91280f8f925fc746a3cc9",
+   "prompt_sha256": "08af5fe9aa840452f612bd05a7f6ddc5a551740b2c69544000a0107eeb29791c",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "c8476e6766d3c7faf598287e8875a3cb11b6a92d140445348944a0a05443ba97"
+  },
+  {
+   "id": "IMG119",
+   "path": "edition4/IMG119.webp",
+   "original": "a7b034686d6bd2878ac7c9fae539813513299f6dba99385a846499d2e12e1b9e",
+   "web": "c027631b3b4d3158ff873c82791a38cd885266f37cc7d807b14f40c640fbb03f",
+   "prompt_sha256": "6e0bdf6cc5ba2fb46e5daf934ad981a261dc6318454058552de5317dc9edf056",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "cbb51e25b53628352bba485315cfb5c8070fa52fe54226f8fc9fc4e794c5112c"
+  },
+  {
+   "id": "IMG126",
+   "path": "edition4/IMG126.webp",
+   "original": "62073990b63ae65d43d8b8806faeac8a66f2d91a763461c842d2a97fb31d366f",
+   "web": "115dbef010a912ba145e4e6d6c4ed3e8446904111d4248ab26903c71208a9ed5",
+   "prompt_sha256": "846cd3bc599bd9ce0f53e8662c9497be998e3e9eb5432ed324f05e91332cde85",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "7042366b0210239a3280b487c1ad598f3b9dd47f822671b64e3b1f316173b8e3"
+  },
+  {
+   "id": "IMG144",
+   "path": "edition4/IMG144.webp",
+   "original": "b3e8b3e361999bb9311a7f22f39b0e070519f09b48f0dc4cf31305c04b85e366",
+   "web": "7b7a30c522aab7bc565be4d7bbcfa140669c3e901c69216faa6708cf7525fae2",
+   "prompt_sha256": "98359f6ee58cf5c129b495924813805cfefdea9fa192900a3fbd678ac14f48b6",
+   "proof": "evidence/final/rc4/proof/card0.md",
+   "rgb_sha256": "7cea946affdeeed9c9cdd1a3889c918c4172417259ea7b5f7be5e8cbe169d59c"
+  },
+  {
+   "id": "IMG171",
+   "path": "edition4/IMG171.webp",
+   "original": "cc9c47f4f576bbe7689545e76b41f39b827ae4b066e69a40e98a670dd8340deb",
+   "web": "3086fa1919afe02a28df5e2a9132cf6e1db7819bf11b93196a4e3f9dd58c5ef7",
+   "prompt_sha256": "c9e2053c8fa541d1e36b0b93fcd1d73ad462a771a591a87ec3b1c9cb215c6cc4",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "68cbcb4a1b89735c9a370d305fff6d06ab8825bbf9e65bebbe86fd5753c70e4e"
+  },
+  {
+   "id": "IMG174",
+   "path": "edition4/IMG174.webp",
+   "original": "b28d76ea796759b73df8e5beda7f163d8303a51251e290e6db2578d7966e406e",
+   "web": "f64d59cce1cf437eee0729f1356ce6d897407c14ad33609e7606ea14de44b23c",
+   "prompt_sha256": "39609065a92a6f763719b2c71c1f88ed99f7cfa178ece34b196f1445585e58ef",
+   "proof": "evidence/final/rc4/proof/card0.md",
+   "rgb_sha256": "e8117c48e3a2b0bd0fc4c1834995c48f8e3aa6709b88b65ed7e6356e25407db8"
+  },
+  {
+   "id": "VID004",
+   "path": "edition4/VID004.mp4",
+   "original": "ab02b19efaffc69102e09c6630e6dd7f6d22db25880e2e1529da05d16801e7ee",
+   "web": "9cc83eb30960017efa8414aef06711493d1aa450784428285ab005d24d883c1b",
+   "prompt_sha256": "5b3a21d51d789500add321383ea1afd3a00453e44294dac3adebd150436037c7",
+   "proof": "evidence/final/rc4/proof/card3.md",
+   "frames": 97,
+   "gray_sha256": "f7381b15f11eb5a9ebb5c83a0ad1511f5f62881772467fc4fa11af6ac47db11d",
+   "audio_streams": 0,
+   "ssim": 0.99079
+  },
+  {
+   "id": "VID013",
+   "path": "edition4/VID013.mp4",
+   "original": "81c85cfa11998680d5d0fcdcb5750c73c2c3425de4f9c40b82ea292539ea0250",
+   "web": "6ed24c407f7256ebf62432d8ab1042020e89523112d42b7a766854f8729c8a64",
+   "prompt_sha256": "4b92e79dbb0364e8e07bfa56142d4be87d0dc9927237de6fc7785eab55908dda",
+   "proof": "evidence/final/rc4/proof/card3.md",
+   "frames": 85,
+   "gray_sha256": "8b2b7aeeec2d3f6547ad684769c2f1e02e504291afcca4ca707e4bed83584e7a",
+   "audio_streams": 0,
+   "ssim": 0.992537
+  },
+  {
+   "id": "VID014",
+   "path": "edition4/VID014.mp4",
+   "original": "f02b86a247187c16284894748425b3802eca457c7aa64e778286985eed602c4e",
+   "web": "231d4e45206e358a0b32c28e6f75250d3857017173a8899798ae71460cb63843",
+   "prompt_sha256": "0b56a03c1680c7746d02773a37d73aa7e4537372b28cc31ef6e364841bd28350",
+   "proof": "evidence/final/rc4/proof/card3.md",
+   "frames": 85,
+   "gray_sha256": "5be9d59ea05ba34bb9cde989088cf177c3a6cf87f63b81c16233afe90078b74a",
+   "audio_streams": 0,
+   "ssim": 0.993483
+  },
+  {
+   "id": "VID021",
+   "path": "edition4/VID021.mp4",
+   "original": "45f0983c6e011edc0fd7baa5ed820617607bdbced03673687a05463f46e397c4",
+   "web": "1a5dee1015549f7678a8e11b7968db629921a19373743444f498cfe069ce9e42",
+   "prompt_sha256": "9a8b7ba1c254dc9b7b3b7f095d26001af625ef6170a8a4d1f70c6c59c3af4f2a",
+   "proof": "evidence/final/rc4/proof/card8.md",
+   "frames": 96,
+   "gray_sha256": "ae6354c6d90607d11264d9d0cf9a4ed3df5153c8bff398197b9461b04411dce8",
+   "audio_streams": 0,
+   "ssim": 0.992491
+  },
+  {
+   "id": "VID022",
+   "path": "edition4/VID022.mp4",
+   "original": "31bedad73b79317dd45df9d24bc6fd86cbde9cde5ea0b75c9e4b1f1bf7d38032",
+   "web": "804632ba75b82bcd2c39bff48cc12037ca858d12b805a9b9d5712c533f821b02",
+   "prompt_sha256": "6915a8cfa1e7bddbc90401e7227770932449fc01f572fc45e10655195f6d676c",
+   "proof": "evidence/final/rc4/proof/card8.md",
+   "frames": 96,
+   "gray_sha256": "a882ecdc9aa1bf3ea14a0fb45592b7dfea46513796639c6361ee41cba5850193",
+   "audio_streams": 0,
+   "ssim": 0.992686
+  },
+  {
+   "id": "VID024",
+   "path": "edition4/VID024.mp4",
+   "original": "8edd06160c49e3c7a6def5fbe8fca4088e73aea9f86bac569e2d32cd29e53323",
+   "web": "22fcbf09e486193b7ae7f323b861c8e606e995155d67e941baec6414a8a06ab7",
+   "prompt_sha256": "991f669b00d4f30c78987f5a4d7b22123862b5f576f22df62b84a5819781d54e",
+   "proof": "evidence/final/rc4/proof/card8.md",
+   "frames": 16,
+   "gray_sha256": "6b5b989f06ffb8905fbcae71348053c12868745751b4b3e6a969470dc8d70d34",
+   "audio_streams": 0,
+   "ssim": 0.991892
+  },
+  {
+   "id": "VID027",
+   "path": "edition4/VID027.mp4",
+   "original": "1d40d88e524528a8a792156dfdf0f7975ee6c426141d5a21bf502df540c68487",
+   "web": "d4159fc8bb8029a9df4397127808d953e5d476a07efcc2198ba61665968c31cc",
+   "prompt_sha256": "28b6d8ee87b5d2d2b66938a91c41c3c8642b402f90fb7ca530373efdba63e834",
+   "proof": "evidence/final/rc4/proof/card8.md",
+   "frames": 96,
+   "gray_sha256": "5fadee6e9f0d48b7ad1605ea8cfddac6c15aa3dd3fdc161c5c3fcaf96cb27601",
+   "audio_streams": 0,
+   "ssim": 0.991241
+  },
+  {
+   "id": "VID032",
+   "path": "edition4/VID032.mp4",
+   "original": "d51f4b99ac0d01143340e002bfdc06f87cc97873c35fbdb0447696eb3ceaf257",
+   "web": "69d83ff608124fa6cf797a22a807e9658451efa368dd45a999494c4e761e0f79",
+   "prompt_sha256": "8fcbdf155e564b6554faad08bff42bdbbae81a607968f77cd58edc4e95b2f6f9",
+   "proof": "evidence/final/rc4/proof/card8.md",
+   "frames": 16,
+   "gray_sha256": "b16b85fbcf8edb07162db5d5e0cae252ae490b9b751a272245cbdcd245a42711",
+   "audio_streams": 0,
+   "ssim": 0.990262
+  },
+  {
+   "id": "CMP16A",
+   "path": "edition4/CMP16A.webp",
+   "original": "d4be577e00b923ef6aae22f4730c6ae399ec19241e0abac10920f33f355c09e9",
+   "web": "7128383c46d3e253d17ed7d8eb9e2ff35866bd2a5ae7a11d58616e2fcb3f6b1c",
+   "prompt_sha256": "770a954a1416d3386acfac1a8ec9102afe27b77a62d4e2e2a7b2f7affa0dc6f7",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "954adac40d1a73ea62e14474cf7d1dfc35bb2726cd490e395b15ff254ce21fe7"
+  },
+  {
+   "id": "CMP18A",
+   "path": "edition4/CMP18A.webp",
+   "original": "a9e3757f76ffefd4ca555fcac1ed628c1baefb75eab0ff036f239a368a3b8084",
+   "web": "8cb92bbdbdc388cac0c70ade8ba77d26bff164dbb4c35b340e3f5a04062bc103",
+   "prompt_sha256": "3e18ecbb7c5197d1cac01c4c0778806390d508ffd5cd3545a955709e7a357805",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "c934e74d20a40b413dc81855425a1498a0ebae0f89ba363c838f4072b89afb46"
+  },
+  {
+   "id": "CMP23A",
+   "path": "edition4/CMP23A.webp",
+   "original": "03b4df2b10bd2cfc4a45c9a396c2ff4d3fadf6b075661c6572ac7896bb470ab8",
+   "web": "b937960d79d6447df7df758868dbcdad9084b71bb10000f7f9a5dbfa0d5bbf0d",
+   "prompt_sha256": "6daa38af5048442bc645d8fbdf17021fec8a0be5590fd9eec0104f409183a976",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "39d4bbc548d717700358a54d197c45ccda9e12b276f4033322059103e42ee16b"
+  },
+  {
+   "id": "CMP26A",
+   "path": "edition4/CMP26A.webp",
+   "original": "df4d28be065dcd3a0564c94e7241a168e59b8ccbd256fc298508025c9e278126",
+   "web": "93e1c38b82f36b1bf7801a51ec2ff8d7a3721d6eebfe14a5fb43651e7810045d",
+   "prompt_sha256": "d5cf0deacea57cdb179c9e8b5a53d6bae2a01b139080e607962d3220737a6e33",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "514996d551dbddbc3503973f808185e26ab7d3f9ec8c45c0b0ebae859f6d91e1"
+  },
+  {
+   "id": "CMP27A",
+   "path": "edition4/CMP27A.webp",
+   "original": "d1de41d81e0aec6d32770cc345ee8d7a01ee2c5029483d13fc5f691e2f7a77b3",
+   "web": "d3b7b502bbe7bd56860806a57d802210f11c1a6afc1ea42cd0fd8ad212cd5fdc",
+   "prompt_sha256": "72167c62c7fe5b9b769ce505a442a6c854531ced030451d8aeae1feaf9b5f1bb",
+   "proof": "evidence/final/acquisition/proof/DB-card.md",
+   "rgb_sha256": "12ac58aa5c906dec0e91f29cf662614636eb89b9223759b8fdea83222d1c22e2"
+  }
+ ],
+ "older_images": 762,
+ "older_mp4": 82,
+ "visual_comparisons": 20821,
+ "flags": [
+  {
+   "a": "edition4/IMG171.webp",
+   "b": "archive/D18A.webp",
+   "bits": [
+    5
+   ]
+  },
+  {
+   "a": "edition4/IMG171.webp",
+   "b": "archive/D18A-s.webp",
+   "bits": [
+    6
+   ]
+  },
+  {
+   "a": "edition4/IMG171.webp",
+   "b": "archive/D18B.webp",
+   "bits": [
+    6
+   ]
+  },
+  {
+   "a": "edition4/IMG171.webp",
+   "b": "archive/S199.webp",
+   "bits": [
+    3
+   ]
+  },
+  {
+   "a": "edition4/IMG171.webp",
+   "b": "archive/S199-s.webp",
+   "bits": [
+    3
+   ]
+  },
+  {
+   "a": "edition4/IMG171.webp",
+   "b": "portfolio/IMG025.webp",
+   "bits": [
+    5
+   ]
+  },
+  {
+   "a": "edition4/IMG018.webp",
+   "b": "edition4/CMP18A.webp",
+   "bits": [
+    5
+   ]
+  },
+  {
+   "a": "edition4/IMG026.webp",
+   "b": "edition4/CMP26A.webp",
+   "bits": [
+    5
+   ]
+  }
+ ],
+ "method": "SHA-256 of all registered files. Perceptual 64-bit horizontal dHash on 9 × 8 grayscale samples. For videos average over first, quartiles, last. At most 6 different bits flags for inspection. Poster excluded as new work.",
+ "hashes": {
+  "assets/brand/favicon-180.png": [
+   2180678241368236806
+  ],
+  "assets/brand/favicon-32.png": [
+   2181804106780062470
+  ],
+  "assets/brand/logo-jago-prompt-256.png": [
+   2180678241368220422
+  ],
+  "assets/brand/logo-jago-prompt-96.png": [
+   2180678207008482054
+  ],
+  "assets/media/composition.webp": [
+   9286594067583198760
+  ],
+  "assets/media/demo/VC01-en-dark.webp": [
+   36185539947167744
+  ],
+  "assets/media/demo/VC01-en-light.webp": [
+   298028033310976
+  ],
+  "assets/media/demo/VC01-id-dark.webp": [
+   36183340923387904
+  ],
+  "assets/media/demo/VC01-id-light.webp": [
+   295829009531136
+  ],
+  "assets/media/demo/VC02-en-dark.webp": [
+   847736451039232
+  ],
+  "assets/media/demo/VC02-en-light.webp": [
+   16777216
+  ],
+  "assets/media/demo/VC02-id-dark.webp": [
+   845533065445376
+  ],
+  "assets/media/demo/VC02-id-light.webp": [
+   0
+  ],
+  "assets/media/demo/VC03-en-dark.webp": [
+   3311436627968
+  ],
+  "assets/media/demo/VC03-en-light.webp": [
+   0
+  ],
+  "assets/media/demo/VC03-id-dark.webp": [
+   2207630032896
+  ],
+  "assets/media/demo/VC03-id-light.webp": [
+   1103806595072
+  ],
+  "assets/media/demo/VC04-en-dark.webp": [
+   9224359963109884673
+  ],
+  "assets/media/demo/VC04-en-light.webp": [
+   4611827305679945728
+  ],
+  "assets/media/demo/VC04-id-dark.webp": [
+   9224078488133305089
+  ],
+  "assets/media/demo/VC04-id-light.webp": [
+   6917671414405267456
+  ],
+  "assets/media/demo/VC05-en-dark.webp": [
+   7172612358144
+  ],
+  "assets/media/demo/VC05-en-light.webp": [
+   1105954078720
+  ],
+  "assets/media/demo/VC05-id-dark.webp": [
+   7172645781504
+  ],
+  "assets/media/demo/VC05-id-light.webp": [
+   1105954078720
+  ],
+  "assets/media/demo/VC06-en-dark.webp": [
+   9223795355299087104
+  ],
+  "assets/media/demo/VC06-en-light.webp": [
+   36029346783166464
+  ],
+  "assets/media/demo/VC06-id-dark.webp": [
+   9223795363889021696
+  ],
+  "assets/media/demo/VC06-id-light.webp": [
+   36029346783166464
+  ],
+  "assets/media/demo/VC07-en-dark.webp": [
+   11637481226706098690
+  ],
+  "assets/media/demo/VC07-en-light.webp": [
+   1184473232028401920
+  ],
+  "assets/media/demo/VC07-id-dark.webp": [
+   11799608622858377730
+  ],
+  "assets/media/demo/VC07-id-light.webp": [
+   1745162864420913408
+  ],
+  "assets/media/demo/VC08-en-dark.webp": [
+   73046619838285061
+  ],
+  "assets/media/demo/VC08-en-light.webp": [
+   8389122
+  ],
+  "assets/media/demo/VC08-id-dark.webp": [
+   73045520326657798
+  ],
+  "assets/media/demo/VC08-id-light.webp": [
+   8388608
+  ],
+  "assets/media/demo/VC09-en-dark.webp": [
+   10019255503365931778
+  ],
+  "assets/media/demo/VC09-en-light.webp": [
+   3761688987316518913
+  ],
+  "assets/media/demo/VC09-id-dark.webp": [
+   10019255503366062850
+  ],
+  "assets/media/demo/VC09-id-light.webp": [
+   3761688987316518912
+  ],
+  "assets/media/demo/VC10-en-dark.webp": [
+   252909121307902720
+  ],
+  "assets/media/demo/VC10-en-light.webp": [
+   281475001876480
+  ],
+  "assets/media/demo/VC10-id-dark.webp": [
+   252909121307902720
+  ],
+  "assets/media/demo/VC10-id-light.webp": [
+   25165824
+  ],
+  "assets/media/demo/VC11-en-dark.webp": [
+   937172049527406848
+  ],
+  "assets/media/demo/VC11-en-light.webp": [
+   180144534859022336
+  ],
+  "assets/media/demo/VC11-id-dark.webp": [
+   865114455523033344
+  ],
+  "assets/media/demo/VC11-id-light.webp": [
+   252202128896950272
+  ],
+  "assets/media/demo/VC12-en-dark.webp": [
+   144539056275981057
+  ],
+  "assets/media/demo/VC12-en-light.webp": [
+   4611686018435776512
+  ],
+  "assets/media/demo/VC12-id-dark.webp": [
+   145104205252657921
+  ],
+  "assets/media/demo/VC12-id-light.webp": [
+   4611686018435776512
+  ],
+  "assets/media/demo/VC13-en-dark.webp": [
+   9260246362937656064
+  ],
+  "assets/media/demo/VC13-en-light.webp": [
+   72057628540272640
+  ],
+  "assets/media/demo/VC13-id-dark.webp": [
+   9260248570517291776
+  ],
+  "assets/media/demo/VC13-id-light.webp": [
+   72057628540272640
+  ],
+  "assets/media/demo/VC14-en-dark.webp": [
+   13254470402048
+  ],
+  "assets/media/demo/VC14-en-light.webp": [
+   3302880182272
+  ],
+  "assets/media/demo/VC14-id-dark.webp": [
+   13254470402048
+  ],
+  "assets/media/demo/VC14-id-light.webp": [
+   3302880182272
+  ],
+  "assets/media/demo/VC15-en-dark.webp": [
+   216526556426732290
+  ],
+  "assets/media/demo/VC15-en-light.webp": [
+   27197658147897344
+  ],
+  "assets/media/demo/VC15-id-dark.webp": [
+   252836828422406914
+  ],
+  "assets/media/demo/VC15-id-light.webp": [
+   27197658148945920
+  ],
+  "assets/media/demo/VC16-en-dark.webp": [
+   72479821594099968
+  ],
+  "assets/media/demo/VC16-en-light.webp": [
+   9259401383637942272
+  ],
+  "assets/media/demo/VC16-id-dark.webp": [
+   72479821560545536
+  ],
+  "assets/media/demo/VC16-id-light.webp": [
+   9259401383637942272
+  ],
+  "assets/media/demo/VC17-en-dark.webp": [
+   4419571875840
+  ],
+  "assets/media/demo/VC17-en-light.webp": [
+   558345748480
+  ],
+  "assets/media/demo/VC17-id-dark.webp": [
+   4419622469632
+  ],
+  "assets/media/demo/VC17-id-light.webp": [
+   8589934592
+  ],
+  "assets/media/demo/VC18-en-dark.webp": [
+   282035503563521
+  ],
+  "assets/media/demo/VC18-en-light.webp": [
+   140737513521152
+  ],
+  "assets/media/demo/VC18-id-dark.webp": [
+   704247968629505
+  ],
+  "assets/media/demo/VC18-id-light.webp": [
+   422212490231808
+  ],
+  "assets/media/demo/VC19-en-dark.webp": [
+   141315262251008
+  ],
+  "assets/media/demo/VC19-en-light.webp": [
+   1103823437824
+  ],
+  "assets/media/demo/VC19-id-dark.webp": [
+   141315262316544
+  ],
+  "assets/media/demo/VC19-id-light.webp": [
+   1103823372288
+  ],
+  "assets/media/demo/VC20-en-dark.webp": [
+   986268389654528
+  ],
+  "assets/media/demo/VC20-en-light.webp": [
+   549756019968
+  ],
+  "assets/media/demo/VC20-id-dark.webp": [
+   988467413291520
+  ],
+  "assets/media/demo/VC20-id-light.webp": [
+   549755898112
+  ],
+  "assets/media/detail.webp": [
+   10090182640109357064
+  ],
+  "assets/media/images/IMG001-480.webp": [
+   1013061560161864704
+  ],
+  "assets/media/images/IMG001-960.webp": [
+   941003966125001728
+  ],
+  "assets/media/images/IMG001-before-480.webp": [
+   1085101484435901512
+  ],
+  "assets/media/images/IMG001-before-960.webp": [
+   1085101484435901640
+  ],
+  "assets/media/images/IMG001-before.webp": [
+   1085101485509643272
+  ],
+  "assets/media/images/IMG001.webp": [
+   796871185862052640
+  ],
+  "assets/media/images/IMG002-480.webp": [
+   14337617840410655133
+  ],
+  "assets/media/images/IMG002-960.webp": [
+   14337547471666477469
+  ],
+  "assets/media/images/IMG002-before-480.webp": [
+   8770933212485400241
+  ],
+  "assets/media/images/IMG002-before-960.webp": [
+   8770933762241214129
+  ],
+  "assets/media/images/IMG002-before.webp": [
+   8770933762241214129
+  ],
+  "assets/media/images/IMG002.webp": [
+   14193432283590621597
+  ],
+  "assets/media/images/IMG003-480.webp": [
+   3788871795374981682
+  ],
+  "assets/media/images/IMG003-960.webp": [
+   3788871795374981650
+  ],
+  "assets/media/images/IMG003-before-480.webp": [
+   1082982686857858274
+  ],
+  "assets/media/images/IMG003-before-960.webp": [
+   1082982686874635458
+  ],
+  "assets/media/images/IMG003-before.webp": [
+   1082982686857858274
+  ],
+  "assets/media/images/IMG003.webp": [
+   3788871795374981682
+  ],
+  "assets/media/images/IMG133-480.webp": [
+   652773589973290256
+  ],
+  "assets/media/images/IMG133-960.webp": [
+   1229234342276697088
+  ],
+  "assets/media/images/IMG133.webp": [
+   1229234342275648512
+  ],
+  "assets/media/images/IMG134-480.webp": [
+   729335058515430405
+  ],
+  "assets/media/images/IMG134-960.webp": [
+   148370706584636416
+  ],
+  "assets/media/images/IMG134.webp": [
+   152875336735722496
+  ],
+  "assets/media/light.webp": [
+   1207751998159169216
+  ],
+  "assets/media/screen-en.mp4": [
+   11615276572109508865,
+   11615276569978802433,
+   3472768445823652097,
+   11615276572109508865,
+   11615276572109508865
+  ],
+  "assets/media/screen-en.webp": [
+   11615276569978802433
+  ],
+  "assets/media/screen-id.mp4": [
+   0,
+   11615276569979061505,
+   3472768445823911169,
+   11615276572109767937,
+   11615276572109767937
+  ],
+  "assets/media/screen-id.webp": [
+   11615276569979856129
+  ],
+  "archive/D01A.webp": [
+   18229789206819255926
+  ],
+  "archive/D01A-s.webp": [
+   18229789206819255926
+  ],
+  "archive/D01B.webp": [
+   17507788299370378806
+  ],
+  "archive/D01B-s.webp": [
+   17507788299370378806
+  ],
+  "archive/D02A.webp": [
+   15123334679082332324
+  ],
+  "archive/D02A-s.webp": [
+   15123334679082332324
+  ],
+  "archive/D02B.webp": [
+   15116016325678081188
+  ],
+  "archive/D02B-s.webp": [
+   15116016325678081188
+  ],
+  "archive/D04A.webp": [
+   2678507812311832912
+  ],
+  "archive/D04A-s.webp": [
+   2678437443567655232
+  ],
+  "archive/D04B.webp": [
+   4556435047906054293
+  ],
+  "archive/D04B-s.webp": [
+   4556435047906055316
+  ],
+  "archive/D05A.webp": [
+   4925009507423179100
+  ],
+  "archive/D05A-s.webp": [
+   4925009507421081948
+  ],
+  "archive/D05B.webp": [
+   1804022728706966301
+  ],
+  "archive/D05B-s.webp": [
+   1804018330660455197
+  ],
+  "archive/D06A.webp": [
+   17071022972295723116
+  ],
+  "archive/D06A-s.webp": [
+   17071163160036686056
+  ],
+  "archive/D06B.webp": [
+   895097350708288515
+  ],
+  "archive/D06B-s.webp": [
+   895097350708288514
+  ],
+  "archive/D07A.webp": [
+   17324838910928404592
+  ],
+  "archive/D07A-s.webp": [
+   17324837811416776784
+  ],
+  "archive/D07B.webp": [
+   17383388996333322321
+  ],
+  "archive/D07B-s.webp": [
+   17383390093630292032
+  ],
+  "archive/D08A.webp": [
+   1631333950782461032
+  ],
+  "archive/D08A-s.webp": [
+   1631298697690895592
+  ],
+  "archive/D08B.webp": [
+   5991856299123168360
+  ],
+  "archive/D08B-s.webp": [
+   5991847503030146152
+  ],
+  "archive/D10A.webp": [
+   4356735017025520617
+  ],
+  "archive/D10A-s.webp": [
+   4356735017025520633
+  ],
+  "archive/D10B.webp": [
+   4500918191685891049
+  ],
+  "archive/D10B-s.webp": [
+   4500918191685891065
+  ],
+  "archive/D11A.webp": [
+   10126638551928032426
+  ],
+  "archive/D11A-s.webp": [
+   10126638552464903338
+  ],
+  "archive/D11B.webp": [
+   10199822011590659243
+  ],
+  "archive/D11B-s.webp": [
+   10199892380334836907
+  ],
+  "archive/D13A.webp": [
+   18157372165252204652
+  ],
+  "archive/D13A-s.webp": [
+   18012977707673840124
+  ],
+  "archive/D13B.webp": [
+   3742615470005978811
+  ],
+  "archive/D13B-s.webp": [
+   3742756207494338235
+  ],
+  "archive/D14A.webp": [
+   16638413643894389618
+  ],
+  "archive/D14A-s.webp": [
+   16638413643894389618
+  ],
+  "archive/D14B.webp": [
+   16710471237932304500
+  ],
+  "archive/D14B-s.webp": [
+   16710471237932370036
+  ],
+  "archive/D15A.webp": [
+   4901043415556573388
+  ],
+  "archive/D15A-s.webp": [
+   4901047813603084492
+  ],
+  "archive/D15B.webp": [
+   4611686035674647560
+  ],
+  "archive/D15B-s.webp": [
+   4611686173113601032
+  ],
+  "archive/D16A.webp": [
+   5825741964908327920
+  ],
+  "archive/D16A-s.webp": [
+   5825741964908327920
+  ],
+  "archive/D16B.webp": [
+   5825442897728795632
+  ],
+  "archive/D16B-s.webp": [
+   5825442897728795632
+  ],
+  "archive/D17A.webp": [
+   9856354113425782274
+  ],
+  "archive/D17A-s.webp": [
+   9856354113425781250
+  ],
+  "archive/D17B.webp": [
+   16868388295747073024
+  ],
+  "archive/D17B-s.webp": [
+   16868388295747073024
+  ],
+  "archive/D18A.webp": [
+   17361641481138401464
+  ],
+  "archive/D18A-s.webp": [
+   17361641481138368696
+  ],
+  "archive/D18B.webp": [
+   16208719976263121112
+  ],
+  "archive/D18B-s.webp": [
+   16208719976263121104
+  ],
+  "archive/D19A.webp": [
+   11035159495452382736
+  ],
+  "archive/D19A-s.webp": [
+   11035159495452382736
+  ],
+  "archive/D19B.webp": [
+   11038549446030379568
+  ],
+  "archive/D19B-s.webp": [
+   11038549446030379568
+  ],
+  "archive/D20A.webp": [
+   16210883332710455683
+  ],
+  "archive/D20A-s.webp": [
+   16210883332743944643
+  ],
+  "archive/D20B.webp": [
+   9797827935460252035
+  ],
+  "archive/D20B-s.webp": [
+   9797757549536205251
+  ],
+  "archive/D21A.webp": [
+   15009537163384753384
+  ],
+  "archive/D21A-s.webp": [
+   15009537163384753384
+  ],
+  "archive/D21B.webp": [
+   14783495231331277960
+  ],
+  "archive/D21B-s.webp": [
+   14783512823517289640
+  ],
+  "archive/D24A.webp": [
+   15318828473287022292
+  ],
+  "archive/D24A-s.webp": [
+   15282799676200949460
+  ],
+  "archive/D24B.webp": [
+   9574761272396793478
+  ],
+  "archive/D24B-s.webp": [
+   9574761272396793478
+  ],
+  "archive/D26A.webp": [
+   17346941043080755448
+  ],
+  "archive/D26A-s.webp": [
+   17346942153338190072
+  ],
+  "archive/D26B.webp": [
+   16545354213455036415
+  ],
+  "archive/D26B-s.webp": [
+   16545354213455036415
+  ],
+  "archive/D27A.webp": [
+   2721800221447221488
+  ],
+  "archive/D27A-s.webp": [
+   2703785822935642352
+  ],
+  "archive/D27B.webp": [
+   12719538521561941232
+  ],
+  "archive/D27B-s.webp": [
+   12719538521561941232
+  ],
+  "archive/D28A.webp": [
+   14756367524835818641
+  ],
+  "archive/D28A-s.webp": [
+   15907037229628980369
+  ],
+  "archive/D28B.webp": [
+   7161372456237585138
+  ],
+  "archive/D28B-s.webp": [
+   7161372456237552370
+  ],
+  "archive/D29A.webp": [
+   14397098043187160192
+  ],
+  "archive/D29A-s.webp": [
+   14397098045334660224
+  ],
+  "archive/D29B.webp": [
+   10344292009181869041
+  ],
+  "archive/D29B-s.webp": [
+   10344292009181860849
+  ],
+  "archive/D30A.webp": [
+   18373745107775950590
+  ],
+  "archive/D30A-s.webp": [
+   18373745108317015806
+  ],
+  "archive/D30B.webp": [
+   18331112437938261550
+  ],
+  "archive/D30B-s.webp": [
+   18331111956905987622
+  ],
+  "archive/D31A.webp": [
+   18400885764749079279
+  ],
+  "archive/D31A-s.webp": [
+   18400604839528117990
+  ],
+  "archive/D31B.webp": [
+   13243987924157066151
+  ],
+  "archive/D31B-s.webp": [
+   17855814404116359559
+  ],
+  "archive/D32A.webp": [
+   10141249183978218726
+  ],
+  "archive/D32A-s.webp": [
+   10141249183978218726
+  ],
+  "archive/D32B.webp": [
+   917754034167573990
+  ],
+  "archive/D32B-s.webp": [
+   917824402911751652
+  ],
+  "archive/D33A.webp": [
+   13835270196349829099
+  ],
+  "archive/D33A-s.webp": [
+   13835270196349829117
+  ],
+  "archive/D33B.webp": [
+   230049972612184882
+  ],
+  "archive/D33B-s.webp": [
+   230049972612185010
+  ],
+  "archive/D34A.webp": [
+   16204198733001549538
+  ],
+  "archive/D34A-s.webp": [
+   16204198733001549536
+  ],
+  "archive/D34B.webp": [
+   16204198715553244896
+  ],
+  "archive/D34B-s.webp": [
+   16204198715553244896
+  ],
+  "archive/D35A.webp": [
+   13877961429907020844
+  ],
+  "archive/D35A-s.webp": [
+   13877961429907020844
+  ],
+  "archive/D35B.webp": [
+   5388816835575815436
+  ],
+  "archive/D35B-s.webp": [
+   5388816835575815468
+  ],
+  "archive/D36A.webp": [
+   8439480624798231402
+  ],
+  "archive/D36A-s.webp": [
+   8439498216984276986
+  ],
+  "archive/D36B.webp": [
+   13121018133754413054
+  ],
+  "archive/D36B-s.webp": [
+   13121018133754408957
+  ],
+  "archive/D38A.webp": [
+   14049522980469950837
+  ],
+  "archive/D38A-s.webp": [
+   14049522980469950837
+  ],
+  "archive/D38B.webp": [
+   14108027994251020628
+  ],
+  "archive/D38B-s.webp": [
+   14108027994251020628
+  ],
+  "archive/D39A.webp": [
+   2319463254801648142
+  ],
+  "archive/D39A-s.webp": [
+   2319472051162777867
+  ],
+  "archive/D39B.webp": [
+   10435411614854777351
+  ],
+  "archive/D39B-s.webp": [
+   10579526798635575822
+  ],
+  "archive/D40A.webp": [
+   6101284058769796795
+  ],
+  "archive/D40A-s.webp": [
+   6101284058769796795
+  ],
+  "archive/D40B.webp": [
+   6105787933307742906
+  ],
+  "archive/D40B-s.webp": [
+   6105787933307742906
+  ],
+  "archive/D41A.webp": [
+   1085242226590856082
+  ],
+  "archive/D41A-s.webp": [
+   1085242226590856082
+  ],
+  "archive/D41B.webp": [
+   508641806309851911
+  ],
+  "archive/D41B-s.webp": [
+   508641806309851911
+  ],
+  "archive/D42A.webp": [
+   6686944186359937240
+  ],
+  "archive/D42A-s.webp": [
+   6686944186359937240
+  ],
+  "archive/D42B.webp": [
+   6686944323798891736
+  ],
+  "archive/D42B-s.webp": [
+   6686944323798891736
+  ],
+  "archive/D44A.webp": [
+   3541833732104031372
+  ],
+  "archive/D44A-s.webp": [
+   3541833732104031308
+  ],
+  "archive/D44B.webp": [
+   2063789423711749316
+  ],
+  "archive/D44B-s.webp": [
+   2063789423711749572
+  ],
+  "archive/D45A.webp": [
+   72087035030535736
+  ],
+  "archive/D45A-s.webp": [
+   72087035097628216
+  ],
+  "archive/D45B.webp": [
+   144992352592150072
+  ],
+  "archive/D45B-s.webp": [
+   144992352600538680
+  ],
+  "archive/S002.webp": [
+   16172774553045844547
+  ],
+  "archive/S002-s.webp": [
+   16172774553045844332
+  ],
+  "archive/S003.webp": [
+   2242342066359625697
+  ],
+  "archive/S003-s.webp": [
+   2242342066359625697
+  ],
+  "archive/S004.webp": [
+   3704756236679474451
+  ],
+  "archive/S004-s.webp": [
+   3704756236679473427
+  ],
+  "archive/S007.webp": [
+   146146155942658793
+  ],
+  "archive/S007-s.webp": [
+   146146154063610601
+  ],
+  "archive/S009.webp": [
+   13341215243784966173
+  ],
+  "archive/S009-s.webp": [
+   13341215243784966157
+  ],
+  "archive/S010.webp": [
+   11448292991062030523
+  ],
+  "archive/S010-s.webp": [
+   11448310583248074939
+  ],
+  "archive/S011.webp": [
+   1097514086595706909
+  ],
+  "archive/S011-s.webp": [
+   1097522882822980621
+  ],
+  "archive/S012.webp": [
+   868647266016957719
+  ],
+  "archive/S012-s.webp": [
+   868647266033800726
+  ],
+  "archive/S013.webp": [
+   1949862650703806660
+  ],
+  "archive/S013-s.webp": [
+   1949862857950120016
+  ],
+  "archive/S014.webp": [
+   9875031310632636231
+  ],
+  "archive/S014-s.webp": [
+   9875030760876691239
+  ],
+  "archive/S015.webp": [
+   17325594797652084748
+  ],
+  "archive/S015-s.webp": [
+   17325594797652084748
+  ],
+  "archive/S017.webp": [
+   39082791624613263
+  ],
+  "archive/S017-s.webp": [
+   39082791624580495
+  ],
+  "archive/S019.webp": [
+   16999343156479425367
+  ],
+  "archive/S019-s.webp": [
+   16999343156479425367
+  ],
+  "archive/S020.webp": [
+   1494824260600249500
+  ],
+  "archive/S020-s.webp": [
+   1494824260600249500
+  ],
+  "archive/S021.webp": [
+   14420013699241319984
+  ],
+  "archive/S021-s.webp": [
+   14420013699241320032
+  ],
+  "archive/S022.webp": [
+   17872309872525497576
+  ],
+  "archive/S022-s.webp": [
+   18016425060601353448
+  ],
+  "archive/S023.webp": [
+   4554100048156426047
+  ],
+  "archive/S023-s.webp": [
+   4554100013796687871
+  ],
+  "archive/S024.webp": [
+   18446673170892456195
+  ],
+  "archive/S024-s.webp": [
+   18446673170892456195
+  ],
+  "archive/S025.webp": [
+   2037246831253061631
+  ],
+  "archive/S025-s.webp": [
+   2019232432743567359
+  ],
+  "archive/S026.webp": [
+   6208864811152746702
+  ],
+  "archive/S026-s.webp": [
+   6208864811152746702
+  ],
+  "archive/S027.webp": [
+   72365470346772480
+  ],
+  "archive/S027-s.webp": [
+   72339081933488129
+  ],
+  "archive/S028.webp": [
+   15813077751661686303
+  ],
+  "archive/S028-s.webp": [
+   15813077752198557215
+  ],
+  "archive/S029.webp": [
+   9297453021674325948
+  ],
+  "archive/S029-s.webp": [
+   9297453021665937340
+  ],
+  "archive/S030.webp": [
+   216458706895047427
+  ],
+  "archive/S030-s.webp": [
+   2522301716108741379
+  ],
+  "archive/S032.webp": [
+   5699405160320800565
+  ],
+  "archive/S032-s.webp": [
+   5699405160321105775
+  ],
+  "archive/S033.webp": [
+   1139073341633276847
+  ],
+  "archive/S033-s.webp": [
+   1139073341633276847
+  ],
+  "archive/S034.webp": [
+   2165958220944375551
+  ],
+  "archive/S034-s.webp": [
+   2165958220944375807
+  ],
+  "archive/S035.webp": [
+   14378759503488006368
+  ],
+  "archive/S035-s.webp": [
+   14378759503488006368
+  ],
+  "archive/S036.webp": [
+   3544345108877017088
+  ],
+  "archive/S036-s.webp": [
+   3544345108877017600
+  ],
+  "archive/S037.webp": [
+   18360994588507264295
+  ],
+  "archive/S037-s.webp": [
+   18360994588507264295
+  ],
+  "archive/S038.webp": [
+   2053326804554914016
+  ],
+  "archive/S038-s.webp": [
+   2053326804554913984
+  ],
+  "archive/S039.webp": [
+   12514869006770736630
+  ],
+  "archive/S039-s.webp": [
+   12514869006770703862
+  ],
+  "archive/S040.webp": [
+   17648717257839670524
+  ],
+  "archive/S040-s.webp": [
+   17648717249216050424
+  ],
+  "archive/S041.webp": [
+   6944657142480695408
+  ],
+  "archive/S041-s.webp": [
+   6944657142480695408
+  ],
+  "archive/S042.webp": [
+   13848621828475683585
+  ],
+  "archive/S042-s.webp": [
+   13848626227595936513
+  ],
+  "archive/S043.webp": [
+   489829014950430022
+  ],
+  "archive/S043-s.webp": [
+   489829014950430022
+  ],
+  "archive/S044.webp": [
+   15919943137911626406
+  ],
+  "archive/S044-s.webp": [
+   15919943137911626406
+  ],
+  "archive/S045.webp": [
+   15612529415375349996
+  ],
+  "archive/S045-s.webp": [
+   15612529415375349992
+  ],
+  "archive/S046.webp": [
+   4335922869480193635
+  ],
+  "archive/S046-s.webp": [
+   4335922869480193635
+  ],
+  "archive/S047.webp": [
+   1660723558780517407
+  ],
+  "archive/S047-s.webp": [
+   1660723558780517405
+  ],
+  "archive/S048.webp": [
+   12082249752953332804
+  ],
+  "archive/S048-s.webp": [
+   12082249767985714250
+  ],
+  "archive/S049.webp": [
+   5497806742998090884
+  ],
+  "archive/S049-s.webp": [
+   5497806742997959812
+  ],
+  "archive/S050.webp": [
+   6872244878327559757
+  ],
+  "archive/S050-s.webp": [
+   6872244882622592846
+  ],
+  "archive/S051.webp": [
+   7587838807761120089
+  ],
+  "archive/S051-s.webp": [
+   7587838807761644377
+  ],
+  "archive/S052.webp": [
+   9464758433429050549
+  ],
+  "archive/S052-s.webp": [
+   9464758433429050549
+  ],
+  "archive/S053.webp": [
+   7145600939068777568
+  ],
+  "archive/S053-s.webp": [
+   7145600939068777568
+  ],
+  "archive/S054.webp": [
+   15200760775895708226
+  ],
+  "archive/S054-s.webp": [
+   15200760844615184962
+  ],
+  "archive/S056.webp": [
+   7376923190138709883
+  ],
+  "archive/S056-s.webp": [
+   7376993558882887547
+  ],
+  "archive/S057.webp": [
+   1085142444016535552
+  ],
+  "archive/S057-s.webp": [
+   1085142441864866304
+  ],
+  "archive/S060.webp": [
+   13275939471397270221
+  ],
+  "archive/S060-s.webp": [
+   13275939471397270221
+  ],
+  "archive/S062.webp": [
+   1087385335017182479
+  ],
+  "archive/S062-s.webp": [
+   1087385335017182479
+  ],
+  "archive/S063.webp": [
+   9611684992275359306
+  ],
+  "archive/S063-s.webp": [
+   9611684992275359306
+  ],
+  "archive/S064.webp": [
+   4069138998153346614
+  ],
+  "archive/S064-s.webp": [
+   4069138998153346614
+  ],
+  "archive/S065.webp": [
+   5755556205318624211
+  ],
+  "archive/S065-s.webp": [
+   5755556205310236499
+  ],
+  "archive/S066.webp": [
+   16778328329898619120
+  ],
+  "archive/S066-s.webp": [
+   16778328329898619120
+  ],
+  "archive/S068.webp": [
+   8662721343866082672
+  ],
+  "archive/S068-s.webp": [
+   8662721343866082680
+  ],
+  "archive/S069.webp": [
+   14101810656402708017
+  ],
+  "archive/S069-s.webp": [
+   14101811755914334769
+  ],
+  "archive/S071.webp": [
+   371070633299690243
+  ],
+  "archive/S071-s.webp": [
+   947531523075097347
+  ],
+  "archive/S073.webp": [
+   13880137100653112876
+  ],
+  "archive/S073-s.webp": [
+   13880137100653112364
+  ],
+  "archive/S074.webp": [
+   17362767818559100594
+  ],
+  "archive/S074-s.webp": [
+   17362767818559100594
+  ],
+  "archive/S076.webp": [
+   4923094168818423808
+  ],
+  "archive/S076-s.webp": [
+   4923094168818423808
+  ],
+  "archive/S078.webp": [
+   13755780993171730998
+  ],
+  "archive/S078-s.webp": [
+   13755780993171730998
+  ],
+  "archive/S081.webp": [
+   16400263655065052900
+  ],
+  "archive/S081-s.webp": [
+   16400263655065044708
+  ],
+  "archive/S083.webp": [
+   1081850830317359071
+  ],
+  "archive/S083-s.webp": [
+   1081859626410413999
+  ],
+  "archive/S084.webp": [
+   4720412420076470304
+  ],
+  "archive/S084-s.webp": [
+   4720412420076478496
+  ],
+  "archive/S085.webp": [
+   17219194039572048137
+  ],
+  "archive/S085-s.webp": [
+   18372115544178895113
+  ],
+  "archive/S086.webp": [
+   11133711383136809278
+  ],
+  "archive/S086-s.webp": [
+   11133709184113553726
+  ],
+  "archive/S088.webp": [
+   16376412213422204130
+  ],
+  "archive/S088-s.webp": [
+   16376412213422204144
+  ],
+  "archive/S090.webp": [
+   487510093457897608
+  ],
+  "archive/S090-s.webp": [
+   487510231433197576
+  ],
+  "archive/S091.webp": [
+   7992278504761091686
+  ],
+  "archive/S091-s.webp": [
+   7992278505029527142
+  ],
+  "archive/S092.webp": [
+   12711665765602571480
+  ],
+  "archive/S092-s.webp": [
+   12711665765334136024
+  ],
+  "archive/S094.webp": [
+   18228592929474925272
+  ],
+  "archive/S094-s.webp": [
+   18228592929474925272
+  ],
+  "archive/S095.webp": [
+   8670593398511850547
+  ],
+  "archive/S095-s.webp": [
+   8706628798975906867
+  ],
+  "archive/S096.webp": [
+   1153018330652609536
+  ],
+  "archive/S096-s.webp": [
+   1153011733582842880
+  ],
+  "archive/S097.webp": [
+   1534327876656646496
+  ],
+  "archive/S097-s.webp": [
+   1534327876656646496
+  ],
+  "archive/S099.webp": [
+   14240041457322739639
+  ],
+  "archive/S099-s.webp": [
+   14240041457322739639
+  ],
+  "archive/S100.webp": [
+   14613843020836561136
+  ],
+  "archive/S100-s.webp": [
+   14613843020836561136
+  ],
+  "archive/S101.webp": [
+   12922883874146827047
+  ],
+  "archive/S101-s.webp": [
+   12921757974239984423
+  ],
+  "archive/S102.webp": [
+   18352619143866351616
+  ],
+  "archive/S102-s.webp": [
+   18352619143866351616
+  ],
+  "archive/S103.webp": [
+   6517384711615053952
+  ],
+  "archive/S103-s.webp": [
+   6517384711615053952
+  ],
+  "archive/S104.webp": [
+   12365945961754962646
+  ],
+  "archive/S104-s.webp": [
+   12365945961754962582
+  ],
+  "archive/S105.webp": [
+   14478198590559542486
+  ],
+  "archive/S105-s.webp": [
+   14478198590559542486
+  ],
+  "archive/S107.webp": [
+   17615885229578006190
+  ],
+  "archive/S107-s.webp": [
+   17615885227430522542
+  ],
+  "archive/S108.webp": [
+   18157309293867161848
+  ],
+  "archive/S108-s.webp": [
+   18157309293867161848
+  ],
+  "archive/S109.webp": [
+   1537219841680543053
+  ],
+  "archive/S109-s.webp": [
+   10760591878537414989
+  ],
+  "archive/S110.webp": [
+   1017665408890996358
+  ],
+  "archive/S110-s.webp": [
+   10241037994968909446
+  ],
+  "archive/S111.webp": [
+   17287040675748480974
+  ],
+  "archive/S111-s.webp": [
+   17287040676016916431
+  ],
+  "archive/S112.webp": [
+   527969698678164825
+  ],
+  "archive/S112-s.webp": [
+   527969702973132121
+  ],
+  "archive/S113.webp": [
+   1095304163281928455
+  ],
+  "archive/S113-s.webp": [
+   1095304163281928455
+  ],
+  "archive/S116.webp": [
+   16177103105472502808
+  ],
+  "archive/S116-s.webp": [
+   6953731068617727004
+  ],
+  "archive/S117.webp": [
+   4198131849514027770
+  ],
+  "archive/S117-s.webp": [
+   4198131849514027770
+  ],
+  "archive/S118.webp": [
+   7874512583273290638
+  ],
+  "archive/S118-s.webp": [
+   7874512583273290510
+  ],
+  "archive/S120.webp": [
+   570745707498688
+  ],
+  "archive/S120-s.webp": [
+   7795754110176
+  ],
+  "archive/S121.webp": [
+   18423474380132867643
+  ],
+  "archive/S121-s.webp": [
+   18423615117621214973
+  ],
+  "archive/S123.webp": [
+   17009001533240310012
+  ],
+  "archive/S123-s.webp": [
+   17009001533240311036
+  ],
+  "archive/S125.webp": [
+   14422791693535893665
+  ],
+  "archive/S125-s.webp": [
+   14422791693535893665
+  ],
+  "archive/S126.webp": [
+   3642607643280101030
+  ],
+  "archive/S126-s.webp": [
+   3642607608920362662
+  ],
+  "archive/S131.webp": [
+   9764086571611688640
+  ],
+  "archive/S131-s.webp": [
+   9764086571611688640
+  ],
+  "archive/S132.webp": [
+   2097299995579349837
+  ],
+  "archive/S132-s.webp": [
+   2097299926855678797
+  ],
+  "archive/S133.webp": [
+   1085101743344391947
+  ],
+  "archive/S133-s.webp": [
+   1085102842855953920
+  ],
+  "archive/S134.webp": [
+   8200133776546382961
+  ],
+  "archive/S134-s.webp": [
+   8200133776546387057
+  ],
+  "archive/S135.webp": [
+   10090050032406760484
+  ],
+  "archive/S135-s.webp": [
+   10088919700093676676
+  ],
+  "archive/S136.webp": [
+   10031298900433433500
+  ],
+  "archive/S136-s.webp": [
+   10031298900433433500
+  ],
+  "archive/S137.webp": [
+   13426036106454478302
+  ],
+  "archive/S137-s.webp": [
+   13426036106454478302
+  ],
+  "archive/S138.webp": [
+   15587532334123523403
+  ],
+  "archive/S138-s.webp": [
+   15587549926309567819
+  ],
+  "archive/S140.webp": [
+   13844107477922381976
+  ],
+  "archive/S140-s.webp": [
+   9232421459492896920
+  ],
+  "archive/S141.webp": [
+   6263459735967902886
+  ],
+  "archive/S141-s.webp": [
+   6263459735967894694
+  ],
+  "archive/S142.webp": [
+   1721207270160884817
+  ],
+  "archive/S142-s.webp": [
+   1721207270160884817
+  ],
+  "archive/S144.webp": [
+   3501150078028087296
+  ],
+  "archive/S144-s.webp": [
+   3501150078028087296
+  ],
+  "archive/S146.webp": [
+   8235299088661190298
+  ],
+  "archive/S146-s.webp": [
+   7084629386015520410
+  ],
+  "archive/S147.webp": [
+   17926117123904043504
+  ],
+  "archive/S147-s.webp": [
+   17926117123904043504
+  ],
+  "archive/S148.webp": [
+   11018270759464259664
+  ],
+  "archive/S148-s.webp": [
+   11018270759463211216
+  ],
+  "archive/S152.webp": [
+   16181866296763832336
+  ],
+  "archive/S152-s.webp": [
+   16181883888949876784
+  ],
+  "archive/S153.webp": [
+   18082483473079916696
+  ],
+  "archive/S153-s.webp": [
+   18082483473079916696
+  ],
+  "archive/S154.webp": [
+   8364886521206996952
+  ],
+  "archive/S154-s.webp": [
+   8364886521207062488
+  ],
+  "archive/S155.webp": [
+   7763235214353435393
+  ],
+  "archive/S155-s.webp": [
+   7763235214353435169
+  ],
+  "archive/S156.webp": [
+   17794421114096677112
+  ],
+  "archive/S156-s.webp": [
+   17794421114096677368
+  ],
+  "archive/S158.webp": [
+   3472328304549237553
+  ],
+  "archive/S158-s.webp": [
+   3472328304549237025
+  ],
+  "archive/S160.webp": [
+   13889313184910721216
+  ],
+  "archive/S160-s.webp": [
+   13889313184910721216
+  ],
+  "archive/S161.webp": [
+   13961683100480465635
+  ],
+  "archive/S161-s.webp": [
+   13961683100480465635
+  ],
+  "archive/S163.webp": [
+   3725962111173959808
+  ],
+  "archive/S163-s.webp": [
+   3726102846514831520
+  ],
+  "archive/S164.webp": [
+   11526857520396349101
+  ],
+  "archive/S164-s.webp": [
+   11526857520396349101
+  ],
+  "archive/S165.webp": [
+   13377041706790599218
+  ],
+  "archive/S165-s.webp": [
+   13377041706790599218
+  ],
+  "archive/S166.webp": [
+   2258483051433528
+  ],
+  "archive/S166-s.webp": [
+   2258483051433528
+  ],
+  "archive/S168.webp": [
+   4078506235067051562
+  ],
+  "archive/S168-s.webp": [
+   4078506235067051562
+  ],
+  "archive/S171.webp": [
+   17652383038498152576
+  ],
+  "archive/S171-s.webp": [
+   17652383038498152576
+  ],
+  "archive/S172.webp": [
+   17785695906082033614
+  ],
+  "archive/S172-s.webp": [
+   17785678313895989198
+  ],
+  "archive/S173.webp": [
+   14037830423027117814
+  ],
+  "archive/S173-s.webp": [
+   14037830423027109622
+  ],
+  "archive/S174.webp": [
+   16183871733580738784
+  ],
+  "archive/S174-s.webp": [
+   16183871733580738784
+  ],
+  "archive/S176.webp": [
+   5774645978776712
+  ],
+  "archive/S176-s.webp": [
+   5774645978776712
+  ],
+  "archive/S178.webp": [
+   9843136541849000073
+  ],
+  "archive/S178-s.webp": [
+   11356280054470006797
+  ],
+  "archive/S181.webp": [
+   12867431814560323312
+  ],
+  "archive/S181-s.webp": [
+   12867431814560323280
+  ],
+  "archive/S183.webp": [
+   12292319729696577450
+  ],
+  "archive/S183-s.webp": [
+   12292319729696577450
+  ],
+  "archive/S184.webp": [
+   77408930065743872
+  ],
+  "archive/S184-s.webp": [
+   77408998785220608
+  ],
+  "archive/S186.webp": [
+   11269321067315562088
+  ],
+  "archive/S186-s.webp": [
+   11269321067315562088
+  ],
+  "archive/S188.webp": [
+   16181041043293458160
+  ],
+  "archive/S188-s.webp": [
+   16181041043293458160
+  ],
+  "archive/S189.webp": [
+   10907646350917107695
+  ],
+  "archive/S189-s.webp": [
+   10907646350912913391
+  ],
+  "archive/S191.webp": [
+   9222519575783977184
+  ],
+  "archive/S191-s.webp": [
+   9222519575783993568
+  ],
+  "archive/S192.webp": [
+   10982245466701361392
+  ],
+  "archive/S192-s.webp": [
+   10982245466667806960
+  ],
+  "archive/S193.webp": [
+   12743693913499166438
+  ],
+  "archive/S193-s.webp": [
+   13031924289650878182
+  ],
+  "archive/S194.webp": [
+   16755235102686408206
+  ],
+  "archive/S194-s.webp": [
+   16755235102686408236
+  ],
+  "archive/S195.webp": [
+   15123616353168585968
+  ],
+  "archive/S195-s.webp": [
+   15123616353168585968
+  ],
+  "archive/S197.webp": [
+   7824907093746585363
+  ],
+  "archive/S197-s.webp": [
+   7824907093746585345
+  ],
+  "archive/S198.webp": [
+   11000521024186810102
+  ],
+  "archive/S198-s.webp": [
+   11000519922527698942
+  ],
+  "archive/S199.webp": [
+   17940362863843014904
+  ],
+  "archive/S199-s.webp": [
+   17940362863843014904
+  ],
+  "archive/S200.webp": [
+   9006916675940842748
+  ],
+  "archive/S200-s.webp": [
+   9006916675940842748
+  ],
+  "archive/S201.webp": [
+   2156391416
+  ],
+  "archive/S201-s.webp": [
+   2156129272
+  ],
+  "archive/S202.webp": [
+   16204093025443966206
+  ],
+  "archive/S202-s.webp": [
+   16204093025443970302
+  ],
+  "archive/S204.webp": [
+   16212046922641309663
+  ],
+  "archive/S204-s.webp": [
+   16212046922641309662
+  ],
+  "archive/S206.webp": [
+   10480263982106075328
+  ],
+  "archive/S206-s.webp": [
+   10480263982108172512
+  ],
+  "archive/S207.webp": [
+   14506818026605265920
+  ],
+  "archive/S207-s.webp": [
+   14506818026605265920
+  ],
+  "archive/S210.webp": [
+   7848767446359668928
+  ],
+  "archive/S210-s.webp": [
+   7848767446359668928
+  ],
+  "archive/S211.webp": [
+   7846652605736206544
+  ],
+  "archive/S211-s.webp": [
+   7846652605601988848
+  ],
+  "archive/S212.webp": [
+   2768224434970750684
+  ],
+  "archive/S212-s.webp": [
+   2768224984726564572
+  ],
+  "archive/S214.webp": [
+   8975792908422933372
+  ],
+  "archive/S214-s.webp": [
+   8975792908423064446
+  ],
+  "archive/S215.webp": [
+   5541944267947114496
+  ],
+  "archive/S215-s.webp": [
+   5541944267947114496
+  ],
+  "archive/S216.webp": [
+   11020454266374018713
+  ],
+  "archive/S216-s.webp": [
+   11020454300733756953
+  ],
+  "archive/S220.webp": [
+   7037271794070944101
+  ],
+  "archive/S220-s.webp": [
+   7035019994257254757
+  ],
+  "archive/G30.webp": [
+   16738787151745174684
+  ],
+  "archive/G30-s.webp": [
+   16738787014306352284
+  ],
+  "archive/G35.webp": [
+   544661824148015104
+  ],
+  "archive/G35-s.webp": [
+   508633027137423584
+  ],
+  "archive/G47.webp": [
+   13053290828287553915
+  ],
+  "archive/G47-s.webp": [
+   13053295226334065019
+  ],
+  "archive/G52.webp": [
+   4247632848227332
+  ],
+  "archive/G52-s.webp": [
+   4247632848227332
+  ],
+  "archive/G63.webp": [
+   1695476028039168
+  ],
+  "archive/G63-s.webp": [
+   1695476028039168
+  ],
+  "archive/G64.webp": [
+   17350713564961072660
+  ],
+  "archive/G64-s.webp": [
+   17350713702400059092
+  ],
+  "archive/G65.webp": [
+   7924766103402737764
+  ],
+  "archive/G65-s.webp": [
+   5619063831677399140
+  ],
+  "archive/G66.webp": [
+   9551197508802798592
+  ],
+  "archive/G66-s.webp": [
+   327684734459700320
+  ],
+  "archive/G71.webp": [
+   7811586283951766102
+  ],
+  "archive/G71-s.webp": [
+   7811586283936037462
+  ],
+  "archive/G84.webp": [
+   8753544042787328
+  ],
+  "archive/G84-s.webp": [
+   8753544579658240
+  ],
+  "archive/V01A.mp4": [
+   516813430024631762,
+   516812343392367574,
+   516812339105034866,
+   516812339038695888,
+   516813438550315411
+  ],
+  "archive/V01A.webp": [
+   516812343392367574
+  ],
+  "archive/V01B.mp4": [
+   703454983694332340,
+   694163569347142068,
+   5991350514487419268,
+   15072567899865494164,
+   15070342488595117716
+  ],
+  "archive/V01B.webp": [
+   694163569342963892
+  ],
+  "archive/V02A.mp4": [
+   1369485385154556870,
+   1537901950400199,
+   1225302031687874255,
+   379770997082026703,
+   2238067676634542791
+  ],
+  "archive/V02A.webp": [
+   1537902013314759
+  ],
+  "archive/V02B.mp4": [
+   1665286113072349505,
+   1663043175923646785,
+   1663047505250681153,
+   2237287312785506625,
+   1665299375931326785
+  ],
+  "archive/V02B.webp": [
+   1663043178079519040
+  ],
+  "archive/V03A.mp4": [
+   216756106377220566,
+   216742976731661782,
+   217040940021765590,
+   1307176954835932118,
+   9665858155293364950
+  ],
+  "archive/V03A.webp": [
+   216742976731661782
+  ],
+  "archive/V03B.mp4": [
+   2405328005021275287,
+   4861691957853071126,
+   7167532785223378198,
+   4861689758829557014,
+   4861689757696176918
+  ],
+  "archive/V03B.webp": [
+   4861691957853071126
+  ],
+  "archive/V04A.mp4": [
+   9345236322068382550,
+   9345236287706556374,
+   9345234088146421590,
+   9309207489076975454,
+   9309207506273626070
+  ],
+  "archive/V04A.webp": [
+   9345236287706556374
+  ],
+  "archive/V04B.mp4": [
+   217939710839268868,
+   222443328191768070,
+   221335021544707590,
+   226098087059493635,
+   221335005372252674
+  ],
+  "archive/V04B.webp": [
+   222443327109637638
+  ],
+  "archive/V05A.mp4": [
+   1729948784631387280,
+   1514059398332358945,
+   162430546261283723,
+   5116372373289871753,
+   218147117940708243
+  ],
+  "archive/V05A.webp": [
+   1514057199309103393
+  ],
+  "archive/V05B.mp4": [
+   1659441805388843414,
+   1659441805388843414,
+   1659444030148348310,
+   1659441796798908822,
+   1659468185077975446
+  ],
+  "archive/V05B.webp": [
+   1659441805388843414
+  ],
+  "archive/V06A.mp4": [
+   4837855164159665830,
+   253191018596713094,
+   10484874660465001346,
+   9331673871319032707,
+   10484874660469269410
+  ],
+  "archive/V06A.webp": [
+   253191018596713094
+  ],
+  "archive/V06B.mp4": [
+   13909018661880243718,
+   9441447831528710662,
+   13909018661880242694,
+   13909018652753437190,
+   13909018652753437190
+  ],
+  "archive/V06B.webp": [
+   14053133849419227654
+  ],
+  "archive/V07A.mp4": [
+   5050249884684234476,
+   9756633282891917046,
+   9659692375505612540,
+   10227550617619894012,
+   886185884144085756
+  ],
+  "archive/V07A.webp": [
+   9756633008014026486
+  ],
+  "archive/V07B.mp4": [
+   14703846528715873279,
+   14757182734357540861,
+   10145640770207019007,
+   14757186188534665215,
+   10145499620401799167
+  ],
+  "archive/V07B.webp": [
+   14757182734357540861
+  ],
+  "archive/V08A.mp4": [
+   5045869723021438083,
+   9720465125990060831,
+   2039013724140706173,
+   14902110007249660096,
+   868221139783821568
+  ],
+  "archive/V08A.webp": [
+   9720465125990060831
+  ],
+  "archive/V08B.mp4": [
+   723434150464385268,
+   1642137885824579836,
+   1483957864741007612,
+   471800958912360696,
+   2058512887660470520
+  ],
+  "archive/V08B.webp": [
+   1642137885824579836
+  ],
+  "archive/V09A.mp4": [
+   9666597158158525664,
+   16710575440592626400,
+   10992310514081373392,
+   14766437607566270656,
+   886132483728658624
+  ],
+  "archive/V09A.webp": [
+   16710575369725666032
+  ],
+  "archive/V09B.mp4": [
+   9395338454951054576,
+   10408584032347799792,
+   2356777399215244512,
+   4711315227179273456,
+   15479110430834344176
+  ],
+  "archive/V09B.webp": [
+   10408584032348324080
+  ],
+  "archive/V10A.mp4": [
+   3485891903200094432,
+   1185136312830718176,
+   1178354422031380704,
+   1253790909924962528,
+   1392865936430657760
+  ],
+  "archive/V10A.webp": [
+   1185136312830718192
+  ],
+  "archive/V10B.mp4": [
+   10656193969855593216,
+   10656211287164780288,
+   9505523921599782656,
+   10656193694977678080,
+   10656193694977678080
+  ],
+  "archive/V10B.webp": [
+   10656211287164780288
+  ],
+  "archive/V11A.mp4": [
+   217055841131824640,
+   1369942160610557952,
+   1369946438397853696,
+   218186151181156353,
+   1659302851861545216
+  ],
+  "archive/V11A.webp": [
+   1369942160610557952
+  ],
+  "archive/V11B.mp4": [
+   9404080354409751168,
+   9405490005609447424,
+   180992171993104512,
+   9368896437586395264,
+   9368896437049528448
+  ],
+  "archive/V11B.webp": [
+   9405490005609463936
+  ],
+  "archive/V12A.mp4": [
+   6981907442215142144,
+   5878245982443004672,
+   6166045401576227584,
+   13972445974440821504,
+   1267931097965125888
+  ],
+  "archive/V12A.webp": [
+   5878245982443004672
+  ],
+  "archive/V12B.mp4": [
+   585715225273279234,
+   4695269663807055362,
+   9306953517298295298,
+   9234887093076042242,
+   9901428651200815616
+  ],
+  "archive/V12B.webp": [
+   4695269663807055362
+  ],
+  "archive/V13A.mp4": [
+   4900492002455881412,
+   14197601723608344212,
+   9594928934587619026,
+   9593807424404485043,
+   384219131066602419
+  ],
+  "archive/V13A.webp": [
+   14197601723608344262
+  ],
+  "archive/V13B.mp4": [
+   2282284355667097094,
+   1633764909814113796,
+   2210222363582658054,
+   1705964340852028934,
+   1705964607140000262
+  ],
+  "archive/V13B.webp": [
+   1633766009325741572
+  ],
+  "archive/V14A.mp4": [
+   72344717014338560,
+   505255309961750022,
+   938172757622656000,
+   796344553782379520,
+   219311948142739456
+  ],
+  "archive/V14A.webp": [
+   505255309961750022
+  ],
+  "archive/V14B.mp4": [
+   91346146240653030,
+   514613388165670636,
+   9767362305137724492,
+   9792202616655466180,
+   507822931553045964
+  ],
+  "archive/V14B.webp": [
+   514613252337354368
+  ],
+  "archive/V15A.mp4": [
+   469363401060435136,
+   543672794912047296,
+   472462949131780224,
+   471337023324848320,
+   470211114828087424
+  ],
+  "archive/V15A.webp": [
+   543672794912047296
+  ],
+  "archive/V15B.mp4": [
+   542550729345599425,
+   542550744893931888,
+   9693442185072730616,
+   9693741217204396536,
+   9693442150042165432
+  ],
+  "archive/V15B.webp": [
+   542550744365381678
+  ],
+  "archive/V16A.mp4": [
+   1948377094073648512,
+   1301125668597448896,
+   2597621272306172096,
+   462750242850046144,
+   1537151258566951104
+  ],
+  "archive/V16A.webp": [
+   1301125660007514304
+  ],
+  "archive/V16B.mp4": [
+   15332593858291230728,
+   15332611450473072648,
+   15340501614635575296,
+   15339349326449666056,
+   10430452086803580928
+  ],
+  "archive/V16B.webp": [
+   15332611450473072648
+  ],
+  "archive/V17A.mp4": [
+   144821635076359168,
+   470212227220407296,
+   2025525356613895168,
+   471906561753908352,
+   2061694891121214464
+  ],
+  "archive/V17A.webp": [
+   434183430201410560
+  ],
+  "archive/V17B.mp4": [
+   16312638885971019519,
+   11723580968295261416,
+   9820179031927875776,
+   14766367377334266096,
+   10973245672608561400
+  ],
+  "archive/V17B.webp": [
+   11723580968295253168
+  ],
+  "archive/V18A.mp4": [
+   9476280063055135872,
+   9693653516127863936,
+   11393012134867928192,
+   9711598649699763328,
+   11424748919528391808
+  ],
+  "archive/V18A.webp": [
+   9693583147383686272
+  ],
+  "archive/V18B.mp4": [
+   16492364001718889696,
+   14177497441905461472,
+   14168374648440155368,
+   15875615901656860904,
+   15909931522120796400
+  ],
+  "archive/V18B.webp": [
+   14177497441905461472
+  ],
+  "archive/V19A.mp4": [
+   271366700775748017,
+   270799365511160161,
+   99099617529456712,
+   235318108117643745,
+   271379890485440929
+  ],
+  "archive/V19A.webp": [
+   270799365511160161
+  ],
+  "archive/V19B.mp4": [
+   813596172788556774,
+   813033222868689894,
+   822040421854471142,
+   9901578797283927014,
+   9614474325868798950
+  ],
+  "archive/V19B.webp": [
+   813033222868689894
+  ],
+  "archive/V20A.mp4": [
+   227259050212306982,
+   2536203236116821364,
+   442847733379786088,
+   5137814262863423944,
+   5137880336640297416
+  ],
+  "archive/V20A.webp": [
+   2536203236116821364
+  ],
+  "archive/V20B.mp4": [
+   2388952223243818948,
+   227224401945548740,
+   361769510270920164,
+   659504013226012136,
+   9876120650639732200
+  ],
+  "archive/V20B.webp": [
+   227224401945548740
+  ],
+  "archive/V21A.mp4": [
+   216317375542845718,
+   85733967238603109,
+   76769644801848189,
+   9444248056392340315,
+   9444107336083862363
+  ],
+  "archive/V21A.webp": [
+   85733967247520101
+  ],
+  "archive/V21B.mp4": [
+   596843472879874819,
+   11011417472913043970,
+   10684871315573306115,
+   10683789327412097795,
+   10683785066804540163
+  ],
+  "archive/V21B.webp": [
+   11011417472917238274
+  ],
+  "archive/V22A.mp4": [
+   2829912816790,
+   18016145603977846,
+   3408746545183358,
+   20332708507539832,
+   2313843232600441
+  ],
+  "archive/V22A.webp": [
+   1747094495862
+  ],
+  "archive/V22B.mp4": [
+   1714970772866919648,
+   6038296672904735984,
+   10940612201855642864,
+   15261816044317633776,
+   15547794620655660272
+  ],
+  "archive/V22B.webp": [
+   6038296672904735984
+  ],
+  "archive/V23A.mp4": [
+   144115878507638964,
+   109852923468509436,
+   9332690365476566780,
+   13890265018651441400,
+   9244777470437159153
+  ],
+  "archive/V23A.webp": [
+   109852923468509436
+  ],
+  "archive/V23B.mp4": [
+   1385416497743196930,
+   1420314996808807170,
+   1415776212742234882,
+   1295335434157736706,
+   1403421825248166658
+  ],
+  "archive/V23B.webp": [
+   1420314996808807170
+  ],
+  "archive/V24A.mp4": [
+   9331604188374806674,
+   72063643783557713,
+   73329250116624592,
+   109358052505874642,
+   72205503063716048
+  ],
+  "archive/V24A.webp": [
+   72063648078525009
+  ],
+  "archive/V24B.mp4": [
+   219584519129587920,
+   217870320372342992,
+   219582320106332368,
+   220127677873709264,
+   508360252914458832
+  ],
+  "archive/V24B.webp": [
+   217870320372342992
+  ],
+  "archive/V25A.mp4": [
+   5441447599075017964,
+   9774715304593838806,
+   2025560025758750936,
+   14901510412683495624,
+   2237212373219334344
+  ],
+  "archive/V25A.webp": [
+   551202530183598806
+  ],
+  "archive/V25B.mp4": [
+   14295803754741327558,
+   14295078817713419974,
+   11247766580287546306,
+   14910499795472020419,
+   11020555321080083427
+  ],
+  "archive/V25B.webp": [
+   14295078542839707334
+  ],
+  "archive/V26A.mp4": [
+   14107217711273864406,
+   14395694394272491981,
+   11285053205909332953,
+   14901510450780529610,
+   11303080747051733722
+  ],
+  "archive/V26A.webp": [
+   14395694394272491981
+  ],
+  "archive/V26B.mp4": [
+   9702590342309905540,
+   226032270619312774,
+   11352828564205029713,
+   14757395246032210377,
+   11352744585310053685
+  ],
+  "archive/V26B.webp": [
+   226032270619312774
+  ],
+  "archive/V27A.mp4": [
+   1098968339674421708,
+   9503288537311115580,
+   2273237996536165681,
+   10369931156793190761,
+   2296076896849465745
+  ],
+  "archive/V27A.webp": [
+   9503288571670854012
+  ],
+  "archive/V27B.mp4": [
+   4684981533465996062,
+   9594465899541504860,
+   1803790111977579388,
+   659893558396398444,
+   1243101119669941117
+  ],
+  "archive/V27B.webp": [
+   9594465899541504860
+  ],
+  "archive/V28A.mp4": [
+   6130902688825733570,
+   1370808936121364966,
+   152064558116237810,
+   481019233819030002,
+   2260082322602848706
+  ],
+  "archive/V28A.webp": [
+   1370808936121364966
+  ],
+  "archive/V28B.mp4": [
+   15345141506412729673,
+   15336134302853584197,
+   15333864910854903113,
+   15333847387119897929,
+   15331648292997385581
+  ],
+  "archive/V28B.webp": [
+   15336134307148551501
+  ],
+  "archive/V29A.mp4": [
+   9676589114496316608,
+   1500908185093460160,
+   10722024316144773248,
+   9578140892142551040,
+   2079623219698781312
+  ],
+  "archive/V29A.webp": [
+   1500908185093462208
+  ],
+  "archive/V29B.mp4": [
+   3071706617593964256,
+   1681644103150791872,
+   9983422265467270368,
+   14478165532567386336,
+   6725680122489068736
+  ],
+  "archive/V29B.webp": [
+   1681644103150792416
+  ],
+  "archive/V30A.mp4": [
+   1412602608272667635,
+   1412610287774856179,
+   1412610287808410611,
+   1339993059397596147,
+   1267935465359668179
+  ],
+  "archive/V30A.webp": [
+   1412601491681833971
+  ],
+  "archive/V30B.mp4": [
+   1243152473840038496,
+   1245404273654772256,
+   1279181270859014752,
+   1279198863046095456,
+   1261166872349532768
+  ],
+  "archive/V30B.webp": [
+   1245404273654772256
+  ],
+  "archive/V31A.mp4": [
+   9739182729323126982,
+   246597384042202978,
+   533701946346070690,
+   9757214720018918354,
+   9762685889878733787
+  ],
+  "archive/V31A.webp": [
+   246597384042202978
+  ],
+  "archive/V31B.mp4": [
+   801039715578802,
+   12722680107428229554,
+   1821790085426803056,
+   5896439467053544421,
+   1176086446980822001
+  ],
+  "archive/V31B.webp": [
+   12722680107428229554
+  ],
+  "archive/V32A.mp4": [
+   13889317350089532548,
+   11579514073303415801,
+   10995988986827176152,
+   14034027787347085464,
+   15259255207995020249
+  ],
+  "archive/V32A.webp": [
+   11579514073303415801
+  ],
+  "archive/V32B.mp4": [
+   1125456429171010288,
+   549136440125743856,
+   1661525539496309472,
+   1666029121943810784,
+   10889396760752075744
+  ],
+  "archive/V32B.webp": [
+   549136440125743856
+  ],
+  "archive/V33A.mp4": [
+   45495470927578662,
+   36205560282415750,
+   9279882278367266310,
+   9279889081519768467,
+   9264116372470956803
+  ],
+  "archive/V33A.webp": [
+   36205697184465414
+  ],
+  "archive/V33B.mp4": [
+   1587098375051150852,
+   1587098531548957708,
+   436146801621076992,
+   508276138792717312,
+   1591605360454796288
+  ],
+  "archive/V33B.webp": [
+   1587098531548957708
+  ],
+  "archive/V34A.mp4": [
+   14395446712045534716,
+   14403605773499036924,
+   1736199425056108738,
+   14188254247832320448,
+   10145708962676273345
+  ],
+  "archive/V34A.webp": [
+   14403605773499036924
+  ],
+  "archive/V34B.mp4": [
+   9856348549586932096,
+   2061747961688273344,
+   922280012373078464,
+   10145709052301717952,
+   10145709361137242560
+  ],
+  "archive/V34B.webp": [
+   2061747961151402432
+  ],
+  "archive/V35A.mp4": [
+   1693654254043571236,
+   1225545996958704162,
+   111688960872444465,
+   9254525953962652632,
+   44082464502883539
+  ],
+  "archive/V35A.webp": [
+   1225827471935414882
+  ],
+  "archive/V35B.mp4": [
+   14180197601309131780,
+   14180760551195443204,
+   14180760551195444228,
+   14180760551262553092,
+   14180760551195574276
+  ],
+  "archive/V35B.webp": [
+   14180760551195443204
+  ],
+  "archive/V36A.mp4": [
+   9911453655401255002,
+   10197986643541510234,
+   10702399467642984600,
+   14107501165546098120,
+   10128259116252041296
+  ],
+  "archive/V36A.webp": [
+   10197986643541510234
+  ],
+  "archive/V36B.mp4": [
+   1120989521311609330,
+   2237899821221470448,
+   2273929167998341368,
+   2278432767589544184,
+   2242386102433665272
+  ],
+  "archive/V36B.webp": [
+   2237899821221470704
+  ],
+  "archive/V37A.mp4": [
+   9782950552188273856,
+   546074047341445248,
+   2168511695312179392,
+   4883033328941060288,
+   10905511460845969600
+  ],
+  "archive/V37A.webp": [
+   546074047341453440
+  ],
+  "archive/V37B.mp4": [
+   1102366326307687199,
+   1611243115495034655,
+   2110034358392852255,
+   921101713375502111,
+   1286006463029862175
+  ],
+  "archive/V37B.webp": [
+   1611243115495034655
+  ],
+  "portfolio/IMG011.webp": [
+   7227278716463157007
+  ],
+  "portfolio/IMG014.webp": [
+   17361601473199572365
+  ],
+  "portfolio/IMG015.webp": [
+   5826086358322425006
+  ],
+  "portfolio/IMG018.webp": [
+   57132650727948287
+  ],
+  "portfolio/IMG019.webp": [
+   16497873028357929072
+  ],
+  "portfolio/IMG022.webp": [
+   15714904765705085066
+  ],
+  "portfolio/IMG025.webp": [
+   17361641481138401520
+  ],
+  "portfolio/IMG026.webp": [
+   16247434710865097635
+  ],
+  "portfolio/IMG029.webp": [
+   3901373278301015502
+  ],
+  "portfolio/IMG037.webp": [
+   5672726411545459606
+  ],
+  "portfolio/IMG042.webp": [
+   6148915232499260248
+  ],
+  "portfolio/IMG043.webp": [
+   18377964877782982371
+  ],
+  "portfolio/IMG044.webp": [
+   1097045184468368014
+  ],
+  "portfolio/IMG046.webp": [
+   16278727242326657638
+  ],
+  "portfolio/IMG049.webp": [
+   11279449615000147972
+  ],
+  "portfolio/IMG054.webp": [
+   14504204654035458505
+  ],
+  "portfolio/IMG055.webp": [
+   11393198433511463120
+  ],
+  "portfolio/IMG057.webp": [
+   13902068989010642492
+  ],
+  "portfolio/IMG067.webp": [
+   2878899071251359146
+  ],
+  "portfolio/IMG068.webp": [
+   12987391981544200264
+  ],
+  "portfolio/IMG073.webp": [
+   41103766350536961
+  ],
+  "portfolio/IMG075.webp": [
+   9739600764479507854
+  ],
+  "portfolio/IMG076.webp": [
+   983709253654468166
+  ],
+  "portfolio/IMG077.webp": [
+   14625996123125772793
+  ],
+  "portfolio/IMG078.webp": [
+   12297510187678713375
+  ],
+  "portfolio/IMG079.webp": [
+   7167088520199969195
+  ],
+  "portfolio/IMG080.webp": [
+   6147713877855784277
+  ],
+  "portfolio/IMG087.webp": [
+   302975271180319753
+  ],
+  "portfolio/IMG093.webp": [
+   12077700716992132056
+  ],
+  "portfolio/IMG097.webp": [
+   16182704689258735824
+  ],
+  "portfolio/IMG101.webp": [
+   3054195545532665804
+  ],
+  "portfolio/IMG103.webp": [
+   17939658236038742016
+  ],
+  "portfolio/IMG105.webp": [
+   2249345320066542591
+  ],
+  "portfolio/IMG121.webp": [
+   4052879728680444162
+  ],
+  "portfolio/IMG124.webp": [
+   15629330133391252986
+  ],
+  "portfolio/IMG127.webp": [
+   17348130561527439584
+  ],
+  "portfolio/IMG128.webp": [
+   2920624760684500598
+  ],
+  "portfolio/IMG129.webp": [
+   18418815133608787963
+  ],
+  "portfolio/IMG162.webp": [
+   7614086037339955440
+  ],
+  "portfolio/IMG165.webp": [
+   1156018936657545984
+  ],
+  "portfolio/IMG172.webp": [
+   15874365850846837784
+  ],
+  "portfolio/IMG177.webp": [
+   17061542786751363955
+  ],
+  "portfolio/IMG178.webp": [
+   13275438340487951764
+  ],
+  "portfolio/IMG182.webp": [
+   3763105192553129639
+  ],
+  "portfolio/IMG188.webp": [
+   3343737347259024723
+  ],
+  "portfolio/IMG189.webp": [
+   11611178885066403827
+  ],
+  "field/IMG005.webp": [
+   4922005531567755986
+  ],
+  "field/IMG021.webp": [
+   14286347573755228261
+  ],
+  "field/IMG024.webp": [
+   7162525877826879488
+  ],
+  "field/IMG025.webp": [
+   3544672946198353438
+  ],
+  "field/IMG027.webp": [
+   2374660259880531057
+  ],
+  "field/IMG045.webp": [
+   7445526006324571270
+  ],
+  "field/IMG056.webp": [
+   12729031696234395320
+  ],
+  "field/IMG059.webp": [
+   7391857449136723467
+  ],
+  "field/IMG061.webp": [
+   10238427398520549461
+  ],
+  "field/IMG063.webp": [
+   3542425763753488254
+  ],
+  "field/IMG072.webp": [
+   9647081786805415277
+  ],
+  "field/IMG078.webp": [
+   17935570005882094308
+  ],
+  "field/IMG081.webp": [
+   11424680896542192332
+  ],
+  "field/IMG082.webp": [
+   17363831432337213640
+  ],
+  "field/IMG085.webp": [
+   9692920866136262344
+  ],
+  "field/IMG086.webp": [
+   12419929900729531453
+  ],
+  "field/IMG087.webp": [
+   6944665427388231023
+  ],
+  "field/IMG088.webp": [
+   728055386550379798
+  ],
+  "field/IMG089.webp": [
+   509768348005087073
+  ],
+  "field/IMG091.webp": [
+   1069527639942848961
+  ],
+  "field/IMG096.webp": [
+   16102893642286201659
+  ],
+  "field/IMG102.webp": [
+   14397953679864155368
+  ],
+  "field/IMG122.webp": [
+   11944731144932157682
+  ],
+  "field/IMG130.webp": [
+   16602349761154803494
+  ],
+  "field/IMG150.webp": [
+   15254454415811791499
+  ],
+  "field/IMG172.webp": [
+   18131111014450824902
+  ],
+  "field/IMG173.webp": [
+   2170487901920391656
+  ],
+  "field/IMG175.webp": [
+   1095275696704653068
+  ],
+  "field/IMG176.webp": [
+   6390756664312255784
+  ],
+  "field/IMG184.webp": [
+   17425648154727110226
+  ],
+  "field/IMG185.webp": [
+   3253078423122843898
+  ],
+  "field/IMG186.webp": [
+   10866838884547590904
+  ],
+  "field/CMP24A.webp": [
+   7162806255447776553
+  ],
+  "field/CMP25A.webp": [
+   9884191493182641746
+  ],
+  "field/VID003.mp4": [
+   10239781532614210454,
+   11401719032300647318,
+   11401719032300647318,
+   11401719032569082774,
+   11399467232755397526
+  ],
+  "field/VID003-poster.webp": [
+   10239781532345774998
+  ],
+  "field/VID006-input.webp": [
+   1506938591724147261
+  ],
+  "field/VID006.mp4": [
+   3812781601004950077,
+   3506114545562096429,
+   8117802144201839418,
+   17328789286392829242,
+   17328790454695237226
+  ],
+  "field/VID006-poster.webp": [
+   3812781603152433725
+  ],
+  "field/VID011-input.webp": [
+   15019637475938719824
+  ],
+  "field/VID011.mp4": [
+   15019628679845697617,
+   15019628678771923024,
+   15019628679845664848,
+   15019628679711447120,
+   15019628662531577936
+  ],
+  "field/VID011-poster.webp": [
+   15019628679845697617
+  ],
+  "field/VID017-input.webp": [
+   11257904152934580944
+  ],
+  "field/VID017.mp4": [
+   11256778253027449556,
+   11256778253027742669,
+   11256778253027476421,
+   11256778253027740629,
+   11256778253036127189
+  ],
+  "field/VID017-poster.webp": [
+   11256778253027447508
+  ],
+  "field/VID018-input.webp": [
+   8172724205047187981
+  ],
+  "field/VID018.mp4": [
+   7019802700440378141,
+   5444732726316960541,
+   5444732726325349149,
+   12366764846815054613,
+   12515381443512441621
+  ],
+  "field/VID018-poster.webp": [
+   7019802700440378141
+  ],
+  "field/VID020-input.webp": [
+   6433798025131216328
+  ],
+  "field/VID020.mp4": [
+   6434079500107926920,
+   6443086699363716488,
+   6443088898386972040,
+   10688842053927439752,
+   6077155966780594568
+  ],
+  "field/VID020-poster.webp": [
+   6434079500107926920
+  ],
+  "edition4/IMG007.webp": [
+   15956659703912164093
+  ],
+  "edition4/IMG009.webp": [
+   15752089814279682076
+  ],
+  "edition4/IMG016.webp": [
+   14313579346403961900
+  ],
+  "edition4/IMG018.webp": [
+   3345304710267068640
+  ],
+  "edition4/IMG023.webp": [
+   9917043677769999282
+  ],
+  "edition4/IMG026.webp": [
+   3246266355855858511
+  ],
+  "edition4/IMG027.webp": [
+   14723730851482522995
+  ],
+  "edition4/IMG030.webp": [
+   5518201154515655820
+  ],
+  "edition4/IMG037.webp": [
+   7207223174992768332
+  ],
+  "edition4/IMG064.webp": [
+   14668871912919782249
+  ],
+  "edition4/IMG084.webp": [
+   9158694597698951672
+  ],
+  "edition4/IMG094.webp": [
+   18230263113148379878
+  ],
+  "edition4/IMG095.webp": [
+   17428575385264172492
+  ],
+  "edition4/IMG098.webp": [
+   18382882357977678848
+  ],
+  "edition4/IMG107.webp": [
+   6480228831292811745
+  ],
+  "edition4/IMG108.webp": [
+   14757324650905946200
+  ],
+  "edition4/IMG119.webp": [
+   7623404663631373639
+  ],
+  "edition4/IMG126.webp": [
+   11592811846488335484
+  ],
+  "edition4/IMG144.webp": [
+   17424819641330088632
+  ],
+  "edition4/IMG171.webp": [
+   17361641515632883960
+  ],
+  "edition4/IMG174.webp": [
+   18215966878506541537
+  ],
+  "edition4/VID004.mp4": [
+   5352674492543810590,
+   5352533788337249310,
+   7658385869330324574,
+   12288086011389295710,
+   3071495693535161422
+  ],
+  "edition4/VID004-poster.webp": [
+   5352674492543810590
+  ],
+  "edition4/VID013.mp4": [
+   3834024753747901110,
+   3834029160392735414,
+   3834024753756289718,
+   13094129275072322294,
+   13094134225156348630
+  ],
+  "edition4/VID013-poster.webp": [
+   3834024753747901110
+  ],
+  "edition4/VID014.mp4": [
+   11427556978311218918,
+   10851096225470926574,
+   12005073261240962798,
+   10852151756634115822,
+   13155743000393862858
+  ],
+  "edition4/VID014-poster.webp": [
+   11427556978311218918
+  ],
+  "edition4/VID021.mp4": [
+   16348884569970339952,
+   17501806065953697904,
+   17361649188457312368,
+   17723063058553794673,
+   17723063058587349105
+  ],
+  "edition4/VID021-poster.webp": [
+   16348884569970339952
+  ],
+  "edition4/VID022.mp4": [
+   11156161929394998018,
+   11012046809913314051,
+   11012046809376476034,
+   15047285545590049290,
+   15029253486175570570
+  ],
+  "edition4/VID022-poster.webp": [
+   11156161929394998018
+  ],
+  "edition4/VID024.mp4": [
+   8126209088267007156,
+   8423658043575940276,
+   6984748891658032276,
+   7263889194342976684,
+   8423635960227210404
+  ],
+  "edition4/VID024-poster.webp": [
+   8126209088267007156
+  ],
+  "edition4/VID027.mp4": [
+   15059170502286216734,
+   17365013519953432204,
+   17365013519821311500,
+   17364978335646370892,
+   17365541285532666908
+  ],
+  "edition4/VID027-poster.webp": [
+   15059170502286216734
+  ],
+  "edition4/VID032.mp4": [
+   14477635709913057500,
+   14477081495956670612,
+   14766433373430251532,
+   17072275702918678556,
+   17071009666618627228
+  ],
+  "edition4/VID032-poster.webp": [
+   14477635709913057500
+  ],
+  "edition4/CMP16A.webp": [
+   3073349027159784104
+  ],
+  "edition4/CMP18A.webp": [
+   3345313575079043312
+  ],
+  "edition4/CMP23A.webp": [
+   9917111813131051937
+  ],
+  "edition4/CMP26A.webp": [
+   3173928386352847630
+  ],
+  "edition4/CMP27A.webp": [
+   1537195540573541683
+  ]
+ }
+}

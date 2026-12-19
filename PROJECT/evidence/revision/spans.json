@@ -1,0 +1,11 @@
+{
+ "utc": "2026-12-14T06:42:01.254710+00:00",
+ "site": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "files": 5560,
+ "units": 97140,
+ "aliases": 10128,
+ "supplemental": 3023,
+ "python_files": 536,
+ "python_definitions": 3510,
+ "limitations": "Structural units and signal extraction only. Equal span bytes do not equate purpose or applicability across contexts. Some assets have only file-level review."
+}

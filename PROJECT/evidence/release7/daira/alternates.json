@@ -1,0 +1,59 @@
+[
+ {
+  "target": "PA06",
+  "id": [
+   "Satu kesempatan meminta penilaian",
+   "Dua pertanyaan tarif memicu banyak perbedaan pendapat. Keduanya menanyakan biaya yang sama dengan susunan kata berbeda. Satu pertanyaan tentang pengembalian dana juga memecah pendapat. Ahli bisa memeriksa dua contoh. Bagaimana memilihnya?",
+   "Kelompokkan pertanyaan berdasarkan keputusan yang diperlukan. Pilih satu contoh tarif dan satu contoh pengembalian dana yang memicu perbedaan pendapat. Minta ahli menjelaskan batas tiap aturan. Uji contoh baru untuk kedua kelompok agar Anda tahu apakah perbaikan berlaku di luar contoh pilihan."
+  ],
+  "en": [
+   "One chance to ask a reviewer",
+   "Two fee questions draw many conflicting answers. They ask about the same charge in different words. A refund question also divides reviewers. An expert can check two examples. Which should you pick?",
+   "Group the questions by the decision they require. Choose one disputed fee question and the disputed refund question. Ask the expert where each rule applies. Test fresh cases in both groups to find out whether the correction transfers."
+  ],
+  "refs": [
+   "edd3b407534b2c37e8773317179aeaa2e0ff9f6be291546a4a28723d9f38c48b",
+   "113dd0dff643578c05728635a712a7f654591259b89802c8eb532cd18078ff2e",
+   "ebf9cdaa41089047795b87277e1d0314f2c05d0f3541226b3c0ad4bbabc88f25",
+   "179d198f391452d680c80c7ce6c4a66e76958f21fa8d8f50b04e6d0f75667650"
+  ],
+  "key": "fieldwork-A09"
+ },
+ {
+  "target": "PA10",
+  "id": [
+   "Ketika prompt hafal bahan uji",
+   "Model mengusulkan dua prompt untuk meringkas pengumuman sekolah. Penilai otomatis memilih A karena semua nama kegiatan muncul. A menghilangkan tenggat pendaftaran, sedangkan B mencantumkannya. Bagaimana memperbaiki proses pemilihan?",
+   "Tentukan informasi wajib sebelum menilai ulang. Gugurkan ringkasan yang kehilangan tenggat atau mengarang tanggal. Bandingkan kandidat yang tersisa pada pengumuman yang sama. Setelah memilih, uji dengan pengumuman baru, termasuk satu yang tidak menyebut tenggat."
+  ],
+  "en": [
+   "When a prompt fits the test too well",
+   "A model proposes two prompts for summarizing school notices. An automatic scorer chooses A because it mentions every event name. A drops the registration deadline while B includes it. How would you repair the selection process?",
+   "Specify the required facts before rescoring. Reject a summary that omits a stated deadline or invents a date. Compare the remaining candidates on the same notices. After selecting a prompt, test it on new notices, including one with no deadline."
+  ],
+  "refs": [
+   "9d31530faa2f9904f2aa084b80a3d2dcecc1bc2547816a3b35e5263fae41215b",
+   "1fce5a989cafd735669fdbeb0b8bc708da1c8a42adbac02dd192b06f88b3edbb"
+  ],
+  "key": "fieldwork-A10"
+ },
+ {
+  "target": "PA12",
+  "id": [
+   "Saat alat tidak memberi jawaban",
+   "Contoh pemeriksaan paket memakai nomor P17 dan berakhir dengan status diterima. Pengguna menanyakan P71. Alat mengembalikan catatan lengkap untuk P17. Apa yang boleh dilaporkan?",
+   "Status P71 belum diketahui. Cocokkan nomor permintaan dengan nomor pada respons sebelum melanjutkan. Abaikan isi catatan yang salah dan jangan tampilkan data paket lain. Jika diizinkan, ulangi pencarian P71 sekali. Hentikan proses jika nomor tetap tidak cocok."
+  ],
+  "en": [
+   "When the tool has no answer",
+   "A worked delivery check uses parcel P17 and ends with a delivered status. A user asks about P71. The tool returns a complete record for P17. What can you report?",
+   "The status of P71 is unknown. Match the requested identifier against the returned one before continuing. Discard the unrelated record and keep its details private. If permitted, retry the P71 lookup once. Stop if the identifiers still differ."
+  ],
+  "refs": [
+   "8847609ab49ded7aa5d9b2dba6fa826c3608ce76d71fdb0ee254e734ab1012c1",
+   "35e19fff9602db1669dab05bb05110c78d3fd0d393d99c328e7eb141d45fc5fd",
+   "a551b85f713b0efbc10ca80a6114fb7be6bd758d45659ceea0ee15af611b1cfa"
+  ],
+  "key": "fieldwork-A11"
+ }
+]

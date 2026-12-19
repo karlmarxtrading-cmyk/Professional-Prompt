@@ -1,0 +1,105 @@
+{
+ "checks": [
+  {
+   "name": "chromium-id",
+   "data": "mobile dark \u2192 VC01 via studio, LABP03, IMG133 decode, VC09 table and total",
+   "passed": true
+  },
+  {
+   "name": "builder-id",
+   "data": {
+    "text": 9,
+    "image": 11,
+    "video": 8,
+    "audit": 5,
+    "workflow": 8,
+    "coding": 8,
+    "agent": 5
+   },
+   "passed": true
+  },
+  {
+   "name": "kit-id",
+   "data": "corrupt storage, GEX record, audio filter, export, rubric, inert user text",
+   "passed": true
+  },
+  {
+   "name": "fallback-id",
+   "data": "manual copy, focus return, blocked storage, no-JS navigation + reading",
+   "passed": true
+  },
+  {
+   "name": "video-id",
+   "data": {
+    "ended": true,
+    "width": 960,
+    "duration": 8.36,
+    "cues": 3,
+    "frames": 209,
+    "source": "screen-id.mp4"
+   },
+   "passed": true
+  },
+  {
+   "name": "chromium-en",
+   "data": "mobile dark \u2192 VC01 via studio, LABP03, IMG133 decode, VC09 table and total",
+   "passed": true
+  },
+  {
+   "name": "builder-en",
+   "data": {
+    "text": 9,
+    "image": 11,
+    "video": 8,
+    "audit": 5,
+    "workflow": 8,
+    "coding": 8,
+    "agent": 5
+   },
+   "passed": true
+  },
+  {
+   "name": "kit-en",
+   "data": "corrupt storage, GEX record, audio filter, export, rubric, inert user text",
+   "passed": true
+  },
+  {
+   "name": "fallback-en",
+   "data": "manual copy, focus return, blocked storage, no-JS navigation + reading",
+   "passed": true
+  },
+  {
+   "name": "video-en",
+   "data": {
+    "ended": true,
+    "width": 960,
+    "duration": 8.12,
+    "cues": 3,
+    "frames": 203,
+    "source": "screen-en.mp4"
+   },
+   "passed": true
+  },
+  {
+   "name": "firefox-id",
+   "data": "mobile dark \u2192 VC01 via studio, LABP03, IMG133 decode, VC09 table and total",
+   "passed": true
+  },
+  {
+   "name": "firefox-en",
+   "data": "mobile dark \u2192 VC01 via studio, LABP03, IMG133 decode, VC09 table and total",
+   "passed": true
+  },
+  {
+   "name": "webkit-id",
+   "data": "mobile dark \u2192 VC01 via studio, LABP03, IMG133 decode, VC09 table and total",
+   "passed": true
+  },
+  {
+   "name": "webkit-en",
+   "data": "mobile dark \u2192 VC01 via studio, LABP03, IMG133 decode, VC09 table and total",
+   "passed": true
+  }
+ ],
+ "errors": []
+}

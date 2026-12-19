@@ -1,0 +1,34 @@
+{
+ "website_sha256": "e03a2ed871f8066e391b460d20f796fc9b44b2c449017fad9aa696c3d0fe4f63",
+ "started": "2026-12-16T19:19:23.489565+00:00",
+ "ended": "2026-12-16T19:19:51.360877+00:00",
+ "verified": [
+  [
+   320,
+   "dark"
+  ],
+  [
+   1280,
+   "light"
+  ]
+ ],
+ "axe": [
+  {
+   "violations": [],
+   "passes": 27
+  },
+  {
+   "violations": [],
+   "passes": 27
+  }
+ ],
+ "errors": [],
+ "external": [],
+ "desk": {
+  "app.js": "0f980ffdedd281f24b8654cda200b314eeb2c56726965a52ad537085d86654ed",
+  "index.html": "7ba3dab086ba0895cbf477115852784c4afe45cb956033c20ef8de2a87d308e3",
+  "style.css": "e86f905513e53f7ba6286efa6d8c8b4f6c2922e288835715834c737e38b3fcd8"
+ },
+ "server": "f09976e78c926711b42c87fe7d58aca148d9e0b21222df25c08ffe3dbae03256",
+ "scope": "Form, language links, local navigation, required fields, inert import, build mismatch, invalid record, deduplication, 6 private paths, Host, POST. Ephemeral synthetic fixtures only. No human assessment."
+}

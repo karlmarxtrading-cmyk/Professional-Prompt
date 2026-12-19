@@ -1,0 +1,694 @@
+{
+ "checks": [
+  {
+   "gate": "A11Y04",
+   "case": "id-light 200% equivalent reflow, fixed physical canvas",
+   "pass": true,
+   "detail": {
+    "doc": 640,
+    "viewport": 640,
+    "dpr": 2
+   }
+  },
+  {
+   "gate": "A11Y04",
+   "case": "id-light 400% equivalent reflow, fixed physical canvas",
+   "pass": true,
+   "detail": {
+    "doc": 320,
+    "viewport": 320,
+    "dpr": 4
+   }
+  },
+  {
+   "gate": "A11Y06",
+   "case": "idlightlesson:06 print",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y06",
+   "case": "idlightrec:P001 print",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y06",
+   "case": "idlightPA01 print",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y04",
+   "case": "id-dark 200% equivalent reflow, fixed physical canvas",
+   "pass": true,
+   "detail": {
+    "doc": 640,
+    "viewport": 640,
+    "dpr": 2
+   }
+  },
+  {
+   "gate": "A11Y04",
+   "case": "id-dark 400% equivalent reflow, fixed physical canvas",
+   "pass": true,
+   "detail": {
+    "doc": 320,
+    "viewport": 320,
+    "dpr": 4
+   }
+  },
+  {
+   "gate": "A11Y06",
+   "case": "iddarklesson:06 print",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y06",
+   "case": "iddarkrec:P001 print",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y06",
+   "case": "iddarkPA01 print",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y04",
+   "case": "en-light 200% equivalent reflow, fixed physical canvas",
+   "pass": true,
+   "detail": {
+    "doc": 640,
+    "viewport": 640,
+    "dpr": 2
+   }
+  },
+  {
+   "gate": "A11Y04",
+   "case": "en-light 400% equivalent reflow, fixed physical canvas",
+   "pass": true,
+   "detail": {
+    "doc": 320,
+    "viewport": 320,
+    "dpr": 4
+   }
+  },
+  {
+   "gate": "A11Y06",
+   "case": "enlightlesson:06 print",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y06",
+   "case": "enlightrec:P001 print",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y06",
+   "case": "enlightPA01 print",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y04",
+   "case": "en-dark 200% equivalent reflow, fixed physical canvas",
+   "pass": true,
+   "detail": {
+    "doc": 640,
+    "viewport": 640,
+    "dpr": 2
+   }
+  },
+  {
+   "gate": "A11Y04",
+   "case": "en-dark 400% equivalent reflow, fixed physical canvas",
+   "pass": true,
+   "detail": {
+    "doc": 320,
+    "viewport": 320,
+    "dpr": 4
+   }
+  },
+  {
+   "gate": "A11Y06",
+   "case": "endarklesson:06 print",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y06",
+   "case": "endarkrec:P001 print",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "A11Y06",
+   "case": "endarkPA01 print",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "VIS05",
+   "case": "Viewport sweep: 34 archetypes × 8 widths × 2 locales × 2 themes",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "gate": "VIS03",
+   "case": "Dark-theme screenshots recorded on all 34 archetypes in both locales",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "gate": "ENG03",
+   "case": "Browser console / page exception log",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "gate": "ENG04",
+   "case": "No external runtime request on normal flows",
+   "pass": true,
+   "detail": []
+  }
+ ],
+ "browser_versions": {
+  "chromium": "159.0.8154.6"
+ },
+ "normal_console_errors": [],
+ "external_requests": [],
+ "measurements": {
+  "viewport_widths": [
+   320,
+   360,
+   390,
+   430,
+   768,
+   1024,
+   1440,
+   1920
+  ],
+  "archetypes": [
+   "home",
+   "learn",
+   "lesson:06",
+   "lesson:exercises",
+   "library",
+   "rec:P001",
+   "rec:GM124",
+   "practice",
+   "builder",
+   "lab:fuzzy",
+   "lab:capstone",
+   "case",
+   "glossary",
+   "find",
+   "about",
+   "404",
+   "academy",
+   "web",
+   "image",
+   "collection",
+   "methods",
+   "PA01",
+   "PA23",
+   "PA34",
+   "compare",
+   "IMG001",
+   "VC01",
+   "VC08",
+   "VC19",
+   "LABP03",
+   "LABP12",
+   "LABP14",
+   "LABP19",
+   "prolabs"
+  ],
+  "overflow": [],
+  "geometry": {
+   "id-320": {
+    ".brand img": [
+     46,
+     46,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "16px"
+    ],
+    ".header-inner": [
+     320,
+     68,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "16px"
+    ],
+    ".hero-title": [
+     284,
+     66.53125,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(29, 26, 25)",
+     "32px"
+    ],
+    ".site-footer": [
+     320,
+     493.34375,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "15px"
+    ]
+   },
+   "id-390": {
+    ".brand img": [
+     46,
+     46,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "16.062px"
+    ],
+    ".header-inner": [
+     390,
+     68,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "16.062px"
+    ],
+    ".hero-title": [
+     354,
+     77.84375,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(29, 26, 25)",
+     "37.44px"
+    ],
+    ".site-footer": [
+     390,
+     445.34375,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "15px"
+    ]
+   },
+   "id-768": {
+    ".brand img": [
+     52,
+     52,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "16.7424px"
+    ],
+    ".header-inner": [
+     768,
+     76,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "16.7424px"
+    ],
+    ".hero-title": [
+     483.828125,
+     89.84375,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(29, 26, 25)",
+     "43.2px"
+    ],
+    ".site-footer": [
+     768,
+     335.046875,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "15px"
+    ]
+   },
+   "id-1024": {
+    ".brand img": [
+     52,
+     52,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "17px"
+    ],
+    ".header-inner": [
+     1024,
+     76,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "17px"
+    ],
+    ".hero-title": [
+     568.671875,
+     108.59375,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(29, 26, 25)",
+     "52.224px"
+    ],
+    ".site-footer": [
+     1024,
+     287.046875,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "15px"
+    ]
+   },
+   "id-1440": {
+    ".brand img": [
+     52,
+     52,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "17px"
+    ],
+    ".header-inner": [
+     1280,
+     76,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "17px"
+    ],
+    ".hero-title": [
+     708.203125,
+     152.75,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(29, 26, 25)",
+     "73.44px"
+    ],
+    ".site-footer": [
+     1440,
+     239.046875,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "15px"
+    ]
+   },
+   "en-320": {
+    ".brand img": [
+     46,
+     46,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "16px"
+    ],
+    ".header-inner": [
+     320,
+     68,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "16px"
+    ],
+    ".hero-title": [
+     284,
+     66.53125,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(29, 26, 25)",
+     "32px"
+    ],
+    ".site-footer": [
+     320,
+     493.34375,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "15px"
+    ]
+   },
+   "en-390": {
+    ".brand img": [
+     46,
+     46,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "16.062px"
+    ],
+    ".header-inner": [
+     390,
+     68,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "16.062px"
+    ],
+    ".hero-title": [
+     354,
+     77.84375,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(29, 26, 25)",
+     "37.44px"
+    ],
+    ".site-footer": [
+     390,
+     445.34375,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "15px"
+    ]
+   },
+   "en-768": {
+    ".brand img": [
+     52,
+     52,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "16.7424px"
+    ],
+    ".header-inner": [
+     768,
+     76,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "16.7424px"
+    ],
+    ".hero-title": [
+     483.828125,
+     89.84375,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(29, 26, 25)",
+     "43.2px"
+    ],
+    ".site-footer": [
+     768,
+     335.046875,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "15px"
+    ]
+   },
+   "en-1024": {
+    ".brand img": [
+     52,
+     52,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "17px"
+    ],
+    ".header-inner": [
+     1024,
+     76,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "17px"
+    ],
+    ".hero-title": [
+     568.671875,
+     108.59375,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(29, 26, 25)",
+     "52.224px"
+    ],
+    ".site-footer": [
+     1024,
+     287.046875,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "15px"
+    ]
+   },
+   "en-1440": {
+    ".brand img": [
+     52,
+     52,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "17px"
+    ],
+    ".header-inner": [
+     1280,
+     76,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "17px"
+    ],
+    ".hero-title": [
+     708.203125,
+     152.75,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(29, 26, 25)",
+     "73.44px"
+    ],
+    ".site-footer": [
+     1440,
+     239.046875,
+     "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+     "rgb(58, 53, 51)",
+     "15px"
+    ]
+   }
+  },
+  "touch_target_samples": [
+   [
+    "id",
+    "home",
+    [
+     {
+      "width": 36,
+      "height": 44
+     },
+     {
+      "width": 32,
+      "height": 38
+     },
+     {
+      "width": 32,
+      "height": 38
+     },
+     {
+      "width": 72,
+      "height": 44
+     },
+     {
+      "width": 46,
+      "height": 46
+     }
+    ]
+   ],
+   [
+    "id",
+    "library",
+    [
+     {
+      "width": 36,
+      "height": 44
+     },
+     {
+      "width": 32,
+      "height": 38
+     },
+     {
+      "width": 32,
+      "height": 38
+     },
+     {
+      "width": 72,
+      "height": 44
+     },
+     {
+      "width": 46,
+      "height": 46
+     }
+    ]
+   ],
+   [
+    "id",
+    "builder",
+    [
+     {
+      "width": 36,
+      "height": 44
+     },
+     {
+      "width": 32,
+      "height": 38
+     },
+     {
+      "width": 32,
+      "height": 38
+     },
+     {
+      "width": 72,
+      "height": 44
+     },
+     {
+      "width": 46,
+      "height": 46
+     }
+    ]
+   ],
+   [
+    "en",
+    "home",
+    [
+     {
+      "width": 36,
+      "height": 44
+     },
+     {
+      "width": 32,
+      "height": 38
+     },
+     {
+      "width": 32,
+      "height": 38
+     },
+     {
+      "width": 76,
+      "height": 44
+     },
+     {
+      "width": 46,
+      "height": 46
+     }
+    ]
+   ],
+   [
+    "en",
+    "library",
+    [
+     {
+      "width": 36,
+      "height": 44
+     },
+     {
+      "width": 32,
+      "height": 38
+     },
+     {
+      "width": 32,
+      "height": 38
+     },
+     {
+      "width": 76,
+      "height": 44
+     },
+     {
+      "width": 46,
+      "height": 46
+     }
+    ]
+   ],
+   [
+    "en",
+    "builder",
+    [
+     {
+      "width": 36,
+      "height": 44
+     },
+     {
+      "width": 32,
+      "height": 38
+     },
+     {
+      "width": 32,
+      "height": 38
+     },
+     {
+      "width": 76,
+      "height": 44
+     },
+     {
+      "width": 46,
+      "height": 46
+     }
+    ]
+   ]
+  ]
+ }
+}

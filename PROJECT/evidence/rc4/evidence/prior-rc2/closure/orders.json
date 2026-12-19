@@ -1,0 +1,26 @@
+{
+ "website_sha256": "0fb9fd989b4ee3d187fbe753bd6a71506635e3480e34330a3680e2cb7bb787d8",
+ "utc": "2026-12-13T14:24:29.161551+00:00",
+ "previous_open": 282,
+ "current": {
+  "IMG": {
+   "MATCH_LOCAL": 76,
+   "OPEN": 112,
+   "PARTIAL": 12
+  },
+  "VID": {
+   "OPEN": 45,
+   "PARTIAL": 1,
+   "MATCH_LOCAL": 4
+  },
+  "CMP": {
+   "MATCH_LOCAL": 13,
+   "OPEN": 36,
+   "PARTIAL": 1
+  }
+ },
+ "remaining": 207,
+ "distinct_study_originals": 93,
+ "all_orders": 300,
+ "scope": "Matches are local reviews of individual PLAN briefs. Does not imply publication authority, successful reproduction, or completion of a later custom draft. Partial items do not count."
+}

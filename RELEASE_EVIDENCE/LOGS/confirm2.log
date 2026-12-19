@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\confirm.py", line 50, in <module>
+    perf(['MC10','home'],'confirm',9)
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\confirm.py", line 34, in perf
+    assert data['lcp']>0,data
+           ^^^^^^^^^^^^^
+AssertionError: {'lcp': 0, 'cls': 0, 'requests': 16, 'transfer': 0, 'payload': 237697, 'resources': [['/vibe-coding/10/index.html', 0, 58290], ['/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2', 0, 11896], ['/js/theme.js', 0, 904], ['/css/styles.css', 0, 38921], ['/css/education.css', 0, 13387], ['/css/academy.css', 0, 21457], ['/css/demos.css', 0, 1960], ['/css/masterclass.css', 0, 13034], ['/js/app.js', 0, 12326], ['/js/masterclass.js', 0, 11247], ['/js/academy.js', 0, 4930], ['/assets/brand/logo-jago-prompt-96.png', 0, 10987], ['/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2', 0, 11816], ['/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2', 0, 12188], ['/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2', 0, 12244], ['/assets/brand/favicon-32.png', 0, 2110]], 'overflow': False}

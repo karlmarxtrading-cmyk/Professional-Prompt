@@ -1,0 +1,2263 @@
+{
+ "website_sha256": "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b",
+ "time": "2026-12-13T18:57:38.479611+00:00",
+ "states": [
+  {
+   "key": "home",
+   "lang": "id",
+   "count": 46,
+   "reached": 46,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "learn",
+   "lang": "id",
+   "count": 55,
+   "reached": 55,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "library",
+   "lang": "id",
+   "count": 106,
+   "reached": 106,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "practice",
+   "lang": "id",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "case",
+   "lang": "id",
+   "count": 40,
+   "reached": 40,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "glossary",
+   "lang": "id",
+   "count": 118,
+   "reached": 118,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "about",
+   "lang": "id",
+   "count": 26,
+   "reached": 26,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "find",
+   "lang": "id",
+   "count": 99,
+   "reached": 99,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:start",
+   "lang": "id",
+   "count": 40,
+   "reached": 40,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:field-guide",
+   "lang": "id",
+   "count": 37,
+   "reached": 37,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:exercises",
+   "lang": "id",
+   "count": 30,
+   "reached": 30,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:formulas",
+   "lang": "id",
+   "count": 26,
+   "reached": 26,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:terms",
+   "lang": "id",
+   "count": 26,
+   "reached": 26,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:journal",
+   "lang": "id",
+   "count": 31,
+   "reached": 31,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:skills",
+   "lang": "id",
+   "count": 25,
+   "reached": 25,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:references",
+   "lang": "id",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:library-guide",
+   "lang": "id",
+   "count": 355,
+   "reached": 355,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:expert",
+   "lang": "id",
+   "count": 27,
+   "reached": 27,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:fuzzy",
+   "lang": "id",
+   "count": 26,
+   "reached": 26,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:search",
+   "lang": "id",
+   "count": 27,
+   "reached": 27,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:genetic",
+   "lang": "id",
+   "count": 27,
+   "reached": 27,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:rl",
+   "lang": "id",
+   "count": 27,
+   "reached": 27,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:statistics",
+   "lang": "id",
+   "count": 28,
+   "reached": 28,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:classifier",
+   "lang": "id",
+   "count": 26,
+   "reached": 26,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:neuron",
+   "lang": "id",
+   "count": 30,
+   "reached": 30,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:nlp",
+   "lang": "id",
+   "count": 27,
+   "reached": 27,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:attention",
+   "lang": "id",
+   "count": 28,
+   "reached": 28,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:rag",
+   "lang": "id",
+   "count": 26,
+   "reached": 26,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:media",
+   "lang": "id",
+   "count": 28,
+   "reached": 28,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:audit",
+   "lang": "id",
+   "count": 26,
+   "reached": 26,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:capstone",
+   "lang": "id",
+   "count": 39,
+   "reached": 39,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "builder",
+   "lang": "id",
+   "count": 33,
+   "reached": 33,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "studio",
+   "lang": "id",
+   "count": 32,
+   "reached": 32,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "academy",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "prolabs",
+   "lang": "id",
+   "count": 44,
+   "reached": 44,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "collection",
+   "lang": "id",
+   "count": 165,
+   "reached": 165,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "compare",
+   "lang": "id",
+   "count": 39,
+   "reached": 39,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "methods",
+   "lang": "id",
+   "count": 155,
+   "reached": 155,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "web",
+   "lang": "id",
+   "count": 53,
+   "reached": 53,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "image",
+   "lang": "id",
+   "count": 78,
+   "reached": 78,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "video",
+   "lang": "id",
+   "count": 71,
+   "reached": 71,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "write",
+   "lang": "id",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "ads",
+   "lang": "id",
+   "count": 40,
+   "reached": 40,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "edu",
+   "lang": "id",
+   "count": 43,
+   "reached": 43,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "audio",
+   "lang": "id",
+   "count": 36,
+   "reached": 36,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC01",
+   "lang": "id",
+   "count": 48,
+   "reached": 48,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC02",
+   "lang": "id",
+   "count": 49,
+   "reached": 49,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC03",
+   "lang": "id",
+   "count": 48,
+   "reached": 48,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC04",
+   "lang": "id",
+   "count": 50,
+   "reached": 50,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC05",
+   "lang": "id",
+   "count": 52,
+   "reached": 52,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC06",
+   "lang": "id",
+   "count": 50,
+   "reached": 50,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC07",
+   "lang": "id",
+   "count": 60,
+   "reached": 60,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC08",
+   "lang": "id",
+   "count": 50,
+   "reached": 50,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC09",
+   "lang": "id",
+   "count": 46,
+   "reached": 46,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC10",
+   "lang": "id",
+   "count": 48,
+   "reached": 48,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC11",
+   "lang": "id",
+   "count": 41,
+   "reached": 41,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC12",
+   "lang": "id",
+   "count": 43,
+   "reached": 43,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC13",
+   "lang": "id",
+   "count": 40,
+   "reached": 40,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC14",
+   "lang": "id",
+   "count": 40,
+   "reached": 40,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC15",
+   "lang": "id",
+   "count": 40,
+   "reached": 40,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC16",
+   "lang": "id",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC17",
+   "lang": "id",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC18",
+   "lang": "id",
+   "count": 40,
+   "reached": 40,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC19",
+   "lang": "id",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC20",
+   "lang": "id",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA01",
+   "lang": "id",
+   "count": 63,
+   "reached": 63,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA02",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA03",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA04",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA05",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA06",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA07",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA08",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA09",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA10",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA11",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA12",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA13",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA14",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA15",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA16",
+   "lang": "id",
+   "count": 66,
+   "reached": 66,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA17",
+   "lang": "id",
+   "count": 66,
+   "reached": 66,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA18",
+   "lang": "id",
+   "count": 66,
+   "reached": 66,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA19",
+   "lang": "id",
+   "count": 66,
+   "reached": 66,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA20",
+   "lang": "id",
+   "count": 66,
+   "reached": 66,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA21",
+   "lang": "id",
+   "count": 66,
+   "reached": 66,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA22",
+   "lang": "id",
+   "count": 85,
+   "reached": 85,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA23",
+   "lang": "id",
+   "count": 89,
+   "reached": 89,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA24",
+   "lang": "id",
+   "count": 82,
+   "reached": 82,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA25",
+   "lang": "id",
+   "count": 94,
+   "reached": 94,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA26",
+   "lang": "id",
+   "count": 83,
+   "reached": 83,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA27",
+   "lang": "id",
+   "count": 97,
+   "reached": 97,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA28",
+   "lang": "id",
+   "count": 102,
+   "reached": 102,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA29",
+   "lang": "id",
+   "count": 89,
+   "reached": 89,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA30",
+   "lang": "id",
+   "count": 83,
+   "reached": 83,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA31",
+   "lang": "id",
+   "count": 70,
+   "reached": 70,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA32",
+   "lang": "id",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA33",
+   "lang": "id",
+   "count": 69,
+   "reached": 69,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA34",
+   "lang": "id",
+   "count": 72,
+   "reached": 72,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA35",
+   "lang": "id",
+   "count": 70,
+   "reached": 70,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA36",
+   "lang": "id",
+   "count": 70,
+   "reached": 70,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA37",
+   "lang": "id",
+   "count": 78,
+   "reached": 78,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA38",
+   "lang": "id",
+   "count": 69,
+   "reached": 69,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA39",
+   "lang": "id",
+   "count": 65,
+   "reached": 65,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA40",
+   "lang": "id",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP01",
+   "lang": "id",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP02",
+   "lang": "id",
+   "count": 35,
+   "reached": 35,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP03",
+   "lang": "id",
+   "count": 34,
+   "reached": 34,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP04",
+   "lang": "id",
+   "count": 35,
+   "reached": 35,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP05",
+   "lang": "id",
+   "count": 36,
+   "reached": 36,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP06",
+   "lang": "id",
+   "count": 35,
+   "reached": 35,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP07",
+   "lang": "id",
+   "count": 35,
+   "reached": 35,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP08",
+   "lang": "id",
+   "count": 34,
+   "reached": 34,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP09",
+   "lang": "id",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP10",
+   "lang": "id",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP11",
+   "lang": "id",
+   "count": 37,
+   "reached": 37,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP12",
+   "lang": "id",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP13",
+   "lang": "id",
+   "count": 36,
+   "reached": 36,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP14",
+   "lang": "id",
+   "count": 39,
+   "reached": 39,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP15",
+   "lang": "id",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP16",
+   "lang": "id",
+   "count": 39,
+   "reached": 39,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP17",
+   "lang": "id",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP18",
+   "lang": "id",
+   "count": 43,
+   "reached": 43,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP19",
+   "lang": "id",
+   "count": 44,
+   "reached": 44,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP20",
+   "lang": "id",
+   "count": 39,
+   "reached": 39,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "gallery",
+   "lang": "id",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "experiments",
+   "lang": "id",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "cinema",
+   "lang": "id",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "credits",
+   "lang": "id",
+   "count": 39,
+   "reached": 39,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "shotguide",
+   "lang": "id",
+   "count": 63,
+   "reached": 63,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "rec:P098",
+   "lang": "id",
+   "count": 34,
+   "reached": 34,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "rec:B01",
+   "lang": "id",
+   "count": 35,
+   "reached": 35,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "rec:GM099",
+   "lang": "id",
+   "count": 33,
+   "reached": 33,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:01",
+   "lang": "id",
+   "count": 40,
+   "reached": 40,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:23",
+   "lang": "id",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "S002",
+   "lang": "id",
+   "count": 35,
+   "reached": 35,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "V01",
+   "lang": "id",
+   "count": 44,
+   "reached": 44,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "D01",
+   "lang": "id",
+   "count": 41,
+   "reached": 41,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "G84",
+   "lang": "id",
+   "count": 35,
+   "reached": 35,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "IMG002",
+   "lang": "id",
+   "count": 46,
+   "reached": 46,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "404",
+   "lang": "id",
+   "count": 22,
+   "reached": 22,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "home",
+   "lang": "en",
+   "count": 50,
+   "reached": 50,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "learn",
+   "lang": "en",
+   "count": 59,
+   "reached": 59,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "library",
+   "lang": "en",
+   "count": 110,
+   "reached": 110,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "practice",
+   "lang": "en",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "case",
+   "lang": "en",
+   "count": 44,
+   "reached": 44,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "glossary",
+   "lang": "en",
+   "count": 122,
+   "reached": 122,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "about",
+   "lang": "en",
+   "count": 30,
+   "reached": 30,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "find",
+   "lang": "en",
+   "count": 103,
+   "reached": 103,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:start",
+   "lang": "en",
+   "count": 44,
+   "reached": 44,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:field-guide",
+   "lang": "en",
+   "count": 41,
+   "reached": 41,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:exercises",
+   "lang": "en",
+   "count": 34,
+   "reached": 34,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:formulas",
+   "lang": "en",
+   "count": 30,
+   "reached": 30,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:terms",
+   "lang": "en",
+   "count": 30,
+   "reached": 30,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:journal",
+   "lang": "en",
+   "count": 35,
+   "reached": 35,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:skills",
+   "lang": "en",
+   "count": 29,
+   "reached": 29,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:references",
+   "lang": "en",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:library-guide",
+   "lang": "en",
+   "count": 359,
+   "reached": 359,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:expert",
+   "lang": "en",
+   "count": 31,
+   "reached": 31,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:fuzzy",
+   "lang": "en",
+   "count": 30,
+   "reached": 30,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:search",
+   "lang": "en",
+   "count": 31,
+   "reached": 31,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:genetic",
+   "lang": "en",
+   "count": 31,
+   "reached": 31,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:rl",
+   "lang": "en",
+   "count": 31,
+   "reached": 31,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:statistics",
+   "lang": "en",
+   "count": 32,
+   "reached": 32,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:classifier",
+   "lang": "en",
+   "count": 30,
+   "reached": 30,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:neuron",
+   "lang": "en",
+   "count": 34,
+   "reached": 34,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:nlp",
+   "lang": "en",
+   "count": 31,
+   "reached": 31,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:attention",
+   "lang": "en",
+   "count": 32,
+   "reached": 32,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:rag",
+   "lang": "en",
+   "count": 30,
+   "reached": 30,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:media",
+   "lang": "en",
+   "count": 32,
+   "reached": 32,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:audit",
+   "lang": "en",
+   "count": 30,
+   "reached": 30,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lab:capstone",
+   "lang": "en",
+   "count": 43,
+   "reached": 43,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "builder",
+   "lang": "en",
+   "count": 37,
+   "reached": 37,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "studio",
+   "lang": "en",
+   "count": 36,
+   "reached": 36,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "academy",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "prolabs",
+   "lang": "en",
+   "count": 48,
+   "reached": 48,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "collection",
+   "lang": "en",
+   "count": 169,
+   "reached": 169,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "compare",
+   "lang": "en",
+   "count": 43,
+   "reached": 43,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "methods",
+   "lang": "en",
+   "count": 159,
+   "reached": 159,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "web",
+   "lang": "en",
+   "count": 57,
+   "reached": 57,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "image",
+   "lang": "en",
+   "count": 82,
+   "reached": 82,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "video",
+   "lang": "en",
+   "count": 75,
+   "reached": 75,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "write",
+   "lang": "en",
+   "count": 46,
+   "reached": 46,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "ads",
+   "lang": "en",
+   "count": 44,
+   "reached": 44,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "edu",
+   "lang": "en",
+   "count": 47,
+   "reached": 47,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "audio",
+   "lang": "en",
+   "count": 40,
+   "reached": 40,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC01",
+   "lang": "en",
+   "count": 52,
+   "reached": 52,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC02",
+   "lang": "en",
+   "count": 53,
+   "reached": 53,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC03",
+   "lang": "en",
+   "count": 52,
+   "reached": 52,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC04",
+   "lang": "en",
+   "count": 54,
+   "reached": 54,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC05",
+   "lang": "en",
+   "count": 56,
+   "reached": 56,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC06",
+   "lang": "en",
+   "count": 54,
+   "reached": 54,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC07",
+   "lang": "en",
+   "count": 64,
+   "reached": 64,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC08",
+   "lang": "en",
+   "count": 54,
+   "reached": 54,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC09",
+   "lang": "en",
+   "count": 50,
+   "reached": 50,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC10",
+   "lang": "en",
+   "count": 52,
+   "reached": 52,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC11",
+   "lang": "en",
+   "count": 45,
+   "reached": 45,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC12",
+   "lang": "en",
+   "count": 47,
+   "reached": 47,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC13",
+   "lang": "en",
+   "count": 44,
+   "reached": 44,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC14",
+   "lang": "en",
+   "count": 44,
+   "reached": 44,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC15",
+   "lang": "en",
+   "count": 44,
+   "reached": 44,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC16",
+   "lang": "en",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC17",
+   "lang": "en",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC18",
+   "lang": "en",
+   "count": 44,
+   "reached": 44,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC19",
+   "lang": "en",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "VC20",
+   "lang": "en",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA01",
+   "lang": "en",
+   "count": 67,
+   "reached": 67,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA02",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA03",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA04",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA05",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA06",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA07",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA08",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA09",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA10",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA11",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA12",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA13",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA14",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA15",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA16",
+   "lang": "en",
+   "count": 70,
+   "reached": 70,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA17",
+   "lang": "en",
+   "count": 70,
+   "reached": 70,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA18",
+   "lang": "en",
+   "count": 70,
+   "reached": 70,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA19",
+   "lang": "en",
+   "count": 70,
+   "reached": 70,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA20",
+   "lang": "en",
+   "count": 70,
+   "reached": 70,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA21",
+   "lang": "en",
+   "count": 70,
+   "reached": 70,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA22",
+   "lang": "en",
+   "count": 89,
+   "reached": 89,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA23",
+   "lang": "en",
+   "count": 93,
+   "reached": 93,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA24",
+   "lang": "en",
+   "count": 86,
+   "reached": 86,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA25",
+   "lang": "en",
+   "count": 98,
+   "reached": 98,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA26",
+   "lang": "en",
+   "count": 87,
+   "reached": 87,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA27",
+   "lang": "en",
+   "count": 101,
+   "reached": 101,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA28",
+   "lang": "en",
+   "count": 106,
+   "reached": 106,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA29",
+   "lang": "en",
+   "count": 93,
+   "reached": 93,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA30",
+   "lang": "en",
+   "count": 87,
+   "reached": 87,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA31",
+   "lang": "en",
+   "count": 74,
+   "reached": 74,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA32",
+   "lang": "en",
+   "count": 72,
+   "reached": 72,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA33",
+   "lang": "en",
+   "count": 73,
+   "reached": 73,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA34",
+   "lang": "en",
+   "count": 76,
+   "reached": 76,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA35",
+   "lang": "en",
+   "count": 74,
+   "reached": 74,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA36",
+   "lang": "en",
+   "count": 74,
+   "reached": 74,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA37",
+   "lang": "en",
+   "count": 82,
+   "reached": 82,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA38",
+   "lang": "en",
+   "count": 73,
+   "reached": 73,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA39",
+   "lang": "en",
+   "count": 69,
+   "reached": 69,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "PA40",
+   "lang": "en",
+   "count": 68,
+   "reached": 68,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP01",
+   "lang": "en",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP02",
+   "lang": "en",
+   "count": 39,
+   "reached": 39,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP03",
+   "lang": "en",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP04",
+   "lang": "en",
+   "count": 39,
+   "reached": 39,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP05",
+   "lang": "en",
+   "count": 40,
+   "reached": 40,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP06",
+   "lang": "en",
+   "count": 39,
+   "reached": 39,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP07",
+   "lang": "en",
+   "count": 39,
+   "reached": 39,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP08",
+   "lang": "en",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP09",
+   "lang": "en",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP10",
+   "lang": "en",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP11",
+   "lang": "en",
+   "count": 41,
+   "reached": 41,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP12",
+   "lang": "en",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP13",
+   "lang": "en",
+   "count": 40,
+   "reached": 40,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP14",
+   "lang": "en",
+   "count": 43,
+   "reached": 43,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP15",
+   "lang": "en",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP16",
+   "lang": "en",
+   "count": 43,
+   "reached": 43,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP17",
+   "lang": "en",
+   "count": 46,
+   "reached": 46,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP18",
+   "lang": "en",
+   "count": 47,
+   "reached": 47,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP19",
+   "lang": "en",
+   "count": 48,
+   "reached": 48,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "LABP20",
+   "lang": "en",
+   "count": 43,
+   "reached": 43,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "gallery",
+   "lang": "en",
+   "count": 46,
+   "reached": 46,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "experiments",
+   "lang": "en",
+   "count": 46,
+   "reached": 46,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "cinema",
+   "lang": "en",
+   "count": 46,
+   "reached": 46,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "credits",
+   "lang": "en",
+   "count": 43,
+   "reached": 43,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "shotguide",
+   "lang": "en",
+   "count": 67,
+   "reached": 67,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "rec:P098",
+   "lang": "en",
+   "count": 38,
+   "reached": 38,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "rec:B01",
+   "lang": "en",
+   "count": 39,
+   "reached": 39,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "rec:GM099",
+   "lang": "en",
+   "count": 37,
+   "reached": 37,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:01",
+   "lang": "en",
+   "count": 44,
+   "reached": 44,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "lesson:23",
+   "lang": "en",
+   "count": 42,
+   "reached": 42,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "S002",
+   "lang": "en",
+   "count": 39,
+   "reached": 39,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "V01",
+   "lang": "en",
+   "count": 48,
+   "reached": 48,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "D01",
+   "lang": "en",
+   "count": 45,
+   "reached": 45,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "G84",
+   "lang": "en",
+   "count": 39,
+   "reached": 39,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "IMG002",
+   "lang": "en",
+   "count": 50,
+   "reached": 50,
+   "unseen": [],
+   "unconfirmed": []
+  },
+  {
+   "key": "404",
+   "lang": "en",
+   "count": 26,
+   "reached": 26,
+   "unseen": [],
+   "unconfirmed": []
+  }
+ ],
+ "errors": []
+}

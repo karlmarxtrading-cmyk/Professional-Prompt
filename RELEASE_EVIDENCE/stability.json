@@ -1,0 +1,1536 @@
+{
+ "version": "150.0.7871.129",
+ "runs": [
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 0,
+   "at": "2026-12-17T02:42:36+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 768,
+   "lcps": [
+    [
+     768,
+     "P",
+     57798,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    768,
+    768
+   ],
+   "dom": 697.8999996185303,
+   "transfer": 183907
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 0,
+   "at": "2026-12-17T02:42:37+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 400,
+   "lcps": [
+    [
+     400,
+     "P",
+     57798,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    400,
+    400
+   ],
+   "dom": 370.3999996185303,
+   "transfer": 184249
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 1,
+   "at": "2026-12-17T02:42:38+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 180,
+   "lcps": [
+    [
+     180,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    180,
+    180
+   ],
+   "dom": 50.60000038146973,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 1,
+   "at": "2026-12-17T02:42:39+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 220,
+   "lcps": [
+    [
+     220,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    220,
+    220
+   ],
+   "dom": 46.80000114440918,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 2,
+   "at": "2026-12-17T02:42:39+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 192,
+   "lcps": [
+    [
+     192,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    192,
+    192
+   ],
+   "dom": 49.69999885559082,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 2,
+   "at": "2026-12-17T02:42:40+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 220,
+   "lcps": [
+    [
+     220,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    220,
+    220
+   ],
+   "dom": 47.60000038146973,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 3,
+   "at": "2026-12-17T02:42:41+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 76,
+   "lcps": [
+    [
+     76,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    76,
+    76
+   ],
+   "dom": 68.30000114440918,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 3,
+   "at": "2026-12-17T02:42:42+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 204,
+   "lcps": [
+    [
+     204,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    204,
+    204
+   ],
+   "dom": 45.69999885559082,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 4,
+   "at": "2026-12-17T02:42:43+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 620,
+   "lcps": [
+    [
+     620,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    620,
+    620
+   ],
+   "dom": 45.89999961853027,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 4,
+   "at": "2026-12-17T02:42:44+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 200,
+   "lcps": [
+    [
+     200,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    200,
+    200
+   ],
+   "dom": 45,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 5,
+   "at": "2026-12-17T02:42:44+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 488,
+   "lcps": [
+    [
+     488,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    488,
+    488
+   ],
+   "dom": 47.79999923706055,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 5,
+   "at": "2026-12-17T02:42:45+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 260,
+   "lcps": [
+    [
+     260,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    260,
+    260
+   ],
+   "dom": 55,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 6,
+   "at": "2026-12-17T02:42:46+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 204,
+   "lcps": [
+    [
+     204,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    204,
+    204
+   ],
+   "dom": 46,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 6,
+   "at": "2026-12-17T02:42:47+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 200,
+   "lcps": [
+    [
+     200,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    200,
+    200
+   ],
+   "dom": 46.10000038146973,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 7,
+   "at": "2026-12-17T02:42:48+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 252,
+   "lcps": [
+    [
+     252,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    252,
+    252
+   ],
+   "dom": 57.80000114440918,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 7,
+   "at": "2026-12-17T02:42:49+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 220,
+   "lcps": [
+    [
+     220,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    220,
+    220
+   ],
+   "dom": 49.80000114440918,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 8,
+   "at": "2026-12-17T02:42:49+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 216,
+   "lcps": [
+    [
+     216,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    216,
+    216
+   ],
+   "dom": 47.89999961853027,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 8,
+   "at": "2026-12-17T02:42:50+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 380,
+   "lcps": [
+    [
+     380,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    380,
+    380
+   ],
+   "dom": 46.30000114440918,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 9,
+   "at": "2026-12-17T02:42:51+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 172,
+   "lcps": [
+    [
+     172,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    172,
+    172
+   ],
+   "dom": 47.5,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 9,
+   "at": "2026-12-17T02:42:52+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 76,
+   "lcps": [
+    [
+     76,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    76,
+    76
+   ],
+   "dom": 67.70000076293945,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 10,
+   "at": "2026-12-17T02:42:53+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 220,
+   "lcps": [
+    [
+     220,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    220,
+    220
+   ],
+   "dom": 46.70000076293945,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 10,
+   "at": "2026-12-17T02:42:54+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 220,
+   "lcps": [
+    [
+     220,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    220,
+    220
+   ],
+   "dom": 46.900001525878906,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 11,
+   "at": "2026-12-17T02:42:55+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 436,
+   "lcps": [
+    [
+     436,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    436,
+    436
+   ],
+   "dom": 43.10000038146973,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 11,
+   "at": "2026-12-17T02:42:55+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 468,
+   "lcps": [
+    [
+     468,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    468,
+    468
+   ],
+   "dom": 48.70000076293945,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 12,
+   "at": "2026-12-17T02:42:56+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 208,
+   "lcps": [
+    [
+     208,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    208,
+    208
+   ],
+   "dom": 46.70000076293945,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 12,
+   "at": "2026-12-17T02:42:57+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 380,
+   "lcps": [
+    [
+     380,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    380,
+    380
+   ],
+   "dom": 46.79999923706055,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 13,
+   "at": "2026-12-17T02:42:58+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 216,
+   "lcps": [
+    [
+     216,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    216,
+    216
+   ],
+   "dom": 47.39999961853027,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 13,
+   "at": "2026-12-17T02:42:59+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 256,
+   "lcps": [
+    [
+     256,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    256,
+    256
+   ],
+   "dom": 45.5,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 14,
+   "at": "2026-12-17T02:42:59+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 76,
+   "lcps": [
+    [
+     76,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    76,
+    76
+   ],
+   "dom": 70.69999885559082,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 14,
+   "at": "2026-12-17T02:43:00+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 256,
+   "lcps": [
+    [
+     256,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    256,
+    256
+   ],
+   "dom": 42.39999961853027,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 15,
+   "at": "2026-12-17T02:43:01+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 500,
+   "lcps": [
+    [
+     500,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    500,
+    500
+   ],
+   "dom": 39.19999885559082,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 15,
+   "at": "2026-12-17T02:43:02+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 212,
+   "lcps": [
+    [
+     212,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    212,
+    212
+   ],
+   "dom": 48,
+   "transfer": 0
+  },
+  {
+   "phase": "BASELINE",
+   "page": "MC10",
+   "run": 16,
+   "at": "2026-12-17T02:43:03+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 468,
+   "lcps": [
+    [
+     468,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    468,
+    468
+   ],
+   "dom": 44.30000114440918,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "MC10",
+   "run": 16,
+   "at": "2026-12-17T02:43:03+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 192,
+   "lcps": [
+    [
+     192,
+     "P",
+     69849,
+     "Daftar ini mempertahanka"
+    ]
+   ],
+   "paint": [
+    192,
+    192
+   ],
+   "dom": 47.60000038146973,
+   "transfer": 0
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 0,
+   "at": "2026-12-17T02:43:06+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 980,
+   "lcps": [
+    [
+     980,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    980,
+    980
+   ],
+   "dom": 373.5,
+   "transfer": 227608,
+   "switch": 96
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 0,
+   "at": "2026-12-17T02:43:07+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 388,
+   "lcps": [
+    [
+     388,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    388,
+    388
+   ],
+   "dom": 352.8999996185303,
+   "transfer": 227266,
+   "switch": 124
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 1,
+   "at": "2026-12-17T02:43:08+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 148,
+   "lcps": [
+    [
+     148,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    148,
+    148
+   ],
+   "dom": 40,
+   "transfer": 0,
+   "switch": 120
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 1,
+   "at": "2026-12-17T02:43:09+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 208,
+   "lcps": [
+    [
+     208,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    208,
+    208
+   ],
+   "dom": 73.79999923706055,
+   "transfer": 0,
+   "switch": 94
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 2,
+   "at": "2026-12-17T02:43:10+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 100,
+   "lcps": [
+    [
+     100,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    100,
+    100
+   ],
+   "dom": 28.600000381469727,
+   "transfer": 0,
+   "switch": 400
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 2,
+   "at": "2026-12-17T02:43:11+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 96,
+   "lcps": [
+    [
+     96,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    96,
+    96
+   ],
+   "dom": 27.799999237060547,
+   "transfer": 0,
+   "switch": 78
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 3,
+   "at": "2026-12-17T02:43:12+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 96,
+   "lcps": [
+    [
+     96,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    96,
+    96
+   ],
+   "dom": 29.100000381469727,
+   "transfer": 0,
+   "switch": 378
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 3,
+   "at": "2026-12-17T02:43:13+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 96,
+   "lcps": [
+    [
+     96,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    96,
+    96
+   ],
+   "dom": 28.600000381469727,
+   "transfer": 0,
+   "switch": 86
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 4,
+   "at": "2026-12-17T02:43:14+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 92,
+   "lcps": [
+    [
+     92,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    92,
+    92
+   ],
+   "dom": 34.39999961853027,
+   "transfer": 0,
+   "switch": 356
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 4,
+   "at": "2026-12-17T02:43:15+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 92,
+   "lcps": [
+    [
+     92,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    92,
+    92
+   ],
+   "dom": 30.700000762939453,
+   "transfer": 0,
+   "switch": 95
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 5,
+   "at": "2026-12-17T02:43:16+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 108,
+   "lcps": [
+    [
+     108,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    108,
+    108
+   ],
+   "dom": 33,
+   "transfer": 0,
+   "switch": 89
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 5,
+   "at": "2026-12-17T02:43:17+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 92,
+   "lcps": [
+    [
+     92,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    92,
+    92
+   ],
+   "dom": 30.5,
+   "transfer": 0,
+   "switch": 90
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 6,
+   "at": "2026-12-17T02:43:18+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 88,
+   "lcps": [
+    [
+     88,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    88,
+    88
+   ],
+   "dom": 28.200000762939453,
+   "transfer": 0,
+   "switch": 91
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 6,
+   "at": "2026-12-17T02:43:19+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 96,
+   "lcps": [
+    [
+     96,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    96,
+    96
+   ],
+   "dom": 31.299999237060547,
+   "transfer": 0,
+   "switch": 108
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 7,
+   "at": "2026-12-17T02:43:21+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 80,
+   "lcps": [
+    [
+     80,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    80,
+    80
+   ],
+   "dom": 27,
+   "transfer": 0,
+   "switch": 470
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 7,
+   "at": "2026-12-17T02:43:22+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 100,
+   "lcps": [
+    [
+     100,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    100,
+    100
+   ],
+   "dom": 29,
+   "transfer": 0,
+   "switch": 124
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 8,
+   "at": "2026-12-17T02:43:22+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 108,
+   "lcps": [
+    [
+     108,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    108,
+    108
+   ],
+   "dom": 30.399999618530273,
+   "transfer": 0,
+   "switch": 90
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 8,
+   "at": "2026-12-17T02:43:23+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 96,
+   "lcps": [
+    [
+     96,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    96,
+    96
+   ],
+   "dom": 30.799999237060547,
+   "transfer": 0,
+   "switch": 90
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 9,
+   "at": "2026-12-17T02:43:24+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 132,
+   "lcps": [
+    [
+     132,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    132,
+    132
+   ],
+   "dom": 63.79999923706055,
+   "transfer": 0,
+   "switch": 98
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 9,
+   "at": "2026-12-17T02:43:25+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 316,
+   "lcps": [
+    [
+     316,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    316,
+    316
+   ],
+   "dom": 275.29999923706055,
+   "transfer": 0,
+   "switch": 93
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 10,
+   "at": "2026-12-17T02:43:26+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 88,
+   "lcps": [
+    [
+     88,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    88,
+    88
+   ],
+   "dom": 30.600000381469727,
+   "transfer": 0,
+   "switch": 87
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 10,
+   "at": "2026-12-17T02:43:27+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 96,
+   "lcps": [
+    [
+     96,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    96,
+    96
+   ],
+   "dom": 30.5,
+   "transfer": 0,
+   "switch": 89
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 11,
+   "at": "2026-12-17T02:43:28+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 104,
+   "lcps": [
+    [
+     104,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    104,
+    104
+   ],
+   "dom": 31.400001525878906,
+   "transfer": 0,
+   "switch": 148
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 11,
+   "at": "2026-12-17T02:43:29+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 88,
+   "lcps": [
+    [
+     88,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    88,
+    88
+   ],
+   "dom": 33.60000038146973,
+   "transfer": 0,
+   "switch": 90
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 12,
+   "at": "2026-12-17T02:43:31+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 84,
+   "lcps": [
+    [
+     84,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    84,
+    84
+   ],
+   "dom": 30.100000381469727,
+   "transfer": 0,
+   "switch": 457
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 12,
+   "at": "2026-12-17T02:43:31+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 92,
+   "lcps": [
+    [
+     92,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    92,
+    92
+   ],
+   "dom": 26.200000762939453,
+   "transfer": 0,
+   "switch": 92
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 13,
+   "at": "2026-12-17T02:43:32+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 88,
+   "lcps": [
+    [
+     88,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    88,
+    88
+   ],
+   "dom": 28.5,
+   "transfer": 0,
+   "switch": 93
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 13,
+   "at": "2026-12-17T02:43:33+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 104,
+   "lcps": [
+    [
+     104,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    104,
+    104
+   ],
+   "dom": 28,
+   "transfer": 0,
+   "switch": 93
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 14,
+   "at": "2026-12-17T02:43:34+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 180,
+   "lcps": [
+    [
+     180,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    180,
+    180
+   ],
+   "dom": 114.30000114440918,
+   "transfer": 0,
+   "switch": 91
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 14,
+   "at": "2026-12-17T02:43:35+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 352,
+   "lcps": [
+    [
+     352,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    352,
+    352
+   ],
+   "dom": 283.3000011444092,
+   "transfer": 0,
+   "switch": 95
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 15,
+   "at": "2026-12-17T02:43:36+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 84,
+   "lcps": [
+    [
+     84,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    84,
+    84
+   ],
+   "dom": 26.599998474121094,
+   "transfer": 0,
+   "switch": 129
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 15,
+   "at": "2026-12-17T02:43:37+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 76,
+   "lcps": [
+    [
+     76,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    76,
+    76
+   ],
+   "dom": 27,
+   "transfer": 0,
+   "switch": 102
+  },
+  {
+   "phase": "CANDIDATE",
+   "page": "home",
+   "run": 16,
+   "at": "2026-12-17T02:43:38+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 124,
+   "lcps": [
+    [
+     124,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    124,
+    124
+   ],
+   "dom": 28,
+   "transfer": 0,
+   "switch": 100
+  },
+  {
+   "phase": "BASELINE",
+   "page": "home",
+   "run": 16,
+   "at": "2026-12-17T02:43:39+07:00",
+   "viewport": "390x844 id touch",
+   "lcp": 320,
+   "lcps": [
+    [
+     320,
+     "H1",
+     20554,
+     "Apa yang ingin Anda cipt"
+    ]
+   ],
+   "paint": [
+    320,
+    320
+   ],
+   "dom": 227.70000076293945,
+   "transfer": 0,
+   "switch": 101
+  }
+ ],
+ "errors": []
+}

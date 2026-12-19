@@ -1,0 +1,177 @@
+[ADEGAN]|Adegan|Scene
+[AI/ML/LLM]|Istilah AI, ML atau LLM|AI, ML or LLM term
+[ALUR]|Alur kerja|Workflow
+[APLIKASI]|Aplikasi|Application
+[ASET]|Aset|Asset
+[ASSET, OWNER, BATAS PENGUJIAN]|Aset, pemilik dan batas pengujian|Asset, owner and test scope
+[ATURAN KELAS]|Aturan kelas|Class rules
+[AUDIENS]|Audiens|Audience
+[AUDIO]|Rekaman suara|Audio recording
+[A]|Masukan A|Input A
+[BAB]|Bab|Chapter
+[BENCHMARK]|Tolok ukur|Benchmark
+[BERKAS]|Berkas|File
+[BIAYA/PENDAPATAN]|Biaya dan pendapatan|Costs and revenue
+[BIDANG]|Bidang|Field
+[BRIEF]|Arahan kerja|Brief
+[BUKU.html]|Buku HTML|HTML book
+[BUKU.md]|Buku Markdown|Markdown book
+[BUKU_MURID.md]|Buku murid dalam Markdown|Student book in Markdown
+[B]|Masukan B|Input B
+[CATATAN KELAS]|Catatan kelas|Class notes
+[CERITA]|Cerita|Story
+[CSV/XLSX]|Data CSV atau XLSX|CSV or XLSX data
+[CSV]|Data CSV|CSV data
+[C]|Masukan C|Input C
+[DAFTAR DOMAIN INTERNAL]|Daftar domain internal|Internal domain list
+[DAFTAR ELEMEN]|Daftar elemen|Element list
+[DAFTAR KEBUTUHAN]|Daftar kebutuhan|Requirements
+[DAFTAR PERUBAHAN]|Daftar perubahan|Change list
+[DAFTAR REFERENSI]|Daftar rujukan|List of references
+[DAFTAR REPO/URL/FOLDER REFERENSI]|Repositori, URL atau folder rujukan|Reference repositories, URLs or folders
+[DAFTAR TERBATAS]|Daftar yang diizinkan|Permitted entries
+[DAFTAR TOPIK]|Daftar topik|Topics
+[DAFTAR]|Daftar|List
+[DAFTAR_REFERENSI]|Daftar referensi|Reference list
+[DATA/DOKUMEN]|Data atau dokumen|Data or document
+[DATA]|Data masukan|Input data
+[DESKRIPSI + BUKTI]|Deskripsi dan bukti|Description and evidence
+[DESKRIPSI PRODUK]|Deskripsi produk|Product description
+[DESKRIPSI]|Deskripsi|Description
+[DETAIL]|Rincian|Details
+[DOKUMEN.md]|Dokumen Markdown|Markdown document
+[DOKUMEN]|Dokumen|Document
+[DURASI]|Durasi|Duration
+[D]|Masukan D|Input D
+[FILE KANON]|Berkas acuan|Authoritative file
+[FILE.html]|Berkas HTML|HTML file
+[FILE.md]|Berkas Markdown|Markdown file
+[FILE.xlsx]|Berkas Excel|Excel workbook
+[FILE]|Berkas|File
+[FILE_A.md]|Berkas Markdown A|Markdown file A
+[FILE_B.md]|Berkas Markdown B|Markdown file B
+[FITUR AI]|Fitur AI|AI feature
+[FITUR]|Fitur|Feature
+[FUNGSI]|Fungsi|Function
+[GEJALA]|Gejala yang diamati|Observed symptoms
+[GITHUB/CLOUD BROWSER]|GitHub atau peramban awan|GitHub or cloud browser
+[HALAMAN/APLIKASI]|Halaman atau aplikasi|Page or application
+[HALAMAN]|Halaman|Page
+[HASIL DISKUSI]|Hasil diskusi|Discussion outcomes
+[HASIL.html]|Hasil HTML|HTML output
+[HASIL.pdf]|Hasil PDF|PDF output
+[HTML/MP4/PDF/ZIP]|Format hasil|Output format
+[HTML/PDF]|HTML atau PDF|HTML or PDF
+[HTML/URL]|HTML atau URL|HTML or URL
+[HTML]|Dokumen HTML|HTML document
+[IDE]|Ide awal|Initial idea
+[INSIDEN]|Insiden|Incident
+[ISI/FILE]|Isi atau berkas|Content or file
+[ISU]|Pokok persoalan|Issue
+[JAWABAN BESERTA SUMBER]|Jawaban dan sumber|Answer with sources
+[JAWABAN]|Jawaban|Answer
+[JENIS FILE]|Jenis berkas|File type
+[JENIS USAHA]|Jenis usaha|Business type
+[JENIS]|Jenis|Type
+[JSON/CSV]|Data JSON atau CSV|JSON or CSV data
+[JUDUL MODUL]|Judul modul|Module title
+[JUDUL]|Judul|Title
+[JUMLAH]|Jumlah|Quantity
+[KALIMAT]|Kalimat|Sentence
+[KANDIDAT.html]|Calon dokumen HTML|Candidate HTML file
+[KANON.md]|Dokumen acuan Markdown|Authoritative Markdown document
+[KARYA]|Karya|Work
+[KASUS]|Kasus|Case
+[KELAS]|Kelas|Class
+[KOMPONEN]|Komponen|Component
+[KONSEP AI]|Konsep AI|AI concept
+[KONSEP]|Konsep|Concept
+[LAB AI]|Laboratorium AI|AI lab
+[LAPORAN HOLD]|Laporan penundaan|HOLD report
+[LAPORAN]|Laporan|Report
+[LAYANAN]|Layanan|Service
+[LEVEL]|Tingkat|Level
+[LINK]|Tautan|Link
+[LOG]|Catatan sistem|System log
+[LOKASI]|Lokasi|Location
+[MAPEL]|Mata pelajaran|School subject
+[MASALAH]|Masalah|Problem
+[MATERI, KELAS]|Materi dan kelas|Topic and grade
+[MATERI]|Materi belajar|Learning material
+[MODEL]|Model yang digunakan|Model used
+[NAMA MODEL]|Nama model|Model name
+[NAMA SAAS]|Nama layanan SaaS|SaaS name
+[NAMA.zip]|Nama arsip ZIP|ZIP archive name
+[NAMA]|Nama|Name
+[NASKAH]|Naskah|Script
+[NOMOR]|Nomor|Number
+[ORDER]|Pesanan|Order
+[OUTLINE]|Kerangka|Outline
+[PACKAGE FILE]|Berkas paket|Package file
+[PAPERFORMA]|Nama aplikasi pengolah dokumen|Document application name
+[PDF]|Dokumen PDF|PDF document
+[PERMINTAAN]|Permintaan|Request
+[PERTANYAAN]|Pertanyaan|Question
+[PERUBAHAN]|Perubahan|Change
+[PESAN]|Pesan|Message
+[PLATFORM]|Platform yang dipakai|Platform used
+[PRODUK BARU]|Produk baru|New product
+[PRODUK]|Produk|Product
+[PROMPT]|Teks prompt|Prompt text
+[PROSES]|Proses|Process
+[PROYEK]|Proyek|Project
+[REFERENSI.zip]|Arsip referensi|Reference archive
+[REPO/ZIP]|Repositori atau ZIP|Repository or ZIP
+[REPO]|Repositori|Repository
+[RESPONS]|Respons|Response
+[REVISI.md]|Revisi Markdown|Markdown revision
+[RINGKASAN TOKOH]|Ringkasan tokoh|Character summary
+[RUMUS]|Rumus|Formula
+[SAAS]|Layanan SaaS|SaaS service
+[SCOPE]|Ruang lingkup|Scope
+[SINOPSIS]|Sinopsis|Synopsis
+[SITUS A]|Situs A|Site A
+[SITUS B]|Situs B|Site B
+[SOAL OLIMPIADE]|Soal olimpiade|Olympiad problem
+[SOAL]|Soal|Problem statement
+[SOLUSI]|Solusi|Solution
+[SOURCE UTAMA]|Sumber utama|Primary source
+[SOURCE.md]|Sumber Markdown|Markdown source
+[SOURCE.zip]|Arsip sumber|Source archive
+[STACK]|Teknologi yang dipakai|Technology stack
+[STORYBOARD]|Papan cerita|Storyboard
+[SUBJEK]|Subjek|Subject
+[SUMBER RESMI]|Sumber resmi|Official source
+[SUMBER.md]|Naskah sumber Markdown|Markdown source text
+[TAHUN]|Tahun|Year
+[TARGET]|Sasaran|Target
+[TASK]|Tugas kerja|Task
+[TEKS INDONESIA]|Teks bahasa Indonesia|Indonesian text
+[TEKS PANJANG]|Teks panjang|Long text
+[TEKS]|Teks|Text
+[TEOREMA]|Teorema|Theorem
+[TOPIK MATEMATIKA]|Topik matematika|Mathematics topic
+[TOPIK]|Topik|Topic
+[TUGAS]|Tugas|Assignment
+[TUJUAN]|Tujuan|Goal
+[URL STAGING]|URL lingkungan uji|Staging URL
+[URL/HTML]|URL atau HTML|URL or HTML
+[URL/ZIP]|URL atau ZIP|URL or ZIP
+[URL]|Alamat URL|Web address
+[USIA]|Usia|Age
+[VERSI]|Versi|Version
+[VERSI_ASLI]|Versi asli|Original version
+[VERSI_BARU]|Versi baru|New version
+[VERSI_KANON]|Versi acuan|Authoritative version
+[VIDEO]|Berkas video|Video file
+[VIEWS, KLIK, CHAT, ORDER, BIAYA]|Tayangan, klik, percakapan, pesanan dan biaya|Views, clicks, chats, orders and cost
+[WAKTU TERSEDIA]|Waktu tersedia|Available time
+[WEBSITE]|Situs web|Website
+[WEBSITE_TARGET]|Situs sasaran|Target website
+[ZIP/REPO]|ZIP atau repositori|ZIP or repository
+[ZIP]|Arsip ZIP|ZIP archive
+{character_desc}|Deskripsi tokoh|Character description
+{duration}|Durasi adegan|Scene duration
+{scene_count}|Jumlah adegan|Number of scenes
+{theme_context}|Konteks tema|Theme context
+{theme_prompt}|Arahan tema|Theme prompt

@@ -1,0 +1,31 @@
+{
+ "website_sha256": "fa30417d4153f482fa63db3e1ee80915efd4e21e0cf0d205a607b5526009ac78",
+ "results": [
+  {
+   "doc": "en",
+   "source": "id",
+   "editor": "en",
+   "preview": "en",
+   "invalidRef": null
+  },
+  {
+   "focus": "<a class=\"\" href=\"../../index.html\">Home</a>",
+   "navOpen": "true",
+   "covered": true
+  },
+  "1 results · Page 1 / 1",
+  {
+   "doc": "id",
+   "source": "en",
+   "editor": "id",
+   "preview": "id",
+   "invalidRef": null
+  },
+  {
+   "focus": "<a class=\"\" href=\"../../index.html\">Beranda</a>",
+   "navOpen": "true",
+   "covered": true
+  },
+  "1 hasil · Halaman 1 / 1"
+ ]
+}

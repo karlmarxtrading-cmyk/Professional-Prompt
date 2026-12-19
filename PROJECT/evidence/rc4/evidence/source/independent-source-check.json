@@ -1,0 +1,38 @@
+{
+  "utc": "2026-12-13T01:18:13.308420+00:00",
+  "checks": [
+    {
+      "gate": "SRC02",
+      "case": "All 286 practical originals compared directly with pre.textContent in the owner HTML",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "gate": "SRC07",
+      "case": "All actual GenMedia members agree with the full survey hash and byte count",
+      "pass": true,
+      "detail": {
+        "members": 1410,
+        "mismatches": []
+      }
+    },
+    {
+      "gate": "SRC06",
+      "case": "All 127 baseline extracts and alias paths; new 25 direct source-line matches",
+      "pass": true,
+      "detail": {
+        "new": 25,
+        "baseline": 127,
+        "line_mismatch": [],
+        "alias_mismatch": [],
+        "digest_mismatch": []
+      }
+    },
+    {
+      "gate": "MED01",
+      "case": "Every documentary output and input reference matches an original archive member or notebook output",
+      "pass": true,
+      "detail": []
+    }
+  ]
+}

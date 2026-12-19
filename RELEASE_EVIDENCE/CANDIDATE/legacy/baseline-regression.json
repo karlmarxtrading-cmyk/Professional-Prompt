@@ -1,0 +1,96 @@
+{
+ "routes": 1040,
+ "pairs": 520,
+ "brand": [
+  {
+   "path": "src/static/assets/brand/favicon-180.png",
+   "sha256": "c09f2e805d61851886909274f9eb85a2ae15776e8e110293b996fdb09c615165"
+  },
+  {
+   "path": "src/static/assets/brand/favicon-32.png",
+   "sha256": "a7c20f506f15541403dd3d10e71f5a643a73301a96c482af61fcc5d78df20b78"
+  },
+  {
+   "path": "src/static/assets/brand/logo-jago-prompt-256.png",
+   "sha256": "5e23069a404ee6ff60eed39e9cf0cd7ad42fb605cebd8cc0a4475d30bf17508e"
+  },
+  {
+   "path": "src/static/assets/brand/logo-jago-prompt-96.png",
+   "sha256": "da20b3b2bee973fb29166fca94f5b3d4aa2e20f93d07cbb9da21103c5a85ba0a"
+  },
+  {
+   "path": "src/static/assets/fonts/OFL-LICENSE.txt",
+   "sha256": "e07fd1167c2aaaa6fb965dd66e1e73b13c9c95b76b2d648b6e938780f30b37af"
+  },
+  {
+   "path": "src/static/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+   "sha256": "221a4135d06a4b33abbd535e9a0da4e565d19545ddd9267c4e678a916d54d9b6"
+  },
+  {
+   "path": "src/static/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2",
+   "sha256": "bad081c8dbc15aed6c5e4cde5461914f7b3bdc295b7a7aed177e4beddb79bffa"
+  },
+  {
+   "path": "src/static/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+   "sha256": "8872bb5c9111df9bd3162c2394aee6354d782b13408a4dd5bbf65c48207206e6"
+  },
+  {
+   "path": "src/static/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+   "sha256": "2050755bf475817c96ac7d914c7f07cc3c2d11ff4b3fb4747b8d41de584aad17"
+  },
+  {
+   "path": "src/static/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+   "sha256": "5f301a8ef9c266c8b596e6793d3cc826daeff9849c5af035f5386439137955ad"
+  },
+  {
+   "path": "src/static/css/styles.css",
+   "sha256": "6b9d0c1b057b83f122a8c5e1e384b7c6c3b5d296afa705a2a229c8442e71dd08"
+  }
+ ],
+ "canonical_data": {
+  "src/data/blocks.json": "fccfa9a6d328d63ff3c0ed6ee0aac7ebd66f63c043d27487ca261d91a639324e",
+  "src/data/creative_direction.json": "e35cb74a51064eaf6ca8b3cf1e6111e20e814cb8c9a6696b1b55b5fd20d3c521",
+  "src/data/glossary.json": "7aa6ecc547d2c80c134034bb4b276c23b065e97acabbdb868efddce0c202ab7c",
+  "src/data/jago-reading.json": "10e65057162d1e2eeefbbd234bca1e8b74bd40828f4b16be5708c1810f75d877",
+  "src/data/kinds.json": "e59710115cfb7ca075a119bbce5203974ec2b2dace9a6d29fa9132f81a156e9c",
+  "src/data/lessons.json": "da4fa4985581f1a10ff8ed01c823f94ad71f93c12e285c2cfb77f4d6f8eb8f25",
+  "src/data/prompt_record.schema.json": "dcfcd1e4c34df7e14c2452d64bab274f571975429fa6f8b79652aadd22e62056",
+  "src/data/records.json": "675252662020d843f4fdd5e33669ff035ec1d2f3e6dcbbb4eaef802eaace8db2"
+ },
+ "text_hashes": 444,
+ "chapters": 25,
+ "glossary": 97,
+ "legacy_labs": 14,
+ "builder_modes": [
+  "text",
+  "image",
+  "video",
+  "audit",
+  "workflow",
+  "coding",
+  "agent"
+ ],
+ "checked_public_texts": 2609,
+ "private_matches": [],
+ "secret_pattern_matches": [],
+ "extra_srcset_targets": 252,
+ "node_syntax": [
+  "js/academy.js",
+  "js/app.js",
+  "js/clinic.js",
+  "js/decisions.js",
+  "js/demos.js",
+  "js/field.js",
+  "js/lab-core.js",
+  "js/labs.js",
+  "js/masterclass.js",
+  "js/portfolio.js",
+  "js/professional.js",
+  "js/search.js",
+  "js/systems.js",
+  "js/theme.js"
+ ],
+ "range": "206 both screen captures",
+ "additional_prompt_schema": 40,
+ "priority_locators": 32
+}

@@ -1,0 +1,25 @@
+{
+ "historical": {
+  "PASS": 85,
+  "BLOCKED": 12,
+  "FAIL": 3
+ },
+ "project": {
+  "PASS": 85,
+  "BLOCKED": 12,
+  "SUPERSEDED BY PRODUCT OWNER DECISION": 3
+ },
+ "quality": {
+  "PASS": 7,
+  "BLOCKED": 1
+ },
+ "audit": {
+  "BLOCKED": 13,
+  "PASS": 29,
+  "N/A": 7,
+  "DEFERRED": 1
+ },
+ "utc": "2026-12-13T21:28:37.565584+00:00",
+ "website_sha256": "92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0",
+ "decision": "HOLD"
+}

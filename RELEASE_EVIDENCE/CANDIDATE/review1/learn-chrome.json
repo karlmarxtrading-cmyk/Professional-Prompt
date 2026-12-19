@@ -1,0 +1,118 @@
+{
+ "browser": "150.0.7871.129",
+ "events": [
+  {
+   "at": "2026-12-17T02:09:20+07:00",
+   "lang": "id",
+   "step": "home → map → 75/50 → switch/reload",
+   "path": "vibe-coding/systems/index.html?case=right",
+   "width": 390
+  },
+  {
+   "at": "2026-12-17T02:09:22+07:00",
+   "lang": "id",
+   "step": "orientation → prerequisite → example → answer → feedback persists → progress → next/back/forward",
+   "path": "vibe-coding/systems/systems/index.html",
+   "width": 390
+  },
+  {
+   "at": "2026-12-17T02:09:24+07:00",
+   "lang": "id",
+   "step": "resume, empty result recovery, V01, A25",
+   "path": "vibe-coding/systems/m23/index.html",
+   "width": 390
+  },
+  {
+   "at": "2026-12-17T02:09:27+07:00",
+   "lang": "id",
+   "step": "A25 ranks first alongside PA25 → deep link → switch/reload → terms & references",
+   "path": "vibe-coding/systems/sources/index.html",
+   "width": 390
+  },
+  {
+   "at": "2026-12-17T02:09:28+07:00",
+   "lang": "id",
+   "step": "G33 → legacy gate, exact Python copy to fake sink",
+   "path": "vibe-coding/systems/examples/index.html#s2179",
+   "width": 390
+  },
+  {
+   "at": "2026-12-17T02:09:29+07:00",
+   "lang": "id",
+   "step": "blocked index → title fallback → full-text retry",
+   "path": "vibe-coding/systems/index.html?q=OEE",
+   "width": 390
+  },
+  {
+   "at": "2026-12-17T02:09:30+07:00",
+   "lang": "id",
+   "step": "storage denied, disclosure deep-link and memory progress",
+   "path": "vibe-coding/systems/index.html",
+   "width": 390
+  },
+  {
+   "at": "2026-12-17T02:09:31+07:00",
+   "lang": "id",
+   "step": "JS disabled static quiz, map, feedback",
+   "path": "vibe-coding/systems/index.html",
+   "width": 390
+  },
+  {
+   "at": "2026-12-17T02:09:34+07:00",
+   "lang": "en",
+   "step": "home → map → 75/50 → switch/reload",
+   "path": "en/vibe-coding/systems/index.html?case=right",
+   "width": 1440
+  },
+  {
+   "at": "2026-12-17T02:09:36+07:00",
+   "lang": "en",
+   "step": "orientation → prerequisite → example → answer → feedback persists → progress → next/back/forward",
+   "path": "en/vibe-coding/systems/systems/index.html",
+   "width": 1440
+  },
+  {
+   "at": "2026-12-17T02:09:37+07:00",
+   "lang": "en",
+   "step": "resume, empty result recovery, V01, A25",
+   "path": "en/vibe-coding/systems/m23/index.html",
+   "width": 1440
+  },
+  {
+   "at": "2026-12-17T02:09:41+07:00",
+   "lang": "en",
+   "step": "A25 ranks first alongside PA25 → deep link → switch/reload → terms & references",
+   "path": "en/vibe-coding/systems/sources/index.html",
+   "width": 1440
+  },
+  {
+   "at": "2026-12-17T02:09:42+07:00",
+   "lang": "en",
+   "step": "G33 → legacy gate, exact Python copy to fake sink",
+   "path": "en/vibe-coding/systems/examples/index.html#s2179",
+   "width": 1440
+  },
+  {
+   "at": "2026-12-17T02:09:43+07:00",
+   "lang": "en",
+   "step": "blocked index → title fallback → full-text retry",
+   "path": "en/vibe-coding/systems/index.html?q=OEE",
+   "width": 1440
+  },
+  {
+   "at": "2026-12-17T02:09:44+07:00",
+   "lang": "en",
+   "step": "storage denied, disclosure deep-link and memory progress",
+   "path": "en/vibe-coding/systems/index.html",
+   "width": 1440
+  },
+  {
+   "at": "2026-12-17T02:09:45+07:00",
+   "lang": "en",
+   "step": "JS disabled static quiz, map, feedback",
+   "path": "en/vibe-coding/systems/index.html",
+   "width": 1440
+  }
+ ],
+ "errors": []
+}

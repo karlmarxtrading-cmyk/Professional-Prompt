@@ -1,0 +1,44 @@
+[
+ {
+  "key": "fieldwork-A17",
+  "source": "DAIR",
+  "target": "PA15",
+  "credit": "DAIR.AI · techniques/fewshot",
+  "refs": [
+   "73aa7651d4357b0206e439b00e363468925f0962295038a5a3fa535cc0f735e7",
+   "ef4fb8dc29563615811d829182a48d87fb4f8a0cfaadfbb25c00c6e1a12562fd",
+   "27df164940180b598971f4c06bbffd2db670a686095d05e17597a6762f1f32c9"
+  ],
+  "id": [
+   "Jawabannya sudah tertulis",
+   "Dalam uji klasifikasi, baris terakhir berbunyi “Kotak penyok — RUSAK”. Model membalas RUSAK. Setelah diterjemahkan, model membalas DAMAGED. Dapatkah kita menilai kemampuan model dari dua hasil ini?",
+   "Pisahkan label jawaban dari teks uji dan simpan di kunci penilaian. Tentukan apakah kode RUSAK harus tetap sama dalam kedua bahasa. Uji ulang pada pesan baru tanpa label. Nilai ketepatan kelas dan kecocokan kode secara terpisah."
+  ],
+  "en": [
+   "The answer is already there",
+   "The final line of a classification test reads “Dented box — RUSAK”. The model replies RUSAK. After translation it replies DAMAGED. Can these outputs establish how well the model classifies complaints?",
+   "Remove the answer label from the input and keep it in a separate answer key. Decide whether both languages require the literal code RUSAK. Retest with fresh unlabeled messages. Score class meaning and exact code compliance separately."
+  ]
+ },
+ {
+  "key": "fieldwork-A18",
+  "source": "DAIR",
+  "target": "PA20",
+  "credit": "DAIR.AI · techniques/pal",
+  "refs": [
+   "0b7139f27e0def817cfd94f49fae09add3e5c48dfd068cfc0aa19c1ee0cf797c",
+   "cc6757e22ccba40831351c6b20f8213751a73440e87e921eca590e144466272b",
+   "f883663fe9d97df6b683ce49a9f02e74b3b7decf82a8754b5b171847f49b900c"
+  ],
+  "id": [
+   "Tanggal mana yang dicetak?",
+   "Paket tiba sehari setelah dikirim pada 31 Desember 2025. Program menghitung tanggal tiba dengan benar, tetapi tanda terima menampilkan 31/12/2025. Bagian mana yang perlu diperiksa?",
+   "Periksa variabel yang dibaca saat mencetak tanda terima. Pastikan program memformat tanggal tiba dan menggunakan teks hasil pemformatan. Untuk format hari/bulan/tahun, uji 01/01/2026. Tambahkan kasus pengiriman 12 Januari agar urutan hari dan bulan dapat dibedakan dari hasilnya."
+  ],
+  "en": [
+   "Which date gets printed?",
+   "A parcel arrives the day after it ships on 31 December 2025. The program computes the arrival date correctly, but the receipt displays 31/12/2025. What should you check?",
+   "Check which variable the receipt reads. Format the arrival date and use the returned text. Expect 01/01/2026 for day/month/year. Add a parcel shipped on 12 January so the output can also reveal a day and month reversal."
+  ]
+ }
+]

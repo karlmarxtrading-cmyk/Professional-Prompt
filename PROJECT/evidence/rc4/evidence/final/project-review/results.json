@@ -1,0 +1,407 @@
+{
+ "website_sha256": "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b",
+ "checks": [
+  {
+   "key": "VC01",
+   "lang": "id",
+   "condition": "Repeated Escape on collapsed menu",
+   "state": "Ruang Seduh\nMenu kelas\nLihat silabus",
+   "status": "",
+   "image": "VC01-id.jpg",
+   "sha": "9505219cd9a88b598d35f32e9a3d7fe1298eba42f3bed8cce79c2ca213ac7cc6",
+   "passed": true
+  },
+  {
+   "key": "VC02",
+   "lang": "id",
+   "condition": "Incorrect answer on first attempt",
+   "state": "Skor 0 / 4\n\nAda bukti?\nURL + §???\nUlangi",
+   "status": "Skor 0 / 4",
+   "image": "VC02-id.jpg",
+   "sha": "368f7e828b1c06f9721f83215880c53c16ced2293e5711cd521c8ea4dd0cdb16",
+   "passed": true
+  },
+  {
+   "key": "VC03",
+   "lang": "id",
+   "condition": "Corrupt saved record",
+   "state": "2 / 3\n\nPRD\nBalikLanjut",
+   "status": "2 / 3",
+   "image": "VC03-id.jpg",
+   "sha": "44fe7fc54c1a83f196fcdfcba8fa3eef6e547f06af2799555fc4d7802a6e86f7",
+   "passed": true
+  },
+  {
+   "key": "VC04",
+   "lang": "id",
+   "condition": "Whitespace-only task with a date",
+   "state": "Periksa masukan.\n\nTarget belajar\nTenggat\nSimpan tugas",
+   "status": "Periksa masukan.",
+   "image": "VC04-id.jpg",
+   "sha": "ee29f473586be73a525081f64eda4991750dc7dda4a50d77c97dd84813b6ccdc",
+   "passed": true
+  },
+  {
+   "key": "VC05",
+   "lang": "id",
+   "condition": "Unrecognised portfolio fragment",
+   "state": "Bidang\nSemua\nDesain\nWeb\nSoraArusLoka",
+   "status": "",
+   "image": "VC05-id.jpg",
+   "sha": "659ac0dcaac3b49f20c79c6b4400b8373f3d7d81ef4afaaf55c1f80c3c9947c4",
+   "passed": true
+  },
+  {
+   "key": "VC06",
+   "lang": "id",
+   "condition": "Whitespace query with empty matches",
+   "state": "4 / 4\n\nCari produk\nJenis\nSemua\nPeralatan\nMinuman\nHarga\n↑\n↓\nTeh\nRp 35.000\nCangkir\nRp 50.000\nKopi\nRp 80.000\nTeko\nRp 250.000",
+   "status": "4 / 4",
+   "image": "VC06-id.jpg",
+   "sha": "d3a2aea63bb07b85a74040b2d29db398ec2d5f15f67fa027775472e153d44b56",
+   "passed": true
+  },
+  {
+   "key": "VC07",
+   "lang": "id",
+   "condition": "Increment beyond 99 items",
+   "state": "Total Rp 24800000\n\n+ Teko\n+ Cangkir\n+ Kopi\n+ Teh\n\nSimulasi tanpa pembayaran\n\nTeko × 99\nRp 24750.000\n− Teko\nHapus Teko\nCangkir × 1\nRp 50.000\n− Cangkir\nHapus Cangkir",
+   "status": "Total Rp 24800000",
+   "image": "VC07-id.jpg",
+   "sha": "6a7be5c8c122e9e2ef5d5914ebaad6e9ee80719775623211105858779f4d96ed",
+   "passed": true
+  },
+  {
+   "key": "VC08",
+   "lang": "id",
+   "condition": "Three decimal places",
+   "state": "Periksa masukan.\n\nBatas\nBiaya tetap\nBiaya tambahan",
+   "status": "Periksa masukan.",
+   "image": "VC08-id.jpg",
+   "sha": "568291cfca63b19076a15595f51e1426e564217b14ba7c2098fe33ce4b286983",
+   "passed": true
+  },
+  {
+   "key": "VC09",
+   "lang": "id",
+   "condition": "Reset week filter after changing selection",
+   "state": "Unit terjual 90\n\nPekan\nSemua\n01\n02\nPekan · Item\tUnit\tDari 40\n01 · Teko\t18\t\n01 · Cangkir\t32\t\n02 · Teko\t26\t\n02 · Cangkir\t14\t",
+   "status": "Unit terjual 90",
+   "image": "VC09-id.jpg",
+   "sha": "00713c5befda8ba6e95a061d5f374c1bdfd7ed7997958b7ba39960f6fef67662",
+   "passed": true
+  },
+  {
+   "key": "VC10",
+   "lang": "id",
+   "condition": "Literal untrusted markup",
+   "state": "Markdown\n\n<svg onload=alert(1)></svg>\n\nUnduh",
+   "status": "",
+   "image": "VC10-id.jpg",
+   "sha": "54f7fe587ae69dabfc5903e8fa8845c3615b3c6b93fc8f616f097a13c041675d",
+   "passed": true
+  },
+  {
+   "key": "VC11",
+   "lang": "id",
+   "condition": "Same subject and constraint after trimming",
+   "state": "Isi dua bidang berbeda.\n\nSubjek\nPertahankan\nBingkai\n1:1\n3:2\n9:16\nSalinUnduh",
+   "status": "Isi dua bidang berbeda.",
+   "image": "VC11-id.jpg",
+   "sha": "d42846f24e345d76e8f06ba1e0f42a81c71650f0c91ae615b756b436d32fc0ee",
+   "passed": true
+  },
+  {
+   "key": "VC12",
+   "lang": "id",
+   "condition": "Shot exceeds 60 seconds",
+   "state": "Periksa masukan.\n\nNama bidikan\nDetik\nTambah\n1 · Pembuka\n2 s\n× Pembuka\n2 · Detail\n4 s\n↑ Detail\n× Detail\nUnduh",
+   "status": "Periksa masukan.",
+   "image": "VC12-id.jpg",
+   "sha": "4855c0e22cebd8f83ca91eb9f41eaf0446faff235d8b8a88dccd3b5484f42d3b",
+   "passed": true
+  },
+  {
+   "key": "VC13",
+   "lang": "id",
+   "condition": "Duplicate field title after trimming",
+   "state": "Periksa masukan.\n\nLabel bidang\nWajib\nTambah\nNama *\nPeriksa",
+   "status": "Periksa masukan.",
+   "image": "VC13-id.jpg",
+   "sha": "e23ef2620239a4415e4fe3b3f3bb876d45e90a426a435a6c4759a3261ef69e02",
+   "passed": true
+  },
+  {
+   "key": "VC14",
+   "lang": "id",
+   "condition": "Repeated attempt on a reserved slot",
+   "state": "Waktu terisi 11:00\n\nSimulasi · tanpa reservasi nyata\n09:0010:0011:00Atur ulang",
+   "status": "Waktu terisi 11:00",
+   "image": "VC14-id.jpg",
+   "sha": "a836623cddea2a9281389dfb18399832bf42bedadf2e10f2ff04c32bb570931b",
+   "passed": true
+  },
+  {
+   "key": "VC15",
+   "lang": "id",
+   "condition": "Move before the first column",
+   "state": "Selesai · 0/3\n\nPRD\nAntrean\n← PRD\n→ PRD\nUI\nProses\n← UI\n→ UI\nQA\nAntrean\n← QA\n→ QA\nUrungkan",
+   "status": "Selesai · 0/3",
+   "image": "VC15-id.jpg",
+   "sha": "77b4c4a23972f57321002f28ba6f57bc3ee6a36a188bf8267e12bc9b3d6381fe",
+   "passed": true
+  },
+  {
+   "key": "VC16",
+   "lang": "id",
+   "condition": "Conflicting term and filter",
+   "state": "Tidak ditemukan\n\nCari\nKategori\nSemua\nAI\nWeb",
+   "status": "Tidak ditemukan",
+   "image": "VC16-id.jpg",
+   "sha": "c07680355d4fba4949ff510800cd49ac3fc10ed575022bb8747795850b4426f3",
+   "passed": true
+  },
+  {
+   "key": "VC17",
+   "lang": "id",
+   "condition": "Fractional page",
+   "state": "Periksa masukan.\n\nHalaman terakhir dari 80\nAtur ulang",
+   "status": "Periksa masukan.",
+   "image": "VC17-id.jpg",
+   "sha": "603c9b0b09e072c9620d0f72377add6f9a6c82fb7474d8d339f127c47e04832a",
+   "passed": true
+  },
+  {
+   "key": "VC18",
+   "lang": "id",
+   "condition": "Missing owner",
+   "state": "Periksa masukan.\n\nPenerima\nKeputusan rapat\nPenanggung jawab\nUnduh",
+   "status": "Periksa masukan.",
+   "image": "VC18-id.jpg",
+   "sha": "e0d87395bf4aa9319a996d1313440df28552bd56b18e425f0140dbe7797bd66d",
+   "passed": true
+  },
+  {
+   "key": "VC19",
+   "lang": "id",
+   "condition": "Reopen and dismiss modal twice",
+   "state": "Gerak terbatas\n\nDialogUbah kontras",
+   "status": "Gerak terbatas",
+   "image": "VC19-id.jpg",
+   "sha": "96a358739d9a9b67db298f8e2d8a344d3fd68083217e7e5491ca1a3e7dda5577",
+   "passed": true
+  },
+  {
+   "key": "VC20",
+   "lang": "id",
+   "condition": "Two records with one ID",
+   "state": "HOLD · Periksa masukan.\n\nTempel larik hasil uji. Setiap entri harus memiliki id unik dan status PASS, FAIL, BLOCKED atau NOT_RUN. Keputusan hanya untuk data ini.\n\nJSON\nPeriksa",
+   "status": "HOLD · Periksa masukan.",
+   "image": "VC20-id.jpg",
+   "sha": "5b884787a409ee8062c9a60b09588d14a2db8c370b6c8f732664d2cb9a3ff541",
+   "passed": true
+  },
+  {
+   "key": "VC01",
+   "lang": "en",
+   "condition": "Repeated Escape on collapsed menu",
+   "state": "Brewing Room\nClass menu\nSee syllabus",
+   "status": "",
+   "image": "VC01-en.jpg",
+   "sha": "437dd8d3a2e68f615d90e2145532c82dae1d33cc8fcb85056a95a0c83c6ad719",
+   "passed": true
+  },
+  {
+   "key": "VC02",
+   "lang": "en",
+   "condition": "Incorrect answer on first attempt",
+   "state": "Score 0 / 4\n\nMissing data?\n0Unknown\nRestart",
+   "status": "Score 0 / 4",
+   "image": "VC02-en.jpg",
+   "sha": "1877fe35655661ef319f735b44bc5f960f0ed71357796913370b399bd1b1c6b3",
+   "passed": true
+  },
+  {
+   "key": "VC03",
+   "lang": "en",
+   "condition": "Corrupt saved record",
+   "state": "2 / 3\n\nPRD\nFlipNext",
+   "status": "2 / 3",
+   "image": "VC03-en.jpg",
+   "sha": "9269d08c2afdaa5f50607f4bab79715181196db0f0d559917340407f4e9e45e2",
+   "passed": true
+  },
+  {
+   "key": "VC04",
+   "lang": "en",
+   "condition": "Whitespace-only task with a date",
+   "state": "Check your input.\n\nStudy goal\nDue\nSave task",
+   "status": "Check your input.",
+   "image": "VC04-en.jpg",
+   "sha": "a7153b136e195ae91a6b3ff9ab59ee6d1f5fcaa8d1e65691fe99e16e77078b9c",
+   "passed": true
+  },
+  {
+   "key": "VC05",
+   "lang": "en",
+   "condition": "Unrecognised portfolio fragment",
+   "state": "Discipline\nAll\nDesign\nWeb\nSoraArusLoka",
+   "status": "",
+   "image": "VC05-en.jpg",
+   "sha": "cbdb3cf22be83756da9a221e5b1eb4eda4f6a7d7719e7c1be36963093b64d9d2",
+   "passed": true
+  },
+  {
+   "key": "VC06",
+   "lang": "en",
+   "condition": "Whitespace query with empty matches",
+   "state": "4 / 4\n\nFind a product\nType\nAll\nEquipment\nDrinks\nPrice\n↑\n↓\nTea\nRp 35.000\nCup\nRp 50.000\nCoffee\nRp 80.000\nKettle\nRp 250.000",
+   "status": "4 / 4",
+   "image": "VC06-en.jpg",
+   "sha": "12e70ecc407656066642d9190df21375417c946f12fa7be2b15acab940c322b2",
+   "passed": true
+  },
+  {
+   "key": "VC07",
+   "lang": "en",
+   "condition": "Increment beyond 99 items",
+   "state": "Total Rp 24800000\n\n+ Kettle\n+ Cup\n+ Coffee\n+ Tea\n\nSimulation without payment\n\nKettle × 99\nRp 24750.000\n− Kettle\nRemove Kettle\nCup × 1\nRp 50.000\n− Cup\nRemove Cup",
+   "status": "Total Rp 24800000",
+   "image": "VC07-en.jpg",
+   "sha": "817f542ddd757b9490ff510b8092ac2e9644eea7c838c3a87e0f62f46a705bad",
+   "passed": true
+  },
+  {
+   "key": "VC08",
+   "lang": "en",
+   "condition": "Three decimal places",
+   "state": "Check your input.\n\nLimit\nFixed cost\nExtra cost",
+   "status": "Check your input.",
+   "image": "VC08-en.jpg",
+   "sha": "ae99064ffafecae3bf2bc65d29485f43287bc36b52a525318c7781c129992bbe",
+   "passed": true
+  },
+  {
+   "key": "VC09",
+   "lang": "en",
+   "condition": "Reset week filter after changing selection",
+   "state": "Units sold 90\n\nWeek\nAll\n01\n02\nWeek · Item\tUnits\tOut of 40\n01 · Kettle\t18\t\n01 · Cup\t32\t\n02 · Kettle\t26\t\n02 · Cup\t14\t",
+   "status": "Units sold 90",
+   "image": "VC09-en.jpg",
+   "sha": "9b2113bb3791c3a0e75ae3b47151ec3b6183fcd0676011f5b5d974ebc5ca2e45",
+   "passed": true
+  },
+  {
+   "key": "VC10",
+   "lang": "en",
+   "condition": "Literal untrusted markup",
+   "state": "Markdown\n\n<svg onload=alert(1)></svg>\n\nDownload",
+   "status": "",
+   "image": "VC10-en.jpg",
+   "sha": "3eeba66a5512da565db27df2bcb6d49314d81843511f5753e9682c30317d0857",
+   "passed": true
+  },
+  {
+   "key": "VC11",
+   "lang": "en",
+   "condition": "Same subject and constraint after trimming",
+   "state": "Use two distinct fields.\n\nSubject\nPreserve\nFraming\n1:1\n3:2\n9:16\nCopyDownload",
+   "status": "Use two distinct fields.",
+   "image": "VC11-en.jpg",
+   "sha": "018471333ce40c46d5eba2540118ecfc59ab9502563cecc541d16bbaad2df239",
+   "passed": true
+  },
+  {
+   "key": "VC12",
+   "lang": "en",
+   "condition": "Shot exceeds 60 seconds",
+   "state": "Check your input.\n\nShot name\nSeconds\nAdd\n1 · Opening\n2 s\n× Opening\n2 · Detail\n4 s\n↑ Detail\n× Detail\nDownload",
+   "status": "Check your input.",
+   "image": "VC12-en.jpg",
+   "sha": "acd00b3d7860ea3976c88713d13b404decce190f993fbf1b6066f05cf76163fa",
+   "passed": true
+  },
+  {
+   "key": "VC13",
+   "lang": "en",
+   "condition": "Duplicate field title after trimming",
+   "state": "Check your input.\n\nField label\nRequired\nAdd\nNama *\nValidate",
+   "status": "Check your input.",
+   "image": "VC13-en.jpg",
+   "sha": "d1356898a5d510d54b9147b8f793b3427c4709caeea0747600e658c465fd8c9b",
+   "passed": true
+  },
+  {
+   "key": "VC14",
+   "lang": "en",
+   "condition": "Repeated attempt on a reserved slot",
+   "state": "Slot taken 11:00\n\nSimulation · no real reservations\n09:0010:0011:00Reset",
+   "status": "Slot taken 11:00",
+   "image": "VC14-en.jpg",
+   "sha": "95b70bbf502e638dd7d2e7984e61b6634fa763761ba50fca71c85294280327cb",
+   "passed": true
+  },
+  {
+   "key": "VC15",
+   "lang": "en",
+   "condition": "Move before the first column",
+   "state": "Done · 0/3\n\nPRD\nQueue\n← PRD\n→ PRD\nUI\nDoing\n← UI\n→ UI\nQA\nQueue\n← QA\n→ QA\nUndo",
+   "status": "Done · 0/3",
+   "image": "VC15-en.jpg",
+   "sha": "c0a06fdcb7d716b9efe4d6459881b1049fc133110502dd6c801548cd94985c46",
+   "passed": true
+  },
+  {
+   "key": "VC16",
+   "lang": "en",
+   "condition": "Conflicting term and filter",
+   "state": "No results\n\nSearch\nCategory\nAll\nAI\nWeb",
+   "status": "No results",
+   "image": "VC16-en.jpg",
+   "sha": "077fa3ee1ba2f09b2a32f6d419ddf18726a1d0bf4a0f55aec8489b6f870826c1",
+   "passed": true
+  },
+  {
+   "key": "VC17",
+   "lang": "en",
+   "condition": "Fractional page",
+   "state": "Check your input.\n\nLast page out of 80\nReset",
+   "status": "Check your input.",
+   "image": "VC17-en.jpg",
+   "sha": "976b3a3135b0614d976f597f0fac7cfcd1a782cf18d57a8a17467a154bcc773e",
+   "passed": true
+  },
+  {
+   "key": "VC18",
+   "lang": "en",
+   "condition": "Missing owner",
+   "state": "Check your input.\n\nRecipient\nMeeting decision\nOwner\nDownload",
+   "status": "Check your input.",
+   "image": "VC18-en.jpg",
+   "sha": "c32d0165b1fc5c30ac554d25cb5541bf14fb28ddb2c4d00cf93fa458e6ed5fee",
+   "passed": true
+  },
+  {
+   "key": "VC19",
+   "lang": "en",
+   "condition": "Reopen and dismiss modal twice",
+   "state": "Reduced motion\n\nDialogToggle contrast",
+   "status": "Reduced motion",
+   "image": "VC19-en.jpg",
+   "sha": "ad663709ae6afc17439d6f533b1413b68a87d86bb7f302fc1337020cc5095f62",
+   "passed": true
+  },
+  {
+   "key": "VC20",
+   "lang": "en",
+   "condition": "Two records with one ID",
+   "state": "HOLD · Check your input.\n\nPaste a test array. Each row needs a unique id and status PASS, FAIL, BLOCKED or NOT_RUN. Decision covers only these data.\n\nJSON\nCheck",
+   "status": "HOLD · Check your input.",
+   "image": "VC20-en.jpg",
+   "sha": "d58403266b32847b5e56c46c8c30fc2d4717483e61d0446e82a5ff2cc1ae3c10",
+   "passed": true
+  }
+ ],
+ "errors": [],
+ "utc": "2026-12-13T19:07:46.032667+00:00"
+}

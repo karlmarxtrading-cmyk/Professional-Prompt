@@ -1,0 +1,59 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "reviewer": "Codex AI, internal editorial and source review",
+ "started": "2026-12-14T06:47:10.387994+00:00",
+ "completed": "2026-12-14T06:48:08.799848+00:00",
+ "source_archives": 6,
+ "raw_members": 5560,
+ "by_corpus": {
+  "SKILL": 469,
+  "NANO": 267,
+  "GEN": 1410,
+  "ANTH": 51,
+  "DAIR": 1559,
+  "JAGO": 1804
+ },
+ "dispositions": {
+  "technical": 745,
+  "existing": 3254,
+  "duplicate": 532,
+  "irrelevant": 66,
+  "restricted": 884,
+  "integrated": 79
+ },
+ "member_queue_in": 1152,
+ "member_queue_out": 0,
+ "member_reviews": {
+  "GEN": 640,
+  "DAIR": 512
+ },
+ "structural_spans": 97140,
+ "spans_with_local_positions": 5281,
+ "canonical_links": 10128,
+ "english_pages": 134,
+ "localized_pages": 1099,
+ "localized_units": 11757,
+ "normalized_occurrences": 14457,
+ "locale_queue_in": 3926,
+ "locale_queue_out": 0,
+ "new_locale_decisions": {
+  "existing": 2685,
+  "integrated": 82,
+  "duplicate": 18,
+  "irrelevant": 389,
+  "technical": 523,
+  "restricted": 229
+ },
+ "gen_decisions": {
+  "existing": 349,
+  "technical": 199,
+  "restricted": 45,
+  "irrelevant": 15,
+  "integrated": 32
+ },
+ "gen_spans": 1351,
+ "exercises": 47,
+ "citations": 118,
+ "unmatched_targets": [],
+ "limits": "Internal editorial scope. Source spans index structure, not 97,140 independent pedagogical claims. The normalized DAIR inventory and its exact positions are distinct from the span ledger. Related concepts map to skills, not permission to redistribute text or media. No human translation certification or provider execution."
+}

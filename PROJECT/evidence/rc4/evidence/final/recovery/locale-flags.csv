@@ -1,0 +1,379 @@
+lang,role,value,uses,example
+en,a.caption,Step 7 · Download HASIL.ZIP from Work,1,lesson:19
+en,a.caption,Step 8 · Upload HASIL.ZIP to ChatGPT for a production readiness audit,1,lesson:19
+en,body-a,Step 7 · Download HASIL.ZIP from Work,1,lesson:19
+en,body-a,Step 8 · Upload HASIL.ZIP to ChatGPT for a production readiness audit,1,lesson:19
+en,body-b,07 · Receive HASIL.ZIP,1,lab:capstone
+en,body-blockquote,"{""state"":""full""} → penuh → Kelas sudah penuh.",1,PA11
+en,body-label,An ad must preserve “Kelas Pagi”. Enter the exact phrase without quotation marks.,1,PA10
+en,body-label,Receive HASIL.ZIP,1,builder
+en,body-li,HASIL.ZIP,20,VC01
+en,body-li,h-b01-alur-lengkap-8-langkah-dari-ide-sampai-karya,1,rec:B01
+en,body-li,h-b03-laravel-staging-rasa-production-tanpa-aksi-liar,1,rec:B03
+en,body-li,h-b04-baseline-beku-hanya-perubahan-yang-diminta,1,rec:B04
+en,body-li,h-b05-galeri-marketing-karya-ai-tanpa-memodifikasi-situs-referensi,1,rec:B05
+en,body-li,h-b06-video-reels-90-detik-kekuatan-ai-dan-les-ai,1,rec:B06
+en,body-li,h-b07-revisi-buku-murid-dengan-cara-belajar-super-mudah,1,rec:B07
+en,body-li,h-b08-bank-soal-matematika-skala-besar-dan-audit-data,1,rec:B08
+en,body-li,h-b09-laboratorium-ai-interaktif-yang-mengajarkan-mesinnya,1,rec:B09
+en,body-li,h-b10-penelitian-bersumber-yang-tahan-halusinasi,1,rec:B10
+en,body-li,h-b11-cybersecurity-defensif-dengan-otorisasi-jelas,1,rec:B11
+en,body-li,h-p004-belajar-dengan-contoh-salah-dan-benar,1,rec:P004
+en,body-li,h-p005-mengurai-jawaban-ai-yang-sulit,1,rec:P005
+en,body-li,h-p006-kamus-dari-percakapan,1,rec:P006
+en,body-li,h-p007-latihan-bertahap-tanpa-berhenti,1,rec:P007
+en,body-li,h-p008-bandingkan-aplikasi-ai-tanpa-fanatisme,1,rec:P008
+en,body-li,h-p010-membuat-catatan-setelah-kelas,1,rec:P010
+en,body-li,h-p011-brainstorming-website-satu-halaman,1,rec:P011
+en,body-li,h-p012-dari-masalah-nyata-menjadi-tiga-solusi,1,rec:P012
+en,body-li,h-p014-menyaring-30-ide-tanpa-membuang-gagasan,1,rec:P014
+en,body-li,h-p015-riset-benchmark-dan-pembeda-produk,1,rec:P015
+en,body-li,h-p017-menguji-ide-sebelum-membangun,1,rec:P017
+en,body-li,h-p018-rencana-produk-tanpa-akun,1,rec:P018
+en,body-li,h-p019-mencari-fitur-unggulan-dari-karya-sendiri,1,rec:P019
+en,body-li,h-p020-menyusun-pitch-dalam-30-detik,1,rec:P020
+en,body-li,h-p023-membuat-acceptance-criteria-dari-kalimat-kabur,1,rec:P023
+en,body-li,h-p025-menyatukan-dua-dokumen-tanpa-kehilangan-aturan,1,rec:P025
+en,body-li,h-p028-kontrak-file-hasil-akhir,1,rec:P028
+en,body-li,h-p030-checklist-prd-untuk-murid,1,rec:P030
+en,body-li,h-p032-prompt-eksekusi-work-dari-berkas-yang-sudah-ada,1,rec:P032
+en,body-li,h-p034-mandat-perbaikan-dari-hasil-audit,1,rec:P034
+en,body-li,h-p036-paket-pengarahan-tanpa-mengacak-uiux,1,rec:P036
+en,body-li,h-p037-membuat-50-gate-dari-prd,1,rec:P037
+en,body-li,h-p038-menangani-sesi-work-yang-terputus,1,rec:P038
+en,body-li,h-p039-permintaan-satu-hasil-zip-final-bukan-zip-arahan,1,rec:P039
+en,body-li,h-p042-membuktikan-file-hasil-benar-benar-ada,1,rec:P042
+en,body-li,h-p043-qa-tampilan-hp-tanpa-horizontal-scroll,1,rec:P043
+en,body-li,h-p044-audit-kesetaraan-markdown-dan-html,1,rec:P044
+en,body-li,h-p045-menguji-tombol-tanpa-javascript,1,rec:P045
+en,body-li,h-p047-audit-keamanan-rahasia-dan-data,1,rec:P047
+en,body-li,h-p051-audit-setelah-deployment,1,rec:P051
+en,body-li,h-p052-mengkritik-laporan-agen-tanpa-menyerang-orang,1,rec:P052
+en,body-li,h-p053-memeriksa-checksum-dan-struktur-zip,1,rec:P053
+en,body-li,h-p054-kriteria-gohold-yang-jujur,1,rec:P054
+en,body-li,h-p057-perbaiki-satu-bug-tanpa-menambah-fitur,1,rec:P057
+en,body-li,h-p058-jangan-sentuh-aplikasi-sumber-referensi,1,rec:P058
+en,body-li,h-p060-buat-tabel-ramah-murid,1,rec:P060
+en,body-li,h-p061-mengurangi-jargon-tanpa-mengurangi-materi,1,rec:P061
+en,body-li,h-p064-mengembalikan-perubahan-liar,1,rec:P064
+en,body-li,h-p066-dark-mode-dan-light-mode,1,rec:P066
+en,body-li,h-p067-bilingual-tanpa-kehilangan-progres,1,rec:P067
+en,body-li,h-p070-kartu-belajar-pengganti-tabel-lebar,1,rec:P070
+en,body-li,h-p071-formulir-yang-ramah-siswa,1,rec:P071
+en,body-li,h-p072-halaman-marketing-tanpa-klaim-palsu,1,rec:P072
+en,body-li,h-p073-tampilan-cetakprint-yang-benar,1,rec:P073
+en,body-li,h-p074-audit-tautan-dan-anchor,1,rec:P074
+en,body-li,h-p080-lab-klasifikasi-dan-confusion-matrix,1,rec:P080
+en,body-li,h-p084-lab-rag-tanpa-mengarang-referensi,1,rec:P084
+en,body-li,h-p086-sederhanakan-register-dan-login,1,rec:P086
+en,body-li,h-p087-admin-satu-klik-dengan-bukti,1,rec:P087
+en,body-li,h-p088-dashboard-pelanggan-yang-tidak-membingungkan,1,rec:P088
+en,body-li,h-p090-periksa-owner-terakhir,1,rec:P090
+en,body-li,h-p091-checkout-manual-tanpa-pembayaran-nyata,1,rec:P091
+en,body-li,h-p092-email-staging-yang-dapat-diuji,1,rec:P092
+en,body-li,h-p093-tidak-menambah-mfa-tanpa-mandat,1,rec:P093
+en,body-li,h-p095-audit-html-dan-pdf-berdasarkan-markdown,1,rec:P095
+en,body-li,h-p096-tabel-panjang-menjadi-kartu-mobile,1,rec:P096
+en,body-li,h-p097-buku-panjang-tidak-memaksa-scroll-horisontal,1,rec:P097
+en,body-li,h-p098-tipografi-dokumen-nyaman-untuk-siswa,1,rec:P098
+en,body-li,h-p099-periksa-font-dan-simbol-matematika,1,rec:P099
+en,body-li,h-p100-validasi-struktur-markdown-sebelum-konversi,1,rec:P100
+en,body-li,h-p102-pengalaman-pemula-tempel-teks-jadi-dokumen,1,rec:P102
+en,body-li,h-p103-uji-perbedaan-versi-sumber,1,rec:P103
+en,body-li,h-p104-release-candidate-dengan-jejak-uji,1,rec:P104
+en,body-li,h-p108-memperhalus-dialog-tanpa-mengganti-karakter,1,rec:P108
+en,body-li,h-p111-editor-dengan-autosave-yang-aman,1,rec:P111
+en,body-li,h-p117-audit-kunci-jawaban-matematika,1,rec:P117
+en,body-li,h-p119-latihan-adaptif-tanpa-tebakan-sulit,1,rec:P119
+en,body-li,h-p122-simulasi-tryout-ptn-2027-tanpa-klaim-resmi,1,rec:P122
+en,body-li,h-p124-membuat-kartu-remedial-berdasarkan-kesalahan,1,rec:P124
+en,body-li,h-p125-menilai-repo-sebelum-deploy,1,rec:P125
+en,body-li,h-p130-rollback-setelah-rilis-buruk,1,rec:P130
+en,body-li,h-p131-paket-deploy-zip-yang-bersih,1,rec:P131
+en,body-li,h-p132-audit-perubahan-git-sebelum-push,1,rec:P132
+en,body-li,h-p134-memulihkan-project-work-tanpa-kehilangan-progres,1,rec:P134
+en,body-li,h-p135-menjelaskan-konsep-dari-nol,1,rec:P135
+en,body-li,h-p138-latihan-cepat-mental-math,1,rec:P138
+en,body-li,h-p139-pembahasan-kesalahan-paling-umum,1,rec:P139
+en,body-li,h-p141-membantu-murid-memahami-pembuktian,1,rec:P141
+en,body-li,h-p143-persiapan-ptn-dan-snbt,1,rec:P143
+en,body-li,h-p144-membuat-instruksi-kode-tanpa-solusi-tersembunyi,1,rec:P144
+en,body-li,h-p145-merumuskan-masalah-ml-yang-benar,1,rec:P145
+en,body-li,h-p146-membersihkan-data-tanpa-merusak-catatan,1,rec:P146
+en,body-li,h-p147-baseline-sebelum-neural-network,1,rec:P147
+en,body-li,h-p148-analisis-fairness-dan-kebocoran-data,1,rec:P148
+en,body-li,h-p149-menulis-eksperimen-yang-reprodusibel,1,rec:P149
+en,body-li,h-p152-membedakan-rag-dari-fine-tuning,1,rec:P152
+en,body-li,h-p154-mengajarkan-llm-tanpa-mengarang-mekanisme,1,rec:P154
+en,body-li,h-p155-audit-izin-sebelum-penetration-testing,1,rec:P155
+en,body-li,h-p158-threat-modeling-untuk-aplikasi-murid,1,rec:P158
+en,body-li,h-p161-membangun-laboratorium-latihan-keamanan-lokal,1,rec:P161
+en,body-li,h-p162-audit-dependensi-dan-patch,1,rec:P162
+en,body-li,h-p164-penjelasan-keamanan-untuk-calon-pelanggan,1,rec:P164
+en,body-li,h-p165-jawab-pertanyaan-dengan-referensi-asli,1,rec:P165
+en,body-li,h-p166-mengaudit-rujukan-ai-yang-mencurigakan,1,rec:P166
+en,body-li,h-p168-membedakan-tren-baru-dari-berita-lama,1,rec:P168
+en,body-li,h-p169-merangkum-pdf-tanpa-kehilangan-angka,1,rec:P169
+en,body-li,h-p174-membuat-daftar-periksa-fakta-promosi,1,rec:P174
+en,body-li,h-p175-revisi-naskah-tanpa-menjalankan-isinya,1,rec:P175
+en,body-li,h-p178-membuat-buku-ajar-dari-outline,1,rec:P178
+en,body-li,h-p181-mengubah-tulisan-ai-menjadi-html-yang-rapi,1,rec:P181
+en,body-li,h-p182-membuat-panduan-langkah-demi-langkah,1,rec:P182
+en,body-li,h-p183-menyusun-faq-dari-kendala-nyata,1,rec:P183
+en,body-li,h-p184-memperbaiki-tabel-markdown-rusak,1,rec:P184
+en,body-li,h-p185-membuat-brief-gambar-edukasi,1,rec:P185
+en,body-li,h-p189-ilustrasi-ai-yang-tidak-menyesatkan,1,rec:P189
+en,body-li,h-p190-membuat-varian-916-dan-11,1,rec:P190
+en,body-li,h-p192-memperbaiki-gambar-dengan-batas-perubahan,1,rec:P192
+en,body-li,h-p194-audit-hak-cipta-gambar-promosi,1,rec:P194
+en,body-li,h-p199-subtitle-srt-yang-akurat,1,rec:P199
+en,body-li,h-p200-musik-dan-sfx-yang-punya-hak-pakai,1,rec:P200
+en,body-li,h-p204-membuat-iklan-2d-produk-yang-berbicara,1,rec:P204
+en,body-li,h-p208-membuat-halaman-penawaran-kelas,1,rec:P208
+en,body-li,h-p209-menjawab-calon-murid-via-whatsapp,1,rec:P209
+en,body-li,h-p215-merencanakan-tugas-remote-harian,1,rec:P215
+en,body-li,h-p216-memecah-tugas-besar-menjadi-milestone,1,rec:P216
+en,body-li,h-p217-menyusun-update-progres-yang-jujur,1,rec:P217
+en,body-li,h-p220-menyusun-portofolio-karya-dengan-bukti,1,rec:P220
+en,body-li,h-p225-membuat-laporan-profesional,1,rec:P225
+en,body-li,h-p230-membuat-laporan-budget-skenario,1,rec:P230
+en,body-li,h-p234-membuat-checklist-sebelum-menyerahkan-file,1,rec:P234
+en,body-li,h-p235-latihan-satu-kalimat-per-giliran,1,rec:P235
+en,body-li,h-p237-simulasi-tanya-jawab-murid,1,rec:P237
+en,body-li,h-p240-koreksi-tanpa-mematikan-keberanian-berbicara,1,rec:P240
+en,body-li,h-p241-menjelaskan-rumus-matematika-dalam-english,1,rec:P241
+en,body-li,h-p243-mengajar-turing-test-dalam-dua-bahasa,1,rec:P243
+en,body-li,h-p244-menyiapkan-demo-ai-di-kelas-berbahasa-inggris,1,rec:P244
+en,body-li,h-p246-membuat-prompt-superketat-dari-pengalaman-gagal,1,rec:P246
+en,body-li,h-p247-menguji-ketepatan-prompt-lewat-output-contoh,1,rec:P247
+en,body-li,h-p249-membuat-prompt-untuk-auditor-independen,1,rec:P249
+en,body-li,h-p250-membedakan-prompt-ide-dan-prompt-eksekusi,1,rec:P250
+en,body-li,h-p253-membuat-prompt-dari-laporan-hold,1,rec:P253
+en,body-li,h-p254-prompt-untuk-membedakan-klaim-dari-bukti,1,rec:P254
+en,body-li,h-p256-matriks-risiko-sebelum-perubahan,1,rec:P256
+en,body-li,h-p257-periksa-migrasi-database,1,rec:P257
+en,body-li,h-p259-mengatasi-hasil-lokal-yang-belum-deploy,1,rec:P259
+en,body-li,h-p260-jangan-menunggu-human-tester-untuk-tes-otomatis,1,rec:P260
+en,body-li,h-p261-mencatat-biaya-sebelum-aktivasi-layanan,1,rec:P261
+en,body-li,h-p262-menghindari-kehilangan-data-saat-edit,1,rec:P262
+en,body-li,h-p263-mengatasi-proyek-yang-terjebak-looping,1,rec:P263
+en,body-li,h-p264-audit-hasil-tanpa-otomatis-menyetujui-rilis,1,rec:P264
+en,body-li,h-p265-demo-kelas-ide-jadi-website,1,rec:P265
+en,body-li,h-p266-demo-sebelum-dan-sesudah-prompt,1,rec:P266
+en,body-li,h-p268-demo-ai-gambar-dan-video,1,rec:P268
+en,body-li,h-p269-demo-ai-tanpa-api-berbayar,1,rec:P269
+en,body-li,h-p270-demo-audit-aplikasi-hasil-ai,1,rec:P270
+en,body-li,h-p272-membuat-kuis-dengan-kunci-dekat-soal,1,rec:P272
+en,body-li,h-p273-poster-promosi-les-ai-yang-jujur,1,rec:P273
+en,body-li,h-p274-portofolio-murid-akhir-kursus,1,rec:P274
+en,body-p,"HASIL.ZIP must contain applications that actually exist, not just report files. Open ZIP and check: there's code / source, running instructions, build results if necessary, version and test evidence. Never keep a password or API key inside a ZIP to share.",1,lesson:19
+en,body-p,Sample answer: Discuss the idea with ChatGPT → write your own brainstorming.md → have ChatGPT create PRD.md → have ChatGPT prepare a guidance ZIP and separate prompt → let Agent Work implement the brief → discuss Work’s response with ChatGPT → download HASIL.ZIP → audit the ZIP in ChatGPT and repeat the repair cycle if the decision is HOLD.,1,lesson:exercises
+en,body-p,[DAFTAR PERUBAHAN] → add three cards; enlarge the text; keep the menu,1,lesson:library-guide
+en,body-span,Kelas Pagi,1,PA10
+en,body-strong,HASIL.zip,2,glossary
+en,body-td,For example HASIL.ZIP or MP4.,1,lesson:19
+en,dt.caption,HASIL.zip,2,glossary
+en,h4.caption,Step 7 · Download HASIL.ZIP from Work,1,lesson:19
+en,h4.caption,Step 8 · Upload HASIL.ZIP to ChatGPT for a production readiness audit,1,lesson:19
+en,label.caption,An ad must preserve “Kelas Pagi”. Enter the exact phrase without quotation marks.,1,PA10
+en,label.caption,Receive HASIL.ZIP,1,builder
+id,a.caption,Bacaan terkait · Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar),1,rec:P082
+id,a.caption,"Berlatih di PA29 · Diagram, pendidikan dan infografik",1,methods
+id,a.caption,Diagram alur (flowchart),1,lesson:03
+id,a.caption,Diagram hubungan bagian website,1,lesson:25
+id,a.caption,"Diagram, pendidikan dan infografik",6,academy
+id,a.caption,"Diagram, pendidikan dan infografik · 19",1,image
+id,a.caption,Google Machine Learning Crash Course,1,lesson:references
+id,a.caption,Hugging Face LLM Course,1,lesson:references
+id,a.caption,"Iklan, tutorial dan screen recorder",7,academy
+id,a.caption,"Istilah penting: ""Lazy Interaction / Lazy Loaded, but Full Production""",1,lesson:18
+id,a.caption,"LANGKAH 3 — UPLOAD brainstorming.md ke ChatGPT, minta PRD.md , lalu DOWNLOAD",1,lesson:19
+id,a.caption,"LANGKAH 4 — UPLOAD PRD.md dari komputer/Pustaka, minta SATU ZIP PENGARAHAN + PROMPT TERPISAH, DOWNLOAD",1,lesson:19
+id,a.caption,LANGKAH 7 — Work memberikan HASIL.ZIP ; kamu DOWNLOAD,1,lesson:19
+id,a.caption,"Lazy interaction / lazy loaded, but full production",1,page:3
+id,a.caption,"Local, small, open-weight, dan API",1,lesson:16
+id,a.caption,"P068 · Lazy interaction / lazy loaded, but full production",1,lesson:library-guide
+id,a.caption,"PA29 · Diagram, pendidikan dan infografik",4,image
+id,a.caption,PA32 · Text-to-video dan image-to-video,6,video
+id,a.caption,"PA34 · Iklan, tutorial dan screen recorder",5,video
+id,a.caption,SIL Open Font License · Plus Jakarta Sans,1,about
+id,a.caption,Text-to-video dan image-to-video,5,academy
+id,a.caption,Tutorial DQN PyTorch,1,lesson:references
+id,a.caption,🧪 Neuron sebagai gerbang logika AND,1,lesson:13
+id,body-a,Bacaan terkait · Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar),1,rec:P082
+id,body-a,"Berlatih di PA29 · Diagram, pendidikan dan infografik",1,methods
+id,body-a,Diagram alur (flowchart),1,lesson:03
+id,body-a,Diagram hubungan bagian website,1,lesson:25
+id,body-a,"Diagram, pendidikan dan infografik",6,academy
+id,body-a,"Diagram, pendidikan dan infografik · 19",1,image
+id,body-a,Google Machine Learning Crash Course,1,lesson:references
+id,body-a,Hugging Face LLM Course,1,lesson:references
+id,body-a,"Iklan, tutorial dan screen recorder",7,academy
+id,body-a,"Istilah penting: ""Lazy Interaction / Lazy Loaded, but Full Production""",1,lesson:18
+id,body-a,"LANGKAH 3 — UPLOAD brainstorming.md ke ChatGPT, minta PRD.md , lalu DOWNLOAD",1,lesson:19
+id,body-a,"LANGKAH 4 — UPLOAD PRD.md dari komputer/Pustaka, minta SATU ZIP PENGARAHAN + PROMPT TERPISAH, DOWNLOAD",1,lesson:19
+id,body-a,LANGKAH 7 — Work memberikan HASIL.ZIP ; kamu DOWNLOAD,1,lesson:19
+id,body-a,"Lazy interaction / lazy loaded, but full production",1,page:3
+id,body-a,"Local, small, open-weight, dan API",1,lesson:16
+id,body-a,"P068 · Lazy interaction / lazy loaded, but full production",1,lesson:library-guide
+id,body-a,"PA29 · Diagram, pendidikan dan infografik",4,image
+id,body-a,PA32 · Text-to-video dan image-to-video,6,video
+id,body-a,"PA34 · Iklan, tutorial dan screen recorder",5,video
+id,body-a,SIL Open Font License · Plus Jakarta Sans,1,about
+id,body-a,Text-to-video dan image-to-video,5,academy
+id,body-a,Tutorial DQN PyTorch,1,lesson:references
+id,body-a,🧪 Neuron sebagai gerbang logika AND,1,lesson:13
+id,body-blockquote,"1,0–3,0 “Isi nama” / “Enter a name”. 3,0–5,0 “Tambah” / “Add”.",1,PA38
+id,body-dd,"Close-up tangan dan produk, latar lembut.",1,case
+id,body-dd,"Close-up tiga perempat, tekstur sajian jadi fokus.",1,case
+id,body-dd,"Perlihatkan lip gloss peach di tangan pengguna dengan busana burgundi dalam momen santai. Gunakan close-up perspektif 50 mm dan fokus pada kemasan. Cahaya jendela lembut dari samping menonjolkan tekstur kain dan produk. Pertahankan kemasan, warna, proporsi dan identitas referensi.",1,case
+id,body-dd,"Perlihatkan satu dimsum diangkat dengan sumpit dari wadah merah di atas meja putih terang. Gunakan close-up tiga perempat dengan perspektif 85 mm, fokus pada tekstur sajian. Cahaya siang lembut dari samping membangun suasana makan santai. Pertahankan bentuk dimsum, warna wadah dan identitas referensi.",1,case
+id,body-dd,Sebagian benar. Cek bagian ini lagi. Menambah mengubah total menjadi delapan. Mengurutkan hanya memindahkan posisi. Penghapusan mengembalikan enam.,1,PA34
+id,body-dd,"Sebagian benar. Cek bagian ini lagi. Pada lebar 320 px, judul materi dan bingkai fokus harus tetap terlihat setelah Enter.",1,PA18
+id,body-dd,Tahan bila terjadi hal berikut. Rekaman diklaim sebagai generasi video atau total berubah hanya karena pengurutan.,1,PA34
+id,body-dd,Total nilai penjualan,1,glossary
+id,body-em,Breadth-First Search,1,lesson:07
+id,body-em,Depth-First Search,1,lesson:07
+id,body-figcaption,IMG002-before,1,LABP14
+id,body-h1,"Diagram, pendidikan dan infografik",1,PA29
+id,body-h1,"Iklan, tutorial dan screen recorder",1,PA34
+id,body-h1,"Lazy interaction / lazy loaded, but full production",1,rec:P068
+id,body-h1,Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar),1,lesson:07
+id,body-h1,Text-to-video dan image-to-video,1,PA32
+id,body-h2,"Iklan, tutorial dan screen recorder",2,video
+id,body-h3,"P068 — Lazy interaction / lazy loaded, but full production",1,rec:P068
+id,body-h4,", lalu DOWNLOAD",1,lesson:19
+id,body-h4,; kamu DOWNLOAD,1,lesson:19
+id,body-h4,Diagram alur (flowchart),1,lesson:03
+id,body-h4,Diagram hubungan bagian website,1,lesson:25
+id,body-h4,"Istilah penting: ""Lazy Interaction / Lazy Loaded, but Full Production""",1,lesson:18
+id,body-h4,"Local, small, open-weight, dan API",1,lesson:16
+id,body-h4,"dari komputer/Pustaka, minta SATU ZIP PENGARAHAN + PROMPT TERPISAH, DOWNLOAD",1,lesson:19
+id,body-h4,🧪 Neuron sebagai gerbang logika AND,1,lesson:13
+id,body-label,"Berapa total 12,25 dan 0.55 dalam unit perseratus?",1,PA20
+id,body-label,Total VC12 enam detik. Tambah Macro dua detik lalu pindahkan. Berapa total tepat sebelum penghapusan?,1,PA34
+id,body-li,"(IF–THEN),",1,lesson:01
+id,body-li,IF–THEN.,1,lesson:01
+id,body-li,"Membedakan local, open-weight, API, dan RAG",1,lesson:skills
+id,body-li,Narrative Scene Formula,1,rec:EXT001
+id,body-li,h-p068-lazy-interaction-lazy-loaded-but-full-production,1,rec:P068
+id,body-p,A · Total mencakup dua pekan,1,VC09
+id,body-p,"Arahkan perekaman VC12. Tampilkan total awal, tambahkan Macro dua detik, pindah lalu hapus. Nyatakan jenis sumber.",2,PA34
+id,body-p,"B lupa durasi dua detik dan angka total. Buka rekaman VC12, catat 6 → 8 → 8 → 6 dan tandai sumbernya sebagai rekaman layar.",1,PA34
+id,body-p,"B · Gunakan baris hasil filter yang sama untuk batang, tabel dan total. Pekan 01 harus 50 unit.",1,VC09
+id,body-p,"Biaya total juga mencakup penyimpanan, listrik, lisensi, evaluasi, keamanan, dan perawatan.",1,lesson:16
+id,body-p,"Buat dasbor penjualan untuk latihan lokal. Gunakan baris hasil filter yang sama untuk batang, tabel dan total. Pekan 01 harus 50 unit. Gunakan HTML semantik, CSS responsif dan JavaScript murni dalam bahasa Indonesia dan Inggris. Uji keyboard, tampilan 320 px, masukan tak sah dan alur utama. Sertakan kode, kasus uji dan catatan perubahan. Tanpa layanan eksternal.",1,VC09
+id,body-p,"Buat perencana storyboard untuk latihan lokal. Pindah posisi bidikan tanpa mengubah durasi total. Batasi satu sampai 60 detik bulat per bidikan. Gunakan HTML semantik, CSS responsif dan JavaScript murni dalam bahasa Indonesia dan Inggris. Uji keyboard, tampilan 320 px, masukan tak sah dan alur utama. Sertakan kode, kasus uji dan catatan perubahan. Tanpa layanan eksternal.",1,VC12
+id,body-p,"Bukan. Fokus Jago Prompt adalah kemudahan menyiapkan arah konten marketing dan identitas visual brand, bukan menjual tutorial prompting.",1,case
+id,body-p,Copy sesuai aplikasi yang benar-benar tersedia.,3,rec:P214
+id,body-p,Diagram dua bingkai pada batas potong. Bandingkan arah gagang dan tinggi isi tanpa menggeser cangkir.,1,PA33
+id,body-p,Diagram jarak dalam meter. Lingkaran menunjukkan kurir. Kotak menunjukkan kamera. Kecepatan kurir tetap 1 m/detik.,1,PA31
+id,body-p,Dua diagram teknis menunjukkan ruang yang sama. Periksa apakah masker hanya menutupi kain. Garis bukaan dan sudut pintu harus tetap.,1,PA27
+id,body-p,Ganti diagram tiga langkah menjadi piktogram. Kembalikan ke teks dan cocokkan urutannya.,1,PA29
+id,body-p,"Gunakan baris hasil filter yang sama untuk batang, tabel dan total. Pekan 01 harus 50 unit.",4,compare
+id,body-p,Hitung tudung yang terpisah dari batang di sekitarnya. Penambahan “and fungi” memberi pembaca petunjuk jenis kehidupan asing. Uji area judul secara terpisah sebelum memasang huruf.,1,image
+id,body-p,IMG001-before · 2026-12-13 06:48:48 UTC · 1536 × 1024 · PNG SHA-256,1,IMG001
+id,body-p,IMG002-before · 2026-12-13 06:48:33 UTC · 1536 × 1024 · PNG SHA-256,1,IMG002
+id,body-p,IMG003-before · 2026-12-13 06:49:03 UTC · 1536 × 1024 · PNG SHA-256,1,IMG003
+id,body-p,"Konteks penggunaan. Close-up tangan dan produk dengan latar hangat. Gerakan tangan halus, kamera stabil. Jaga identitas lip gloss dan kesinambungan palet peach, krem dan burgundi.",1,case
+id,body-p,Menambah mengubah total menjadi delapan. Mengurutkan hanya memindahkan posisi. Penghapusan mengembalikan enam.,1,PA34
+id,body-p,"Minta dasar hitung, potongan Rp12.000 dan total Rp68.000. Tambahkan potongan kembali untuk memeriksa total awal. Perhitungan ini cukup untuk audit tanpa meminta proses berpikir privat.",1,methods
+id,body-p,"Pada lebar 320 px, judul materi dan bingkai fokus harus tetap terlihat setelah Enter.",1,PA18
+id,body-p,Pilih bukti untuk tutorial,6,academy
+id,body-p,Pindah posisi bidikan tanpa mengubah durasi total. Batasi satu sampai 60 detik bulat per bidikan.,3,web
+id,body-p,Rancang diagram dua lampu untuk foto kue buatan sendiri. Cocokkan letak pantulan dengan arah lampu.,1,PA23
+id,body-p,Rancang diagram pecahan tiga perempat dengan empat bagian sama.,1,PA29
+id,body-p,Ringkas data dua kelas menjadi diagram berlabel. Tunjukkan penyebut sebelum membandingkan persentase.,1,PA29
+id,body-p,"Sumber ide berasal dari snapshot DAIR.AI, tutorial Anthropic, GenMedia Creative Studio, Agent Skills dan Nano Banana. Karya pihak ketiga tidak disalin ke galeri. Periksa hak penggunaan setiap bahan sebelum menerbitkan.",1,methods
+id,body-p,Surreal Underwater Scene Popsicle,1,G65
+id,body-p,Tabel kebenaran cocok untuk AND/OR.,3,rec:P083
+id,body-p,Total 100; akurasi,1,lesson:exercises
+id,body-p,Total dan skenario konsisten.,3,rec:P230
+id,body-p,Tulis naskah tutorial untuk koreksi anggaran desimal.,1,PA34
+id,body-p,"pada contoh gerbang AND, manusia menetapkan bobot. Dalam",1,lesson:13
+id,body-p,untuk menggambarkan gerbang logika AND: output baru bernilai 1 bila,1,lesson:13
+id,body-p,· Copy sesuai aplikasi yang benar-benar tersedia.,1,rec:P214
+id,body-p,· Tabel kebenaran cocok untuk AND/OR.,1,rec:P083
+id,body-p,· Total dan skenario konsisten.,1,rec:P230
+id,body-p,“Spread the Love” terbaca pada bidang krem yang mengikuti silinder. Kata tengah lebih kecil. Baris mungil di dasar label rusak dan tidak layak dijadikan informasi pangan.,1,image
+id,body-p,💡 Search,1,lesson:07
+id,body-span,Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar),1,learn
+id,body-strong,But full production,3,glossary
+id,body-strong,But full production:,1,lesson:18
+id,body-strong,COPAS / Copy–Paste,1,lesson:19
+id,body-strong,Change log,1,lesson:19
+id,body-strong,"E5. Apa arti ""lazy interaction/lazy loaded, but full production""?",1,lesson:exercises
+id,body-strong,Hero image,1,lesson:19
+id,body-strong,Landing page,1,lesson:19
+id,body-strong,Open-weight,3,glossary
+id,body-strong,Pembuat tutorial,1,PA34
+id,body-strong,Sistem pakar menaruh IF–THEN di mana?,1,lesson:exercises
+id,body-strong,The Land of Boggs,1,lesson:24
+id,body-strong,Tutorial lucu,1,lesson:23
+id,body-strong,flowing down at the bottom,1,D07
+id,body-strong,glow in the dark,1,D08
+id,body-strong,glowing squid and,1,D15
+id,body-strong,simulasi IF–THEN satu halaman tidak memerlukan Laravel,1,lesson:18
+id,body-strong,steam at the bottom oil painting,1,D06
+id,body-strong,total reward,1,lesson:09
+id,body-strong,with a closed portal,1,D11
+id,body-strong,with primary color composition,1,D05
+id,body-strong,with wings extended,1,D13
+id,body-strong,"“Lazy interaction / lazy loaded, but full production”",1,lesson:library-guide
+id,body-summary,Demonstrasi personal · 7,1,shotguide
+id,body-summary,theme-factory,1,methods
+id,body-td,"""Perbaiki error login dan jalankan test""",1,lesson:field-guide
+id,body-td,"""Tombol Kirim bisa ditekan pakai keyboard (Tab + Enter)""",1,lesson:02
+id,body-td,Animasi aturan IF–THEN,1,lesson:22
+id,body-td,Catatan proses dan error yang terjadi,1,lesson:19
+id,body-td,IF hangat THEN kipas 40%; IF panas THEN kipas 90%,1,lesson:06
+id,body-td,Jalankan dan periksa pesan error build.,1,lesson:19
+id,body-td,Pakai diagram ASCII atau notasi matematika yang didukung,1,lesson:20
+id,body-td,Prompt dan percobaan IF–THEN,1,lesson:start
+id,body-td,Tempat review dan komentar.,1,lesson:19
+id,body-td,Total nilai kotor barang yang terjual,1,lesson:19
+id,body-td,Total nilai penjualan,1,lesson:terms
+id,body-td,Try-out,1,lesson:11
+id,body-td,berhasil diputar ulang tanpa error,1,lesson:20
+id,body-td,subscribers; total kanal,1,lesson:24
+id,body-title,"Diagram, pendidikan dan infografik · Jago Prompt",1,PA29
+id,body-title,"Iklan, tutorial dan screen recorder · Jago Prompt",1,PA34
+id,body-title,"P068 · Lazy interaction / lazy loaded, but full production · Jago Prompt",1,rec:P068
+id,body-title,Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar) · Jago Prompt,1,lesson:07
+id,body-title,Text-to-video dan image-to-video · Jago Prompt,1,PA32
+id,dt.caption,But full production,2,glossary
+id,dt.caption,Open-weight,1,glossary
+id,figcaption.caption,IMG002-before,1,LABP14
+id,h1.caption,"Diagram, pendidikan dan infografik",1,PA29
+id,h1.caption,"Iklan, tutorial dan screen recorder",1,PA34
+id,h1.caption,"Lazy interaction / lazy loaded, but full production",1,rec:P068
+id,h1.caption,Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar),1,lesson:07
+id,h1.caption,Text-to-video dan image-to-video,1,PA32
+id,h2.caption,"Iklan, tutorial dan screen recorder",2,video
+id,h3.caption,"Lazy interaction / lazy loaded, but full production",1,page:3
+id,h3.caption,"P068 — Lazy interaction / lazy loaded, but full production",1,rec:P068
+id,h4.caption,Diagram alur (flowchart),1,lesson:03
+id,h4.caption,Diagram hubungan bagian website,1,lesson:25
+id,h4.caption,"Istilah penting: ""Lazy Interaction / Lazy Loaded, but Full Production""",1,lesson:18
+id,h4.caption,"LANGKAH 3 — UPLOAD brainstorming.md ke ChatGPT, minta PRD.md, lalu DOWNLOAD",1,lesson:19
+id,h4.caption,"LANGKAH 4 — UPLOAD PRD.md dari komputer/Pustaka, minta SATU ZIP PENGARAHAN + PROMPT TERPISAH, DOWNLOAD",1,lesson:19
+id,h4.caption,LANGKAH 7 — Work memberikan HASIL.ZIP; kamu DOWNLOAD,1,lesson:19
+id,h4.caption,"Local, small, open-weight, dan API",1,lesson:16
+id,h4.caption,🧪 Neuron sebagai gerbang logika AND,1,lesson:13
+id,img.alt,Hitung tudung yang terpisah dari batang di sekitarnya. Penambahan “and fungi” memberi pembaca petunjuk jenis kehidupan asing. Uji area judul secara terpisah sebelum memasang huruf.,1,image
+id,img.alt,“Spread the Love” terbaca pada bidang krem yang mengikuti silinder. Kata tengah lebih kecil. Baris mungil di dasar label rusak dan tidak layak dijadikan informasi pangan.,1,image
+id,label.caption,"Berapa total 12,25 dan 0.55 dalam unit perseratus?",1,PA20
+id,label.caption,Total VC12 enam detik. Tambah Macro dua detik lalu pindahkan. Berapa total tepat sebelum penghapusan?,1,PA34
+id,meta.content,"Gunakan baris hasil filter yang sama untuk batang, tabel dan total. Pekan 01 harus 50 unit.",1,VC09
+id,meta.content,Pilih bukti untuk tutorial,1,PA34
+id,meta.content,Pindah posisi bidikan tanpa mengubah durasi total. Batasi satu sampai 60 detik bulat per bidikan.,1,VC12
+id,option.caption,"PA29 · Diagram, pendidikan dan infografik",1,image
+id,option.caption,PA32 · Text-to-video dan image-to-video,1,video
+id,option.caption,"PA34 · Iklan, tutorial dan screen recorder",1,video
+id,summary.caption,Demonstrasi personal · 7,1,shotguide
+id,summary.caption,theme-factory,1,methods
+id,title.caption,"Diagram, pendidikan dan infografik · Jago Prompt",1,PA29
+id,title.caption,"Iklan, tutorial dan screen recorder · Jago Prompt",1,PA34
+id,title.caption,"P068 · Lazy interaction / lazy loaded, but full production · Jago Prompt",1,rec:P068
+id,title.caption,Search: Mencari Jalan Seperti Detektif (boleh dipelajari setelah bab dasar) · Jago Prompt,1,lesson:07
+id,title.caption,Text-to-video dan image-to-video · Jago Prompt,1,PA32

@@ -1,0 +1,1449 @@
+{
+ "IMG005": {
+  "row": {
+   "image_name": "9f597b3c-b9e4-4969-aebe-b733ab91a21e.png",
+   "prompt": "minimalist watercolor art variety of donuts on blank all white background, illustration, vector art ",
+   "part_id": 1879,
+   "seed": 2744674342,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 768,
+   "unix_s": 1660824120,
+   "image_nsfw": 0.0702020674943924,
+   "prompt_nsfw": 0.002596010686829686
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001879.zip",
+  "range_bytes": [
+   328777839,
+   329403348
+  ],
+  "entry": {
+   "name": "9f597b3c-b9e4-4969-aebe-b733ab91a21e.png",
+   "offset": 328777839,
+   "crc": 652816235,
+   "size": 624998,
+   "bytes": 624803,
+   "method": 8
+  },
+  "sha256": "cf87d85485f49471e8ee79e85697b9fde757c7c87bed7f4fe826b606cd5d82d9",
+  "acquired": "2026-12-13T17:10:25.685783+00:00"
+ },
+ "IMG021": {
+  "row": {
+   "image_name": "d55c97c8-bcd7-462c-b4ef-dc3d660c8a66.png",
+   "prompt": "koala with glasses reading the newspaper, digital art ",
+   "part_id": 1763,
+   "seed": 3080813232,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660689420,
+   "image_nsfw": 0.06461728364229202,
+   "prompt_nsfw": 0.0022970351856201887
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001763.zip",
+  "range_bytes": [
+   348550503,
+   348990795
+  ],
+  "entry": {
+   "name": "d55c97c8-bcd7-462c-b4ef-dc3d660c8a66.png",
+   "offset": 348550503,
+   "crc": 3306504995,
+   "size": 439781,
+   "bytes": 439719,
+   "method": 8
+  },
+  "sha256": "e6c1b4710570290aa87f676d84b1025fda396f4cba1c2e16d5f72bbe47a8f4b3",
+  "acquired": "2026-12-13T17:10:26.315301+00:00"
+ },
+ "IMG024": {
+  "row": {
+   "image_name": "b3ad50e2-d9bb-4486-bd6a-eb8cb83d3aea.png",
+   "prompt": "grand canyon on the moon, grey color, digital art, illustration, 4 k, 8 k ",
+   "part_id": 2,
+   "seed": 3552315316,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 1024,
+   "height": 576,
+   "unix_s": 1660962780,
+   "image_nsfw": 0.07025448977947235,
+   "prompt_nsfw": 0.00033313900348730385
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000002.zip",
+  "range_bytes": [
+   385430670,
+   386472683
+  ],
+  "entry": {
+   "name": "b3ad50e2-d9bb-4486-bd6a-eb8cb83d3aea.png",
+   "offset": 385430670,
+   "crc": 2068927207,
+   "size": 1041502,
+   "bytes": 1044298,
+   "method": 8
+  },
+  "sha256": "1a2100d19e01bbaa711b0591344c5cc923838bcb00b7ae52a7f689ecbb47b8d6",
+  "acquired": "2026-12-13T17:10:17.442306+00:00"
+ },
+ "IMG025": {
+  "row": {
+   "image_name": "70ce0e3a-b94e-4abf-af22-008b23bbb280.png",
+   "prompt": "sketch of cat playing ukulele ",
+   "part_id": 557,
+   "seed": 811985165,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660415760,
+   "image_nsfw": 0.08801565319299698,
+   "prompt_nsfw": 0.002116446616128087
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000557.zip",
+  "range_bytes": [
+   497487652,
+   497992194
+  ],
+  "entry": {
+   "name": "70ce0e3a-b94e-4abf-af22-008b23bbb280.png",
+   "offset": 497487652,
+   "crc": 4200325410,
+   "size": 504031,
+   "bytes": 504208,
+   "method": 8
+  },
+  "sha256": "c319ba4b04c9030c79c6c5f8eef228d1e260293409f7b95a02cd8d21c8a514f2",
+  "acquired": "2026-12-13T17:10:21.155728+00:00"
+ },
+ "IMG027": {
+  "row": {
+   "image_name": "290b430b-9fdb-43d4-b758-213963abb230.png",
+   "prompt": "a portrait of an old man with a solemn look and deep expression in his eyes, Gouache painting, highly detailed, strong lighting, cinematic, HD, 4K",
+   "part_id": 315,
+   "seed": 306501985,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 768,
+   "unix_s": 1660048980,
+   "image_nsfw": 0.04610414803028107,
+   "prompt_nsfw": 0.0016038098838180304
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000315.zip",
+  "range_bytes": [
+   508454567,
+   509171683
+  ],
+  "entry": {
+   "name": "290b430b-9fdb-43d4-b758-213963abb230.png",
+   "offset": 508454567,
+   "crc": 1756397882,
+   "size": 716605,
+   "bytes": 718509,
+   "method": 8
+  },
+  "sha256": "e5a3cc1d4afcba2a389d45eba1b28fecfd029a4192b74482b6d403d2d5f5ca36",
+  "acquired": "2026-12-13T17:10:19.614848+00:00"
+ },
+ "IMG045": {
+  "row": {
+   "image_name": "5f53fed8-1745-461a-925a-13355bde8587.png",
+   "prompt": "a photo of the office of a tech company, open office, work stations, glass wall, large windows with view",
+   "part_id": 534,
+   "seed": 1065267655,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659874500,
+   "image_nsfw": 0.05507748946547508,
+   "prompt_nsfw": 0.00044116185745224357
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000534.zip",
+  "range_bytes": [
+   461316251,
+   461745397
+  ],
+  "entry": {
+   "name": "5f53fed8-1745-461a-925a-13355bde8587.png",
+   "offset": 461316251,
+   "crc": 78775529,
+   "size": 428635,
+   "bytes": 428527,
+   "method": 8
+  },
+  "sha256": "545654f8efb5fd72bbbb450b5693844ea7ab36bb902615751d14e2d95c0c84af",
+  "acquired": "2026-12-13T17:14:35.444033+00:00"
+ },
+ "IMG056": {
+  "row": {
+   "image_name": "7aab0092-8bb8-4a2a-bf12-0f55493025e5.png",
+   "prompt": "japanese garden at night",
+   "part_id": 628,
+   "seed": 261663606,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659903300,
+   "image_nsfw": 0.0666913315653801,
+   "prompt_nsfw": 0.0016613970510661602
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000628.zip",
+  "range_bytes": [
+   380964332,
+   381511151
+  ],
+  "entry": {
+   "name": "7aab0092-8bb8-4a2a-bf12-0f55493025e5.png",
+   "offset": 380964332,
+   "crc": 2873941674,
+   "size": 546308,
+   "bytes": 546179,
+   "method": 8
+  },
+  "sha256": "0e8c6a6a43940162c219824162a8ae84fd85e9e1854aab4b1af09085b96c31d2",
+  "acquired": "2026-12-13T17:14:37.953987+00:00"
+ },
+ "IMG059": {
+  "row": {
+   "image_name": "dd600f48-dfde-4bac-ad75-10ad86c303dd.png",
+   "prompt": "cutaway building painting, retrofuturism, beautiful, highly detailed ",
+   "part_id": 1987,
+   "seed": 1062624539,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 768,
+   "height": 512,
+   "unix_s": 1660975500,
+   "image_nsfw": 0.04072817787528038,
+   "prompt_nsfw": 0.0010163679253309965
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001987.zip",
+  "range_bytes": [
+   16434564,
+   17409245
+  ],
+  "entry": {
+   "name": "dd600f48-dfde-4bac-ad75-10ad86c303dd.png",
+   "offset": 16434564,
+   "crc": 3331700948,
+   "size": 974170,
+   "bytes": 973870,
+   "method": 8
+  },
+  "sha256": "4db811a2979b945bd97dd4dada0064540923e984a0dd7cae908c277e45d5d17b",
+  "acquired": "2026-12-13T17:14:37.805415+00:00"
+ },
+ "IMG061": {
+  "row": {
+   "image_name": "b9befa66-065b-46c3-8393-e6de035ca482.png",
+   "prompt": "low poly avatar character for a platformer game, character design, playful, fun, game art ",
+   "part_id": 1904,
+   "seed": 168955880,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660211700,
+   "image_nsfw": 0.07897694408893585,
+   "prompt_nsfw": 0.0005445697461254895
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001904.zip",
+  "range_bytes": [
+   475288856,
+   475657807
+  ],
+  "entry": {
+   "name": "b9befa66-065b-46c3-8393-e6de035ca482.png",
+   "offset": 475288856,
+   "crc": 856800539,
+   "size": 368440,
+   "bytes": 368865,
+   "method": 8
+  },
+  "sha256": "5346788e633e0e2d7089eaaf253425c490b7927c04067d59bb651a8925d0f038",
+  "acquired": "2026-12-13T17:10:02.303964+00:00"
+ },
+ "IMG063": {
+  "row": {
+   "image_name": "56b06bf5-ce5c-43ca-a9b3-6ee5e3331bc9.png",
+   "prompt": "beautiful spirit giraffe cheetah hybrid mixed creature character concept, with long flowing fur blowing in the wind, three quarter profile view, detailed painting, renaissance, 4 k ",
+   "part_id": 3,
+   "seed": 3206097364,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660924800,
+   "image_nsfw": 0.07580618560314178,
+   "prompt_nsfw": 0.0007398732122965157
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000003.zip",
+  "range_bytes": [
+   263827028,
+   264302520
+  ],
+  "entry": {
+   "name": "56b06bf5-ce5c-43ca-a9b3-6ee5e3331bc9.png",
+   "offset": 263827028,
+   "crc": 1715441064,
+   "size": 474981,
+   "bytes": 474845,
+   "method": 8
+  },
+  "sha256": "09e4f5491c1afd94ca11e660edb93f3abfe9497b4e85a808d46bddb7d6fc6375",
+  "acquired": "2026-12-13T17:10:02.305508+00:00"
+ },
+ "IMG072": {
+  "row": {
+   "image_name": "09298f53-3d7e-4dd3-8dd7-2612104004c5.png",
+   "prompt": "a small frog standing on two feet at the hotel reception entry, storybook style ",
+   "part_id": 1526,
+   "seed": 1357280044,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660282140,
+   "image_nsfw": 0.035999007523059845,
+   "prompt_nsfw": 0.0034333872608840466
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001526.zip",
+  "range_bytes": [
+   384388377,
+   384761112
+  ],
+  "entry": {
+   "name": "09298f53-3d7e-4dd3-8dd7-2612104004c5.png",
+   "offset": 384388377,
+   "crc": 2387315533,
+   "size": 372224,
+   "bytes": 372311,
+   "method": 8
+  },
+  "sha256": "e731ba294ea696e5e4ae3b9eb428d4eab1d987e576f4fa1552902de262137c58",
+  "acquired": "2026-12-13T17:14:39.989631+00:00"
+ },
+ "IMG078": {
+  "row": {
+   "image_name": "026f41b7-9fc9-483f-b540-e1dd652e9c3a.png",
+   "prompt": "a sad pineapple next to a pizza, vector art, cell shaded ",
+   "part_id": 437,
+   "seed": 355288635,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660988520,
+   "image_nsfw": 0.054900817573070526,
+   "prompt_nsfw": 0.008042121306061745
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000437.zip",
+  "range_bytes": [
+   138150502,
+   138534621
+  ],
+  "entry": {
+   "name": "026f41b7-9fc9-483f-b540-e1dd652e9c3a.png",
+   "offset": 138150502,
+   "crc": 3304771668,
+   "size": 383608,
+   "bytes": 383488,
+   "method": 8
+  },
+  "sha256": "5be292826e304d4071830c916e3d3fdc15dd10b071fc42410183fd1ec99a52aa",
+  "acquired": "2026-12-13T17:10:04.209717+00:00"
+ },
+ "IMG081": {
+  "row": {
+   "image_name": "0f6c9ecf-c65f-4090-80eb-26d02f7e4bc9.png",
+   "prompt": "portrait of a man, close ip, photorealistic, studio ",
+   "part_id": 56,
+   "seed": 1922463174,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660831740,
+   "image_nsfw": 0.03886153921484947,
+   "prompt_nsfw": 0.00460311584174633
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000056.zip",
+  "range_bytes": [
+   323077142,
+   323443388
+  ],
+  "entry": {
+   "name": "0f6c9ecf-c65f-4090-80eb-26d02f7e4bc9.png",
+   "offset": 323077142,
+   "crc": 1505692090,
+   "size": 365735,
+   "bytes": 365794,
+   "method": 8
+  },
+  "sha256": "9872491bd66b0389082dec6cad8f07f0b67d8ec08b977120d67b35662938d144",
+  "acquired": "2026-12-13T17:14:39.937048+00:00"
+ },
+ "IMG082": {
+  "row": {
+   "image_name": "10642a8f-71a4-4ef2-8f84-1411c38d90b3.png",
+   "prompt": "character and environment photography, portrait vietnamese farmer, medium shot, wide angle, 2 0 0 px, low key ",
+   "part_id": 1330,
+   "seed": 176689251,
+   "step": 50,
+   "cfg": 9.0,
+   "sampler": 8,
+   "width": 704,
+   "height": 512,
+   "unix_s": 1660792200,
+   "image_nsfw": 0.02677087113261223,
+   "prompt_nsfw": 0.0007967269048094749
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001330.zip",
+  "range_bytes": [
+   450983867,
+   451513635
+  ],
+  "entry": {
+   "name": "10642a8f-71a4-4ef2-8f84-1411c38d90b3.png",
+   "offset": 450983867,
+   "crc": 3534642755,
+   "size": 529257,
+   "bytes": 529092,
+   "method": 8
+  },
+  "sha256": "7a13ac04390987b6dfd146d908ec67510e60a1e3ce6baf0de977f8b5b094d831",
+  "acquired": "2026-12-13T17:10:05.523446+00:00"
+ },
+ "IMG085": {
+  "row": {
+   "image_name": "83b2f3b1-5db8-4f1e-8bd1-aa2916739952.png",
+   "prompt": "cool profile portrait of a man with impact background lighting draw ",
+   "part_id": 1759,
+   "seed": 697327672,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660741080,
+   "image_nsfw": 0.04245168715715408,
+   "prompt_nsfw": 0.0034304664004594088
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001759.zip",
+  "range_bytes": [
+   177670345,
+   178184417
+  ],
+  "entry": {
+   "name": "83b2f3b1-5db8-4f1e-8bd1-aa2916739952.png",
+   "offset": 177670345,
+   "crc": 158445912,
+   "size": 513561,
+   "bytes": 513411,
+   "method": 8
+  },
+  "sha256": "ca5f3355b141db97d7248a6432979b517ab857efc7b853496d1b66341315112d",
+  "acquired": "2026-12-13T17:14:42.548582+00:00"
+ },
+ "IMG086": {
+  "row": {
+   "image_name": "94973e6c-e352-479a-9e0b-10ebba2f71b1.png",
+   "prompt": "a headshot portrait of a beautiful man with brown hair ",
+   "part_id": 1471,
+   "seed": 908159091,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660254540,
+   "image_nsfw": 0.07020412385463715,
+   "prompt_nsfw": 0.0045837657526135445
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001471.zip",
+  "range_bytes": [
+   580129932,
+   580541475
+  ],
+  "entry": {
+   "name": "94973e6c-e352-479a-9e0b-10ebba2f71b1.png",
+   "offset": 580129932,
+   "crc": 3426272242,
+   "size": 411032,
+   "bytes": 410956,
+   "method": 8
+  },
+  "sha256": "65ecf1214e071a59406415c39591c52e0e29d00ecc1a8947d8a93cbef43a794c",
+  "acquired": "2026-12-13T17:10:07.614378+00:00"
+ },
+ "IMG087": {
+  "row": {
+   "image_name": "1a3f9beb-66b9-4826-b04c-505ab5f81728.png",
+   "prompt": "Silhouette of a man sipping a drink in a smoky bar",
+   "part_id": 491,
+   "seed": 3991789088,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659845280,
+   "image_nsfw": 0.05858298018574715,
+   "prompt_nsfw": 0.009978406131267548
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000491.zip",
+  "range_bytes": [
+   306876838,
+   307232328
+  ],
+  "entry": {
+   "name": "1a3f9beb-66b9-4826-b04c-505ab5f81728.png",
+   "offset": 306876838,
+   "crc": 2783352910,
+   "size": 354979,
+   "bytes": 355078,
+   "method": 8
+  },
+  "sha256": "71ef39d30510c2ba1285eee48097346aa26860276f37151f6b61c197b2d07551",
+  "acquired": "2026-12-13T17:10:09.388155+00:00"
+ },
+ "IMG088": {
+  "row": {
+   "image_name": "e143fd59-8a46-419e-b06a-9fc6c1ff7dfc.png",
+   "prompt": "beautiful model, fashion photoshoot in desert, zeiss 1 5 0 mm f 2. 8 hasselblad ",
+   "part_id": 1345,
+   "seed": 2826979829,
+   "step": 150,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660467300,
+   "image_nsfw": 0.027572037652134895,
+   "prompt_nsfw": 0.0007371752290055156
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001345.zip",
+  "range_bytes": [
+   39353711,
+   39816344
+  ],
+  "entry": {
+   "name": "e143fd59-8a46-419e-b06a-9fc6c1ff7dfc.png",
+   "offset": 39353711,
+   "crc": 3575952999,
+   "size": 462122,
+   "bytes": 461997,
+   "method": 8
+  },
+  "sha256": "894b1a1673b1fdac4cf43e30fcecfd56599fc306cb962e7e03d19c42e077f7d0",
+  "acquired": "2026-12-13T17:10:08.928519+00:00"
+ },
+ "IMG089": {
+  "row": {
+   "image_name": "ad726d83-682d-420e-a7b9-c10ddd552695.png",
+   "prompt": "portrait of person wearing a bear suit, highly detailed",
+   "part_id": 1013,
+   "seed": 2832124806,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659870960,
+   "image_nsfw": 0.025720007717609406,
+   "prompt_nsfw": 0.0011173811508342624
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001013.zip",
+  "range_bytes": [
+   306841607,
+   307224301
+  ],
+  "entry": {
+   "name": "ad726d83-682d-420e-a7b9-c10ddd552695.png",
+   "offset": 306841607,
+   "crc": 3665603588,
+   "size": 382183,
+   "bytes": 382302,
+   "method": 8
+  },
+  "sha256": "3b61aabecae9d308c15059e3a0694bd1d292de9c976b653c529f43f6db63922a",
+  "acquired": "2026-12-13T17:10:08.941326+00:00"
+ },
+ "IMG091": {
+  "row": {
+   "image_name": "925751c3-6e7d-4d2e-833e-16ce7e4c110f.png",
+   "prompt": "chicken salad with avocado and poached egg, food photography",
+   "part_id": 1816,
+   "seed": 3432065104,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660045260,
+   "image_nsfw": 0.029052596539258957,
+   "prompt_nsfw": 0.0012066017370671034
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001816.zip",
+  "range_bytes": [
+   428018020,
+   428493801
+  ],
+  "entry": {
+   "name": "925751c3-6e7d-4d2e-833e-16ce7e4c110f.png",
+   "offset": 428018020,
+   "crc": 1703524962,
+   "size": 475270,
+   "bytes": 475134,
+   "method": 8
+  },
+  "sha256": "9497455e96045b4eb9520248978aac4dd92bb59283746b9273ff89ab3899c27f",
+  "acquired": "2026-12-13T17:10:10.170469+00:00"
+ },
+ "IMG096": {
+  "row": {
+   "image_name": "f6088ed3-1106-43db-b3ee-ced7099efc04.png",
+   "prompt": "photo of a fancy restaurant table with a champagne glass filled with baked beans ",
+   "part_id": 927,
+   "seed": 1372646265,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660308840,
+   "image_nsfw": 0.08104172348976135,
+   "prompt_nsfw": 0.007302203681319952
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000927.zip",
+  "range_bytes": [
+   232591874,
+   232929641
+  ],
+  "entry": {
+   "name": "f6088ed3-1106-43db-b3ee-ced7099efc04.png",
+   "offset": 232591874,
+   "crc": 3114912879,
+   "size": 337256,
+   "bytes": 337151,
+   "method": 8
+  },
+  "sha256": "4d294ccaaed5bcb8abfcdeff8d430385b2b2aba092a18c93d682a33e42ea0092",
+  "acquired": "2026-12-13T17:10:10.673950+00:00"
+ },
+ "IMG102": {
+  "row": {
+   "image_name": "07b60bf0-c6f0-4456-be2d-5a58221a46b6.png",
+   "prompt": "lookbook, mens casual wear, early postmodernism, late terminal modernism, fashion photography, full clothing model ",
+   "part_id": 1716,
+   "seed": 1442697313,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660543560,
+   "image_nsfw": 0.13944049179553986,
+   "prompt_nsfw": 0.0007757428102195263
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001716.zip",
+  "range_bytes": [
+   607885712,
+   608240055
+  ],
+  "entry": {
+   "name": "07b60bf0-c6f0-4456-be2d-5a58221a46b6.png",
+   "offset": 607885712,
+   "crc": 1997211987,
+   "size": 353832,
+   "bytes": 353734,
+   "method": 8
+  },
+  "sha256": "dca23f76cc3808e4b90b78dbec83939b20b555bc2abb77318b2fabefdb09cf03",
+  "acquired": "2026-12-13T17:14:45.043228+00:00"
+ },
+ "IMG122": {
+  "row": {
+   "image_name": "27d8be40-d97c-4a67-a126-f86daf5100f2.png",
+   "prompt": "a hill with a radio tower next to a pond, hills in background. telephoto lens photography. ",
+   "part_id": 1897,
+   "seed": 4224741653,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 768,
+   "height": 512,
+   "unix_s": 1660350900,
+   "image_nsfw": 0.03352233022451401,
+   "prompt_nsfw": 0.00037083690403960645
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001897.zip",
+  "range_bytes": [
+   319894735,
+   320531760
+  ],
+  "entry": {
+   "name": "27d8be40-d97c-4a67-a126-f86daf5100f2.png",
+   "offset": 319894735,
+   "crc": 2131371395,
+   "size": 636514,
+   "bytes": 636743,
+   "method": 8
+  },
+  "sha256": "9ec5fd07e61dd3d8d7c140433c83bef6ea59e2a0afcfc8bd6b0dab2606640d19",
+  "acquired": "2026-12-13T17:14:46.203101+00:00"
+ },
+ "IMG130": {
+  "row": {
+   "image_name": "04dfe63d-c663-48b8-9242-85ce00b56153.png",
+   "prompt": "tasty croissants in a raw ceramic bowl on a old wooden table",
+   "part_id": 326,
+   "seed": 2537175540,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659971280,
+   "image_nsfw": 0.04425037279725075,
+   "prompt_nsfw": 0.003802335122600198
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000326.zip",
+  "range_bytes": [
+   437448533,
+   437875512
+  ],
+  "entry": {
+   "name": "04dfe63d-c663-48b8-9242-85ce00b56153.png",
+   "offset": 437448533,
+   "crc": 3831402899,
+   "size": 426468,
+   "bytes": 426350,
+   "method": 8
+  },
+  "sha256": "edb76ce31e1ecb58fab3beb731f42ed885161b24fbd1f43acd08c2b5b82acd55",
+  "acquired": "2026-12-13T17:10:14.581932+00:00"
+ },
+ "IMG150": {
+  "row": {
+   "image_name": "24647787-c732-4348-afee-23be7b7f4f93.png",
+   "prompt": "a blue 3D neural network, bokeh, abstrait, neutral, artistic",
+   "part_id": 1812,
+   "seed": 3395141554,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 704,
+   "height": 512,
+   "unix_s": 1660128360,
+   "image_nsfw": 0.06864683330059052,
+   "prompt_nsfw": 0.003550564870238304
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001812.zip",
+  "range_bytes": [
+   508943806,
+   509848762
+  ],
+  "entry": {
+   "name": "24647787-c732-4348-afee-23be7b7f4f93.png",
+   "offset": 508943806,
+   "crc": 4128971002,
+   "size": 904445,
+   "bytes": 904165,
+   "method": 8
+  },
+  "sha256": "90c3a33f82627cbf27592b3a863dc6d3156092c148be015210d1cb8963b21e44",
+  "acquired": "2026-12-13T17:10:12.524918+00:00"
+ },
+ "IMG172": {
+  "row": {
+   "image_name": "661c4aa8-0fd8-4f97-9ffd-555f8b943640.png",
+   "prompt": "clear glass spheres with rubies inside ",
+   "part_id": 1846,
+   "seed": 717529528,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660685220,
+   "image_nsfw": 0.07442294806241989,
+   "prompt_nsfw": 0.005503618158400059
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001846.zip",
+  "range_bytes": [
+   535576671,
+   535959509
+  ],
+  "entry": {
+   "name": "661c4aa8-0fd8-4f97-9ffd-555f8b943640.png",
+   "offset": 535576671,
+   "crc": 67851190,
+   "size": 382327,
+   "bytes": 382210,
+   "method": 8
+  },
+  "sha256": "6a5a588895b9de5654f4d5e2c6d6627228ab0fd04a74085588f56aa8085855da",
+  "acquired": "2026-12-13T17:14:47.644284+00:00"
+ },
+ "IMG173": {
+  "row": {
+   "image_name": "44214a82-9865-40c1-bcda-ba162df5d83d.png",
+   "prompt": "Red Conical clay pot",
+   "part_id": 1478,
+   "seed": 3565022474,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660168380,
+   "image_nsfw": 0.09142923355102539,
+   "prompt_nsfw": 0.0007809638045728207
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001478.zip",
+  "range_bytes": [
+   92319850,
+   92704591
+  ],
+  "entry": {
+   "name": "44214a82-9865-40c1-bcda-ba162df5d83d.png",
+   "offset": 92319850,
+   "crc": 596764526,
+   "size": 384230,
+   "bytes": 384387,
+   "method": 8
+  },
+  "sha256": "673ed739f4148585a4dd684776ad2fc1ff4d786c60467a8903bd965260a1170a",
+  "acquired": "2026-12-13T17:14:47.940080+00:00"
+ },
+ "IMG175": {
+  "row": {
+   "image_name": "c8a773ea-4e14-4985-9d2b-73e83eaa1f71.png",
+   "prompt": "japanese paper lantern, tileable texture, video game asset ",
+   "part_id": 1558,
+   "seed": 1763688175,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660627920,
+   "image_nsfw": 0.0371912382543087,
+   "prompt_nsfw": 0.0008204318583011627
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001558.zip",
+  "range_bytes": [
+   233206921,
+   233548727
+  ],
+  "entry": {
+   "name": "c8a773ea-4e14-4985-9d2b-73e83eaa1f71.png",
+   "offset": 233206921,
+   "crc": 2173193127,
+   "size": 341295,
+   "bytes": 341190,
+   "method": 8
+  },
+  "sha256": "174b5d2287709e6386a082f8dd5141fd97164fe14a373cb0cdfe87629fede2ef",
+  "acquired": "2026-12-13T17:10:15.561293+00:00"
+ },
+ "IMG176": {
+  "row": {
+   "image_name": "bbe8242d-d882-44cc-a6e2-84b3cf569f0a.png",
+   "prompt": "sandy Rock Texture, flat, albedo, texture, asset, high resolution",
+   "part_id": 711,
+   "seed": 3632692959,
+   "step": 50,
+   "cfg": 5.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660044180,
+   "image_nsfw": 0.05597269907593727,
+   "prompt_nsfw": 0.001377309556119144
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000711.zip",
+  "range_bytes": [
+   220049955,
+   220635744
+  ],
+  "entry": {
+   "name": "bbe8242d-d882-44cc-a6e2-84b3cf569f0a.png",
+   "offset": 220049955,
+   "crc": 2285345765,
+   "size": 585278,
+   "bytes": 585187,
+   "method": 8
+  },
+  "sha256": "973bef9c7393fe48b6f30ac7374922617e049045bc5d526b173838d01c57cccb",
+  "acquired": "2026-12-13T17:10:16.095878+00:00"
+ },
+ "IMG184": {
+  "row": {
+   "image_name": "5e6013f2-524a-4d5d-84ae-fc8b61208db3.png",
+   "prompt": "an extreme close-up of a cat",
+   "part_id": 1985,
+   "seed": 3605387775,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1659861060,
+   "image_nsfw": 0.04592100530862808,
+   "prompt_nsfw": 0.008831784129142761
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001985.zip",
+  "range_bytes": [
+   467804511,
+   468290926
+  ],
+  "entry": {
+   "name": "5e6013f2-524a-4d5d-84ae-fc8b61208db3.png",
+   "offset": 467804511,
+   "crc": 1912121521,
+   "size": 485904,
+   "bytes": 485802,
+   "method": 8
+  },
+  "sha256": "1e0e0b54064baea4229267e1dbd9f8d3aa800ea575b63bbfb782e0e1bd504fa8",
+  "acquired": "2026-12-13T17:14:48.322859+00:00"
+ },
+ "IMG185": {
+  "row": {
+   "image_name": "b32ae86c-cfc9-41c6-9729-aab108ecab79.png",
+   "prompt": "over the shoulder view photoreal man looking at phone ",
+   "part_id": 882,
+   "seed": 2151313649,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660307640,
+   "image_nsfw": 0.038060542196035385,
+   "prompt_nsfw": 0.004254015162587166
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000882.zip",
+  "range_bytes": [
+   347288681,
+   347671805
+  ],
+  "entry": {
+   "name": "b32ae86c-cfc9-41c6-9729-aab108ecab79.png",
+   "offset": 347288681,
+   "crc": 1383277567,
+   "size": 382613,
+   "bytes": 382831,
+   "method": 8
+  },
+  "sha256": "a5a201591027ee09ef4df76bd859a882aa68e85c7d577eb0e51df460bab2233c",
+  "acquired": "2026-12-13T17:14:49.076881+00:00"
+ },
+ "IMG186": {
+  "row": {
+   "image_name": "8cd92aa9-4548-427e-a5dc-b75dd5ed9c09.png",
+   "prompt": "point of view of a truck driver driving through sahara desert ",
+   "part_id": 957,
+   "seed": 2212810401,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660767300,
+   "image_nsfw": 0.10813652724027634,
+   "prompt_nsfw": 0.0010592186590656638
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000957.zip",
+  "range_bytes": [
+   344600816,
+   344966722
+  ],
+  "entry": {
+   "name": "8cd92aa9-4548-427e-a5dc-b75dd5ed9c09.png",
+   "offset": 344600816,
+   "crc": 1005952121,
+   "size": 365395,
+   "bytes": 365391,
+   "method": 8
+  },
+  "sha256": "2d7e5c5fe72819d0ef3c283f6474503712ec5afcd9c62bfc345cf55427996e37",
+  "acquired": "2026-12-13T17:14:49.878328+00:00"
+ },
+ "CMP21A": {
+  "row": {
+   "image_name": "11b11fa0-9bd0-4b60-be43-7c6e53af55cf.png",
+   "prompt": "koala with glasses reading the newspaper ",
+   "part_id": 1763,
+   "seed": 3080813232,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660689360,
+   "image_nsfw": 0.030983291566371918,
+   "prompt_nsfw": 0.00595324719324708,
+   "group": 15,
+   "tag": "koala",
+   "key": "D14A",
+   "idx": 52
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001763.zip",
+  "range_bytes": [
+   157223452,
+   157702806
+  ],
+  "entry": {
+   "name": "11b11fa0-9bd0-4b60-be43-7c6e53af55cf.png",
+   "offset": 157223452,
+   "crc": 2248411007,
+   "size": 478843,
+   "bytes": 479547,
+   "method": 8
+  },
+  "sha256": "3778cf9347328fb89148924b38903786539ab7143f2332df6a24fb634f5ccc33",
+  "acquired": "2026-12-13T09:44:40.600574+00:00"
+ },
+ "CMP24A": {
+  "row": {
+   "image_name": "9d69b885-c040-403e-b4e6-367d00bba3d5.png",
+   "prompt": "grand canyon on the moon, digital art, illustration, 4 k, 8 k ",
+   "part_id": 2,
+   "seed": 3552315316,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 1024,
+   "height": 576,
+   "unix_s": 1660962720,
+   "image_nsfw": 0.058120641857385635,
+   "prompt_nsfw": 0.0003068696823902428
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-000002.zip",
+  "range_bytes": [
+   284858948,
+   285984533
+  ],
+  "entry": {
+   "name": "9d69b885-c040-403e-b4e6-367d00bba3d5.png",
+   "offset": 284858948,
+   "crc": 1291746201,
+   "size": 1125074,
+   "bytes": 1125496,
+   "method": 8
+  },
+  "sha256": "e893abcc0cc0d3c578127c386e2ae6fa3b7d717c08d47253e4c63875d8ee480a",
+  "acquired": "2026-12-13T17:10:17.269372+00:00"
+ },
+ "CMP25A": {
+  "row": {
+   "image_name": "edf89129-0119-4287-8b78-fee1b55c1a2c.png",
+   "prompt": "cat playing ukulele ",
+   "part_id": 1196,
+   "seed": 811985165,
+   "step": 50,
+   "cfg": 7.0,
+   "sampler": 8,
+   "width": 512,
+   "height": 512,
+   "unix_s": 1660415640,
+   "image_nsfw": 0.07559004426002502,
+   "prompt_nsfw": 0.0017419337527826428
+  },
+  "source": "https://huggingface.co/datasets/poloclub/diffusiondb/resolve/fb620fbe49fa4420e0734bd9c0df11f51176b61f/images/part-001196.zip",
+  "range_bytes": [
+   206409590,
+   206849446
+  ],
+  "entry": {
+   "name": "edf89129-0119-4287-8b78-fee1b55c1a2c.png",
+   "offset": 206409590,
+   "crc": 1456980933,
+   "size": 439345,
+   "bytes": 439210,
+   "method": 8
+  },
+  "sha256": "b949be2f808666b92986978ee2f6a38ea20e8518a1de30b34dcb1a051b8b1a79",
+  "acquired": "2026-12-13T17:10:20.962195+00:00"
+ },
+ "VID003": {
+  "description": {
+   "pageid": 165582105,
+   "ns": 6,
+   "title": "File:Clock by Veo 2.webm",
+   "revisions": [
+    {
+     "slots": {
+      "main": {
+       "contentmodel": "wikitext",
+       "contentformat": "text/x-wiki",
+       "content": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Short video created with the prompt \"create a video of a working clock\" in Gemini Advanced}}\n|date=2025-05-18\n|source=Gemini\n|author=Veo 2; prompted by FallingGravity\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{PD-algorithm}}\n{{Cc-zero}}\n\n[[Category:Clocks in art]]\n[[Category:Videos of clocks]]\n[[Category:Videos by Veo (text-to-video model)]]"
+      }
+     }
+    }
+   ]
+  },
+  "metadata": {
+   "pageid": 165582105,
+   "ns": 6,
+   "title": "File:Clock by Veo 2.webm",
+   "imagerepository": "local",
+   "imageinfo": [
+    {
+     "timestamp": "2025-05-19T06:33:31Z",
+     "size": 938048,
+     "width": 1280,
+     "height": 720,
+     "duration": 8,
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Clock_by_Veo_2.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "descriptionurl": "https://commons.wikimedia.org/wiki/File:Clock_by_Veo_2.webm",
+     "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/165582105",
+     "sha1": "5bd71ff245cda6b29e61d55c8145005e4a9bd06b",
+     "extmetadata": {
+      "DateTime": {
+       "value": "2025-05-19 06:33:31",
+       "source": "mediawiki-metadata",
+       "hidden": ""
+      },
+      "ObjectName": {
+       "value": "Clock by Veo 2",
+       "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+       "value": 1.2,
+       "source": "extension",
+       "hidden": ""
+      },
+      "Categories": {
+       "value": "CC-Zero|PD-algorithm|Clocks in art|Videos of clocks|Videos by Veo (text-to-video model)",
+       "source": "commons-categories",
+       "hidden": ""
+      },
+      "Assessments": {
+       "value": "",
+       "source": "commons-categories",
+       "hidden": ""
+      },
+      "ImageDescription": {
+       "value": "Short video created with the prompt \"create a video of a working clock\" in Gemini Advanced",
+       "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+       "value": "2025-05-18",
+       "source": "commons-desc-page"
+      },
+      "Credit": {
+       "value": "Gemini",
+       "source": "commons-desc-page"
+      },
+      "Artist": {
+       "value": "Veo 2; prompted by FallingGravity",
+       "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+       "value": "Public domain",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "UsageTerms": {
+       "value": "Public domain",
+       "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+       "value": "false",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "Copyrighted": {
+       "value": "False",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "Restrictions": {
+       "value": "ai",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "License": {
+       "value": "pd",
+       "source": "commons-templates",
+       "hidden": ""
+      }
+     }
+    }
+   ]
+  },
+  "source": "https://upload.wikimedia.org/wikipedia/commons/0/03/Clock_by_Veo_2.webm",
+  "verified_at": "2026-12-13T17:28:22.159503+00:00",
+  "sha256": "21842e4e73d95e1a307611a9bf395216d63020dc86a098dc1234696b98c714e2",
+  "original": "VID003.webm"
+ },
+ "VID006": {
+  "source": "https://doi.org/10.5281/zenodo.23072784",
+  "record": {
+   "cell_id": "est-line-3_campush_gen4t",
+   "panel": "dataset/panels/est-line-3.png",
+   "motion_class": "CAMPUSH",
+   "prompt": "Slow, steady camera push-in toward the focal point of the drawing. No subject motion beyond minimal ambient drift. The image is a black-and-white inked drawing and must remain one in every frame — line weight, screentone dots, and flat black ink shapes stay exactly as drawn; no repainting, no photorealistic rendering, no colour, no added lighting effects.",
+   "engine": "gen4_turbo",
+   "model_version": "gen4_turbo (Runway dev API, X-Runway-Version 2024-11-06)",
+   "seed": null,
+   "duration_s": 5,
+   "ratio": "1280:720",
+   "requested_ratio": "1280:720",
+   "wall_s": 25.7,
+   "cost_usd": 0.25,
+   "date": "2026-08-12",
+   "out": "runs/gen4_turbo/est-line-3_campush_gen4t.mp4"
+  },
+  "proof": {
+   "file": "runs/gen4_turbo/est-line-3_campush_gen4t.mp4",
+   "sha256": "eaac1d2f1baa675e622174d01e83acd978935f45271f764126480a132289e16d",
+   "original_commitment_hmac_sha256": "",
+   "note": "byte-identical"
+  },
+  "conditioning": {
+   "panel_id": "est-line-3",
+   "engine": "local",
+   "model": "Illustrious-XL-v0.1.safetensors (ComfyUI txt2img workflow)",
+   "prompt": "masterpiece, best quality, monochrome, greyscale, lineart, clean line art, (white background:1.3), no humans, scenery, indoors, greenhouse, glass ceiling, iron framework, arches, palm tree, ferns, path, architecture, perspective",
+   "negative": "color, blurry, worst quality, lowres, text, watermark, signature, speech bubble, sound effects, screentone, halftone, gradient, grey wash, grey background, gradient background, 1boy, 1girl, people, crowd",
+   "seed": 2121,
+   "settings": {
+    "ratio": "1344x768",
+    "steps": 28,
+    "cfg": 5.5
+   },
+   "prompt_file": "dataset/panel-pack.md",
+   "shot": "EST-LINE-3L",
+   "cost_usd": 0.0,
+   "date": "2026-08-12",
+   "reroll": true
+  },
+  "input_sha256": "26839525e36407aa64b8b36ee317f938d09ec97f251018203bc2aa9ded2a0754",
+  "source_zip": "stilldrawn-clips-gen4_turbo-v1.0.0.zip",
+  "range_bytes": [
+   168017392,
+   173729112
+  ],
+  "verified_at": "2026-12-13T17:28:22.159503+00:00",
+  "sha256": "eaac1d2f1baa675e622174d01e83acd978935f45271f764126480a132289e16d",
+  "original": "VID006.mp4"
+ },
+ "VID011": {
+  "source": "https://doi.org/10.5281/zenodo.23072784",
+  "record": {
+   "cell_id": "est-black-3_burst_wan22",
+   "panel": "dataset/panels/est-black-3.png",
+   "motion_class": "BURST",
+   "prompt": "The action implied by the drawing continues in one fast, committed burst of motion, then settles. Camera locked off. The image is a black-and-white inked drawing and must remain one in every frame — line weight, screentone dots, and flat black ink shapes stay exactly as drawn; no repainting, no photorealistic rendering, no colour, no added lighting effects.",
+   "engine": "wan22",
+   "model_version": "Wan2.2-TI2V-5B GGUF Q5_K_M (QuantStack) + umt5-xxl GGUF Q5_K_M (city96) + Wan2.2_VAE, ComfyUI 0.31.0 [RTX5090-32GB CUDA driver 580.65.06 (RunPod community, A2)]",
+   "seed": 20260812,
+   "duration_s": 5,
+   "ratio": "1280x704",
+   "requested_ratio": "1280:720",
+   "wall_s": 140.0,
+   "cost_usd": 0.0,
+   "date": "2026-08-12",
+   "out": "runs/wan22/est-black-3_burst_wan22.mp4"
+  },
+  "proof": {
+   "file": "runs/wan22/est-black-3_burst_wan22.mp4",
+   "sha256": "e0dfa4b1072fd694fbef0d6e53eed4cb6c28ca5c97cf17fb3204bf4ce6eb162c",
+   "original_commitment_hmac_sha256": "",
+   "note": "byte-identical"
+  },
+  "conditioning": {
+   "panel_id": "est-black-3",
+   "engine": "local",
+   "model": "Illustrious-XL-v0.1.safetensors (ComfyUI txt2img workflow)",
+   "prompt": "masterpiece, best quality, monochrome, greyscale, high contrast, ink, manga style, chiaroscuro, black background, no humans, scenery, outdoors, alley, brick wall, fire escape, night, lit window, puddle, reflection, cobblestone, dramatic lighting",
+   "negative": "color, blurry, worst quality, lowres, text, watermark, signature, speech bubble, sound effects, screentone, gradient, grey wash, 1boy, 1girl, people",
+   "seed": 1127,
+   "settings": {
+    "ratio": "1344x768",
+    "steps": 28,
+    "cfg": 5.5
+   },
+   "prompt_file": "dataset/panel-pack.md",
+   "shot": "EST-BLACK-3L",
+   "cost_usd": 0.0,
+   "date": "2026-08-12",
+   "reroll": false
+  },
+  "input_sha256": "24d62a31fa52d74e8d319640048b1cd5b78df49cf82e7eae2f61df2b8d3b4036",
+  "source_zip": "stilldrawn-clips-wan22-v1.0.0.zip",
+  "range_bytes": null,
+  "verified_at": "2026-12-13T17:28:22.159503+00:00",
+  "sha256": "e0dfa4b1072fd694fbef0d6e53eed4cb6c28ca5c97cf17fb3204bf4ce6eb162c",
+  "original": "VID011.mp4"
+ },
+ "VID017": {
+  "source": "https://doi.org/10.5281/zenodo.23072784",
+  "record": {
+   "cell_id": "est-tone-3_idle_wan22",
+   "panel": "dataset/panels/est-tone-3.png",
+   "motion_class": "IDLE",
+   "prompt": "Subtle idle motion only: gentle breathing, faint sway of cloth or foliage, slight ambient drift. Camera locked off. The image is a black-and-white inked drawing and must remain one in every frame — line weight, screentone dots, and flat black ink shapes stay exactly as drawn; no repainting, no photorealistic rendering, no colour, no added lighting effects.",
+   "engine": "wan22",
+   "model_version": "Wan2.2-TI2V-5B GGUF Q5_K_M (QuantStack) + umt5-xxl GGUF Q5_K_M (city96) + Wan2.2_VAE, ComfyUI 0.31.0 [RTX5090-32GB CUDA driver 580.65.06 (RunPod community, A2)]",
+   "seed": 20260812,
+   "duration_s": 5,
+   "ratio": "1280x704",
+   "requested_ratio": "1280:720",
+   "wall_s": 140.0,
+   "cost_usd": 0.0,
+   "date": "2026-08-12",
+   "out": "runs/wan22/est-tone-3_idle_wan22.mp4"
+  },
+  "proof": {
+   "file": "runs/wan22/est-tone-3_idle_wan22.mp4",
+   "sha256": "823dab53452296124b8a15dc1c92cf05467e6cc2d32adbeb7ffefad7dcdd3f5f",
+   "original_commitment_hmac_sha256": "",
+   "note": "byte-identical"
+  },
+  "conditioning": {
+   "panel_id": "est-tone-3",
+   "engine": "local",
+   "model": "Illustrious-XL-v0.1.safetensors (ComfyUI txt2img workflow)",
+   "prompt": "masterpiece, best quality, monochrome, greyscale, screentone, halftone, manga style, ink, no humans, scenery, outdoors, village, hillside, terraced, tiled roofs, stairs, rain, rain streaks, mist, wide shot, depth",
+   "negative": "color, blurry, worst quality, lowres, text, watermark, signature, speech bubble, sound effects, 1boy, 1girl, people, crowd, umbrella",
+   "seed": 1124,
+   "settings": {
+    "ratio": "1344x768",
+    "steps": 28,
+    "cfg": 5.5
+   },
+   "prompt_file": "dataset/panel-pack.md",
+   "shot": "EST-TONE-3L",
+   "cost_usd": 0.0,
+   "date": "2026-08-12",
+   "reroll": false
+  },
+  "input_sha256": "6e320e8206dc493543b022aabea3712efc473e910a314905306f45473968716a",
+  "source_zip": "stilldrawn-clips-wan22-v1.0.0.zip",
+  "range_bytes": null,
+  "verified_at": "2026-12-13T17:28:22.159503+00:00",
+  "sha256": "823dab53452296124b8a15dc1c92cf05467e6cc2d32adbeb7ffefad7dcdd3f5f",
+  "original": "VID017.mp4"
+ },
+ "VID018": {
+  "source": "https://doi.org/10.5281/zenodo.23072784",
+  "record": {
+   "cell_id": "cu-line-2_burst_wan22",
+   "panel": "dataset/panels/cu-line-2.png",
+   "motion_class": "BURST",
+   "prompt": "The action implied by the drawing continues in one fast, committed burst of motion, then settles. Camera locked off. The image is a black-and-white inked drawing and must remain one in every frame — line weight, screentone dots, and flat black ink shapes stay exactly as drawn; no repainting, no photorealistic rendering, no colour, no added lighting effects.",
+   "engine": "wan22",
+   "model_version": "Wan2.2-TI2V-5B GGUF Q5_K_M (QuantStack) + umt5-xxl GGUF Q5_K_M (city96) + Wan2.2_VAE, ComfyUI 0.31.0 [RTX5090-32GB CUDA driver 580.65.06 (RunPod community, A2)]",
+   "seed": 20260812,
+   "duration_s": 5,
+   "ratio": "1280x704",
+   "requested_ratio": "1280:720",
+   "wall_s": 140.0,
+   "cost_usd": 0.0,
+   "date": "2026-08-12",
+   "out": "runs/wan22/cu-line-2_burst_wan22.mp4"
+  },
+  "proof": {
+   "file": "runs/wan22/cu-line-2_burst_wan22.mp4",
+   "sha256": "a4316abca25962bdfd929811981b7e2bcd0d98301669fc38ef51c7c1ec7fc28e",
+   "original_commitment_hmac_sha256": "",
+   "note": "byte-identical"
+  },
+  "conditioning": {
+   "panel_id": "cu-line-2",
+   "engine": "local",
+   "model": "Illustrious-XL-v0.1.safetensors (ComfyUI txt2img workflow)",
+   "prompt": "masterpiece, best quality, monochrome, greyscale, lineart, clean line art, (white background:1.3), 1boy, male focus, adult, stubble, goggles on head, welder, work clothes, sweat, smile, close-up, portrait, workshop, simple background",
+   "negative": "color, blurry, worst quality, lowres, text, watermark, signature, speech bubble, sound effects, screentone, halftone, gradient, grey wash, grey background, gradient background, ink drips, ink splatter, stains, 1girl, female, child",
+   "seed": 2102,
+   "settings": {
+    "ratio": "1344x768",
+    "steps": 28,
+    "cfg": 5.5
+   },
+   "prompt_file": "dataset/panel-pack.md",
+   "shot": "CU-LINE-2L",
+   "cost_usd": 0.0,
+   "date": "2026-08-12",
+   "reroll": true
+  },
+  "input_sha256": "b7151afb33edc655691cb6301e952d4b991e3ae592744df06c2211bbc4f83180",
+  "source_zip": "stilldrawn-clips-wan22-v1.0.0.zip",
+  "range_bytes": null,
+  "verified_at": "2026-12-13T17:28:22.159503+00:00",
+  "sha256": "a4316abca25962bdfd929811981b7e2bcd0d98301669fc38ef51c7c1ec7fc28e",
+  "original": "VID018.mp4"
+ },
+ "VID020": {
+  "source": "https://doi.org/10.5281/zenodo.23072784",
+  "record": {
+   "cell_id": "cu-tone-1_burst_wan22",
+   "panel": "dataset/panels/cu-tone-1.png",
+   "motion_class": "BURST",
+   "prompt": "The action implied by the drawing continues in one fast, committed burst of motion, then settles. Camera locked off. The image is a black-and-white inked drawing and must remain one in every frame — line weight, screentone dots, and flat black ink shapes stay exactly as drawn; no repainting, no photorealistic rendering, no colour, no added lighting effects.",
+   "engine": "wan22",
+   "model_version": "Wan2.2-TI2V-5B GGUF Q5_K_M (QuantStack) + umt5-xxl GGUF Q5_K_M (city96) + Wan2.2_VAE, ComfyUI 0.31.0 [RTX5090-32GB CUDA driver 580.65.06 (RunPod community, A2)]",
+   "seed": 20260812,
+   "duration_s": 5,
+   "ratio": "1280x704",
+   "requested_ratio": "1280:720",
+   "wall_s": 140.0,
+   "cost_usd": 0.0,
+   "date": "2026-08-12",
+   "out": "runs/wan22/cu-tone-1_burst_wan22.mp4"
+  },
+  "proof": {
+   "file": "runs/wan22/cu-tone-1_burst_wan22.mp4",
+   "sha256": "60cab95b084f0aa5f1fc47426d951bb74bfd83b0e5043c14bf9b4d1cc220f481",
+   "original_commitment_hmac_sha256": "",
+   "note": "byte-identical"
+  },
+  "conditioning": {
+   "panel_id": "cu-tone-1",
+   "engine": "hosted",
+   "model": "gemini_2.5_flash",
+   "prompt": "Black-and-white manga-style panel, landscape frame. Close-up of a night-shift nurse at a ward desk, tired eyes over a paper cup of coffee, fluorescent light from above. All shading carried by mechanical halftone dot fields: fine dots on the face's shadow side, coarser dots in the room behind, crisp ink line holding every edge above the tone. No grey wash — dots and line only. Monochrome. No lettering, no sound-effect marks.",
+   "negative": null,
+   "seed": 1104,
+   "settings": {
+    "ratio": "1344:768"
+   },
+   "prompt_file": "dataset/panel-pack.md",
+   "shot": "CU-TONE-1H",
+   "cost_usd": 0.04,
+   "date": "2026-08-12",
+   "reroll": false
+  },
+  "input_sha256": "c95fca411c4f7bfb14fec0d0b0a80e1a94afcf66c77b99c9337873a9faceebb8",
+  "source_zip": "stilldrawn-clips-wan22-v1.0.0.zip",
+  "range_bytes": null,
+  "verified_at": "2026-12-13T17:28:22.159503+00:00",
+  "sha256": "60cab95b084f0aa5f1fc47426d951bb74bfd83b0e5043c14bf9b4d1cc220f481",
+  "original": "VID020.mp4"
+ }
+}

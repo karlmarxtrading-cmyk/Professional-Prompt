@@ -1,0 +1,79 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "when": "2026-12-14T07:10:28.898889+00:00",
+ "states": [
+  {
+   "key": "menu",
+   "language": "id",
+   "active": "<a href=\"studio/index.html\" class=\"nav-link\">Studio kreatif</a>",
+   "passed": true
+  },
+  {
+   "key": "dialog",
+   "language": "id",
+   "active": "<button id=\"close-lightbox\" class=\"btn btn-ghost\">Tutup</button>",
+   "passed": true
+  },
+  {
+   "key": "result",
+   "language": "id",
+   "active": "<a href=\"../prompt/p098/index.html\">Tipografi dokumen nyaman untuk siswa</a>",
+   "passed": true
+  },
+  {
+   "key": "feedback",
+   "language": "id",
+   "active": "<button type=\"button\" class=\"btn btn-primary\" data-try=\"\">Periksa</button>",
+   "passed": true
+  },
+  {
+   "key": "captions",
+   "language": "id",
+   "active": "<button type=\"button\" id=\"jc-vtt\" class=\"btn btn-ghost js-only\">Unduh takarir</button>",
+   "passed": true
+  },
+  {
+   "key": "pause",
+   "language": "id",
+   "active": "<button class=\"btn btn-ghost\" id=\"jf-pause\">Jeda</button>",
+   "passed": true
+  },
+  {
+   "key": "menu",
+   "language": "en",
+   "active": "<a href=\"studio/index.html\" class=\"nav-link\">Creative Studio</a>",
+   "passed": true
+  },
+  {
+   "key": "dialog",
+   "language": "en",
+   "active": "<button id=\"close-lightbox\" class=\"btn btn-ghost\">Close</button>",
+   "passed": true
+  },
+  {
+   "key": "result",
+   "language": "en",
+   "active": "<a href=\"../../en/prompts/p098/index.html\">Improve student document typography</a>",
+   "passed": true
+  },
+  {
+   "key": "feedback",
+   "language": "en",
+   "active": "<button type=\"button\" class=\"btn btn-primary\" data-try=\"\">Check</button>",
+   "passed": true
+  },
+  {
+   "key": "captions",
+   "language": "en",
+   "active": "<button type=\"button\" id=\"jc-vtt\" class=\"btn btn-ghost js-only\">Download captions</button>",
+   "passed": true
+  },
+  {
+   "key": "pause",
+   "language": "en",
+   "active": "<button class=\"btn btn-ghost\" id=\"jf-pause\">Pause</button>",
+   "passed": true
+  }
+ ],
+ "errors": []
+}

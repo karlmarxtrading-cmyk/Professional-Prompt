@@ -1,0 +1,8177 @@
+{
+ "runs": [
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:40:53+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 19.399999618530273,
+   "lcp": 908,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:40:54+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 19.299999237060547,
+   "lcp": 84,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:40:55+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 19.19999885559082,
+   "lcp": 344,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:40:56+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "summary to second rAF",
+   "ms": 8.599998474121094,
+   "lcp": 176,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:40:57+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 18.399999618530273,
+   "lcp": 328,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:40:57+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 13.69999885559082,
+   "lcp": 168,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:40:59+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 19.30000114440918,
+   "lcp": 312,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:40:59+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "summary to second rAF",
+   "ms": 8,
+   "lcp": 196,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:01+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 19.299999237060547,
+   "lcp": 356,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:02+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 18.700000762939453,
+   "lcp": 540,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:03+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 19.299999237060547,
+   "lcp": 368,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:04+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "summary to second rAF",
+   "ms": 7.30000114440918,
+   "lcp": 188,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:05+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 18.80000114440918,
+   "lcp": 324,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:06+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 15.700000762939453,
+   "lcp": 168,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:07+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 19.400001525878906,
+   "lcp": 316,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:08+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "summary to second rAF",
+   "ms": 18.69999885559082,
+   "lcp": 524,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:09+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 19,
+   "lcp": 300,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:10+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 9,
+   "lcp": 180,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:11+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 18.400001525878906,
+   "lcp": 312,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:12+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "summary to second rAF",
+   "ms": 10.900001525878906,
+   "lcp": 196,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:13+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 6,
+   "action": "summary to second rAF",
+   "ms": 19.200000762939453,
+   "lcp": 312,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:13+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 6,
+   "action": "summary to second rAF",
+   "ms": 6.900001525878906,
+   "lcp": 172,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:14+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 6,
+   "action": "summary to second rAF",
+   "ms": 18.200000762939453,
+   "lcp": 304,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:16+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 6,
+   "action": "summary to second rAF",
+   "ms": 18.399999618530273,
+   "lcp": 532,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:17+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 7,
+   "action": "summary to second rAF",
+   "ms": 18.399999618530273,
+   "lcp": 776,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:17+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 7,
+   "action": "summary to second rAF",
+   "ms": 9.100000381469727,
+   "lcp": 180,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:19+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 7,
+   "action": "summary to second rAF",
+   "ms": 18.5,
+   "lcp": 304,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:19+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 7,
+   "action": "summary to second rAF",
+   "ms": 12,
+   "lcp": 176,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:21+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 8,
+   "action": "summary to second rAF",
+   "ms": 19.099998474121094,
+   "lcp": 308,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:21+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 8,
+   "action": "summary to second rAF",
+   "ms": 8.100000381469727,
+   "lcp": 180,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:23+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 8,
+   "action": "summary to second rAF",
+   "ms": 19.099998474121094,
+   "lcp": 344,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:23+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 8,
+   "action": "summary to second rAF",
+   "ms": 15.399999618530273,
+   "lcp": 180,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:25+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 9,
+   "action": "summary to second rAF",
+   "ms": 18.899999618530273,
+   "lcp": 784,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242959,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58710,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:25+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 9,
+   "action": "summary to second rAF",
+   "ms": 15.700000762939453,
+   "lcp": 180,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 238159,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58410
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:26+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "cold",
+   "run": 9,
+   "action": "summary to second rAF",
+   "ms": 18.099998474121094,
+   "lcp": 304,
+   "cls": 0.0062642941133656885,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 57798,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 242497,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     58590,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     11547,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:27+07:00",
+   "route": "MC10",
+   "path": "vibe-coding/10/index.html",
+   "cache": "warm",
+   "run": 9,
+   "action": "summary to second rAF",
+   "ms": 6.700000762939453,
+   "lcp": 196,
+   "cls": 0,
+   "tag": "P",
+   "sample": "Daftar ini mempertahankan nama dan urutan 50 gerbang ya",
+   "size": 69849,
+   "extraWait": 0,
+   "requests": 16,
+   "transfer": 0,
+   "payload": 237697,
+   "resources": [
+    [
+     "/vibe-coding/10/index.html",
+     0,
+     58290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/masterclass.js",
+     0,
+     11247
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:28+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "language to load",
+   "ms": 107,
+   "lcp": 436,
+   "cls": 0.011995909161853323,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:29+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "language to load",
+   "ms": 103,
+   "lcp": 564,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:30+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 1,
+   "action": "language to load",
+   "ms": 94,
+   "lcp": 312,
+   "cls": 0.004193109100343888,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:31+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 1,
+   "action": "language to load",
+   "ms": 109,
+   "lcp": 456,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:32+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "language to load",
+   "ms": 99,
+   "lcp": 312,
+   "cls": 0.004193109100343888,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:33+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "language to load",
+   "ms": 104,
+   "lcp": 100,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:34+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 2,
+   "action": "language to load",
+   "ms": 95,
+   "lcp": 392,
+   "cls": 0.004193109100343888,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:34+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 2,
+   "action": "language to load",
+   "ms": 97,
+   "lcp": 92,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:36+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "language to load",
+   "ms": 119,
+   "lcp": 304,
+   "cls": 0.011995909161853323,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:36+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "language to load",
+   "ms": 100,
+   "lcp": 112,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:37+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 3,
+   "action": "language to load",
+   "ms": 92,
+   "lcp": 320,
+   "cls": 0.011995909161853323,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:38+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 3,
+   "action": "language to load",
+   "ms": 102,
+   "lcp": 120,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:39+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "language to load",
+   "ms": 123,
+   "lcp": 320,
+   "cls": 0.004193109100343888,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:39+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "language to load",
+   "ms": 90,
+   "lcp": 104,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:41+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 4,
+   "action": "language to load",
+   "ms": 100,
+   "lcp": 320,
+   "cls": 0.011995909161853323,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:41+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 4,
+   "action": "language to load",
+   "ms": 91,
+   "lcp": 96,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:42+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "language to load",
+   "ms": 97,
+   "lcp": 360,
+   "cls": 0.004193109100343888,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:43+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "language to load",
+   "ms": 94,
+   "lcp": 100,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:44+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 5,
+   "action": "language to load",
+   "ms": 98,
+   "lcp": 604,
+   "cls": 0.011995909161853323,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:44+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 5,
+   "action": "language to load",
+   "ms": 100,
+   "lcp": 104,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:45+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 6,
+   "action": "language to load",
+   "ms": 95,
+   "lcp": 368,
+   "cls": 0.004193109100343888,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:46+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 6,
+   "action": "language to load",
+   "ms": 93,
+   "lcp": 100,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:47+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 6,
+   "action": "language to load",
+   "ms": 99,
+   "lcp": 332,
+   "cls": 0.011995909161853323,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:48+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 6,
+   "action": "language to load",
+   "ms": 90,
+   "lcp": 100,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:49+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 7,
+   "action": "language to load",
+   "ms": 117,
+   "lcp": 412,
+   "cls": 0.004193109100343888,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:50+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 7,
+   "action": "language to load",
+   "ms": 140,
+   "lcp": 92,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:51+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 7,
+   "action": "language to load",
+   "ms": 111,
+   "lcp": 448,
+   "cls": 0.004193109100343888,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:52+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 7,
+   "action": "language to load",
+   "ms": 105,
+   "lcp": 132,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:53+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 8,
+   "action": "language to load",
+   "ms": 104,
+   "lcp": 360,
+   "cls": 0.011995909161853323,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:54+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 8,
+   "action": "language to load",
+   "ms": 150,
+   "lcp": 440,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:55+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 8,
+   "action": "language to load",
+   "ms": 106,
+   "lcp": 360,
+   "cls": 0.004193109100343888,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:56+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 8,
+   "action": "language to load",
+   "ms": 108,
+   "lcp": 96,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:57+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 9,
+   "action": "language to load",
+   "ms": 109,
+   "lcp": 324,
+   "cls": 0.004193109100343888,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 241136,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     13528,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     14029,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "CANDIDATE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:57+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 9,
+   "action": "language to load",
+   "ms": 112,
+   "lcp": 88,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 235436,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13228
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13729
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:58+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "cold",
+   "run": 9,
+   "action": "language to load",
+   "ms": 115,
+   "lcp": 336,
+   "cls": 0.011995909161853323,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 240682,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     13416,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     12196,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     1204,
+     904
+    ],
+    [
+     "/css/styles.css",
+     39221,
+     38921
+    ],
+    [
+     "/css/education.css",
+     13687,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     21757,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     2260,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     13334,
+     13034
+    ],
+    [
+     "/js/app.js",
+     12626,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     5230,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     11287,
+     10987
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     6784,
+     6484
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     12116,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     12544,
+     12244
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     12488,
+     12188
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     5508,
+     5208
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     15024,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     27590,
+     27290
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     2410,
+     2110
+    ]
+   ],
+   "overflow": false
+  },
+  {
+   "phase": "BASELINE",
+   "w": 390,
+   "h": 844,
+   "lang": "id",
+   "browser": "150.0.7871.129",
+   "at": "2026-12-17T02:41:59+07:00",
+   "route": "home",
+   "path": "index.html",
+   "cache": "warm",
+   "run": 9,
+   "action": "language to load",
+   "ms": 112,
+   "lcp": 104,
+   "cls": 0,
+   "tag": "H1",
+   "sample": "Apa yang ingin Anda ciptakan?",
+   "size": 20554,
+   "extraWait": 0,
+   "requests": 19,
+   "transfer": 0,
+   "payload": 234982,
+   "resources": [
+    [
+     "/index.html",
+     0,
+     13116
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+     0,
+     11896
+    ],
+    [
+     "/js/theme.js",
+     0,
+     904
+    ],
+    [
+     "/css/styles.css",
+     0,
+     38921
+    ],
+    [
+     "/css/education.css",
+     0,
+     13387
+    ],
+    [
+     "/css/academy.css",
+     0,
+     21457
+    ],
+    [
+     "/css/demos.css",
+     0,
+     1960
+    ],
+    [
+     "/css/masterclass.css",
+     0,
+     13034
+    ],
+    [
+     "/js/app.js",
+     0,
+     12326
+    ],
+    [
+     "/js/academy.js",
+     0,
+     4930
+    ],
+    [
+     "/assets/brand/logo-jago-prompt-96.png",
+     0,
+     10987
+    ],
+    [
+     "/assets/media/demo/VC01-id-dark.webp",
+     0,
+     5208
+    ],
+    [
+     "/assets/media/images/IMG001-480.webp",
+     0,
+     6484
+    ],
+    [
+     "/assets/media/screen-id.webp",
+     0,
+     14724
+    ],
+    [
+     "/assets/media/images/IMG002-480.webp",
+     0,
+     27290
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2",
+     0,
+     11816
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2",
+     0,
+     12188
+    ],
+    [
+     "/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+     0,
+     12244
+    ],
+    [
+     "/assets/brand/favicon-32.png",
+     0,
+     2110
+    ]
+   ],
+   "overflow": false
+  }
+ ],
+ "errors": []
+}

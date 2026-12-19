@@ -1,0 +1,14 @@
+{
+ "notebooks": 41,
+ "cells": 1078,
+ "unique_source_hashes": 316,
+ "provider_paths": {
+  "Anthropic 1P": 346,
+  "anthropic": 366,
+  "boto3": 366
+ },
+ "exact_aliases": 762,
+ "method": "Reviewed lesson spans, exercises, solutions, evaluation roles and SDK differences by source locator. Exact cell source SHA, not output or execution order, defines alias. Full text scanned programmatically. Editorial decisions made from chapter context, cell excerpts and static signals. No blanket license claim, verbatim migration or notebook execution.",
+ "date": "2026-12-13T08:53:47.719695+00:00",
+ "bedrock_license_sha256": "7cb750713252efd1d578837ba8785b61319109906f0c10b87adab7cf4badfc42"
+}

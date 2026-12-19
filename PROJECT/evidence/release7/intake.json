@@ -1,0 +1,76 @@
+{
+ "utc": "2026-12-13T22:09:54.631498+00:00",
+ "name": "HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_FINAL_REVISI.zip",
+ "sha256": "2bbb917315c9edfd059bf3c21cb4d3eb15d6c86be3320ce4812a8c92c383e702",
+ "hashes": 8122,
+ "entries": 8123,
+ "crc": true,
+ "archives": [
+  {
+   "source_id": "SKILL",
+   "archive": "skills-main.zip",
+   "file_count": "469",
+   "uncompressed_bytes": "12726107",
+   "zip_bytes": "4587735",
+   "sha256": "0031f5a994c21902d6b7213f6acc817ae4df09c8bab3615220b1d4d6d278dbaf",
+   "path_screen": "PASS",
+   "issues": "",
+   "crc_verified": true
+  },
+  {
+   "source_id": "NANO",
+   "archive": "Awesome-Nano-Banana-images-main.zip",
+   "file_count": "267",
+   "uncompressed_bytes": "309846375",
+   "zip_bytes": "308570299",
+   "sha256": "78df4656a61d204240eed24e40a96bb5d02d94d3dd15b1fdba8da32ec19c52c7",
+   "path_screen": "PASS",
+   "issues": "",
+   "crc_verified": true
+  },
+  {
+   "source_id": "GEN",
+   "archive": "genmedia-creative-studio-main(4).zip",
+   "file_count": "1410",
+   "uncompressed_bytes": "191749529",
+   "zip_bytes": "155296224",
+   "sha256": "63d35b6bf70eea396d246b070597ad0f619d101e8d5091f2d2d442f53ac48847",
+   "path_screen": "PASS",
+   "issues": "",
+   "crc_verified": true
+  },
+  {
+   "source_id": "ANTH",
+   "archive": "prompt-eng-interactive-tutorial-master.zip",
+   "file_count": "51",
+   "uncompressed_bytes": "1359560",
+   "zip_bytes": "349663",
+   "sha256": "529e3a665d00301df91fa436d90857137f1199b752fe9a0525be63cef7dea330",
+   "path_screen": "PASS",
+   "issues": "",
+   "crc_verified": true
+  },
+  {
+   "source_id": "DAIR",
+   "archive": "Prompt-Engineering-Guide-main.zip",
+   "file_count": "1559",
+   "uncompressed_bytes": "79891088",
+   "zip_bytes": "74571845",
+   "sha256": "d045995b1762eadbec23b39b0fd003e2159ab732d4a4137c6768bd28f1c2ca8e",
+   "path_screen": "PASS",
+   "issues": "",
+   "crc_verified": true
+  },
+  {
+   "source_id": "JAGO",
+   "archive": "HASIL_JAGO_PROMPT_AI_EDUCATION.zip",
+   "file_count": "1804",
+   "uncompressed_bytes": "25786983",
+   "zip_bytes": "13932390",
+   "sha256": "469e8513505c8eab012fd48fa5005b5e64d95b066ba28e04e011fcdf93d1ca09",
+   "path_screen": "PASS",
+   "issues": "",
+   "crc_verified": true
+  }
+ ]
+}

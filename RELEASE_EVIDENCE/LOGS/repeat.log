@@ -1,0 +1,13 @@
+390 MC10
+390 home
+390 image
+1440 MC10
+1440 home
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\compare.py", line 40, in <module>
+    if len(sys.argv)>2:perf(sys.argv[2].split(','),'additional',5)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\VIBE CODING\v26\compare.py", line 22, in perf
+    assert data['lcp']>0,data
+           ^^^^^^^^^^^^^
+AssertionError: {'lcp': 0, 'cls': 0, 'requests': 24, 'transfer': 451238, 'payload': 447938, 'resources': [['/en/studio/image/index.html', 322969, 322669], ['/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2', 12196, 11896], ['/js/theme.js', 1204, 904], ['/css/styles.css', 39221, 38921], ['/css/education.css', 13687, 13387], ['/css/academy.css', 21757, 21457], ['/css/demos.css', 2260, 1960], ['/js/app.js', 12626, 12326], ['/js/portfolio.js', 8801, 8501], ['/js/academy.js', 5230, 4930], ['/assets/brand/logo-jago-prompt-96.png', 11287, 10987], ['/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2', 0, 0], ['/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2', 0, 0], ['/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2', 0, 0], ['/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2', 0, 0], ['/assets/media/images/IMG001-480.webp', 0, 0], ['/assets/media/images/IMG002-480.webp', 0, 0], ['/assets/media/images/IMG003-480.webp', 0, 0], ['/assets/media/images/IMG133-480.webp', 0, 0], ['/assets/media/images/IMG134-480.webp', 0, 0], ['/portfolio/IMG011.webp', 0, 0], ['/portfolio/IMG014.webp', 0, 0], ['/portfolio/IMG015.webp', 0, 0], ['/assets/brand/favicon-32.png', 0, 0]], 'overflow': False}

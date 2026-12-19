@@ -1,0 +1,651 @@
+[
+ [
+  [
+   "Acceptance criteria",
+   "Kondisi yang dapat diperiksa untuk menerima kebutuhan tertentu"
+  ],
+  [
+   "Acceptance criteria",
+   "Checkable conditions for accepting a particular requirement"
+  ],
+  "s2370"
+ ],
+ [
+  [
+   "ADR",
+   "Architecture Decision Record, catatan pilihan desain, alternatif dan konsekuensinya"
+  ],
+  [
+   "ADR",
+   "Architecture Decision Record documenting a design choice, alternatives and consequences"
+  ],
+  "s2371"
+ ],
+ [
+  [
+   "Agent",
+   "Sistem yang dapat menentukan tindakan berikut berdasarkan tujuan, kemampuan dan pengamatan"
+  ],
+  [
+   "Agent",
+   "A system choosing its next action from goals, capabilities and observations"
+  ],
+  "s2372"
+ ],
+ [
+  [
+   "API",
+   "Application Programming Interface, kontrak komunikasi antarbagian sistem"
+  ],
+  [
+   "API",
+   "Application Programming Interface, a communication contract between components"
+  ],
+  "s2373"
+ ],
+ [
+  [
+   "Artefak",
+   "Hasil konkret yang bisa disimpan dan diperiksa, seperti naskah atau hasil ekspor"
+  ],
+  [
+   "Artifact",
+   "A concrete result you can save and inspect, such as a manuscript or export"
+  ],
+  "s2374"
+ ],
+ [
+  [
+   "Audit trail",
+   "Urutan catatan yang menghubungkan keputusan, perubahan dan bukti"
+  ],
+  [
+   "Audit trail",
+   "Ordered records linking decisions, changes and evidence"
+  ],
+  "s2375"
+ ],
+ [
+  [
+   "Baseline",
+   "Keadaan pembanding dengan versi dan lingkup yang diketahui"
+  ],
+  [
+   "Baseline",
+   "Comparison state of known version and scope"
+  ],
+  "s2376"
+ ],
+ [
+  [
+   "Build",
+   "Proses atau keluaran penyiapan artefak dari sumber dan dependensi"
+  ],
+  [
+   "Build",
+   "Process or output of preparing artifacts from sources and dependencies"
+  ],
+  "s2377"
+ ],
+ [
+  [
+   "Cache",
+   "Salinan sementara untuk mempercepat akses yang dapat menjadi kedaluwarsa"
+  ],
+  [
+   "Cache",
+   "Temporary copy accelerating access that can become stale"
+  ],
+  "s2378"
+ ],
+ [
+  [
+   "Capstone",
+   "Tugas terpadu yang menggabungkan beberapa kemampuan pada satu kasus"
+  ],
+  [
+   "Capstone",
+   "Integrated assignment using several skills on one case"
+  ],
+  "s2379"
+ ],
+ [
+  [
+   "Checkpoint",
+   "Catatan keadaan yang cukup untuk melanjutkan pekerjaan dengan aman"
+  ],
+  [
+   "Checkpoint",
+   "State record sufficient for safe resumption"
+  ],
+  "s2380"
+ ],
+ [
+  [
+   "CI/CD",
+   "Integrasi berkelanjutan serta penyiapan atau penerapan perubahan secara berkelanjutan"
+  ],
+  [
+   "CI/CD",
+   "Continuous integration and continuous delivery or deployment of changes"
+  ],
+  "s2381"
+ ],
+ [
+  [
+   "Commit",
+   "Rekaman versi dalam riwayat Git yang terkait dengan induk dan metadata"
+  ],
+  [
+   "Commit",
+   "A Git history record with metadata and any parents"
+  ],
+  "s2382"
+ ],
+ [
+  [
+   "Context window",
+   "Batas konteks yang dapat diproses sesuai konfigurasi model"
+  ],
+  [
+   "Context window",
+   "Context limit under a given model configuration"
+  ],
+  "s2383"
+ ],
+ [
+  [
+   "Defect",
+   "Ketidaksesuaian terhadap perilaku yang disyaratkan"
+  ],
+  [
+   "Defect",
+   "Departure from required behaviour"
+  ],
+  "s2384"
+ ],
+ [
+  [
+   "Dependency",
+   "Komponen, keputusan atau kondisi yang diperlukan pekerjaan lain"
+  ],
+  [
+   "Dependency",
+   "A component, decision or condition required by other work"
+  ],
+  "s2385"
+ ],
+ [
+  [
+   "Diff",
+   "Perbedaan antara dua keadaan yang dibandingkan"
+  ],
+  [
+   "Diff",
+   "Differences between two states"
+  ],
+  "s2386"
+ ],
+ [
+  [
+   "Entitlement",
+   "Hak menggunakan manfaat tertentu berdasarkan kebijakan yang berlaku"
+  ],
+  [
+   "Entitlement",
+   "A right to a specific benefit under active policy"
+  ],
+  "s2387"
+ ],
+ [
+  [
+   "Expected dan actual",
+   "Hasil yang ditentukan sebelum uji serta hasil yang benar-benar diamati"
+  ],
+  [
+   "Expected and actual",
+   "Result defined before testing versus observed result"
+  ],
+  "s2388"
+ ],
+ [
+  [
+   "Fallback",
+   "Jalur alternatif ketika cara utama tidak dapat memenuhi tujuan"
+  ],
+  [
+   "Fallback",
+   "Alternative route when the main method cannot meet the goal"
+  ],
+  "s2389"
+ ],
+ [
+  [
+   "Fidelity",
+   "Kesetiaan hasil terhadap maksud, batas dan substansi sumber"
+  ],
+  [
+   "Fidelity",
+   "Preserving original intent, limits and substance"
+  ],
+  "s2390"
+ ],
+ [
+  [
+   "Fixture",
+   "Data dan kondisi awal yang sengaja disiapkan untuk pemeriksaan berulang"
+  ],
+  [
+   "Fixture",
+   "Prepared data and initial conditions for repeatable checks"
+  ],
+  "s2391"
+ ],
+ [
+  [
+   "Gate",
+   "Syarat untuk melewati titik keputusan tertentu"
+  ],
+  [
+   "Gate",
+   "Condition for passing a specific decision point"
+  ],
+  "s2392"
+ ],
+ [
+  [
+   "Ground truth",
+   "Acuan yang diterima untuk tugas evaluasi dengan asal dan batas yang jelas"
+  ],
+  [
+   "Ground truth",
+   "Accepted evaluation reference with defined origin and limits"
+  ],
+  "s2393"
+ ],
+ [
+  [
+   "Harness",
+   "Gabungan alat, pembatasan, pengamatan dan pemeriksaan yang mengelilingi pelaksana"
+  ],
+  [
+   "Harness",
+   "Tools, restrictions, observations and checks surrounding an executor"
+  ],
+  "s2394"
+ ],
+ [
+  [
+   "Hash",
+   "Sidik data untuk membandingkan keutuhan terhadap acuan tepercaya. Tidak menjamin kebenaran isi"
+  ],
+  [
+   "Hash",
+   "Data fingerprint for integrity comparison against a trusted reference. Content correctness remains separate"
+  ],
+  "s2395"
+ ],
+ [
+  [
+   "Held-out set",
+   "Contoh yang dipisahkan dari pengembangan untuk penilaian berikutnya"
+  ],
+  [
+   "Held-out set",
+   "Examples reserved from development for later evaluation"
+  ],
+  "s2396"
+ ],
+ [
+  [
+   "Idempotency",
+   "Sifat ketika pengulangan identik memiliki efek yang dimaksud sama dengan satu pelaksanaan"
+  ],
+  [
+   "Idempotency",
+   "Identical repetitions have the same intended effect as one execution"
+  ],
+  "s2397"
+ ],
+ [
+  [
+   "Invariant",
+   "Syarat yang harus tetap benar sepanjang perubahan yang dibolehkan"
+  ],
+  [
+   "Invariant",
+   "Condition preserved through permitted changes"
+  ],
+  "s2398"
+ ],
+ [
+  [
+   "Latency",
+   "Durasi dari awal permintaan sampai titik respons yang didefinisikan"
+  ],
+  [
+   "Latency",
+   "Duration from request start to a defined response point"
+  ],
+  "s2399"
+ ],
+ [
+  [
+   "LLM",
+   "Large Language Model, model bahasa berskala besar"
+  ],
+  [
+   "LLM",
+   "Large Language Model, a language model trained at scale"
+  ],
+  "s2400"
+ ],
+ [
+  [
+   "Log, metric, trace",
+   "Catatan peristiwa, besaran terukur, dan jejak hubungan pekerjaan lintas komponen"
+  ],
+  [
+   "Log, metric, trace",
+   "Event record, measured quantity and connected work across components, respectively"
+  ],
+  "s2401"
+ ],
+ [
+  [
+   "MCP",
+   "Model Context Protocol, protokol pertukaran konteks dan kapabilitas aplikasi AI"
+  ],
+  [
+   "MCP",
+   "Model Context Protocol for exchanging context and capabilities in AI applications"
+  ],
+  "s2402"
+ ],
+ [
+  [
+   "Mock dan stub",
+   "Pengganti komponen untuk mengamati interaksi atau memberikan respons terkontrol"
+  ],
+  [
+   "Mock and stub",
+   "Substitutes for observing interactions or supplying controlled responses"
+  ],
+  "s2403"
+ ],
+ [
+  [
+   "MVP",
+   "Minimum Viable Product, lingkup minimum yang memberi manfaat dan memungkinkan pembelajaran secara layak"
+  ],
+  [
+   "MVP",
+   "Minimum Viable Product, minimal scope providing value and enabling meaningful learning"
+  ],
+  "s2404"
+ ],
+ [
+  [
+   "Oracle",
+   "Dasar memutuskan hasil benar atau salah secara independen dari keluaran yang diuji"
+  ],
+  [
+   "Oracle",
+   "Basis for judging correctness independently of the output being tested"
+  ],
+  "s2405"
+ ],
+ [
+  [
+   "P95",
+   "Persentil ke-95. Untuk metode peringkat terdekat pada 100 durasi terurut, ambil pengamatan ke-95"
+  ],
+  [
+   "P95",
+   "95th percentile. With nearest rank on 100 sorted durations take observation 95"
+  ],
+  "s2406"
+ ],
+ [
+  [
+   "Patch",
+   "Perubahan terbatas untuk memperbaiki perilaku tertentu"
+  ],
+  [
+   "Patch",
+   "Limited change correcting a particular behaviour"
+  ],
+  "s2407"
+ ],
+ [
+  [
+   "PRD",
+   "Product Requirements Document, dokumen kebutuhan dan batas keputusan produk"
+  ],
+  [
+   "PRD",
+   "Product Requirements Document defining needs and product decision boundaries"
+  ],
+  "s2408"
+ ],
+ [
+  [
+   "Prompt injection",
+   "Masukan tak tepercaya yang berupaya memengaruhi perilaku sistem di luar maksud yang sah"
+  ],
+  [
+   "Prompt injection",
+   "Untrusted input attempting to steer behaviour beyond authorized intent"
+  ],
+  "s2409"
+ ],
+ [
+  [
+   "Provenance",
+   "Asal, versi dan perjalanan suatu informasi sampai digunakan"
+  ],
+  [
+   "Provenance",
+   "Origin, version and path of information to its use"
+  ],
+  "s2410"
+ ],
+ [
+  [
+   "Pull request",
+   "Usulan penggabungan perubahan yang dapat ditinjau"
+  ],
+  [
+   "Pull request",
+   "A reviewable proposal to merge changes"
+  ],
+  "s2411"
+ ],
+ [
+  [
+   "RAG",
+   "Retrieval-Augmented Generation, generasi respons yang memanfaatkan informasi hasil pengambilan"
+  ],
+  [
+   "RAG",
+   "Retrieval-Augmented Generation uses retrieved information to generate responses"
+  ],
+  "s2412"
+ ],
+ [
+  [
+   "Refactoring",
+   "Menata ulang struktur internal sambil menjaga perilaku yang disepakati"
+  ],
+  [
+   "Refactoring",
+   "Restructuring internals while preserving agreed behaviour"
+  ],
+  "s2413"
+ ],
+ [
+  [
+   "Regression",
+   "Kerusakan perilaku yang sebelumnya benar akibat perubahan"
+  ],
+  [
+   "Regression",
+   "Previously correct behaviour broken by a change"
+  ],
+  "s2414"
+ ],
+ [
+  [
+   "Release candidate",
+   "Versi calon rilis yang masih harus melewati pemeriksaan"
+  ],
+  [
+   "Release candidate",
+   "A potential release still subject to checks"
+  ],
+  "s2415"
+ ],
+ [
+  [
+   "Rollback dan restore",
+   "Kembali ke keadaan versi yang sesuai dan memulihkan data dari salinan yang sah"
+  ],
+  [
+   "Rollback and restore",
+   "Returning to an acceptable version and recovering data from a valid copy"
+  ],
+  "s2416"
+ ],
+ [
+  [
+   "Sandbox",
+   "Lingkungan terbatas dengan sumber daya dan izin yang dikendalikan"
+  ],
+  [
+   "Sandbox",
+   "Restricted environment with controlled resources and permissions"
+  ],
+  "s2417"
+ ],
+ [
+  [
+   "Schema",
+   "Definisi struktur, tipe dan aturan data"
+  ],
+  [
+   "Schema",
+   "Definition of data structure, types and rules"
+  ],
+  "s2418"
+ ],
+ [
+  [
+   "Scope creep",
+   "Perluasan lingkup tanpa keputusan perubahan yang memadai"
+  ],
+  [
+   "Scope creep",
+   "Expansion without an adequate change decision"
+  ],
+  "s2419"
+ ],
+ [
+  [
+   "Secret",
+   "Data rahasia pemberi akses seperti kredensial yang tidak sepatutnya muncul dalam prompt atau bukti"
+  ],
+  [
+   "Secret",
+   "Confidential access material such as credentials that must stay out of prompts and evidence"
+  ],
+  "s2420"
+ ],
+ [
+  [
+   "Smoke test",
+   "Pemeriksaan singkat untuk mengetahui apakah fungsi inti cukup sehat untuk tes lanjutan"
+  ],
+  [
+   "Smoke test",
+   "Quick check of whether core functions are healthy enough for further tests"
+  ],
+  "s2421"
+ ],
+ [
+  [
+   "State",
+   "Keadaan yang memengaruhi tindakan sistem pada suatu waktu"
+  ],
+  [
+   "State",
+   "Conditions influencing system action at a particular moment"
+  ],
+  "s2422"
+ ],
+ [
+  [
+   "Technical debt",
+   "Beban masa depan akibat kompromi atau struktur yang menyulitkan perubahan"
+  ],
+  [
+   "Technical debt",
+   "Future burden resulting from compromises or hard-to-change structures"
+  ],
+  "s2423"
+ ],
+ [
+  [
+   "Throughput",
+   "Banyak pekerjaan yang diselesaikan per satuan waktu"
+  ],
+  [
+   "Throughput",
+   "Work completed per unit time"
+  ],
+  "s2424"
+ ],
+ [
+  [
+   "Timeout",
+   "Batas menunggu respons. Terlewatinya batas ini belum membuktikan operasi tidak terjadi"
+  ],
+  [
+   "Timeout",
+   "Response waiting limit. Expiry leaves actual execution uncertain"
+  ],
+  "s2425"
+ ],
+ [
+  [
+   "Traceability",
+   "Kemampuan menelusuri kebutuhan ke keputusan, hasil dan bukti serta kembali ke asalnya"
+  ],
+  [
+   "Traceability",
+   "Following requirements to decisions, outcomes and evidence and back to their origin"
+  ],
+  "s2426"
+ ],
+ [
+  [
+   "UAT",
+   "User Acceptance Testing, pemeriksaan penerimaan oleh pengguna atau wakil yang berwenang"
+  ],
+  [
+   "UAT",
+   "User Acceptance Testing by users or authorized representatives"
+  ],
+  "s2427"
+ ],
+ [
+  [
+   "Work order",
+   "Satuan penugasan dengan masukan, keluaran, wewenang dan kondisi selesai"
+  ],
+  [
+   "Work order",
+   "Assignment with inputs, output, authority and completion conditions"
+  ],
+  "s2428"
+ ]
+]

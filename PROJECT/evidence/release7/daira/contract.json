@@ -1,0 +1,166 @@
+{
+ "fieldwork-A01": {
+  "target": "PA05",
+  "refs": [
+   "7ee8bb4dd7d54f9ef5a7e3f9a3c6565bd5e80fed8fce85cf3495492d05cf84a6"
+  ],
+  "content_sha": "3a36274ee5444dbbce66d3900e001df7e061dba4fcc7bb5e2928fcd98b7fe3b1"
+ },
+ "fieldwork-A02": {
+  "target": "PA20",
+  "refs": [
+   "fe04e028f0a6cc558852b98f99aa68fce9601dca291ab06ed50e8e0a0bc9dee9"
+  ],
+  "content_sha": "49959c88600df59d3bd936e2f4d3dffb2d322a8198ca9e7b921cc699fca1fb4b"
+ },
+ "fieldwork-A03": {
+  "target": "PA12",
+  "refs": [
+   "18f9208f81269f5b7cf9b1da28cc0bb549a0a01c9739927fd151136342aa3ec6",
+   "9438d0caf6e311c4c084bbfef25851ce86b34fb58885d9ee6023b80f78ca583c",
+   "70f835cd8d4fefcc55839029747aa12659097b2ceb92bac2c39386bff22c2e5c"
+  ],
+  "content_sha": "7da869ed30e9af3fe765319be162a087e5cac9710761316d4fb5f1dbeb275f7b"
+ },
+ "fieldwork-A04": {
+  "target": "PA06",
+  "refs": [
+   "5516b6c59ad922fc34b5b644ed63935605adf0be23ff5d58520ad4b43ebe952a",
+   "985cf1dc6ba323608bb79f1fc62c6805909712da7dfa12ab18d772350b66a957",
+   "6cec4b2e2ac48fa80d6b239a0759da1533fe97b867c3f08672f309de69d34669"
+  ],
+  "content_sha": "ffdf856b6f0c53f9bcb8d506eb6f44d2e8800dd13c4bb298274b32dac6d9341a"
+ },
+ "fieldwork-A05": {
+  "target": "PA11",
+  "refs": [
+   "250b5e17be6eb9ef97ee43a5fbcfba2321a5b6c83472f0c998c050a4aab27b2f",
+   "322c7e39253d74da982a8aeb7fc834e59ecdf324d35a52f2343e823744874472",
+   "d0562cd8968a02786c5d2d42e546159806e36f5668d53c1c26179cd9caf49ddc",
+   "954e1b0e97dc2d8855cd7a0ed5376b690df68ef4eb3cf0df1bc801fc41d30686"
+  ],
+  "content_sha": "d52890bbb18cc06723cb7dc9bf5ac49da48d92339bd456d5acaf8ed652fbd861"
+ },
+ "fieldwork-A06": {
+  "target": "PA14",
+  "refs": [
+   "3ba3d9c06da7f8b6862d7f177864761a4978ad2b6903c823b60f02ebd963397f",
+   "bfb2a89a0ab167450437c2910862d39b7ecc428e76ab9b493d45ff9759c45acf",
+   "206d8d8dd0a73c66b482e7bb13306ff849f1615a5ca738a2f9432ea728efe16d",
+   "657a49a9b08e35c6d1c34d068533611e7cd9b6fa652696e9c6a000c11d7eca10",
+   "e46cb39df43ada140c1785a1a07725a43a57033010e56d8682b7c65ec6e40a06",
+   "e2676a14443161cb92e9c8b7acc8ddfa5d0e73bcdfd0b3b1c20b6e6833b2f3a1"
+  ],
+  "content_sha": "d9de985bad85f1e36ad4fa17a781fe467510269caac5885479ca0d7bba209d16"
+ },
+ "fieldwork-A07": {
+  "target": "PA13",
+  "refs": [
+   "5b7d5bd14d622d7d9761641ef44abff5baa03581bcf43a5988cefd6579e5d626",
+   "c901481a0b88a259ffaf0b12e699760cbdb5a4d56262e0433a284e3237167740",
+   "fc0e5cc3d869b5e8f8d20fbac132daf39c04819e0184d07b46e19a9c7d20d42a",
+   "74adc5225e066d6866fe005dc30a5188193b68a3ab19c1f039f5f33db05483f0"
+  ],
+  "content_sha": "238d05c8bd3009352bef4521fe844227dca899312cdf1f4609150a5d4096282b"
+ },
+ "fieldwork-A08": {
+  "target": "PA15",
+  "refs": [
+   "6d29c6635158eb09e40b6a9feb2ef3c4c6298535e0d4fe9d70e6f7fea2455a78",
+   "5a9fdcbb02d5882c2bdc625ba2eddedf05e88d383dc6e0405bdfd159cbc9c1b0",
+   "5ffde5d4d84dffc55c0223dc560db415d528950b8e2639c5b39f713f23cf2335",
+   "22cece2a0ae8d26b768955a9bbe8adb89af35331b05c53a41b457ca7b7eec3e3"
+  ],
+  "content_sha": "091ba93caa4e5789a91eead920116b67ae7e8c389248d580e7df59d249e02dcd"
+ },
+ "fieldwork-A09": {
+  "target": "PA06",
+  "refs": [
+   "edd3b407534b2c37e8773317179aeaa2e0ff9f6be291546a4a28723d9f38c48b",
+   "113dd0dff643578c05728635a712a7f654591259b89802c8eb532cd18078ff2e",
+   "ebf9cdaa41089047795b87277e1d0314f2c05d0f3541226b3c0ad4bbabc88f25",
+   "179d198f391452d680c80c7ce6c4a66e76958f21fa8d8f50b04e6d0f75667650"
+  ],
+  "content_sha": "ed39344685a7c7e73dbf3591458699cd859e53dd159650e2190c36216b23c565"
+ },
+ "fieldwork-A10": {
+  "target": "PA10",
+  "refs": [
+   "9d31530faa2f9904f2aa084b80a3d2dcecc1bc2547816a3b35e5263fae41215b",
+   "1fce5a989cafd735669fdbeb0b8bc708da1c8a42adbac02dd192b06f88b3edbb"
+  ],
+  "content_sha": "36aacce197713453474c96b9e9e0da14447edc1b1e5f74387ba7f8e1d64e824a"
+ },
+ "fieldwork-A11": {
+  "target": "PA12",
+  "refs": [
+   "8847609ab49ded7aa5d9b2dba6fa826c3608ce76d71fdb0ee254e734ab1012c1",
+   "35e19fff9602db1669dab05bb05110c78d3fd0d393d99c328e7eb141d45fc5fd",
+   "a551b85f713b0efbc10ca80a6114fb7be6bd758d45659ceea0ee15af611b1cfa"
+  ],
+  "content_sha": "79c24a9623d3f0bf129d53ef7c92d1531951c4541e46c9f8aa609d11661081fb"
+ },
+ "fieldwork-A12": {
+  "target": "PA08",
+  "refs": [
+   "03b471b82aed5ce2d140e241319272913c469850de701780c6ef72802c07b8e6",
+   "1b8928501a19dcefe0ce81648157aac03d06f234a5451c647eb0bffc244cd387",
+   "861ccb93a3ac56f89a96ecbf2952531d0e538e68b52a9114ea11f063a69fdb7b",
+   "828f19266c4e18c5927440397cf820cb5d722603eb0472e69cf9ac01e2ce0201"
+  ],
+  "content_sha": "83bb188075326f9da5e2430f139e646380ff2304b5742cbbd0cf8e20be483d09"
+ },
+ "fieldwork-A13": {
+  "target": "PA29",
+  "refs": [
+   "6c320ed8050c91968e00b17a81e4c007a00fe48869c631e08be8f6d3e48b69cf",
+   "d48292b105efbb9506719037f8cc994f4bcda8658103353aa83148c5f5554469"
+  ],
+  "content_sha": "6a1bfb56c005494b8a5294adf14a9730ff23dbf9015c68781ab7db18b94720ff"
+ },
+ "fieldwork-A14": {
+  "target": "PA39",
+  "refs": [
+   "3a9b2dae2cce76afa905022fede36b09b7ddead661e90c57b8b815412ddc570c",
+   "3d36f73b4423a58536a03cae0d99b88a1074c77064b5d032c31dcbce6ac53205",
+   "16dc7b3d4cc43e837f6d1101e85cd9a1a7387f0d6b05a987c21e066553ff12ca",
+   "1976beff07871a1815542ac7f2d9e76e55bfad0343e436d30dd4b91ef3ce3511"
+  ],
+  "content_sha": "38d3ee1171c1bb1e5de69eaeb93d32cdf5f6f71d1d4e59b4ee434408bbc138af"
+ },
+ "fieldwork-A15": {
+  "target": "PA20",
+  "refs": [
+   "eaba2b4a9cb5803eed8cff9564302e819bb59000eb110bd4348810ab64d918c6"
+  ],
+  "content_sha": "c87b285494c47c293b569e7a7ab77c5cc2abce667875e6220aea83a6b485baa6"
+ },
+ "fieldwork-A16": {
+  "target": "PA20",
+  "refs": [
+   "bf84b2873b1b1de4acf83a7b587ad0cddde41aa1313a6f42cc8427e36ed593eb",
+   "0d77d746496383bbbabce712acc90e84aadc67624bd513252d26d91a8c9d1650",
+   "682834095c37455ed8119821611e0fe2d59a8ed6c47019cc86dfd6cab9d87e13",
+   "738a67d8d27720ab74d07324b52a968d49ac457bc7dbd084fae999773da6d9fd"
+  ],
+  "content_sha": "443493014468d1a98114d36b68db7c71309b6d4da93b6f3b990bc17a9a327c79"
+ },
+ "fieldwork-A17": {
+  "target": "PA15",
+  "refs": [
+   "73aa7651d4357b0206e439b00e363468925f0962295038a5a3fa535cc0f735e7",
+   "ef4fb8dc29563615811d829182a48d87fb4f8a0cfaadfbb25c00c6e1a12562fd",
+   "27df164940180b598971f4c06bbffd2db670a686095d05e17597a6762f1f32c9"
+  ],
+  "content_sha": "d7da993bce9bb893a95c6f460096076a628f7b970be1ce5de142aa4928cd797d"
+ },
+ "fieldwork-A18": {
+  "target": "PA20",
+  "refs": [
+   "0b7139f27e0def817cfd94f49fae09add3e5c48dfd068cfc0aa19c1ee0cf797c",
+   "cc6757e22ccba40831351c6b20f8213751a73440e87e921eca590e144466272b",
+   "f883663fe9d97df6b683ce49a9f02e74b3b7decf82a8754b5b171847f49b900c"
+  ],
+  "content_sha": "9a1de790e76bfc22ced0df82ecaf44ae489ac363729f0740b1b07121b0641fbc"
+ }
+}

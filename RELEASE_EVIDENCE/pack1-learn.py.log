@@ -1,0 +1,11 @@
+id home → map → 75/50 → switch/reload
+id orientation → prerequisite → example → answer → feedback persists → progress → next/back/forward
+id resume, empty result recovery, V01, A25
+id A25 ranks first alongside PA25 → deep link → switch/reload → terms & references
+id G33 → legacy gate, exact Python copy to fake sink
+en home → map → 75/50 → switch/reload
+en orientation → prerequisite → example → answer → feedback persists → progress → next/back/forward
+en resume, empty result recovery, V01, A25
+en A25 ranks first alongside PA25 → deep link → switch/reload → terms & references
+en G33 → legacy gate, exact Python copy to fake sink
+SUCCESS 10

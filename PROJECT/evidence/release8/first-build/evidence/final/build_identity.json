@@ -1,0 +1,62 @@
+{
+ "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+ "clean_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+ "algorithm": "SHA256 of sorted lines: lower-case SHA256, two spaces, POSIX website-relative path, LF",
+ "files": 3180,
+ "bytes": 149011836,
+ "largest": [
+  [
+   "field/VID017.mp4",
+   6551222
+  ],
+  [
+   "field/VID006.mp4",
+   5711465
+  ],
+  [
+   "edition4/VID027.mp4",
+   2502540
+  ],
+  [
+   "edition4/VID004.mp4",
+   2414036
+  ],
+  [
+   "field/VID018.mp4",
+   2149225
+  ],
+  [
+   "edition4/VID021.mp4",
+   2091031
+  ],
+  [
+   "field/VID003.mp4",
+   1753466
+  ],
+  [
+   "field/VID020.mp4",
+   1728606
+  ],
+  [
+   "field/VID017-input.webp",
+   1673566
+  ],
+  [
+   "edition4/VID022.mp4",
+   1631501
+  ],
+  [
+   "edition4/IMG144.webp",
+   1554592
+  ],
+  [
+   "field/VID006-input.webp",
+   1319004
+  ]
+ ],
+ "timestamp": "2026-12-14T05:33:59.245193+00:00",
+ "environment": "Windows-10-10.0.19045-SP0",
+ "python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+ "node": "v24.22.3",
+ "build": "1772 HTML pages · 444 legacy prompt records · 34 labs · 40 modules · 20 projects · 20 masterclass chapters"
+}

@@ -1,0 +1,324 @@
+[
+ {
+  "key": "IMG011",
+  "path": "portfolio/IMG011.webp",
+  "sha256": "564b2d8405bebe757e7ebec1eb2d6ce249ef8305290c4d0482e9d58a298a84ed",
+  "bytes": 50856,
+  "psnr_dB": 39.968
+ },
+ {
+  "key": "IMG014",
+  "path": "portfolio/IMG014.webp",
+  "sha256": "eb630e5ee41239b497276701d557462f63861a7488c86c4a27a87895206e40f0",
+  "bytes": 93006,
+  "psnr_dB": 32.024
+ },
+ {
+  "key": "IMG015",
+  "path": "portfolio/IMG015.webp",
+  "sha256": "9bdf7d3d0af77ccb5346552c889cb6e84c340cf22b5d4cf50284ffb702de2f7b",
+  "bytes": 44964,
+  "psnr_dB": 40.756
+ },
+ {
+  "key": "IMG018",
+  "path": "portfolio/IMG018.webp",
+  "sha256": "5db5aa83f2c74eaf9baea41d2b96138c38c3fbd191b55fdf72c9777634e1d945",
+  "bytes": 52948,
+  "psnr_dB": 39.997
+ },
+ {
+  "key": "IMG019",
+  "path": "portfolio/IMG019.webp",
+  "sha256": "716710b075daa2184ae16cc7fd07e28065b14b8e2784e55061d75a7bc7a9b010",
+  "bytes": 76280,
+  "psnr_dB": 40.446
+ },
+ {
+  "key": "IMG022",
+  "path": "portfolio/IMG022.webp",
+  "sha256": "5d1e296371fb45ae6be892de17d6776822b4edbff6f42ddfb13f6e1ba923b879",
+  "bytes": 68600,
+  "psnr_dB": 41.492
+ },
+ {
+  "key": "IMG025",
+  "path": "portfolio/IMG025.webp",
+  "sha256": "aa6a906d1835592018009f25200b13fb0e72ac644a24c5f9a94b5109bdf4e072",
+  "bytes": 48544,
+  "psnr_dB": 41.223
+ },
+ {
+  "key": "IMG026",
+  "path": "portfolio/IMG026.webp",
+  "sha256": "33f8704a3557dc8bc1b6be54f548acc97664f3c49093241fa3bfef0d89172ae1",
+  "bytes": 93310,
+  "psnr_dB": 36.56
+ },
+ {
+  "key": "IMG029",
+  "path": "portfolio/IMG029.webp",
+  "sha256": "72a365b7295b42d85e04ed2e90a99fdd20be600726689ae7daef717f507f75d2",
+  "bytes": 70478,
+  "psnr_dB": 38.387
+ },
+ {
+  "key": "IMG037",
+  "path": "portfolio/IMG037.webp",
+  "sha256": "9fcfbe5692d4d7fad51c2d060742fbf569bcbdf4803471b9fe56c450df89c652",
+  "bytes": 87518,
+  "psnr_dB": 39.912
+ },
+ {
+  "key": "IMG042",
+  "path": "portfolio/IMG042.webp",
+  "sha256": "b086354b8b678d9e824e681026a89d8c1f6852df8bf5592b159e1df9fa3e8364",
+  "bytes": 37750,
+  "psnr_dB": 43.03
+ },
+ {
+  "key": "IMG043",
+  "path": "portfolio/IMG043.webp",
+  "sha256": "6900ccb5d93ac5d1c9bd4ae4af08fdb11fd8677ef99f6f986652f16dd22f61cc",
+  "bytes": 54214,
+  "psnr_dB": 39.193
+ },
+ {
+  "key": "IMG044",
+  "path": "portfolio/IMG044.webp",
+  "sha256": "5bb2532f7a0a83b2138e5a18b5a52183c9d143f9fbd192d327dcf771b0fb1738",
+  "bytes": 92886,
+  "psnr_dB": 39.427
+ },
+ {
+  "key": "IMG046",
+  "path": "portfolio/IMG046.webp",
+  "sha256": "3a134bd043c91419ae83dd938c73c3dba4e3bedec814802b3c866b193b34c525",
+  "bytes": 134776,
+  "psnr_dB": 28.896
+ },
+ {
+  "key": "IMG049",
+  "path": "portfolio/IMG049.webp",
+  "sha256": "f56a38ff32dc39f879e9fbe692efbaac1f2a0c8d4f127c1f4c62092d22467d7c",
+  "bytes": 84760,
+  "psnr_dB": 35.934
+ },
+ {
+  "key": "IMG054",
+  "path": "portfolio/IMG054.webp",
+  "sha256": "be9686c27b909bd77201fa111516477aaf27ba7f27841ea2f91b411b86be9331",
+  "bytes": 164988,
+  "psnr_dB": 31.239
+ },
+ {
+  "key": "IMG055",
+  "path": "portfolio/IMG055.webp",
+  "sha256": "26f8307e09a12f9cf5e6214b2c6adea9abcbfbe689c792cdfcb3594abd1fb566",
+  "bytes": 83406,
+  "psnr_dB": 39.298
+ },
+ {
+  "key": "IMG057",
+  "path": "portfolio/IMG057.webp",
+  "sha256": "c0c1b677165bb3a3c6347b804a082c0b53c5d753efcdc0ae97a92ab8fc85595d",
+  "bytes": 82064,
+  "psnr_dB": 39.633
+ },
+ {
+  "key": "IMG067",
+  "path": "portfolio/IMG067.webp",
+  "sha256": "a3e47c6dc3ff849b6e9ffd53445d5dba484d33ae7e47893cc2265ec906416737",
+  "bytes": 131846,
+  "psnr_dB": 34.737
+ },
+ {
+  "key": "IMG068",
+  "path": "portfolio/IMG068.webp",
+  "sha256": "f13eef9be59c6ef21db9b13cba1d7b9f4e9b790164ce37e7d0314f8de53b7acf",
+  "bytes": 62170,
+  "psnr_dB": 39.772
+ },
+ {
+  "key": "IMG073",
+  "path": "portfolio/IMG073.webp",
+  "sha256": "fd2d4f56fe7afa03bc9efec9af2f44911a9885ede36639874e253e039205ef2f",
+  "bytes": 96788,
+  "psnr_dB": 29.543
+ },
+ {
+  "key": "IMG075",
+  "path": "portfolio/IMG075.webp",
+  "sha256": "9993e998199cd51dfb25a8285c300b86733dd40e826d033b16dac4785371044b",
+  "bytes": 51460,
+  "psnr_dB": 35.253
+ },
+ {
+  "key": "IMG076",
+  "path": "portfolio/IMG076.webp",
+  "sha256": "66554216491968975cabc5496292af8ae2c72103ccdab936fcfc86fc032bfd89",
+  "bytes": 116040,
+  "psnr_dB": 33.408
+ },
+ {
+  "key": "IMG077",
+  "path": "portfolio/IMG077.webp",
+  "sha256": "1b4a3b52f28e5b3b2aa914e636e90b2a08a5a4118ff921275bdc90450b4afb9d",
+  "bytes": 79738,
+  "psnr_dB": 38.225
+ },
+ {
+  "key": "IMG078",
+  "path": "portfolio/IMG078.webp",
+  "sha256": "e1dfce60aeedc0f3009e6fd72c2fdfb53355eb5ccddbd4a8e0b736228904ddb8",
+  "bytes": 247672,
+  "psnr_dB": 27.28
+ },
+ {
+  "key": "IMG079",
+  "path": "portfolio/IMG079.webp",
+  "sha256": "48dd06143959d68fcbff94da175cbc20f88e59d1055e236a49333577ce9436ae",
+  "bytes": 55060,
+  "psnr_dB": 37.622
+ },
+ {
+  "key": "IMG080",
+  "path": "portfolio/IMG080.webp",
+  "sha256": "a775ac99c946d7fc2b07aa44ce4c144f677d514ac10c1db95f89c692cf518968",
+  "bytes": 67694,
+  "psnr_dB": 37.99
+ },
+ {
+  "key": "IMG087",
+  "path": "portfolio/IMG087.webp",
+  "sha256": "6f38ba5ef17a41e4ca27ca641fc23d605f83eb47f58cf8d6b7f197046bb7b397",
+  "bytes": 41810,
+  "psnr_dB": 43.361
+ },
+ {
+  "key": "IMG093",
+  "path": "portfolio/IMG093.webp",
+  "sha256": "2581a96e4a88329aecb428e4c6a2d2e47d75e562f1bc1c1583a8424f3781c4aa",
+  "bytes": 46008,
+  "psnr_dB": 42.062
+ },
+ {
+  "key": "IMG097",
+  "path": "portfolio/IMG097.webp",
+  "sha256": "8f1b677abdc6bb019114f316b52165b927e9c8143aaf579af82e7fe78ffa4370",
+  "bytes": 81464,
+  "psnr_dB": 36.631
+ },
+ {
+  "key": "IMG101",
+  "path": "portfolio/IMG101.webp",
+  "sha256": "d8cc38d73811422143eb6d35d6af03b75242689b17a16dcc6e1701572c87a6a0",
+  "bytes": 71424,
+  "psnr_dB": 41.362
+ },
+ {
+  "key": "IMG103",
+  "path": "portfolio/IMG103.webp",
+  "sha256": "07ca030f395e329e8fbd7314b80cb03e949bde9b929c7a039050536714b86d6b",
+  "bytes": 110278,
+  "psnr_dB": 35.907
+ },
+ {
+  "key": "IMG105",
+  "path": "portfolio/IMG105.webp",
+  "sha256": "bcdf96d93deda21b07e116b05c896c479ee77fc5dc927f29c619d6cce5c0f887",
+  "bytes": 77050,
+  "psnr_dB": 37.444
+ },
+ {
+  "key": "IMG121",
+  "path": "portfolio/IMG121.webp",
+  "sha256": "6d8bd0e5fa0d188d0ee248499ee1076a2bd63daf12d5c3179a81c1cf8efe36ff",
+  "bytes": 68008,
+  "psnr_dB": 40.541
+ },
+ {
+  "key": "IMG124",
+  "path": "portfolio/IMG124.webp",
+  "sha256": "a60d5ac1752f23212f57fd59e6c998bf312a646323024dd594d858a9195fc514",
+  "bytes": 40192,
+  "psnr_dB": 43.78
+ },
+ {
+  "key": "IMG127",
+  "path": "portfolio/IMG127.webp",
+  "sha256": "b4c01b9f22c429e28b1885246c8e9f54da21b4ef88897763f166db6f869966a6",
+  "bytes": 87096,
+  "psnr_dB": 39.66
+ },
+ {
+  "key": "IMG128",
+  "path": "portfolio/IMG128.webp",
+  "sha256": "a2a3d2abc1a883697336007690af69c72f30755f55c7adc5f21358a22a63786a",
+  "bytes": 177242,
+  "psnr_dB": 28.698
+ },
+ {
+  "key": "IMG129",
+  "path": "portfolio/IMG129.webp",
+  "sha256": "48dcbbe0ab580255200e8a08f9e758ee99c3ceab4093dfcc52713aba50d96a94",
+  "bytes": 77940,
+  "psnr_dB": 41.417
+ },
+ {
+  "key": "IMG162",
+  "path": "portfolio/IMG162.webp",
+  "sha256": "5004f62fffb7df1b786bd175e60f73c32d445b2fd9a800d84c02a49124c7abd1",
+  "bytes": 127438,
+  "psnr_dB": 30.509
+ },
+ {
+  "key": "IMG165",
+  "path": "portfolio/IMG165.webp",
+  "sha256": "65ef7834adcd14c0c9c4fa1947a559fdbb4bc7902d761fce5e23906443d59183",
+  "bytes": 172882,
+  "psnr_dB": 40.307
+ },
+ {
+  "key": "IMG172",
+  "path": "portfolio/IMG172.webp",
+  "sha256": "be193b191e465caa110482061270193b870cc924744984297e08a49ad0942a7b",
+  "bytes": 69262,
+  "psnr_dB": 31.879
+ },
+ {
+  "key": "IMG177",
+  "path": "portfolio/IMG177.webp",
+  "sha256": "a7c2721e0226cc34ffac19533db9c26fdbb04d9d489b75391d1ce27489cec133",
+  "bytes": 23206,
+  "psnr_dB": 45.148
+ },
+ {
+  "key": "IMG178",
+  "path": "portfolio/IMG178.webp",
+  "sha256": "ddb3222992217e83f2675ef8325246cd00daf3ec84cec396d7a0f50d518da6c4",
+  "bytes": 95472,
+  "psnr_dB": 40.076
+ },
+ {
+  "key": "IMG182",
+  "path": "portfolio/IMG182.webp",
+  "sha256": "3dc2a68c89930d191c178c3eda3b27bc28a89dd4e6096babc2ebcbfe11cf3225",
+  "bytes": 72722,
+  "psnr_dB": 41.446
+ },
+ {
+  "key": "IMG188",
+  "path": "portfolio/IMG188.webp",
+  "sha256": "2303680a5f48a363b70d0789468b91c90480c98f8ff710ecee8a01aa8e5bcd1d",
+  "bytes": 78428,
+  "psnr_dB": 34.289
+ },
+ {
+  "key": "IMG189",
+  "path": "portfolio/IMG189.webp",
+  "sha256": "100cbd69d288cf61d6c89ff6de68ff13f1a54b0471812e5b5a3aa24d380b3302",
+  "bytes": 60002,
+  "psnr_dB": 40.834
+ }
+]

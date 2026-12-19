@@ -1,0 +1,39 @@
+{
+ "started": "2026-12-14T05:36:21.962802+00:00",
+ "ended": "2026-12-14T05:42:29.473647+00:00",
+ "website_sha256": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+ "events": [
+  {
+   "time": "2026-12-14T05:36:29.067765+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-14T05:37:17.082357+00:00",
+   "kind": "focusin",
+   "control": "summary",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": null,
+   "name": "Check the boundary before asking for a proof",
+   "key": null
+  },
+  {
+   "time": "2026-12-14T05:37:43.495901+00:00",
+   "kind": "toggle",
+   "control": "details",
+   "anchor": "fieldwork-B13",
+   "lang": "en",
+   "state": true,
+   "name": "Check the boundary before asking for a proofFor a real number a, someone asks for a proof that ",
+   "key": null
+  }
+ ],
+ "errors": [],
+ "scope": "DOM events only. Confirm spoken output separately. No microphone."
+}

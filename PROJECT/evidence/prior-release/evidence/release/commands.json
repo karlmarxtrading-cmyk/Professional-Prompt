@@ -1,0 +1,413 @@
+[
+ {
+  "name": "validate",
+  "cmd": "python -B -X utf8 tests/validate.py",
+  "start": "2026-12-13 20:04:25 UTC",
+  "end": "2026-12-13 20:06:53 UTC",
+  "exit": 0
+ },
+ {
+  "name": "probe",
+  "cmd": "python -B -X utf8 tests/probe.py",
+  "start": "2026-12-13 20:06:53 UTC",
+  "end": "2026-12-13 20:06:56 UTC",
+  "exit": 0
+ },
+ {
+  "name": "static",
+  "cmd": "python -B -X utf8 tests/static.py",
+  "start": "2026-12-13 20:28:40 UTC",
+  "end": "2026-12-13 20:28:54 UTC",
+  "exit": 0
+ },
+ {
+  "name": "model",
+  "cmd": "node tests/model-tests.cjs",
+  "start": "2026-12-13 20:07:27 UTC",
+  "end": "2026-12-13 20:07:29 UTC",
+  "exit": 0
+ },
+ {
+  "name": "projects.py",
+  "cmd": "python -B -X utf8 tests/projects.py",
+  "start": "2026-12-13 20:07:29 UTC",
+  "end": "2026-12-13 20:07:57 UTC",
+  "exit": 0
+ },
+ {
+  "name": "continuity.py raw/JAGO",
+  "cmd": "python -B -X utf8 tests/continuity.py ../raw/JAGO",
+  "start": "2026-12-13 20:07:57 UTC",
+  "end": "2026-12-13 20:09:05 UTC",
+  "exit": 0
+ },
+ {
+  "name": "interaction.py",
+  "cmd": "python -B -X utf8 tests/interaction.py",
+  "start": "2026-12-13 20:09:06 UTC",
+  "end": "2026-12-13 20:10:17 UTC",
+  "exit": 0
+ },
+ {
+  "name": "extras.py",
+  "cmd": "python -B -X utf8 tests/extras.py",
+  "start": "2026-12-13 20:28:54 UTC",
+  "end": "2026-12-13 20:29:44 UTC",
+  "exit": 0
+ },
+ {
+  "name": "browser.py layout",
+  "cmd": "python -B -X utf8 tests/browser.py layout",
+  "start": "2026-12-13 20:12:26 UTC",
+  "end": "2026-12-13 20:15:37 UTC",
+  "exit": 0
+ },
+ {
+  "name": "browser.py axe",
+  "cmd": "python -B -X utf8 tests/browser.py axe",
+  "start": "2026-12-13 20:15:37 UTC",
+  "end": "2026-12-13 20:17:49 UTC",
+  "exit": 0
+ },
+ {
+  "name": "browser.py journeys",
+  "cmd": "python -B -X utf8 tests/browser.py journeys",
+  "start": "2026-12-13 20:17:49 UTC",
+  "end": "2026-12-13 20:19:12 UTC",
+  "exit": 0
+ },
+ {
+  "name": "pro.py demos",
+  "cmd": "python -B -X utf8 tests/pro.py demos",
+  "start": "2026-12-13 20:19:12 UTC",
+  "end": "2026-12-13 20:20:07 UTC",
+  "exit": 0
+ },
+ {
+  "name": "pro.py labs",
+  "cmd": "python -B -X utf8 tests/pro.py labs",
+  "start": "2026-12-13 20:20:07 UTC",
+  "end": "2026-12-13 20:21:48 UTC",
+  "exit": 0
+ },
+ {
+  "name": "pro.py journeys",
+  "cmd": "python -B -X utf8 tests/pro.py journeys",
+  "start": "2026-12-13 20:21:48 UTC",
+  "end": "2026-12-13 20:22:41 UTC",
+  "exit": 0
+ },
+ {
+  "name": "pro.py copy",
+  "cmd": "python -B -X utf8 tests/pro.py copy",
+  "start": "2026-12-13 20:22:41 UTC",
+  "end": "2026-12-13 20:23:42 UTC",
+  "exit": 0
+ },
+ {
+  "name": "copy-integrity.py",
+  "cmd": "python -B -X utf8 tests/copy-integrity.py",
+  "start": "2026-12-13 20:23:42 UTC",
+  "end": "2026-12-13 20:25:42 UTC",
+  "exit": 0
+ },
+ {
+  "name": "curated_browser.py pilot",
+  "cmd": "python -B -X utf8 tests/curated_browser.py pilot",
+  "start": "2026-12-13 20:04:31 UTC",
+  "end": "2026-12-13 20:06:53 UTC",
+  "exit": 0
+ },
+ {
+  "name": "curated_browser.py pages",
+  "cmd": "python -B -X utf8 tests/curated_browser.py pages",
+  "start": "2026-12-13 20:06:53 UTC",
+  "end": "2026-12-13 20:09:41 UTC",
+  "exit": 0
+ },
+ {
+  "name": "curated_browser.py video",
+  "cmd": "python -B -X utf8 tests/curated_browser.py video",
+  "start": "2026-12-13 20:09:41 UTC",
+  "end": "2026-12-13 20:12:07 UTC",
+  "exit": 0
+ },
+ {
+  "name": "curated_browser.py replay",
+  "cmd": "python -B -X utf8 tests/curated_browser.py replay",
+  "start": "2026-12-13 20:12:07 UTC",
+  "end": "2026-12-13 20:13:46 UTC",
+  "exit": 0
+ },
+ {
+  "name": "portfolio_test.py",
+  "cmd": "python -B -X utf8 tests/portfolio_test.py",
+  "start": "2026-12-13 20:13:47 UTC",
+  "end": "2026-12-13 20:21:34 UTC",
+  "exit": 0
+ },
+ {
+  "name": "field_player.py",
+  "cmd": "python -B -X utf8 tests/field_player.py",
+  "start": "2026-12-13 20:24:04 UTC",
+  "end": "2026-12-13 20:24:49 UTC",
+  "exit": 0
+ },
+ {
+  "name": "rc4_player.py",
+  "cmd": "python -B -X utf8 tests/rc4_player.py",
+  "start": "2026-12-13 20:22:41 UTC",
+  "end": "2026-12-13 20:23:35 UTC",
+  "exit": 0
+ },
+ {
+  "name": "rc4_accessibility.py",
+  "cmd": "python -B -X utf8 tests/rc4_accessibility.py",
+  "start": "2026-12-13 20:24:53 UTC",
+  "end": "2026-12-13 20:25:47 UTC",
+  "exit": 0
+ },
+ {
+  "name": "package_limits.py",
+  "cmd": "python -B -X utf8 tests/package_limits.py",
+  "start": "2026-12-13 20:23:37 UTC",
+  "end": "2026-12-13 20:24:19 UTC",
+  "exit": 0
+ },
+ {
+  "name": "qa/readability.py",
+  "cmd": "python -B -X utf8 qa/readability.py",
+  "start": "2026-12-13 20:04:35 UTC",
+  "end": "2026-12-13 20:06:53 UTC",
+  "exit": 0
+ },
+ {
+  "name": "teaching.py pilot",
+  "cmd": "python -B -X utf8 tests/teaching.py pilot",
+  "start": "2026-12-13 20:06:53 UTC",
+  "end": "2026-12-13 20:08:18 UTC",
+  "exit": 0
+ },
+ {
+  "name": "teaching.py",
+  "cmd": "python -B -X utf8 tests/teaching.py",
+  "start": "2026-12-13 20:08:18 UTC",
+  "end": "2026-12-13 20:13:45 UTC",
+  "exit": 0
+ },
+ {
+  "name": "teacher_review.py",
+  "cmd": "python -B -X utf8 tests/teacher_review.py",
+  "start": "2026-12-13 20:13:45 UTC",
+  "end": "2026-12-13 20:14:04 UTC",
+  "exit": 0
+ },
+ {
+  "name": "learners.py",
+  "cmd": "python -B -X utf8 tests/learners.py",
+  "start": "2026-12-13 20:14:04 UTC",
+  "end": "2026-12-13 20:18:30 UTC",
+  "exit": 0
+ },
+ {
+  "name": "figure_contrast.py",
+  "cmd": "python -B -X utf8 tests/figure_contrast.py",
+  "start": "2026-12-13 20:18:30 UTC",
+  "end": "2026-12-13 20:19:05 UTC",
+  "exit": 0
+ },
+ {
+  "name": "contrast_open.py",
+  "cmd": "python -B -X utf8 tests/contrast_open.py",
+  "start": "2026-12-13 20:19:05 UTC",
+  "end": "2026-12-13 20:19:56 UTC",
+  "exit": 0
+ },
+ {
+  "name": "actions.py",
+  "cmd": "python -B -X utf8 tests/actions.py",
+  "start": "2026-12-13 20:19:56 UTC",
+  "end": "2026-12-13 20:23:11 UTC",
+  "exit": 0
+ },
+ {
+  "name": "accessible_review.py",
+  "cmd": "python -B -X utf8 tests/accessible_review.py",
+  "start": "2026-12-13 20:23:11 UTC",
+  "end": "2026-12-13 20:23:35 UTC",
+  "exit": 0
+ },
+ {
+  "name": "control_review.py",
+  "cmd": "python -B -X utf8 tests/control_review.py",
+  "start": "2026-12-13 20:07:58 UTC",
+  "end": "2026-12-13 20:09:05 UTC",
+  "exit": 0
+ },
+ {
+  "name": "touch_review.py",
+  "cmd": "python -B -X utf8 tests/touch_review.py",
+  "start": "2026-12-13 20:26:08 UTC",
+  "end": "2026-12-13 20:26:25 UTC",
+  "exit": 0
+ },
+ {
+  "name": "keyboard_trace.py",
+  "cmd": "python -B -X utf8 tests/keyboard_trace.py",
+  "start": "2026-12-13 20:09:39 UTC",
+  "end": "2026-12-13 20:15:46 UTC",
+  "exit": 0
+ },
+ {
+  "name": "keyboard_scope.py",
+  "cmd": "python -B -X utf8 tests/keyboard_scope.py",
+  "start": "2026-12-13 20:15:46 UTC",
+  "end": "2026-12-13 20:16:37 UTC",
+  "exit": 0
+ },
+ {
+  "name": "keyboard_work.py",
+  "cmd": "python -B -X utf8 tests/keyboard_work.py",
+  "start": "2026-12-13 20:16:37 UTC",
+  "end": "2026-12-13 20:17:19 UTC",
+  "exit": 0
+ },
+ {
+  "name": "parity.py",
+  "cmd": "python -B -X utf8 tests/parity.py",
+  "start": "2026-12-13 20:17:19 UTC",
+  "end": "2026-12-13 20:18:17 UTC",
+  "exit": 0
+ },
+ {
+  "name": "decisions.py",
+  "cmd": "python -B -X utf8 tests/decisions.py",
+  "start": "2026-12-13 20:18:17 UTC",
+  "end": "2026-12-13 20:19:23 UTC",
+  "exit": 0
+ },
+ {
+  "name": "rights_scope.py",
+  "cmd": "python -B -X utf8 tests/rights_scope.py",
+  "start": "2026-12-13 20:09:32 UTC",
+  "end": "2026-12-13 20:09:46 UTC",
+  "exit": 0
+ },
+ {
+  "name": "rc4_offline.py",
+  "cmd": "python -B -X utf8 tests/rc4_offline.py",
+  "note": "Rujuk evidence/final/rc4/offline-check.json. Hasil diperiksa ulang di qa/integrity.py. Catatan proses lengkap tidak tersimpan."
+ },
+ {
+  "name": "rc4_orders.py",
+  "cmd": "python -B -X utf8 tests/rc4_orders.py",
+  "start": "2026-12-13 20:24:49 UTC",
+  "end": "2026-12-13 20:24:53 UTC",
+  "exit": 0
+ },
+ {
+  "name": "browser.py engines",
+  "cmd": "python -B -X utf8 tests/browser.py engines",
+  "start": "2026-12-13 20:13:27 UTC",
+  "end": "2026-12-13 20:15:59 UTC",
+  "exit": 0
+ },
+ {
+  "name": "contrast-zoom.py",
+  "cmd": "python -B -X utf8 tests/contrast-zoom.py",
+  "start": "2026-12-13 20:21:47 UTC",
+  "end": "2026-12-13 20:23:15 UTC",
+  "exit": 0
+ },
+ {
+  "name": "build.py",
+  "cmd": "python -B -X utf8 src/build.py",
+  "start": "2026-12-13 20:04:06 UTC",
+  "end": "2026-12-13 20:04:20 UTC",
+  "exit": 0
+ },
+ {
+  "name": "qa/interactions.py",
+  "cmd": "python -B -X utf8 qa/interactions.py",
+  "start": "2026-12-13 20:13:19 UTC",
+  "end": "2026-12-13 20:17:24 UTC",
+  "exit": 0
+ },
+ {
+  "name": "qa/journeys.py full",
+  "cmd": "python -B -X utf8 qa/journeys.py full",
+  "start": "2026-12-13 20:14:21 UTC",
+  "end": "2026-12-13 20:19:59 UTC",
+  "exit": 0
+ },
+ {
+  "name": "qa/visual.py working/before/website",
+  "cmd": "python -B -X utf8 qa/visual.py ../working/before/website",
+  "start": "2026-12-13 20:17:43 UTC",
+  "end": "2026-12-13 20:19:48 UTC",
+  "exit": 0
+ },
+ {
+  "name": "qa/integrity.py Final/HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RC4.zip",
+  "cmd": "python -B -X utf8 qa/integrity.py ../Final/HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RC4.zip",
+  "start": "2026-12-13 20:25:24 UTC",
+  "end": "2026-12-13 20:26:08 UTC",
+  "exit": 0
+ },
+ {
+  "name": "qa/source_reconciliation.py raw",
+  "cmd": "python -B -X utf8 qa/source_reconciliation.py ../raw",
+  "start": "2026-12-13 20:19:05 UTC",
+  "end": "2026-12-13 20:19:53 UTC",
+  "exit": 0
+ },
+ {
+  "name": "qa/environment.py",
+  "cmd": "python -B -X utf8 qa/environment.py",
+  "start": "2026-12-13 20:23:06 UTC",
+  "end": "2026-12-13 20:23:37 UTC",
+  "exit": 0
+ },
+ {
+  "name": "qa/engines.py",
+  "cmd": "python -B -X utf8 qa/engines.py",
+  "start": "2026-12-13 20:26:38 UTC",
+  "end": "2026-12-13 20:27:06 UTC",
+  "exit": 0
+ },
+ {
+  "name": "browser.py performance",
+  "cmd": "python -B -X utf8 tests/browser.py performance",
+  "start": "2026-12-13 20:27:15 UTC",
+  "end": "2026-12-13 20:27:31 UTC",
+  "exit": 0
+ },
+ {
+  "name": "latency.py",
+  "cmd": "python -B -X utf8 tests/latency.py",
+  "start": "2026-12-13 20:27:31 UTC",
+  "end": "2026-12-13 20:27:40 UTC",
+  "exit": 0
+ },
+ {
+  "name": "qa/performance.py academy/website after",
+  "cmd": "python -B -X utf8 qa/performance.py website after",
+  "start": "2026-12-13 20:27:40 UTC",
+  "end": "2026-12-13 20:28:40 UTC",
+  "exit": 0
+ },
+ {
+  "name": "qa/early_search.py",
+  "cmd": "python -B -X utf8 qa/early_search.py",
+  "start": "2026-12-13 20:33:11 UTC",
+  "end": "2026-12-13 20:33:33 UTC",
+  "exit": 0
+ },
+ {
+  "name": "qa/evaluate.py",
+  "cmd": "python -B -X utf8 qa/evaluate.py",
+  "start": "2026-12-13 20:29:51 UTC",
+  "end": "2026-12-13 20:29:54 UTC",
+  "exit": 0
+ }
+]

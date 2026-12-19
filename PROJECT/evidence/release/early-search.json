@@ -1,0 +1,35 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "utc": "2026-12-14T07:02:13.149669+00:00",
+ "delay_ms": 1100,
+ "checks": [
+  {
+   "k": "library",
+   "lang": "id",
+   "input": "P098",
+   "actual": "P098",
+   "found": true
+  },
+  {
+   "k": "library",
+   "lang": "en",
+   "input": "P098",
+   "actual": "P098",
+   "found": true
+  },
+  {
+   "k": "find",
+   "lang": "id",
+   "input": "G33",
+   "actual": "G33",
+   "found": true
+  },
+  {
+   "k": "find",
+   "lang": "en",
+   "input": "G33",
+   "actual": "G33",
+   "found": true
+  }
+ ]
+}

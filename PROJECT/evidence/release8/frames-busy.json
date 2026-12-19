@@ -1,0 +1,99 @@
+{
+ "utc": "2026-12-14T07:08:16.093928+00:00",
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "ffprobe_sha": "f28c4751e7367205267025aaf0fcfc921e34d9b7edaa46bd9c8abaf367fc9051",
+ "count": 90,
+ "counter_difference": [
+  "V05B.mp4",
+  "V07B.mp4",
+  "V09B.mp4",
+  "V23B.mp4",
+  "V27B.mp4",
+  "V37B.mp4",
+  "V26B.mp4"
+ ],
+ "isolated": [
+  {
+   "file": "V05B.mp4",
+   "decoded": 41,
+   "ended": true,
+   "rate": 1,
+   "frames": 41,
+   "dropped": 0,
+   "duration": 5.125
+  },
+  {
+   "file": "V07B.mp4",
+   "decoded": 41,
+   "ended": true,
+   "rate": 1,
+   "frames": 41,
+   "dropped": 0,
+   "duration": 5.125
+  },
+  {
+   "file": "V09B.mp4",
+   "decoded": 41,
+   "ended": true,
+   "rate": 1,
+   "frames": 41,
+   "dropped": 0,
+   "duration": 5.125
+  },
+  {
+   "file": "V23B.mp4",
+   "decoded": 41,
+   "ended": true,
+   "rate": 1,
+   "frames": 41,
+   "dropped": 0,
+   "duration": 5.125
+  },
+  {
+   "file": "V27B.mp4",
+   "decoded": 41,
+   "ended": true,
+   "rate": 1,
+   "frames": 41,
+   "dropped": 0,
+   "duration": 5.125
+  },
+  {
+   "file": "V37B.mp4",
+   "decoded": 41,
+   "ended": true,
+   "rate": 1,
+   "frames": 41,
+   "dropped": 0,
+   "duration": 5.125
+  },
+  {
+   "file": "V26B.mp4",
+   "decoded": 41,
+   "ended": true,
+   "rate": 1,
+   "frames": 41,
+   "dropped": 0,
+   "duration": 5.125
+  },
+  {
+   "file": "screen-en.mp4",
+   "decoded": 203,
+   "ended": true,
+   "rate": 1,
+   "frames": 203,
+   "dropped": 1,
+   "duration": 8.12
+  },
+  {
+   "file": "screen-id.mp4",
+   "decoded": 209,
+   "ended": true,
+   "rate": 1,
+   "frames": 209,
+   "dropped": 0,
+   "duration": 8.36
+  }
+ ],
+ "errors": []
+}

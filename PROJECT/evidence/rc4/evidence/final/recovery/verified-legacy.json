@@ -1,0 +1,58 @@
+{
+ "verified": "2026-12-13T18:56:55.481610+00:00",
+ "source_manifest": "f50a55a4d3217b29d996d68d6d25be42a5e0797341ff86454e000c1de3e5adfc",
+ "files": [
+  {
+   "input": "JAGO_PROMPT_PREMIUM_BILINGUAL_RELEASE.zip",
+   "source_filename": "JAGO_PROMPT_PREMIUM_BILINGUAL_RELEASE.zip",
+   "source_sha256": "af3016a60c51794990c1779cfdf8c02f78f80fe0fa241d1a8134d1e467f99082",
+   "method": "Direct file bytes",
+   "checked_size": 29981052,
+   "expected": "af3016a60c51794990c1779cfdf8c02f78f80fe0fa241d1a8134d1e467f99082",
+   "observed": "af3016a60c51794990c1779cfdf8c02f78f80fe0fa241d1a8134d1e467f99082",
+   "matched": true,
+   "crc": "OK",
+   "members": 244
+  },
+  {
+   "input": "LES AI -1(2).html",
+   "source_filename": "LES AI -1.html",
+   "source_sha256": "281cee49962467aed4f7c378b8c005f6a6cf1bde3fa57652fb3e3c0e265fcfc8",
+   "method": "Direct file bytes",
+   "checked_size": 1709588,
+   "expected": "281cee49962467aed4f7c378b8c005f6a6cf1bde3fa57652fb3e3c0e265fcfc8",
+   "observed": "281cee49962467aed4f7c378b8c005f6a6cf1bde3fa57652fb3e3c0e265fcfc8",
+   "matched": true
+  },
+  {
+   "input": "PERPUS PROMPT(1).html",
+   "source_filename": "PERPUS PROMPT.html",
+   "source_sha256": "c8e84fd3ccc6df66db76aa77ea93677162ce83929e81655533a4e05c03e5c386",
+   "method": "Direct file bytes",
+   "checked_size": 485278,
+   "expected": "c8e84fd3ccc6df66db76aa77ea93677162ce83929e81655533a4e05c03e5c386",
+   "observed": "c8e84fd3ccc6df66db76aa77ea93677162ce83929e81655533a4e05c03e5c386",
+   "matched": true
+  },
+  {
+   "input": "genmedia-creative-studio-main(2).zip",
+   "source_filename": "genmedia-pinned.zip",
+   "source_sha256": "d0cf4a75bb41583217d936d69531356ed2dd0b570b67a39064f869bbd401b41e",
+   "method": "Verified reconstruction from public commit ZIP with branch wrapper restored",
+   "checked_size": 155296224,
+   "expected": "63d35b6bf70eea396d246b070597ad0f619d101e8d5091f2d2d442f53ac48847",
+   "observed": "63d35b6bf70eea396d246b070597ad0f619d101e8d5091f2d2d442f53ac48847",
+   "matched": true,
+   "crc": "OK",
+   "members": 1410
+  }
+ ],
+ "commit": "6c5d8151a43316342ff515605b2083b3a0118851",
+ "official_download": "https://codeload.github.com/GoogleCloudPlatform/genmedia-creative-studio/zip/6c5d8151a43316342ff515605b2083b3a0118851",
+ "root_replacement": [
+  "genmedia-creative-studio-6c5d8151a43316342ff515605b2083b3a0118851/",
+  "genmedia-creative-studio-main/"
+ ],
+ "verified_member_rows": 1410,
+ "method": "Compare complete byte streams with the historical hashes, then compare uncompressed member contents and CRCs with the archive ledger. No input file is changed or supplied for publication."
+}

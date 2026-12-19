@@ -1,0 +1,15 @@
+{
+ "definitions": 20,
+ "associated_files": 444,
+ "internal_components_held": 45,
+ "other_repository_files": [
+  "skills-main/.claude-plugin/marketplace.json",
+  "skills-main/.gitignore",
+  "skills-main/README.md",
+  "skills-main/THIRD_PARTY_NOTICES.md",
+  "skills-main/spec/agent-skills-spec.md"
+ ],
+ "notice_hash": "a8ff7a84dee9dfb42ab448de281784387ceafdf63881b7c070ee2de7f6ed865c",
+ "method": "Definition-level editorial review, related reference families, full static file reads, sampled locators and scoped licence review. Includes all files in each definition directory. Binaries and dependent components held. Covers supplied files only. No external URLs followed, no package scripts run. No claim of line-by-line human review or reuse rights.",
+ "date": "2026-12-13T09:12:41.163062+00:00"
+}

@@ -1,0 +1,14 @@
+{
+ "utc": "2026-12-14T07:22:24.317750+00:00",
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "earlier": "fb8e1ef4eab8de3d90409932368d14812a461b491b181d9c218e6875dc375294",
+ "changed": [
+  "en/studio/image/index.html",
+  "en/studio/video/index.html",
+  "js/portfolio.js",
+  "studio/image/index.html",
+  "studio/video/index.html"
+ ],
+ "first_attempt": "first-archive-attempt.json",
+ "reader": "Earlier attempt inconclusive. Actual new-build Narrator session recorded separately in reader-listening.json and reader-live-events.json."
+}

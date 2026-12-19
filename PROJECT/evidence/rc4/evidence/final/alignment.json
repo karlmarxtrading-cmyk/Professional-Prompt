@@ -1,0 +1,30 @@
+{
+ "notebooks": 41,
+ "cells": 1078,
+ "unique_hashes": 316,
+ "inferred_roles": {
+  "feedback": 90,
+  "source discussion": 295,
+  "provider adapter": 39,
+  "example or exercise": 336,
+  "exercise": 277,
+  "evaluation": 41
+ },
+ "dair": {
+  "no canonical pair": 127,
+  "structure differs": 263,
+  "EN source": 134,
+  "same counts, meaning unchecked": 575
+ },
+ "skills": 20,
+ "skill_third_party_notice_sha": "a8ff7a84dee9dfb42ab448de281784387ceafdf63881b7c070ee2de7f6ed865c",
+ "genmedia_candidates": 559,
+ "nano_heads": {
+  "README.md": 162,
+  "README_en.md": 141,
+  "README_es.md": 110,
+  "README_ja.md": 140,
+  "README_kr.md": 110,
+  "README_tr.md": 110
+ }
+}

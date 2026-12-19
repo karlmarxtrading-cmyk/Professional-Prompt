@@ -1,0 +1,30 @@
+{
+ "dataset_metadata": [
+  {
+   "file": "metadata.parquet",
+   "bytes": 194548652,
+   "sha256": "eecd341187bc91c07f5994ad0660d40228ea025616fd57a509bef8323677c68f"
+  },
+  {
+   "file": "multi.jsonl",
+   "bytes": 691003,
+   "sha256": "aee7c97560a301b036fd76c7aa776b959348db20c8d8aa5367e47d08db358153"
+  },
+  {
+   "file": "maven.jsonl",
+   "bytes": 691003,
+   "sha256": "aee7c97560a301b036fd76c7aa776b959348db20c8d8aa5367e47d08db358153"
+  },
+  {
+   "file": "maven.md",
+   "bytes": 7266,
+   "sha256": "9df0ac2ff087cf579e1e72bd8971fb062d0a9140c6fd32e7803671662c13916d"
+  }
+ ],
+ "source_index_rows": 2000000,
+ "screened_candidates": 55804,
+ "candidate_pairs": 368,
+ "selected_for_review": 258,
+ "video_index_rows": 972,
+ "static_previews": 608
+}

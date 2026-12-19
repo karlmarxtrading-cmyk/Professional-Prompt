@@ -1,0 +1,3790 @@
+{
+ "website_sha256": "92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0",
+ "utc": "2026-12-13T20:55:40.438329+00:00",
+ "checks": [
+  {
+   "page": "MC",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 2,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC01",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC02",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC03",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC04",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC05",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC06",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC07",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 4,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC08",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC09",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC10",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 106,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC11",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC12",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 3,
+    "blocks": 2,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC13",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 3,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC14",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 7,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC15",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC16",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC17",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC18",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 14,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC19",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 23,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC20",
+   "lang": "id",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 2,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC01",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC02",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC03",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC04",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC05",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC06",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC07",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 4,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC08",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC09",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC10",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 106,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC11",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC12",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 3,
+    "blocks": 2,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC13",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 3,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC14",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 7,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC15",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC16",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC17",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC18",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 14,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC19",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 23,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC20",
+   "lang": "en",
+   "width": 320,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 320,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 2,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC01",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC02",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC03",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC04",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC05",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC06",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC07",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 4,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC08",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC09",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC10",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 106,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC11",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC12",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 3,
+    "blocks": 2,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC13",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 3,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC14",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 7,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC15",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC16",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC17",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC18",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 14,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC19",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 23,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC20",
+   "lang": "id",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 2,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC01",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC02",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC03",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC04",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC05",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC06",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC07",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 4,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC08",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC09",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC10",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 106,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC11",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC12",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 3,
+    "blocks": 2,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC13",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 3,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC14",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 7,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC15",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC16",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC17",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC18",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 14,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC19",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 23,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC20",
+   "lang": "en",
+   "width": 390,
+   "theme": "dark",
+   "scan": true,
+   "result": {
+    "width": 390,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 2,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC01",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC02",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC03",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC04",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC05",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC06",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC07",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 4,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC08",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC09",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC10",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 106,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC11",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC12",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 3,
+    "blocks": 2,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC13",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 3,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC14",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 7,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC15",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC16",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC17",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC18",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 14,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC19",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 23,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC20",
+   "lang": "en",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 2,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC01",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC02",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC03",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC04",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC05",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC06",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC07",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 4,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC08",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC09",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC10",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 106,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC11",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC12",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 3,
+    "blocks": 2,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC13",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 3,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC14",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 7,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC15",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC16",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC17",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC18",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 14,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC19",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 23,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC20",
+   "lang": "id",
+   "width": 768,
+   "theme": "light",
+   "scan": false,
+   "result": {
+    "width": 768,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 2,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC01",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC02",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC03",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC04",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC05",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC06",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC07",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 4,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC08",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC09",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC10",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 106,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC11",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC12",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 3,
+    "blocks": 2,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC13",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 3,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC14",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 7,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC15",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC16",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC17",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC18",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 14,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC19",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 23,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC20",
+   "lang": "id",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 2,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC01",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC02",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC03",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC04",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC05",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC06",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC07",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 4,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC08",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC09",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC10",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 106,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC11",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC12",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 3,
+    "blocks": 2,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC13",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 3,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC14",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 7,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC15",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC16",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC17",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC18",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 14,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC19",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 23,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC20",
+   "lang": "en",
+   "width": 1366,
+   "theme": "light",
+   "scan": true,
+   "result": {
+    "width": 1366,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 2,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC01",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC02",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC03",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC04",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC05",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC06",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC07",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 4,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC08",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC09",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC10",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 106,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC11",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC12",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 3,
+    "blocks": 2,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC13",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 3,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC14",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 7,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC15",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC16",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC17",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC18",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 14,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC19",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 23,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC20",
+   "lang": "id",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "id",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 2,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC01",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC02",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC03",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC04",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC05",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC06",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC07",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 4,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC08",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 0,
+    "blocks": 3,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC09",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC10",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 106,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC11",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 2,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC12",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 9,
+    "small": [],
+    "tables": 3,
+    "blocks": 2,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC13",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 3,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC14",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 7,
+    "small": [],
+    "tables": 1,
+    "blocks": 1,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC15",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC16",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 15,
+    "small": [],
+    "tables": 0,
+    "blocks": 6,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC17",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 3,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC18",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 14,
+    "small": [],
+    "tables": 1,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC19",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 23,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  },
+  {
+   "page": "MC20",
+   "lang": "en",
+   "width": 1280,
+   "theme": "dark",
+   "scan": false,
+   "result": {
+    "width": 1280,
+    "lang": "en",
+    "split": 0,
+    "controls": 5,
+    "small": [],
+    "tables": 0,
+    "blocks": 0,
+    "overflow": []
+   },
+   "violations": []
+  }
+ ],
+ "errors": [],
+ "counts": {
+  "axe": 84
+ }
+}

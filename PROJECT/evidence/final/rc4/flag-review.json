@@ -1,0 +1,86 @@
+{
+ "website_sha256": "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b",
+ "flags": [
+  {
+   "a": "edition4/IMG171.webp",
+   "b": "archive/D18A.webp",
+   "bits": [
+    5
+   ],
+   "review": "Colour paint splashes and streaks on a canvas, distinct from grey metal grain.",
+   "accepted_as_duplicate": false,
+   "utc": "2026-12-13T19:10:18.009086+00:00"
+  },
+  {
+   "a": "edition4/IMG171.webp",
+   "b": "archive/D18A-s.webp",
+   "bits": [
+    6
+   ],
+   "review": "Colour paint splashes and streaks on a canvas, distinct from grey metal grain.",
+   "accepted_as_duplicate": false,
+   "utc": "2026-12-13T19:10:18.009086+00:00"
+  },
+  {
+   "a": "edition4/IMG171.webp",
+   "b": "archive/D18B.webp",
+   "bits": [
+    6
+   ],
+   "review": "Colour paint splashes and streaks on a canvas, distinct from grey metal grain.",
+   "accepted_as_duplicate": false,
+   "utc": "2026-12-13T19:10:18.009086+00:00"
+  },
+  {
+   "a": "edition4/IMG171.webp",
+   "b": "archive/S199.webp",
+   "bits": [
+    3
+   ],
+   "review": "Orange sun on a sea horizon, different from brushed metal.",
+   "accepted_as_duplicate": false,
+   "utc": "2026-12-13T19:10:18.009086+00:00"
+  },
+  {
+   "a": "edition4/IMG171.webp",
+   "b": "archive/S199-s.webp",
+   "bits": [
+    3
+   ],
+   "review": "Orange sun on a sea horizon, different from brushed metal.",
+   "accepted_as_duplicate": false,
+   "utc": "2026-12-13T19:10:18.009086+00:00"
+  },
+  {
+   "a": "edition4/IMG171.webp",
+   "b": "portfolio/IMG025.webp",
+   "bits": [
+    5
+   ],
+   "review": "Dotted white sphere on a teal radial gradient. Unrelated to brushed metal.",
+   "accepted_as_duplicate": false,
+   "utc": "2026-12-13T19:10:18.009086+00:00"
+  },
+  {
+   "a": "edition4/IMG018.webp",
+   "b": "edition4/CMP18A.webp",
+   "bits": [
+    5
+   ],
+   "review": "Permitted pair under identical settings. Red glass rim and garnish differ. Only revision B counts as a study and no new primary order is claimed.",
+   "accepted_as_duplicate": false,
+   "utc": "2026-12-13T19:10:18.009086+00:00"
+  },
+  {
+   "a": "edition4/IMG026.webp",
+   "b": "edition4/CMP26A.webp",
+   "bits": [
+    5
+   ],
+   "review": "Permitted pair. Mouthpiece, neck joint and shoulders differ. Both stayed in profile. Only revision B counts as a study and no new primary order is claimed.",
+   "accepted_as_duplicate": false,
+   "utc": "2026-12-13T19:10:18.009086+00:00"
+  }
+ ],
+ "scope": "Internal visual review of eight flags in similarity.jpg. First image is new metal study. Following six are old. Final four show two A/B pairs."
+}

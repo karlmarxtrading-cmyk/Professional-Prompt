@@ -1,0 +1,54 @@
+{
+  "archive_files": 1410,
+  "candidate_paths": 186,
+  "dispositions": {
+    "no_prompt_content": 694,
+    "withheld_asset_or_binary": 112,
+    "implementation_only": 261,
+    "configuration_or_fixture": 15,
+    "context_only": 113,
+    "duplicate_file": 80,
+    "adopted_text_or_attributed_lesson": 18,
+    "internal_workflow": 15,
+    "reviewed_notebook": 6,
+    "test_fixture": 96
+  },
+  "new_source_records": [
+    "GM128",
+    "GM129",
+    "GM130",
+    "GM131",
+    "GM132",
+    "GM133",
+    "GM134",
+    "GM135",
+    "GM136",
+    "GM137",
+    "GM138",
+    "GM139",
+    "GM140",
+    "GM141",
+    "GM142",
+    "GM143",
+    "GM144",
+    "GM145",
+    "GM146",
+    "GM147",
+    "GM148",
+    "GM149",
+    "GM150",
+    "GM151",
+    "GM152"
+  ],
+  "new_class_records": [
+    "EXT001",
+    "EXT002",
+    "EXT003",
+    "EXT004",
+    "EXT005",
+    "EXT006"
+  ],
+  "curation_exception": {
+    "GM099": "Archived source and translation preserved privately; public teaching adaptation uses volunteered information."
+  }
+}

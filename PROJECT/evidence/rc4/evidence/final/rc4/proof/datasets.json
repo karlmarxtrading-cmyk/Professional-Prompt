@@ -1,0 +1,62 @@
+[
+ {
+  "id": "BaiqiL/GenAI-Bench",
+  "url": "https://huggingface.co/datasets/BaiqiL/GenAI-Bench/tree/94e543b0801feade1419873335191de90b68d164",
+  "revision": "94e543b0801feade1419873335191de90b68d164",
+  "source_utc": "2026-01-30T20:41:50.000Z",
+  "card_git_blob": "1a8607abd5816d09cde89c6af99f1f0e5d56f4e0",
+  "card_sha256": "684c4e542bae18a01eeebc76aa4c56d314688b55cb849207a343d353fda2be74",
+  "license": "apache-2.0",
+  "decision": "Prompt and single image from a named model column. Ratings measure alignment only."
+ },
+ {
+  "id": "TIGER-Lab/GenAI-Bench",
+  "url": "https://huggingface.co/datasets/TIGER-Lab/GenAI-Bench/tree/7981a194091d2201447f0c0e9cc4261dd5ad5846",
+  "revision": "7981a194091d2201447f0c0e9cc4261dd5ad5846",
+  "source_utc": "2024-09-08T08:33:52.000Z",
+  "card_git_blob": "8131d830c5abd98f69b5fb9bb80f091a65606047",
+  "card_sha256": "ab90156d26112c91c4d80c7ca06102a441e992b6af05be6af541cb6574253c15",
+  "license": "cc-by-4.0",
+  "decision": "Individual prompts, image and edit metadata and video URL audit. Model votes do not test prompt edits. Separate MP4 repository had no data licence field. No included derivatives."
+ },
+ {
+  "id": "osunlp/MagicBrush",
+  "url": "https://huggingface.co/datasets/osunlp/MagicBrush/tree/6c254560879df7851233ea0fd2ae2a62764d0ef2",
+  "revision": "6c254560879df7851233ea0fd2ae2a62764d0ef2",
+  "source_utc": "2026-10-17T22:33:56.000Z",
+  "card_git_blob": "1f08079b37fee3550f4e837bc2367abd94b1db00",
+  "card_sha256": "c191a1878eadfed18434b3bccb700019a279b71bd5e20a9012c6e1665e8b2174",
+  "license": "cc-by-4.0",
+  "decision": "Instruction and mask metadata checked. The paired COCO photograph needs file-level attribution and reuse terms. No automatic assumption of permission."
+ },
+ {
+  "id": "TIGER-Lab/VideoFeedback2",
+  "url": "https://huggingface.co/datasets/TIGER-Lab/VideoFeedback2/tree/99b9935b00a205756c25b0555f2dcdc071281327",
+  "revision": "99b9935b00a205756c25b0555f2dcdc071281327",
+  "source_utc": "2025-12-08T08:06:54.000Z",
+  "card_git_blob": "634341e3edcb7bdfd7d4e4994829cc8845879f79",
+  "card_sha256": "5b0a1936f6e7415eeea91651a57ab9370bc55230d475960f68298e654ab4a4b6",
+  "license": "apache-2.0",
+  "decision": "Shortlisted silent videos in published ZIP entries. VidProM screen applied separately. Only selected media and prompt fields retained."
+ },
+ {
+  "id": "TIGER-Lab/VideoFeedback",
+  "url": "https://huggingface.co/datasets/TIGER-Lab/VideoFeedback/tree/4557cb71595098e68790bb35253225c2fe797dcf",
+  "revision": "4557cb71595098e68790bb35253225c2fe797dcf",
+  "source_utc": "2024-08-10T23:30:40.000Z",
+  "card_git_blob": "5e641d76f6c6fa5b8640b1169f81e56cd9a07cbb",
+  "card_sha256": "ae697b66418407ba534066f80252f7a9c9553e977755edfa5dfc80be4a9f96ed",
+  "license": "apache-2.0",
+  "decision": "VideoFeedback train and test prompt records reviewed. High risk of non-commercial underlying VidProM prompts. Excluded."
+ },
+ {
+  "id": "zhiqiulin/GenAI-Bench-800",
+  "url": "https://huggingface.co/datasets/zhiqiulin/GenAI-Bench-800/tree/22bb97341224f58e0b080111b9c2f775999ffdaa",
+  "revision": "22bb97341224f58e0b080111b9c2f775999ffdaa",
+  "source_utc": "2024-04-14T07:59:02.000Z",
+  "card_git_blob": "32897cd3e640101ba184f8c4ccd896981de3804a",
+  "card_sha256": "3e0e15fa0c5cc81675bd69af8eb469d128a725c1a7bfc71f03b7877b7b650567",
+  "license": "mit",
+  "decision": "GenAI-Bench-800 explicitly linked as the video split by source 0. MIT dataset designation, not inferred from software."
+ }
+]

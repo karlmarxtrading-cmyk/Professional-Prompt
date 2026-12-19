@@ -1,0 +1,619 @@
+record,locale,token,caption,html
+rec:P001,id,[TOPIK],Topik,prompt/p001/index.html
+rec:P001,en,[TOPIK],Topic,en/prompts/p001/index.html
+rec:P002,id,[PERTANYAAN],Pertanyaan,prompt/p002/index.html
+rec:P002,en,[PERTANYAAN],Question,en/prompts/p002/index.html
+rec:P003,id,[BIDANG],Bidang,prompt/p003/index.html
+rec:P003,en,[BIDANG],Field,en/prompts/p003/index.html
+rec:P004,id,[KONSEP],Konsep,prompt/p004/index.html
+rec:P004,en,[KONSEP],Concept,en/prompts/p004/index.html
+rec:P005,id,[JAWABAN],Jawaban,prompt/p005/index.html
+rec:P005,en,[JAWABAN],Answer,en/prompts/p005/index.html
+rec:P006,id,[TEKS],Teks,prompt/p006/index.html
+rec:P006,en,[TEKS],Text,en/prompts/p006/index.html
+rec:P007,id,[MATERI],Materi belajar,prompt/p007/index.html
+rec:P007,en,[MATERI],Learning material,en/prompts/p007/index.html
+rec:P008,id,[TUGAS],Tugas,prompt/p008/index.html
+rec:P008,en,[TUGAS],Assignment,en/prompts/p008/index.html
+rec:P009,id,[KONSEP],Konsep,prompt/p009/index.html
+rec:P009,en,[KONSEP],Concept,en/prompts/p009/index.html
+rec:P010,id,[CATATAN KELAS],Catatan kelas,prompt/p010/index.html
+rec:P010,en,[CATATAN KELAS],Class notes,en/prompts/p010/index.html
+rec:P011,id,[IDE],Ide awal,prompt/p011/index.html
+rec:P011,en,[IDE],Initial idea,en/prompts/p011/index.html
+rec:P012,id,[MASALAH],Masalah,prompt/p012/index.html
+rec:P012,en,[MASALAH],Problem,en/prompts/p012/index.html
+rec:P013,id,[MAPEL],Mata pelajaran,prompt/p013/index.html
+rec:P013,id,[MASALAH],Masalah,prompt/p013/index.html
+rec:P013,en,[MAPEL],School subject,en/prompts/p013/index.html
+rec:P013,en,[MASALAH],Problem,en/prompts/p013/index.html
+rec:P014,id,[DAFTAR],Daftar,prompt/p014/index.html
+rec:P014,en,[DAFTAR],List,en/prompts/p014/index.html
+rec:P015,id,[PRODUK],Produk,prompt/p015/index.html
+rec:P015,en,[PRODUK],Product,en/prompts/p015/index.html
+rec:P016,id,[APLIKASI],Aplikasi,prompt/p016/index.html
+rec:P016,en,[APLIKASI],Application,en/prompts/p016/index.html
+rec:P017,id,[IDE],Ide awal,prompt/p017/index.html
+rec:P017,en,[IDE],Initial idea,en/prompts/p017/index.html
+rec:P018,id,[IDE],Ide awal,prompt/p018/index.html
+rec:P018,en,[IDE],Initial idea,en/prompts/p018/index.html
+rec:P019,id,[DESKRIPSI PRODUK],Deskripsi produk,prompt/p019/index.html
+rec:P019,en,[DESKRIPSI PRODUK],Product description,en/prompts/p019/index.html
+rec:P020,id,[AUDIENS],Audiens,prompt/p020/index.html
+rec:P020,id,[PRODUK],Produk,prompt/p020/index.html
+rec:P020,en,[AUDIENS],Audience,en/prompts/p020/index.html
+rec:P020,en,[PRODUK],Product,en/prompts/p020/index.html
+rec:P021,id,[HASIL DISKUSI],Hasil diskusi,prompt/p021/index.html
+rec:P021,en,[HASIL DISKUSI],Discussion outcomes,en/prompts/p021/index.html
+rec:P023,id,[DAFTAR KEBUTUHAN],Daftar kebutuhan,prompt/p023/index.html
+rec:P023,en,[DAFTAR KEBUTUHAN],Requirements,en/prompts/p023/index.html
+rec:P024,id,[FILE.md],Berkas Markdown,prompt/p024/index.html
+rec:P024,id,[NAMA],Nama,prompt/p024/index.html
+rec:P024,en,[FILE.md],Markdown file,en/prompts/p024/index.html
+rec:P024,en,[NAMA],Name,en/prompts/p024/index.html
+rec:P025,id,[FILE_A.md],Berkas Markdown A,prompt/p025/index.html
+rec:P025,id,[FILE_B.md],Berkas Markdown B,prompt/p025/index.html
+rec:P025,en,[FILE_A.md],Markdown file A,en/prompts/p025/index.html
+rec:P025,en,[FILE_B.md],Markdown file B,en/prompts/p025/index.html
+rec:P026,id,[FILE],Berkas,prompt/p026/index.html
+rec:P026,en,[FILE],File,en/prompts/p026/index.html
+rec:P027,id,[NAMA],Nama,prompt/p027/index.html
+rec:P027,en,[NAMA],Name,en/prompts/p027/index.html
+rec:P028,id,[JENIS],Jenis,prompt/p028/index.html
+rec:P028,en,[JENIS],Type,en/prompts/p028/index.html
+rec:P029,id,[FILE],Berkas,prompt/p029/index.html
+rec:P029,en,[FILE],File,en/prompts/p029/index.html
+rec:P030,id,[ISI/FILE],Isi atau berkas,prompt/p030/index.html
+rec:P030,en,[ISI/FILE],Content or file,en/prompts/p030/index.html
+rec:P032,id,[NAMA.zip],Nama arsip ZIP,prompt/p032/index.html
+rec:P032,en,[NAMA.zip],ZIP archive name,en/prompts/p032/index.html
+rec:P033,id,[DAFTAR PERUBAHAN],Daftar perubahan,prompt/p033/index.html
+rec:P033,id,[SOURCE UTAMA],Sumber utama,prompt/p033/index.html
+rec:P033,en,[DAFTAR PERUBAHAN],Change list,en/prompts/p033/index.html
+rec:P033,en,[SOURCE UTAMA],Primary source,en/prompts/p033/index.html
+rec:P035,id,[GITHUB/CLOUD BROWSER],GitHub atau peramban awan,prompt/p035/index.html
+rec:P035,id,[NAMA],Nama,prompt/p035/index.html
+rec:P035,en,[GITHUB/CLOUD BROWSER],GitHub or cloud browser,en/prompts/p035/index.html
+rec:P035,en,[NAMA],Name,en/prompts/p035/index.html
+rec:P036,id,[FITUR],Fitur,prompt/p036/index.html
+rec:P036,id,[MASALAH],Masalah,prompt/p036/index.html
+rec:P036,id,[ZIP/REPO],ZIP atau repositori,prompt/p036/index.html
+rec:P036,en,[FITUR],Feature,en/prompts/p036/index.html
+rec:P036,en,[MASALAH],Problem,en/prompts/p036/index.html
+rec:P036,en,[ZIP/REPO],ZIP or repository,en/prompts/p036/index.html
+rec:P037,id,[FILE],Berkas,prompt/p037/index.html
+rec:P037,en,[FILE],File,en/prompts/p037/index.html
+rec:P039,id,[ZIP],Arsip ZIP,prompt/p039/index.html
+rec:P039,en,[ZIP],ZIP archive,en/prompts/p039/index.html
+rec:P040,id,[TUGAS],Tugas,prompt/p040/index.html
+rec:P040,en,[TUGAS],Assignment,en/prompts/p040/index.html
+rec:P042,id,[HTML/MP4/PDF/ZIP],Format hasil,prompt/p042/index.html
+rec:P042,en,[HTML/MP4/PDF/ZIP],Output format,en/prompts/p042/index.html
+rec:P043,id,[HTML/URL],HTML atau URL,prompt/p043/index.html
+rec:P043,en,[HTML/URL],HTML or URL,en/prompts/p043/index.html
+rec:P044,id,[HASIL.html],Hasil HTML,prompt/p044/index.html
+rec:P044,id,[SUMBER.md],Naskah sumber Markdown,prompt/p044/index.html
+rec:P044,en,[HASIL.html],HTML output,en/prompts/p044/index.html
+rec:P044,en,[SUMBER.md],Markdown source text,en/prompts/p044/index.html
+rec:P045,id,[ALUR],Alur kerja,prompt/p045/index.html
+rec:P045,en,[ALUR],Workflow,en/prompts/p045/index.html
+rec:P046,id,[HALAMAN],Halaman,prompt/p046/index.html
+rec:P046,en,[HALAMAN],Page,en/prompts/p046/index.html
+rec:P047,id,[ZIP/REPO],ZIP atau repositori,prompt/p047/index.html
+rec:P047,en,[ZIP/REPO],ZIP or repository,en/prompts/p047/index.html
+rec:P048,id,[FITUR],Fitur,prompt/p048/index.html
+rec:P048,en,[FITUR],Feature,en/prompts/p048/index.html
+rec:P049,id,[JUMLAH],Jumlah,prompt/p049/index.html
+rec:P049,id,[PRODUK],Produk,prompt/p049/index.html
+rec:P049,en,[JUMLAH],Quantity,en/prompts/p049/index.html
+rec:P049,en,[PRODUK],Product,en/prompts/p049/index.html
+rec:P050,id,[URL/HTML],URL atau HTML,prompt/p050/index.html
+rec:P050,en,[URL/HTML],URL or HTML,en/prompts/p050/index.html
+rec:P051,id,[URL STAGING],URL lingkungan uji,prompt/p051/index.html
+rec:P051,en,[URL STAGING],Staging URL,en/prompts/p051/index.html
+rec:P052,id,[LAPORAN],Laporan,prompt/p052/index.html
+rec:P052,en,[LAPORAN],Report,en/prompts/p052/index.html
+rec:P053,id,[NAMA.zip],Nama arsip ZIP,prompt/p053/index.html
+rec:P053,en,[NAMA.zip],ZIP archive name,en/prompts/p053/index.html
+rec:P054,id,[VERSI],Versi,prompt/p054/index.html
+rec:P054,en,[VERSI],Version,en/prompts/p054/index.html
+rec:P055,id,[DAFTAR ELEMEN],Daftar elemen,prompt/p055/index.html
+rec:P055,id,[HALAMAN/APLIKASI],Halaman atau aplikasi,prompt/p055/index.html
+rec:P055,en,[DAFTAR ELEMEN],Element list,en/prompts/p055/index.html
+rec:P055,en,[HALAMAN/APLIKASI],Page or application,en/prompts/p055/index.html
+rec:P056,id,[TEKS],Teks,prompt/p056/index.html
+rec:P056,en,[TEKS],Text,en/prompts/p056/index.html
+rec:P057,id,[GEJALA],Gejala yang diamati,prompt/p057/index.html
+rec:P057,id,[LOKASI],Lokasi,prompt/p057/index.html
+rec:P057,id,[NAMA],Nama,prompt/p057/index.html
+rec:P057,en,[GEJALA],Observed symptoms,en/prompts/p057/index.html
+rec:P057,en,[LOKASI],Location,en/prompts/p057/index.html
+rec:P057,en,[NAMA],Name,en/prompts/p057/index.html
+rec:P058,id,[DAFTAR_REFERENSI],Daftar referensi,prompt/p058/index.html
+rec:P058,id,[WEBSITE_TARGET],Situs sasaran,prompt/p058/index.html
+rec:P058,en,[DAFTAR_REFERENSI],Reference list,en/prompts/p058/index.html
+rec:P058,en,[WEBSITE_TARGET],Target website,en/prompts/p058/index.html
+rec:P059,id,[FILE],Berkas,prompt/p059/index.html
+rec:P059,en,[FILE],File,en/prompts/p059/index.html
+rec:P060,id,[FILE.html],Berkas HTML,prompt/p060/index.html
+rec:P060,en,[FILE.html],HTML file,en/prompts/p060/index.html
+rec:P061,id,[DOKUMEN],Dokumen,prompt/p061/index.html
+rec:P061,en,[DOKUMEN],Document,en/prompts/p061/index.html
+rec:P062,id,[FILE],Berkas,prompt/p062/index.html
+rec:P062,en,[FILE],File,en/prompts/p062/index.html
+rec:P063,id,[PROYEK],Proyek,prompt/p063/index.html
+rec:P063,en,[PROYEK],Project,en/prompts/p063/index.html
+rec:P064,id,[SCOPE],Ruang lingkup,prompt/p064/index.html
+rec:P064,id,[VERSI_ASLI],Versi asli,prompt/p064/index.html
+rec:P064,id,[VERSI_BARU],Versi baru,prompt/p064/index.html
+rec:P064,en,[SCOPE],Scope,en/prompts/p064/index.html
+rec:P064,en,[VERSI_ASLI],Original version,en/prompts/p064/index.html
+rec:P064,en,[VERSI_BARU],New version,en/prompts/p064/index.html
+rec:P065,id,[TUJUAN],Tujuan,prompt/p065/index.html
+rec:P065,en,[TUJUAN],Goal,en/prompts/p065/index.html
+rec:P066,id,[FILE],Berkas,prompt/p066/index.html
+rec:P066,en,[FILE],File,en/prompts/p066/index.html
+rec:P067,id,[APLIKASI],Aplikasi,prompt/p067/index.html
+rec:P067,en,[APLIKASI],Application,en/prompts/p067/index.html
+rec:P068,id,[FITUR],Fitur,prompt/p068/index.html
+rec:P068,en,[FITUR],Feature,en/prompts/p068/index.html
+rec:P069,id,[BUKU.md],Buku Markdown,prompt/p069/index.html
+rec:P069,en,[BUKU.md],Markdown book,en/prompts/p069/index.html
+rec:P070,id,[NAMA],Nama,prompt/p070/index.html
+rec:P070,en,[NAMA],Name,en/prompts/p070/index.html
+rec:P071,id,[KASUS],Kasus,prompt/p071/index.html
+rec:P071,en,[KASUS],Case,en/prompts/p071/index.html
+rec:P072,id,[PRODUK],Produk,prompt/p072/index.html
+rec:P072,en,[PRODUK],Product,en/prompts/p072/index.html
+rec:P073,id,[BUKU.html],Buku HTML,prompt/p073/index.html
+rec:P073,en,[BUKU.html],HTML book,en/prompts/p073/index.html
+rec:P074,id,[HTML],Dokumen HTML,prompt/p074/index.html
+rec:P074,en,[HTML],HTML document,en/prompts/p074/index.html
+rec:P085,id,[NAMA],Nama,prompt/p085/index.html
+rec:P085,en,[NAMA],Name,en/prompts/p085/index.html
+rec:P086,id,[BENCHMARK],Tolok ukur,prompt/p086/index.html
+rec:P086,id,[SAAS],Layanan SaaS,prompt/p086/index.html
+rec:P086,en,[BENCHMARK],Benchmark,en/prompts/p086/index.html
+rec:P086,en,[SAAS],SaaS service,en/prompts/p086/index.html
+rec:P087,id,[SAAS],Layanan SaaS,prompt/p087/index.html
+rec:P087,en,[SAAS],SaaS service,en/prompts/p087/index.html
+rec:P088,id,[SAAS],Layanan SaaS,prompt/p088/index.html
+rec:P088,en,[SAAS],SaaS service,en/prompts/p088/index.html
+rec:P089,id,[SAAS],Layanan SaaS,prompt/p089/index.html
+rec:P089,en,[SAAS],SaaS service,en/prompts/p089/index.html
+rec:P090,id,[APLIKASI],Aplikasi,prompt/p090/index.html
+rec:P090,en,[APLIKASI],Application,en/prompts/p090/index.html
+rec:P091,id,[FILE KANON],Berkas acuan,prompt/p091/index.html
+rec:P091,en,[FILE KANON],Authoritative file,en/prompts/p091/index.html
+rec:P092,id,[SAAS],Layanan SaaS,prompt/p092/index.html
+rec:P092,en,[SAAS],SaaS service,en/prompts/p092/index.html
+rec:P093,id,[SAAS],Layanan SaaS,prompt/p093/index.html
+rec:P093,en,[SAAS],SaaS service,en/prompts/p093/index.html
+rec:P094,id,[SAAS],Layanan SaaS,prompt/p094/index.html
+rec:P094,en,[SAAS],SaaS service,en/prompts/p094/index.html
+rec:P095,id,[DOKUMEN.md],Dokumen Markdown,prompt/p095/index.html
+rec:P095,id,[HASIL.html],Hasil HTML,prompt/p095/index.html
+rec:P095,id,[HASIL.pdf],Hasil PDF,prompt/p095/index.html
+rec:P095,en,[DOKUMEN.md],Markdown document,en/prompts/p095/index.html
+rec:P095,en,[HASIL.html],HTML output,en/prompts/p095/index.html
+rec:P095,en,[HASIL.pdf],PDF output,en/prompts/p095/index.html
+rec:P097,id,[FILE],Berkas,prompt/p097/index.html
+rec:P097,en,[FILE],File,en/prompts/p097/index.html
+rec:P098,id,[FILE],Berkas,prompt/p098/index.html
+rec:P098,en,[FILE],File,en/prompts/p098/index.html
+rec:P099,id,[HTML/PDF],HTML atau PDF,prompt/p099/index.html
+rec:P099,en,[HTML/PDF],HTML or PDF,en/prompts/p099/index.html
+rec:P100,id,[FILE.md],Berkas Markdown,prompt/p100/index.html
+rec:P100,en,[FILE.md],Markdown file,en/prompts/p100/index.html
+rec:P102,id,[PAPERFORMA],Nama aplikasi pengolah dokumen,prompt/p102/index.html
+rec:P102,en,[PAPERFORMA],Document application name,en/prompts/p102/index.html
+rec:P103,id,[FILE_A.md],Berkas Markdown A,prompt/p103/index.html
+rec:P103,id,[FILE_B.md],Berkas Markdown B,prompt/p103/index.html
+rec:P103,id,[VERSI_KANON],Versi acuan,prompt/p103/index.html
+rec:P103,en,[FILE_A.md],Markdown file A,en/prompts/p103/index.html
+rec:P103,en,[FILE_B.md],Markdown file B,en/prompts/p103/index.html
+rec:P103,en,[VERSI_KANON],Authoritative version,en/prompts/p103/index.html
+rec:P104,id,[VERSI],Versi,prompt/p104/index.html
+rec:P104,en,[VERSI],Version,en/prompts/p104/index.html
+rec:P105,id,[IDE],Ide awal,prompt/p105/index.html
+rec:P105,en,[IDE],Initial idea,en/prompts/p105/index.html
+rec:P106,id,[RINGKASAN TOKOH],Ringkasan tokoh,prompt/p106/index.html
+rec:P106,en,[RINGKASAN TOKOH],Character summary,en/prompts/p106/index.html
+rec:P107,id,[BERKAS],Berkas,prompt/p107/index.html
+rec:P107,en,[BERKAS],File,en/prompts/p107/index.html
+rec:P108,id,[TEKS],Teks,prompt/p108/index.html
+rec:P108,en,[TEKS],Text,en/prompts/p108/index.html
+rec:P109,id,[BAB],Bab,prompt/p109/index.html
+rec:P109,en,[BAB],Chapter,en/prompts/p109/index.html
+rec:P110,id,[FILE],Berkas,prompt/p110/index.html
+rec:P110,en,[FILE],File,en/prompts/p110/index.html
+rec:P111,id,[PROYEK],Proyek,prompt/p111/index.html
+rec:P111,en,[PROYEK],Project,en/prompts/p111/index.html
+rec:P112,id,[DOKUMEN],Dokumen,prompt/p112/index.html
+rec:P112,en,[DOKUMEN],Document,en/prompts/p112/index.html
+rec:P113,id,[SINOPSIS],Sinopsis,prompt/p113/index.html
+rec:P113,en,[SINOPSIS],Synopsis,en/prompts/p113/index.html
+rec:P114,id,[FILE],Berkas,prompt/p114/index.html
+rec:P114,en,[FILE],File,en/prompts/p114/index.html
+rec:P115,id,[LEVEL],Tingkat,prompt/p115/index.html
+rec:P115,id,[MAPEL],Mata pelajaran,prompt/p115/index.html
+rec:P115,en,[LEVEL],Level,en/prompts/p115/index.html
+rec:P115,en,[MAPEL],School subject,en/prompts/p115/index.html
+rec:P116,id,"[MATERI, KELAS]",Materi dan kelas,prompt/p116/index.html
+rec:P116,en,"[MATERI, KELAS]",Topic and grade,en/prompts/p116/index.html
+rec:P117,id,[FILE],Berkas,prompt/p117/index.html
+rec:P117,en,[FILE],File,en/prompts/p117/index.html
+rec:P118,id,[FILE],Berkas,prompt/p118/index.html
+rec:P118,en,[FILE],File,en/prompts/p118/index.html
+rec:P120,id,[PROYEK],Proyek,prompt/p120/index.html
+rec:P120,en,[PROYEK],Project,en/prompts/p120/index.html
+rec:P122,id,[TAHUN],Tahun,prompt/p122/index.html
+rec:P122,en,[TAHUN],Year,en/prompts/p122/index.html
+rec:P123,id,[JSON/CSV],Data JSON atau CSV,prompt/p123/index.html
+rec:P123,en,[JSON/CSV],JSON or CSV data,en/prompts/p123/index.html
+rec:P124,id,[DATA],Data masukan,prompt/p124/index.html
+rec:P124,en,[DATA],Input data,en/prompts/p124/index.html
+rec:P125,id,[URL/ZIP],URL atau ZIP,prompt/p125/index.html
+rec:P125,en,[URL/ZIP],URL or ZIP,en/prompts/p125/index.html
+rec:P126,id,[REPO],Repositori,prompt/p126/index.html
+rec:P126,en,[REPO],Repository,en/prompts/p126/index.html
+rec:P127,id,[REPO],Repositori,prompt/p127/index.html
+rec:P127,en,[REPO],Repository,en/prompts/p127/index.html
+rec:P128,id,[FITUR],Fitur,prompt/p128/index.html
+rec:P128,en,[FITUR],Feature,en/prompts/p128/index.html
+rec:P129,id,[FILE],Berkas,prompt/p129/index.html
+rec:P129,en,[FILE],File,en/prompts/p129/index.html
+rec:P130,id,[GEJALA],Gejala yang diamati,prompt/p130/index.html
+rec:P130,id,[VERSI],Versi,prompt/p130/index.html
+rec:P130,en,[GEJALA],Observed symptoms,en/prompts/p130/index.html
+rec:P130,en,[VERSI],Version,en/prompts/p130/index.html
+rec:P131,id,[REPO/ZIP],Repositori atau ZIP,prompt/p131/index.html
+rec:P131,id,[TARGET],Sasaran,prompt/p131/index.html
+rec:P131,en,[REPO/ZIP],Repository or ZIP,en/prompts/p131/index.html
+rec:P131,en,[TARGET],Target,en/prompts/p131/index.html
+rec:P133,id,[URL],Alamat URL,prompt/p133/index.html
+rec:P133,en,[URL],Web address,en/prompts/p133/index.html
+rec:P134,id,[LOKASI],Lokasi,prompt/p134/index.html
+rec:P134,en,[LOKASI],Location,en/prompts/p134/index.html
+rec:P135,id,[KELAS],Kelas,prompt/p135/index.html
+rec:P135,id,[TOPIK MATEMATIKA],Topik matematika,prompt/p135/index.html
+rec:P135,en,[KELAS],Class,en/prompts/p135/index.html
+rec:P135,en,[TOPIK MATEMATIKA],Mathematics topic,en/prompts/p135/index.html
+rec:P136,id,[SOAL],Soal,prompt/p136/index.html
+rec:P136,en,[SOAL],Problem statement,en/prompts/p136/index.html
+rec:P137,id,[SOAL OLIMPIADE],Soal olimpiade,prompt/p137/index.html
+rec:P137,id,[SOLUSI],Solusi,prompt/p137/index.html
+rec:P137,en,[SOAL OLIMPIADE],Olympiad problem,en/prompts/p137/index.html
+rec:P137,en,[SOLUSI],Solution,en/prompts/p137/index.html
+rec:P138,id,[TOPIK],Topik,prompt/p138/index.html
+rec:P138,en,[TOPIK],Topic,en/prompts/p138/index.html
+rec:P139,id,[MATERI],Materi belajar,prompt/p139/index.html
+rec:P139,en,[MATERI],Learning material,en/prompts/p139/index.html
+rec:P140,id,[FUNGSI],Fungsi,prompt/p140/index.html
+rec:P140,en,[FUNGSI],Function,en/prompts/p140/index.html
+rec:P141,id,[TEOREMA],Teorema,prompt/p141/index.html
+rec:P141,en,[TEOREMA],Theorem,en/prompts/p141/index.html
+rec:P142,id,[SOAL],Soal,prompt/p142/index.html
+rec:P142,en,[SOAL],Problem statement,en/prompts/p142/index.html
+rec:P143,id,[DAFTAR TOPIK],Daftar topik,prompt/p143/index.html
+rec:P143,id,[WAKTU TERSEDIA],Waktu tersedia,prompt/p143/index.html
+rec:P143,en,[DAFTAR TOPIK],Topics,en/prompts/p143/index.html
+rec:P143,en,[WAKTU TERSEDIA],Available time,en/prompts/p143/index.html
+rec:P144,id,[TUGAS],Tugas,prompt/p144/index.html
+rec:P144,en,[TUGAS],Assignment,en/prompts/p144/index.html
+rec:P145,id,[DESKRIPSI],Deskripsi,prompt/p145/index.html
+rec:P145,id,[TUJUAN],Tujuan,prompt/p145/index.html
+rec:P145,en,[DESKRIPSI],Description,en/prompts/p145/index.html
+rec:P145,en,[TUJUAN],Goal,en/prompts/p145/index.html
+rec:P146,id,[CSV/XLSX],Data CSV atau XLSX,prompt/p146/index.html
+rec:P146,en,[CSV/XLSX],CSV or XLSX data,en/prompts/p146/index.html
+rec:P147,id,[TUGAS],Tugas,prompt/p147/index.html
+rec:P147,en,[TUGAS],Assignment,en/prompts/p147/index.html
+rec:P148,id,[MODEL],Model yang digunakan,prompt/p148/index.html
+rec:P148,en,[MODEL],Model used,en/prompts/p148/index.html
+rec:P149,id,[MODEL],Model yang digunakan,prompt/p149/index.html
+rec:P149,en,[MODEL],Model used,en/prompts/p149/index.html
+rec:P150,id,[A],Masukan A,prompt/p150/index.html
+rec:P150,id,[B],Masukan B,prompt/p150/index.html
+rec:P150,id,[C],Masukan C,prompt/p150/index.html
+rec:P150,id,[D],Masukan D,prompt/p150/index.html
+rec:P150,en,[A],Input A,en/prompts/p150/index.html
+rec:P150,en,[B],Input B,en/prompts/p150/index.html
+rec:P150,en,[C],Input C,en/prompts/p150/index.html
+rec:P150,en,[D],Input D,en/prompts/p150/index.html
+rec:P153,id,[NAMA MODEL],Nama model,prompt/p153/index.html
+rec:P153,en,[NAMA MODEL],Model name,en/prompts/p153/index.html
+rec:P155,id,[ASET],Aset,prompt/p155/index.html
+rec:P155,en,[ASET],Asset,en/prompts/p155/index.html
+rec:P156,id,[STACK],Teknologi yang dipakai,prompt/p156/index.html
+rec:P156,en,[STACK],Technology stack,en/prompts/p156/index.html
+rec:P157,id,[LOG],Catatan sistem,prompt/p157/index.html
+rec:P157,en,[LOG],System log,en/prompts/p157/index.html
+rec:P158,id,[APLIKASI],Aplikasi,prompt/p158/index.html
+rec:P158,en,[APLIKASI],Application,en/prompts/p158/index.html
+rec:P159,id,[APLIKASI],Aplikasi,prompt/p159/index.html
+rec:P159,en,[APLIKASI],Application,en/prompts/p159/index.html
+rec:P160,id,[DETAIL],Rincian,prompt/p160/index.html
+rec:P160,en,[DETAIL],Details,en/prompts/p160/index.html
+rec:P162,id,[PACKAGE FILE],Berkas paket,prompt/p162/index.html
+rec:P162,en,[PACKAGE FILE],Package file,en/prompts/p162/index.html
+rec:P163,id,[INSIDEN],Insiden,prompt/p163/index.html
+rec:P163,en,[INSIDEN],Incident,en/prompts/p163/index.html
+rec:P164,id,[PRODUK],Produk,prompt/p164/index.html
+rec:P164,en,[PRODUK],Product,en/prompts/p164/index.html
+rec:P165,id,[PERTANYAAN],Pertanyaan,prompt/p165/index.html
+rec:P165,en,[PERTANYAAN],Question,en/prompts/p165/index.html
+rec:P166,id,[JAWABAN BESERTA SUMBER],Jawaban dan sumber,prompt/p166/index.html
+rec:P166,en,[JAWABAN BESERTA SUMBER],Answer with sources,en/prompts/p166/index.html
+rec:P167,id,[TOPIK],Topik,prompt/p167/index.html
+rec:P167,en,[TOPIK],Topic,en/prompts/p167/index.html
+rec:P168,id,[ISU],Pokok persoalan,prompt/p168/index.html
+rec:P168,en,[ISU],Issue,en/prompts/p168/index.html
+rec:P169,id,[PDF],Dokumen PDF,prompt/p169/index.html
+rec:P169,en,[PDF],PDF document,en/prompts/p169/index.html
+rec:P170,id,[TOPIK],Topik,prompt/p170/index.html
+rec:P170,en,[TOPIK],Topic,en/prompts/p170/index.html
+rec:P171,id,[FITUR AI],Fitur AI,prompt/p171/index.html
+rec:P171,en,[FITUR AI],AI feature,en/prompts/p171/index.html
+rec:P172,id,[ASET],Aset,prompt/p172/index.html
+rec:P172,en,[ASET],Asset,en/prompts/p172/index.html
+rec:P173,id,[DOKUMEN],Dokumen,prompt/p173/index.html
+rec:P173,id,[PERTANYAAN],Pertanyaan,prompt/p173/index.html
+rec:P173,en,[DOKUMEN],Document,en/prompts/p173/index.html
+rec:P173,en,[PERTANYAAN],Question,en/prompts/p173/index.html
+rec:P174,id,[NASKAH],Naskah,prompt/p174/index.html
+rec:P174,en,[NASKAH],Script,en/prompts/p174/index.html
+rec:P175,id,[TEKS],Teks,prompt/p175/index.html
+rec:P175,en,[TEKS],Text,en/prompts/p175/index.html
+rec:P176,id,[BUKU.md],Buku Markdown,prompt/p176/index.html
+rec:P176,en,[BUKU.md],Markdown book,en/prompts/p176/index.html
+rec:P177,id,[REVISI.md],Revisi Markdown,prompt/p177/index.html
+rec:P177,id,[SOURCE.md],Sumber Markdown,prompt/p177/index.html
+rec:P177,en,[REVISI.md],Markdown revision,en/prompts/p177/index.html
+rec:P177,en,[SOURCE.md],Markdown source,en/prompts/p177/index.html
+rec:P178,id,[OUTLINE],Kerangka,prompt/p178/index.html
+rec:P178,en,[OUTLINE],Outline,en/prompts/p178/index.html
+rec:P179,id,[TEKS],Teks,prompt/p179/index.html
+rec:P179,en,[TEKS],Text,en/prompts/p179/index.html
+rec:P180,id,[AUDIENS],Audiens,prompt/p180/index.html
+rec:P180,id,[PROYEK],Proyek,prompt/p180/index.html
+rec:P180,en,[AUDIENS],Audience,en/prompts/p180/index.html
+rec:P180,en,[PROYEK],Project,en/prompts/p180/index.html
+rec:P181,id,[FILE.md],Berkas Markdown,prompt/p181/index.html
+rec:P181,en,[FILE.md],Markdown file,en/prompts/p181/index.html
+rec:P182,id,[TEKS],Teks,prompt/p182/index.html
+rec:P182,en,[TEKS],Text,en/prompts/p182/index.html
+rec:P183,id,[DATA],Data masukan,prompt/p183/index.html
+rec:P183,en,[DATA],Input data,en/prompts/p183/index.html
+rec:P184,id,[FILE.md],Berkas Markdown,prompt/p184/index.html
+rec:P184,en,[FILE.md],Markdown file,en/prompts/p184/index.html
+rec:P185,id,[TOPIK],Topik,prompt/p185/index.html
+rec:P185,id,[USIA],Usia,prompt/p185/index.html
+rec:P185,en,[TOPIK],Topic,en/prompts/p185/index.html
+rec:P185,en,[USIA],Age,en/prompts/p185/index.html
+rec:P186,id,[KONSEP AI],Konsep AI,prompt/p186/index.html
+rec:P186,en,[KONSEP AI],AI concept,en/prompts/p186/index.html
+rec:P187,id,[JUDUL MODUL],Judul modul,prompt/p187/index.html
+rec:P187,en,[JUDUL MODUL],Module title,en/prompts/p187/index.html
+rec:P188,id,[TARGET],Sasaran,prompt/p188/index.html
+rec:P188,en,[TARGET],Target,en/prompts/p188/index.html
+rec:P189,id,[AI/ML/LLM],"Istilah AI, ML atau LLM",prompt/p189/index.html
+rec:P189,en,[AI/ML/LLM],"AI, ML or LLM term",en/prompts/p189/index.html
+rec:P190,id,[KONSEP],Konsep,prompt/p190/index.html
+rec:P190,en,[KONSEP],Concept,en/prompts/p190/index.html
+rec:P191,id,[JENIS],Jenis,prompt/p191/index.html
+rec:P191,en,[JENIS],Type,en/prompts/p191/index.html
+rec:P192,id,[PERUBAHAN],Perubahan,prompt/p192/index.html
+rec:P192,en,[PERUBAHAN],Change,en/prompts/p192/index.html
+rec:P193,id,[PRODUK],Produk,prompt/p193/index.html
+rec:P193,en,[PRODUK],Product,en/prompts/p193/index.html
+rec:P194,id,[DAFTAR],Daftar,prompt/p194/index.html
+rec:P194,en,[DAFTAR],List,en/prompts/p194/index.html
+rec:P196,id,[DAFTAR DOMAIN INTERNAL],Daftar domain internal,prompt/p196/index.html
+rec:P196,en,[DAFTAR DOMAIN INTERNAL],Internal domain list,en/prompts/p196/index.html
+rec:P197,id,[BRIEF],Arahan kerja,prompt/p197/index.html
+rec:P197,en,[BRIEF],Brief,en/prompts/p197/index.html
+rec:P198,id,[DURASI],Durasi,prompt/p198/index.html
+rec:P198,id,[VIDEO],Berkas video,prompt/p198/index.html
+rec:P198,en,[DURASI],Duration,en/prompts/p198/index.html
+rec:P198,en,[VIDEO],Video file,en/prompts/p198/index.html
+rec:P199,id,[AUDIO],Rekaman suara,prompt/p199/index.html
+rec:P199,id,[NASKAH],Naskah,prompt/p199/index.html
+rec:P199,en,[AUDIO],Audio recording,en/prompts/p199/index.html
+rec:P199,en,[NASKAH],Script,en/prompts/p199/index.html
+rec:P200,id,[JUDUL],Judul,prompt/p200/index.html
+rec:P200,en,[JUDUL],Title,en/prompts/p200/index.html
+rec:P201,id,[TOPIK],Topik,prompt/p201/index.html
+rec:P201,en,[TOPIK],Topic,en/prompts/p201/index.html
+rec:P202,id,[DAFTAR],Daftar,prompt/p202/index.html
+rec:P202,en,[DAFTAR],List,en/prompts/p202/index.html
+rec:P203,id,[FILE],Berkas,prompt/p203/index.html
+rec:P203,en,[FILE],File,en/prompts/p203/index.html
+rec:P204,id,[PRODUK],Produk,prompt/p204/index.html
+rec:P204,en,[PRODUK],Product,en/prompts/p204/index.html
+rec:P208,id,[NAMA],Nama,prompt/p208/index.html
+rec:P208,en,[NAMA],Name,en/prompts/p208/index.html
+rec:P210,id,"[VIEWS, KLIK, CHAT, ORDER, BIAYA]","Tayangan, klik, percakapan, pesanan dan biaya",prompt/p210/index.html
+rec:P210,en,"[VIEWS, KLIK, CHAT, ORDER, BIAYA]","Views, clicks, chats, orders and cost",en/prompts/p210/index.html
+rec:P211,id,[PRODUK],Produk,prompt/p211/index.html
+rec:P211,en,[PRODUK],Product,en/prompts/p211/index.html
+rec:P212,id,[LINK],Tautan,prompt/p212/index.html
+rec:P212,en,[LINK],Link,en/prompts/p212/index.html
+rec:P214,id,[SAAS],Layanan SaaS,prompt/p214/index.html
+rec:P214,en,[SAAS],SaaS service,en/prompts/p214/index.html
+rec:P215,id,[TASK],Tugas kerja,prompt/p215/index.html
+rec:P215,en,[TASK],Task,en/prompts/p215/index.html
+rec:P216,id,[PROYEK],Proyek,prompt/p216/index.html
+rec:P216,en,[PROYEK],Project,en/prompts/p216/index.html
+rec:P217,id,[PROYEK],Proyek,prompt/p217/index.html
+rec:P217,en,[PROYEK],Project,en/prompts/p217/index.html
+rec:P218,id,[PESAN],Pesan,prompt/p218/index.html
+rec:P218,en,[PESAN],Message,en/prompts/p218/index.html
+rec:P219,id,[JENIS USAHA],Jenis usaha,prompt/p219/index.html
+rec:P219,id,[WEBSITE],Situs web,prompt/p219/index.html
+rec:P219,en,[JENIS USAHA],Business type,en/prompts/p219/index.html
+rec:P219,en,[WEBSITE],Website,en/prompts/p219/index.html
+rec:P220,id,[KARYA],Karya,prompt/p220/index.html
+rec:P220,en,[KARYA],Work,en/prompts/p220/index.html
+rec:P221,id,[PERMINTAAN],Permintaan,prompt/p221/index.html
+rec:P221,id,[SCOPE],Ruang lingkup,prompt/p221/index.html
+rec:P221,en,[PERMINTAAN],Request,en/prompts/p221/index.html
+rec:P221,en,[SCOPE],Scope,en/prompts/p221/index.html
+rec:P222,id,[PROSES],Proses,prompt/p222/index.html
+rec:P222,en,[PROSES],Process,en/prompts/p222/index.html
+rec:P223,id,[TEKS],Teks,prompt/p223/index.html
+rec:P223,en,[TEKS],Text,en/prompts/p223/index.html
+rec:P224,id,[DESKRIPSI + BUKTI],Deskripsi dan bukti,prompt/p224/index.html
+rec:P224,en,[DESKRIPSI + BUKTI],Description and evidence,en/prompts/p224/index.html
+rec:P225,id,[DATA/DOKUMEN],Data atau dokumen,prompt/p225/index.html
+rec:P225,en,[DATA/DOKUMEN],Data or document,en/prompts/p225/index.html
+rec:P226,id,[MATERI],Materi belajar,prompt/p226/index.html
+rec:P226,en,[MATERI],Learning material,en/prompts/p226/index.html
+rec:P227,id,[PROYEK],Proyek,prompt/p227/index.html
+rec:P227,en,[PROYEK],Project,en/prompts/p227/index.html
+rec:P228,id,[FILE.xlsx],Berkas Excel,prompt/p228/index.html
+rec:P228,en,[FILE.xlsx],Excel workbook,en/prompts/p228/index.html
+rec:P229,id,[DATA],Data masukan,prompt/p229/index.html
+rec:P229,en,[DATA],Input data,en/prompts/p229/index.html
+rec:P230,id,[BIAYA/PENDAPATAN],Biaya dan pendapatan,prompt/p230/index.html
+rec:P230,en,[BIAYA/PENDAPATAN],Costs and revenue,en/prompts/p230/index.html
+rec:P231,id,[TUJUAN],Tujuan,prompt/p231/index.html
+rec:P231,en,[TUJUAN],Goal,en/prompts/p231/index.html
+rec:P232,id,[CSV],Data CSV,prompt/p232/index.html
+rec:P232,en,[CSV],CSV data,en/prompts/p232/index.html
+rec:P233,id,[ATURAN KELAS],Aturan kelas,prompt/p233/index.html
+rec:P233,en,[ATURAN KELAS],Class rules,en/prompts/p233/index.html
+rec:P234,id,[JENIS FILE],Jenis berkas,prompt/p234/index.html
+rec:P234,en,[JENIS FILE],File type,en/prompts/p234/index.html
+rec:P236,id,[TEKS INDONESIA],Teks bahasa Indonesia,prompt/p236/index.html
+rec:P236,en,[TEKS INDONESIA],Indonesian text,en/prompts/p236/index.html
+rec:P237,id,[TOPIK],Topik,prompt/p237/index.html
+rec:P237,en,[TOPIK],Topic,en/prompts/p237/index.html
+rec:P239,id,[PRODUK],Produk,prompt/p239/index.html
+rec:P239,en,[PRODUK],Product,en/prompts/p239/index.html
+rec:P240,id,[KALIMAT],Kalimat,prompt/p240/index.html
+rec:P240,en,[KALIMAT],Sentence,en/prompts/p240/index.html
+rec:P241,id,[RUMUS],Rumus,prompt/p241/index.html
+rec:P241,en,[RUMUS],Formula,en/prompts/p241/index.html
+rec:P244,id,[LAB AI],Laboratorium AI,prompt/p244/index.html
+rec:P244,en,[LAB AI],AI lab,en/prompts/p244/index.html
+rec:P245,id,[TEKS PANJANG],Teks panjang,prompt/p245/index.html
+rec:P245,en,[TEKS PANJANG],Long text,en/prompts/p245/index.html
+rec:P246,id,[KASUS],Kasus,prompt/p246/index.html
+rec:P246,en,[KASUS],Case,en/prompts/p246/index.html
+rec:P247,id,[PROMPT],Teks prompt,prompt/p247/index.html
+rec:P247,en,[PROMPT],Prompt text,en/prompts/p247/index.html
+rec:P248,id,[TUGAS],Tugas,prompt/p248/index.html
+rec:P248,en,[TUGAS],Assignment,en/prompts/p248/index.html
+rec:P250,id,[TEKS],Teks,prompt/p250/index.html
+rec:P250,en,[TEKS],Text,en/prompts/p250/index.html
+rec:P251,id,[NASKAH],Naskah,prompt/p251/index.html
+rec:P251,en,[NASKAH],Script,en/prompts/p251/index.html
+rec:P252,id,[PROYEK],Proyek,prompt/p252/index.html
+rec:P252,en,[PROYEK],Project,en/prompts/p252/index.html
+rec:P253,id,[LAPORAN HOLD],Laporan penundaan,prompt/p253/index.html
+rec:P253,en,[LAPORAN HOLD],HOLD report,en/prompts/p253/index.html
+rec:P254,id,[RESPONS],Respons,prompt/p254/index.html
+rec:P254,en,[RESPONS],Response,en/prompts/p254/index.html
+rec:P255,id,[PROYEK],Proyek,prompt/p255/index.html
+rec:P255,en,[PROYEK],Project,en/prompts/p255/index.html
+rec:P256,id,[KOMPONEN],Komponen,prompt/p256/index.html
+rec:P256,en,[KOMPONEN],Component,en/prompts/p256/index.html
+rec:P257,id,[FILE],Berkas,prompt/p257/index.html
+rec:P257,en,[FILE],File,en/prompts/p257/index.html
+rec:P258,id,[ORDER],Pesanan,prompt/p258/index.html
+rec:P258,en,[ORDER],Order,en/prompts/p258/index.html
+rec:P259,id,[FITUR],Fitur,prompt/p259/index.html
+rec:P259,en,[FITUR],Feature,en/prompts/p259/index.html
+rec:P260,id,[PROYEK],Proyek,prompt/p260/index.html
+rec:P260,en,[PROYEK],Project,en/prompts/p260/index.html
+rec:P261,id,[LAYANAN],Layanan,prompt/p261/index.html
+rec:P261,en,[LAYANAN],Service,en/prompts/p261/index.html
+rec:P262,id,[FITUR],Fitur,prompt/p262/index.html
+rec:P262,en,[FITUR],Feature,en/prompts/p262/index.html
+rec:P263,id,[NAMA],Nama,prompt/p263/index.html
+rec:P263,en,[NAMA],Name,en/prompts/p263/index.html
+rec:P267,id,[PERTANYAAN],Pertanyaan,prompt/p267/index.html
+rec:P267,en,[PERTANYAAN],Question,en/prompts/p267/index.html
+rec:P270,id,[HTML],Dokumen HTML,prompt/p270/index.html
+rec:P270,en,[HTML],HTML document,en/prompts/p270/index.html
+rec:B01,id,[IDE],Ide awal,prompt/b01/index.html
+rec:B01,id,[NOMOR],Nomor,prompt/b01/index.html
+rec:B01,en,[IDE],Initial idea,en/prompts/b01/index.html
+rec:B01,en,[NOMOR],Number,en/prompts/b01/index.html
+rec:B02,id,[KANDIDAT.html],Calon dokumen HTML,prompt/b02/index.html
+rec:B02,id,[KANON.md],Dokumen acuan Markdown,prompt/b02/index.html
+rec:B02,en,[KANDIDAT.html],Candidate HTML file,en/prompts/b02/index.html
+rec:B02,en,[KANON.md],Authoritative Markdown document,en/prompts/b02/index.html
+rec:B03,id,[KANON.md],Dokumen acuan Markdown,prompt/b03/index.html
+rec:B03,id,[NAMA SAAS],Nama layanan SaaS,prompt/b03/index.html
+rec:B03,id,[REPO],Repositori,prompt/b03/index.html
+rec:B03,id,[URL],Alamat URL,prompt/b03/index.html
+rec:B03,en,[KANON.md],Authoritative Markdown document,en/prompts/b03/index.html
+rec:B03,en,[NAMA SAAS],SaaS name,en/prompts/b03/index.html
+rec:B03,en,[REPO],Repository,en/prompts/b03/index.html
+rec:B03,en,[URL],Web address,en/prompts/b03/index.html
+rec:B04,id,[DAFTAR REPO/URL/FOLDER REFERENSI],"Repositori, URL atau folder rujukan",prompt/b04/index.html
+rec:B04,id,[DAFTAR TERBATAS],Daftar yang diizinkan,prompt/b04/index.html
+rec:B04,id,[SOURCE UTAMA],Sumber utama,prompt/b04/index.html
+rec:B04,en,[DAFTAR REPO/URL/FOLDER REFERENSI],"Reference repositories, URLs or folders",en/prompts/b04/index.html
+rec:B04,en,[DAFTAR TERBATAS],Permitted entries,en/prompts/b04/index.html
+rec:B04,en,[SOURCE UTAMA],Primary source,en/prompts/b04/index.html
+rec:B05,id,[DAFTAR REFERENSI],Daftar rujukan,prompt/b05/index.html
+rec:B05,id,[PRODUK BARU],Produk baru,prompt/b05/index.html
+rec:B05,id,[REFERENSI.zip],Arsip referensi,prompt/b05/index.html
+rec:B05,id,[SOURCE.zip],Arsip sumber,prompt/b05/index.html
+rec:B05,en,[DAFTAR REFERENSI],List of references,en/prompts/b05/index.html
+rec:B05,en,[PRODUK BARU],New product,en/prompts/b05/index.html
+rec:B05,en,[REFERENSI.zip],Reference archive,en/prompts/b05/index.html
+rec:B05,en,[SOURCE.zip],Source archive,en/prompts/b05/index.html
+rec:B06,id,[SITUS A],Situs A,prompt/b06/index.html
+rec:B06,id,[SITUS B],Situs B,prompt/b06/index.html
+rec:B06,en,[SITUS A],Site A,en/prompts/b06/index.html
+rec:B06,en,[SITUS B],Site B,en/prompts/b06/index.html
+rec:B07,id,[BUKU_MURID.md],Buku murid dalam Markdown,prompt/b07/index.html
+rec:B07,en,[BUKU_MURID.md],Student book in Markdown,en/prompts/b07/index.html
+rec:B08,id,[FILE KANON],Berkas acuan,prompt/b08/index.html
+rec:B08,id,[JUMLAH],Jumlah,prompt/b08/index.html
+rec:B08,id,[SOURCE.zip],Arsip sumber,prompt/b08/index.html
+rec:B08,en,[FILE KANON],Authoritative file,en/prompts/b08/index.html
+rec:B08,en,[JUMLAH],Quantity,en/prompts/b08/index.html
+rec:B08,en,[SOURCE.zip],Source archive,en/prompts/b08/index.html
+rec:B09,id,[BENCHMARK],Tolok ukur,prompt/b09/index.html
+rec:B09,en,[BENCHMARK],Benchmark,en/prompts/b09/index.html
+rec:B10,id,[TOPIK],Topik,prompt/b10/index.html
+rec:B10,en,[TOPIK],Topic,en/prompts/b10/index.html
+rec:B11,id,"[ASSET, OWNER, BATAS PENGUJIAN]","Aset, pemilik dan batas pengujian",prompt/b11/index.html
+rec:B11,en,"[ASSET, OWNER, BATAS PENGUJIAN]","Asset, owner and test scope",en/prompts/b11/index.html
+rec:B12,id,[PLATFORM],Platform yang dipakai,prompt/b12/index.html
+rec:B12,id,[PRODUK],Produk,prompt/b12/index.html
+rec:B12,id,[SUMBER RESMI],Sumber resmi,prompt/b12/index.html
+rec:B12,en,[PLATFORM],Platform used,en/prompts/b12/index.html
+rec:B12,en,[PRODUK],Product,en/prompts/b12/index.html
+rec:B12,en,[SUMBER RESMI],Official source,en/prompts/b12/index.html
+rec:GM120,id,{theme_prompt},Arahan tema,prompt/gm120/index.html
+rec:GM120,en,{theme_prompt},Theme prompt,en/prompts/gm120/index.html
+rec:GM122,id,{duration},Durasi adegan,prompt/gm122/index.html
+rec:GM122,id,{theme_context},Konteks tema,prompt/gm122/index.html
+rec:GM122,en,{duration},Scene duration,en/prompts/gm122/index.html
+rec:GM122,en,{theme_context},Theme context,en/prompts/gm122/index.html
+rec:GM123,id,{scene_count},Jumlah adegan,prompt/gm123/index.html
+rec:GM123,id,{character_desc},Deskripsi tokoh,prompt/gm123/index.html
+rec:GM123,id,{theme_context},Konteks tema,prompt/gm123/index.html
+rec:GM123,id,{duration},Durasi adegan,prompt/gm123/index.html
+rec:GM123,en,{scene_count},Number of scenes,en/prompts/gm123/index.html
+rec:GM123,en,{character_desc},Character description,en/prompts/gm123/index.html
+rec:GM123,en,{theme_context},Theme context,en/prompts/gm123/index.html
+rec:GM123,en,{duration},Scene duration,en/prompts/gm123/index.html
+rec:EXT001,id,[SUBJEK],Subjek,prompt/ext001/index.html
+rec:EXT001,en,[SUBJEK],Subject,en/prompts/ext001/index.html
+rec:EXT002,id,[ADEGAN],Adegan,prompt/ext002/index.html
+rec:EXT002,en,[ADEGAN],Scene,en/prompts/ext002/index.html
+rec:EXT003,id,[NASKAH],Naskah,prompt/ext003/index.html
+rec:EXT003,en,[NASKAH],Script,en/prompts/ext003/index.html
+rec:EXT004,id,[ADEGAN],Adegan,prompt/ext004/index.html
+rec:EXT004,en,[ADEGAN],Scene,en/prompts/ext004/index.html
+rec:EXT005,id,[STORYBOARD],Papan cerita,prompt/ext005/index.html
+rec:EXT005,en,[STORYBOARD],Storyboard,en/prompts/ext005/index.html
+rec:EXT006,id,[CERITA],Cerita,prompt/ext006/index.html
+rec:EXT006,en,[CERITA],Story,en/prompts/ext006/index.html

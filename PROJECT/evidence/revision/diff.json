@@ -1,0 +1,37 @@
+{
+ "utc": "2026-12-13T21:16:02.714436+00:00",
+ "archive": {
+  "file": "HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_FINAL.zip",
+  "sha256": "c4beda74c1bbe80fa21caff17477009e5207ed079c2beb349fe115430f737470",
+  "CRC": 7180,
+  "verified": 7179,
+  "website_sha256": "28224e71dc96e326d95b8285cdb69b81caeb3c3edd4938b995d4f3a1704d94cd"
+ },
+ "website_sha256": "92686d65d007bcbeb48d03a599076fac67a7c42e9913f5a4652d4665f62945a0",
+ "same_files": 3178,
+ "changes": [
+  {
+   "lang": "id",
+   "path": "methods/index.html",
+   "before": "1b7cbcea42d6b51958d81aeca4ac24ee74a134e18a058f60ad1b3b064fa86050",
+   "after": "b6146ac27d28af83d8cdf19ae978f42e243134fccc3a82d609271c1d9085db0a",
+   "bytes_before": 66607,
+   "bytes_after": 82513,
+   "inserts": 21,
+   "baseline_restored": "1b7cbcea42d6b51958d81aeca4ac24ee74a134e18a058f60ad1b3b064fa86050"
+  },
+  {
+   "lang": "en",
+   "path": "en/methods/index.html",
+   "before": "e53bc1a6343ae73dd50f7287fd6489cb3739481f96ee976c302d48723e250ec8",
+   "after": "74264aecd1af8f8c6b28d4e5e56497dfbc6ceda0ad160c29df119e3bfa1e2ba6",
+   "bytes_before": 64503,
+   "bytes_after": 80229,
+   "inserts": 21,
+   "baseline_restored": "e53bc1a6343ae73dd50f7287fd6489cb3739481f96ee976c302d48723e250ec8"
+  }
+ ],
+ "media_unchanged": 902,
+ "history_verified": 883,
+ "scope": "Byte for byte comparison. Removing each known insertion must reconstruct the complete original file. No asset changes permitted."
+}

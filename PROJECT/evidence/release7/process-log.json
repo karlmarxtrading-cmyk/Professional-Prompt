@@ -1,0 +1,682 @@
+{
+ "website_sha256": "fa30417d4153f482fa63db3e1ee80915efd4e21e0cf0d205a607b5526009ac78",
+ "utc": "2026-12-13 23:56:16 UTC",
+ "scope": "Commands from parent folder of emergency/. Machine timestamps UTC. A zero exit is necessary, not sufficient, see actual assertion payloads and qa/ checks. Trial ZIP verifies the implementation only. Earlier scripts with different site identities are diagnostic. Hardware, publication and manual approval are not inferred.",
+ "finished": [
+  {
+   "name": "build.py",
+   "start": "2026-12-13 23:21:16 UTC",
+   "end": "2026-12-13 23:21:37 UTC",
+   "code": 0,
+   "output": "1772 HTML pages · 444 legacy prompt records · 34 labs · 40 modules · 20 projects · 20 masterclass chapters\r\n",
+   "cmd": "python -B -X utf8 emergency/src/build.py"
+  },
+  {
+   "name": "validate",
+   "start": "2026-12-13 23:22:30 UTC",
+   "end": "2026-12-13 23:30:09 UTC",
+   "code": 0,
+   "output": "ompt records · 34 labs · 40 modules · 20 projects · 20 masterclass chapters fa30417d4153f482fa63db3e1ee80915efd4e21e0cf0d205a607b5526009ac78 148982353\r\n",
+   "cmd": "$Env:FFMPEG='C:\\Program Files\\ShareX\\ffmpeg.exe'; python -B -X utf8 emergency/tests/validate.py"
+  },
+  {
+   "name": "static",
+   "start": "2026-12-13 23:30:09 UTC",
+   "end": "2026-12-13 23:31:19 UTC",
+   "code": 0,
+   "output": "HTML 1772 failed []\r\n{}\r\n",
+   "cmd": "& \"$HOME\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe\" -B -X utf8 emergency/tests/static.py"
+  },
+  {
+   "name": "model",
+   "start": "2026-12-13 23:31:19 UTC",
+   "end": "2026-12-13 23:31:29 UTC",
+   "code": 0,
+   "output": "",
+   "cmd": "node emergency/tests/model-tests.cjs | Set-Content -Encoding utf8 emergency/evidence/final/tests/legacy-models.json"
+  },
+  {
+   "name": "projects.py",
+   "start": "2026-12-13 23:31:29 UTC",
+   "end": "2026-12-13 23:32:58 UTC",
+   "code": 0,
+   "output": "07 True\r\nVC08 True\r\nVC09 True\r\nVC10 True\r\nVC11 True\r\nVC12 True\r\nVC13 True\r\nVC14 True\r\nVC15 True\r\nVC16 True\r\nVC17 True\r\nVC18 True\r\nVC19 True\r\nVC20 True\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/projects.py"
+  },
+  {
+   "name": "probe",
+   "start": "2026-12-13 23:32:58 UTC",
+   "end": "2026-12-13 23:33:16 UTC",
+   "code": 0,
+   "output": "apsed=0:00:00.91    \r\r\n\r\nscreen-id.mp4 8.360000 ['h264', 'aac'] 17 q=-0.0 Lsize=N/A time=00:00:08.36 bitrate=N/A speed=4.69x elapsed=0:00:01.78    \r\r\n\r\n",
+   "cmd": "$Env:FFMPEG='C:\\Program Files\\ShareX\\ffmpeg.exe'; $Env:FFPROBE=\"$PWD\\tools-local\\node_modules\\@ffprobe-installer\\win32-x64\\ffprobe.exe\"; python -B -X utf8 emergency/tests/probe.py"
+  },
+  {
+   "name": "interaction.py",
+   "start": "2026-12-13 23:33:16 UTC",
+   "end": "2026-12-13 23:34:52 UTC",
+   "code": 0,
+   "output": "112 tests. []\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/interaction.py"
+  },
+  {
+   "name": "browser.py layout",
+   "start": "2026-12-13 23:34:52 UTC",
+   "end": "2026-12-13 23:38:09 UTC",
+   "code": 0,
+   "output": "layout 24 checks; 0 failed\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/browser.py layout"
+  },
+  {
+   "name": "browser.py axe",
+   "start": "2026-12-13 23:38:09 UTC",
+   "end": "2026-12-13 23:40:56 UTC",
+   "code": 0,
+   "output": "axe 2 checks; 0 failed\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/browser.py axe"
+  },
+  {
+   "name": "browser.py journeys",
+   "start": "2026-12-13 23:40:56 UTC",
+   "end": "2026-12-13 23:43:21 UTC",
+   "code": 0,
+   "output": "journeys 132 checks; 0 failed\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/browser.py journeys"
+  },
+  {
+   "name": "pro.py demos",
+   "start": "2026-12-13 23:48:07 UTC",
+   "end": "2026-12-13 23:49:43 UTC",
+   "code": 0,
+   "output": "demos 80 checks 0 failed 0 errors\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/pro.py demos"
+  },
+  {
+   "name": "pro.py labs",
+   "start": "2026-12-13 23:46:01 UTC",
+   "end": "2026-12-13 23:49:45 UTC",
+   "code": 0,
+   "output": "labs 80 checks 0 failed 0 errors\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/pro.py labs"
+  },
+  {
+   "name": "pro.py journeys",
+   "start": "2026-12-13 23:49:45 UTC",
+   "end": "2026-12-13 23:50:48 UTC",
+   "code": 0,
+   "output": "journeys 8 checks 0 failed 0 errors\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/pro.py journeys"
+  },
+  {
+   "name": "pro.py copy",
+   "start": "2026-12-13 23:50:48 UTC",
+   "end": "2026-12-13 23:52:10 UTC",
+   "code": 0,
+   "output": "copy 130 checks 0 failed 0 errors\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/pro.py copy"
+  },
+  {
+   "name": "copy-integrity.py",
+   "start": "2026-12-13 23:52:10 UTC",
+   "end": "2026-12-13 23:54:57 UTC",
+   "code": 0,
+   "output": "444 []\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/copy-integrity.py"
+  },
+  {
+   "name": "qa/readability.py",
+   "start": "2026-12-13 23:22:33 UTC",
+   "end": "2026-12-13 23:25:22 UTC",
+   "code": 0,
+   "output": "320 id 21 0\r\n320 en 42 0\r\n390 id 63 0\r\n390 en 84 0\r\n768 en 105 0\r\n768 id 126 0\r\n1366 id 147 0\r\n1366 en 168 0\r\n1280 id 189 0\r\n1280 en 210 0\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/readability.py"
+  },
+  {
+   "name": "qa/interactions.py",
+   "start": "2026-12-13 23:33:25 UTC",
+   "end": "2026-12-13 23:37:46 UTC",
+   "code": 0,
+   "output": "90 dark MC13\r\nen 390 dark MC14\r\nen 390 dark MC15\r\nen 390 dark MC16\r\nen 390 dark MC17\r\nen 390 dark MC18\r\nen 390 dark MC19\r\nen 390 dark MC20\r\nOK 80 96 4\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/interactions.py"
+  },
+  {
+   "name": "qa/journeys.py full",
+   "start": "2026-12-13 23:27:33 UTC",
+   "end": "2026-12-13 23:34:51 UTC",
+   "code": 0,
+   "output": "t id\r\n390 dark en\r\n390 light en\r\n768 dark id\r\n768 light id\r\n768 dark en\r\n768 light en\r\n1366 dark id\r\n1366 light id\r\n1366 dark en\r\n1366 light en\r\n348 0\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/journeys.py full"
+  },
+  {
+   "name": "qa/early_search.py",
+   "start": "2026-12-13 23:34:51 UTC",
+   "end": "2026-12-13 23:35:36 UTC",
+   "code": 0,
+   "output": "OK 4\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/early_search.py"
+  },
+  {
+   "name": "qa/environment.py",
+   "start": "2026-12-13 23:35:36 UTC",
+   "end": "2026-12-13 23:36:54 UTC",
+   "code": 0,
+   "output": "ax_ms': 564.78}, {'clients': 8, 'total': 60, 'seconds': 2.6918244007974863, 'median_ms': 267.725, 'p95_ms': 636.0, 'max_ms': 705.86}]\r\nHTTP 25 AX 1540\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/environment.py"
+  },
+  {
+   "name": "decisions.py",
+   "start": "2026-12-13 23:36:54 UTC",
+   "end": "2026-12-13 23:38:19 UTC",
+   "code": 0,
+   "output": "decisions 72 states 4 snapshots 12 AX 8\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/decisions.py"
+  },
+  {
+   "name": "qa/atlas_navigation.py",
+   "start": "2026-12-13 23:38:19 UTC",
+   "end": "2026-12-13 23:39:38 UTC",
+   "code": 0,
+   "output": "Locale and AX transitions 42\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/atlas_navigation.py"
+  },
+  {
+   "name": "teaching.py pilot",
+   "start": "2026-12-13 23:39:38 UTC",
+   "end": "2026-12-13 23:42:48 UTC",
+   "code": 0,
+   "output": "id light 17 3\r\nen dark 34 6\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/teaching.py pilot"
+  },
+  {
+   "name": "teaching.py",
+   "start": "2026-12-13 23:42:48 UTC",
+   "end": "2026-12-13 23:50:57 UTC",
+   "code": 0,
+   "output": "id light 40 3\r\nid dark 80 6\r\nen light 120 9\r\nen dark 160 12\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/teaching.py"
+  },
+  {
+   "name": "teacher_review.py",
+   "start": "2026-12-13 23:50:57 UTC",
+   "end": "2026-12-13 23:51:09 UTC",
+   "code": 0,
+   "output": "40 module reviews\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/teacher_review.py"
+  },
+  {
+   "name": "learners.py",
+   "start": "2026-12-13 23:51:09 UTC",
+   "end": "2026-12-13 23:55:01 UTC",
+   "code": 0,
+   "output": "Responses id light 42\r\nResponses id dark 84\r\nResponses en light 126\r\nResponses en dark 168\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/learners.py"
+  },
+  {
+   "name": "figure_contrast.py",
+   "start": "2026-12-13 23:55:01 UTC",
+   "end": "2026-12-13 23:55:09 UTC",
+   "code": 0,
+   "output": "20 11.007\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/figure_contrast.py"
+  },
+  {
+   "name": "qa/visual.py working/before/website",
+   "start": "2026-12-13 23:55:09 UTC",
+   "end": "2026-12-13 23:56:05 UTC",
+   "code": 0,
+   "output": " 0]\r\n390 en dark [0, 166320, 90941, 86472, 0, 0, 0]\r\n768 en light [0, 293813, 158924, 148712, 0, 0, 0]\r\n1366 id dark [0, 412805, 5378, 36501, 0, 0, 0]\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/visual.py working/before/website"
+  },
+  {
+   "name": "control_review.py",
+   "start": "2026-12-13 23:22:37 UTC",
+   "end": "2026-12-13 23:24:41 UTC",
+   "code": 0,
+   "output": "unlabeled': 0, 'tables': 82, 'noHeader': 0, 'live': 956, 'positiveTabs': 0, 'motion': 0, 'overflow': 0, 'pages': 324} []\r\n[('a.', 32), ('input.', 19)]\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/control_review.py"
+  },
+  {
+   "name": "touch_review.py",
+   "start": "2026-12-13 23:24:41 UTC",
+   "end": "2026-12-13 23:25:39 UTC",
+   "code": 0,
+   "output": "'distance': 38.734375, 'center_distance': 264.5457413752585, 'overlap': False}], 'tag': 'DIV', 'width': 233.5, 'height': 19, 'href': None, 'ok': True}\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/touch_review.py"
+  },
+  {
+   "name": "keyboard_trace.py",
+"start": "2026-12-13 23:25:39 UTC",
+   "end": "2026-12-13 23:34:52 UTC",
+   "code": 0,
+   "output": "40\r\n80\r\n120\r\n160\r\n200\r\n240\r\n280\r\n320\r\n324 [19178, 19178] [] []\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/keyboard_trace.py"
+  },
+  {
+   "name": "keyboard_scope.py",
+   "start": "2026-12-13 23:34:52 UTC",
+   "end": "2026-12-13 23:35:38 UTC",
+   "code": 0,
+   "output": "signature coverage 80 80 missing []\r\n",
+   "cmd": "& \"$HOME\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe\" -B -X utf8 emergency/tests/keyboard_scope.py"
+  },
+  {
+   "name": "keyboard_work.py",
+   "start": "2026-12-13 23:35:38 UTC",
+   "end": "2026-12-13 23:36:48 UTC",
+   "code": 0,
+   "output": "12 []\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/keyboard_work.py"
+  },
+  {
+   "name": "parity.py",
+   "start": "2026-12-13 23:36:48 UTC",
+   "end": "2026-12-13 23:38:01 UTC",
+   "code": 0,
+   "output": ": 25, ('en', 'lesson title'): 25, ('en', 'copy'): 1})\r\n444 variables 0 []\r\nintent 0 []\r\n{'table': 94, 'tr': 727, 'th': 284, 'td': 1816, 'math': 3} 712\r\n",
+   "cmd": "& \"$HOME\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe\" -B -X utf8 emergency/tests/parity.py"
+  },
+  {
+   "name": "continuity.py raw/JAGO",
+   "start": "2026-12-13 23:38:01 UTC",
+   "end": "2026-12-13 23:39:54 UTC",
+   "code": 0,
+   "output": "'] 0.214704\r\nen 390 ['assets/media/screen-en.mp4'] 0.321992\r\nen 1280 ['assets/media/screen-en.mp4'] 0.265611\r\nFocus exceptions [] Network exceptions 0\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/continuity.py raw/JAGO"
+  },
+  {
+   "name": "accessible_review.py",
+   "start": "2026-12-13 23:39:54 UTC",
+   "end": "2026-12-13 23:40:51 UTC",
+   "code": 0,
+   "output": "AX states 18 print 14 [] []\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/accessible_review.py"
+  },
+  {
+   "name": "actions.py",
+   "start": "2026-12-13 23:40:51 UTC",
+   "end": "2026-12-13 23:48:22 UTC",
+   "code": 0,
+   "output": "30\r\n60\r\n90\r\n120\r\n150\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/actions.py"
+  },
+  {
+   "name": "contrast_open.py",
+   "start": "2026-12-13 23:48:22 UTC",
+   "end": "2026-12-13 23:49:40 UTC",
+   "code": 0,
+   "output": "34 10.235 []\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/contrast_open.py"
+  },
+  {
+   "name": "qa/source_reconciliation.py raw",
+   "start": "2026-12-13 23:22:49 UTC",
+   "end": "2026-12-13 23:24:30 UTC",
+   "code": 0,
+   "output": "ecords. Exclusions and headings do not certify body text, legal permission or translation parity. Continue with open rows and untranslated examples.'}\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/source_reconciliation.py raw"
+  },
+  {
+   "name": "qa/spans.py raw",
+   "start": "2026-12-13 23:24:30 UTC",
+   "end": "2026-12-13 23:30:11 UTC",
+   "code": 0,
+   "output": " units and signal extraction only. Equal span bytes do not equate purpose or applicability across contexts. Some assets have only file-level review.'}\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/spans.py raw"
+  },
+  {
+   "name": "qa/archive_check.py recovered-inputs",
+   "start": "2026-12-13 23:30:11 UTC",
+   "end": "2026-12-13 23:30:42 UTC",
+   "code": 0,
+   "output": "[('SKILL', 469), ('NANO', 267), ('GEN', 1410), ('ANTH', 51), ('DAIR', 1559), ('JAGO', 1804)]\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/archive_check.py recovered-inputs"
+  },
+  {
+   "name": "qa/symbols.py raw",
+   "start": "2026-12-13 23:30:42 UTC",
+   "end": "2026-12-13 23:30:49 UTC",
+   "code": 0,
+   "output": "Rehashed 61 symbol ranges and checked 366 route references\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/symbols.py raw"
+  },
+  {
+   "name": "qa/dair_review.py raw",
+   "start": "2026-12-13 23:30:49 UTC",
+   "end": "2026-12-13 23:32:00 UTC",
+   "code": 0,
+   "output": "l-counter': 1, 'class-table-result': 1, 'distinct-values': 1, 'affirmative-only': 1, 'execution-example': 1, 'dated-calculation': 1, 'zero-label': 1})\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/dair_review.py raw"
+  },
+  {
+   "name": "qa/members.py raw",
+   "start": "2026-12-13 23:32:00 UTC",
+   "end": "2026-12-13 23:33:39 UTC",
+   "code": 0,
+   "output": "AGO': {'bounded decision': 53, 'baseline': 1751}, 'NANO': {'baseline': 259, 'bounded decision': 8}, 'SKILL': {'bounded decision': 3, 'baseline': 466}}\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/members.py raw"
+  },
+  {
+   "name": "curated_browser.py pilot",
+   "start": "2026-12-13 23:22:40 UTC",
+   "end": "2026-12-13 23:24:28 UTC",
+   "code": 0,
+   "output": "pilot 8 18 4 18 [] []\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/curated_browser.py pilot"
+  },
+  {
+   "name": "curated_browser.py pages",
+   "start": "2026-12-13 23:24:28 UTC",
+   "end": "2026-12-13 23:30:21 UTC",
+   "code": 0,
+   "output": "checked 80\r\nchecked 160\r\nchecked 240\r\nchecked 320\r\nchecked 400\r\nchecked 480\r\npages 484 18 0 16 [] []\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/curated_browser.py pages"
+  },
+  {
+   "name": "curated_browser.py video",
+   "start": "2026-12-13 23:30:21 UTC",
+   "end": "2026-12-13 23:33:00 UTC",
+   "code": 0,
+   "output": "ended 10\r\nended 20\r\nended 30\r\nended 40\r\nended 50\r\nended 60\r\nended 70\r\nvideo 0 0 74 1 [] []\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/curated_browser.py video"
+  },
+  {
+   "name": "portfolio_test.py",
+   "start": "2026-12-13 23:33:00 UTC",
+   "end": "2026-12-13 23:46:01 UTC",
+   "code": 0,
+   "output": "en IMG105\r\nen IMG181\r\nen IMG088\r\nen IMG084\r\nen VID004\r\nfa30417d4153f482fa63db3e1ee80915efd4e21e0cf0d205a607b5526009ac78 310 86 38 editor checks passed\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/portfolio_test.py"
+  },
+  {
+   "name": "package_limits.py",
+   "start": "2026-12-13 23:46:01 UTC",
+   "end": "2026-12-13 23:47:57 UTC",
+   "code": 0,
+   "output": "3180 148982353 field/VID017.mp4 6551222 90 18\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/package_limits.py"
+  },
+  {
+   "name": "rc4_offline.py",
+   "start": "2026-12-13 23:47:57 UTC",
+   "end": "2026-12-13 23:51:39 UTC",
+   "code": 0,
+   "output": "5]}, {'a': 'edition4/IMG018.webp', 'b': 'edition4/CMP18A.webp', 'bits': [5]}, {'a': 'edition4/IMG026.webp', 'b': 'edition4/CMP26A.webp', 'bits': [5]}]\r\n",
+   "cmd": "$Env:FFMPEG='C:\\Program Files\\ShareX\\ffmpeg.exe'; $Env:FFPROBE=\"$PWD\\tools-local\\node_modules\\@ffprobe-installer\\win32-x64\\ffprobe.exe\"; python -B -X utf8 emergency/tests/rc4_offline.py"
+  },
+  {
+   "name": "rights_scope.py",
+   "start": "2026-12-13 23:51:39 UTC",
+   "end": "2026-12-13 23:51:54 UTC",
+   "code": 0,
+   "output": "ing_image': 5}, 'scope': 'Local study. An attribution record cannot grant permission for publicity, voice, brand or indexing. No item was published.'}\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/rights_scope.py"
+  },
+  {
+   "name": "qa/integrity.py Final/HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RC4.zip",
+   "start": "2026-12-13 23:51:54 UTC",
+   "end": "2026-12-13 23:53:19 UTC",
+   "code": 0,
+   "output": "ded13ab442ed0aa843bc02dd9dc16efd6c953092bf7d6095135e8370f1aa2f': ['assets/media/screen-en.id.vtt', 'assets/media/screen-id.id.vtt']} 1701 26684 295 13\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/integrity.py Final/HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_RC4.zip"
+  },
+  {
+   "name": "qa/checkpoints_test.py cross",
+   "start": "2026-12-13 23:22:43 UTC",
+   "end": "2026-12-13 23:26:18 UTC",
+   "code": 0,
+   "output": "336 16 [] []\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/checkpoints_test.py cross"
+  },
+  {
+   "name": "qa/fieldwork_test.py",
+   "start": "2026-12-13 23:26:18 UTC",
+   "end": "2026-12-13 23:48:40 UTC",
+   "code": 0,
+   "output": " 517\r\nfirefox 1366 en 564\r\nwebkit 390 id 611\r\nwebkit 390 en 658\r\nwebkit 1366 id 705\r\nwebkit 1366 en 752\r\nstates 752 switches 94 axe 108 failures [] []\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/fieldwork_test.py"
+  },
+  {
+   "name": "browser.py engines",
+   "start": "2026-12-13 23:48:40 UTC",
+   "end": "2026-12-13 23:50:32 UTC",
+   "code": 0,
+   "output": "engines 56 checks; 0 failed\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/browser.py engines"
+  },
+  {
+   "name": "extras.py",
+   "start": "2026-12-13 23:50:32 UTC",
+   "end": "2026-12-13 23:52:26 UTC",
+   "code": 0,
+   "output": "14 [] []\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/extras.py"
+  },
+  {
+   "name": "contrast-zoom.py",
+   "start": "2026-12-13 23:52:26 UTC",
+   "end": "2026-12-13 23:53:37 UTC",
+   "code": 0,
+   "output": "[]\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/contrast-zoom.py"
+  },
+  {
+   "name": "qa/engines.py",
+   "start": "2026-12-13 23:53:37 UTC",
+   "end": "2026-12-13 23:54:28 UTC",
+   "code": 0,
+   "output": "{'chromium': '159.0.8154.6', 'webkit': '27.2', 'firefox': '159.0'} 36 []\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/engines.py"
+  },
+  {
+   "name": "curated_browser.py replay all",
+   "start": "2026-12-13 23:33:18 UTC",
+   "end": "2026-12-13 23:37:56 UTC",
+   "code": 0,
+   "output": "ended 10\r\nended 20\r\nended 30\r\nended 40\r\nended 50\r\nended 60\r\nended 70\r\nreplay 0 0 74 1 [] []\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/curated_browser.py replay all"
+  },
+  {
+   "name": "field_player.py",
+   "start": "2026-12-13 23:49:43 UTC",
+   "end": "2026-12-13 23:50:51 UTC",
+   "code": 0,
+   "output": "uted': False, 'duration': 5.041667, 'rate': 1, 'ended': True, 'frames': 121, 'dropped': 0, 'error': False, 'controls': True, 'desc': 'observe-VID020'}\r\n",
+"cmd": "python -B -X utf8 emergency/tests/field_player.py"
+  },
+  {
+   "name": "rc4_player.py",
+   "start": "2026-12-13 23:39:26 UTC",
+   "end": "2026-12-13 23:40:51 UTC",
+   "code": 0,
+   "output": " 640, 'muted': False, 'duration': 2, 'rate': 1, 'ended': True, 'frames': 16, 'dropped': 0, 'error': False, 'controls': True, 'desc': 'observe-VID032'}\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/rc4_player.py"
+  },
+  {
+   "name": "qa/frames_retry.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe",
+   "start": "2026-12-13 23:50:19 UTC",
+   "end": "2026-12-13 23:51:12 UTC",
+   "code": 0,
+   "output": "{'file': 'screen-en.mp4', 'decoded': 203, 'ended': True, 'rate': 1, 'frames': 203, 'dropped': 0, 'duration': 8.12}\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/frames_retry.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe"
+  },
+  {
+   "name": "rc4_orders.py",
+   "start": "2026-12-13 23:51:54 UTC",
+   "end": "2026-12-13 23:52:11 UTC",
+   "code": 0,
+   "output": "'MATCH_LOCAL': 122, 'OPEN': 74, 'PARTIAL': 4}, 'VID': {'OPEN': 32, 'MATCH_LOCAL': 16, 'PARTIAL': 2}, 'CMP': {'MATCH_LOCAL': 21, 'OPEN': 29}} 29 27 141\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/rc4_orders.py"
+  },
+  {
+   "name": "rc4_accessibility.py",
+   "start": "2026-12-13 23:52:11 UTC",
+   "end": "2026-12-13 23:53:23 UTC",
+   "code": 0,
+   "output": "id 29\r\nen 58\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/rc4_accessibility.py"
+  },
+  {
+   "name": "browser.py performance",
+   "start": "2026-12-13 23:55:07 UTC",
+   "end": "2026-12-13 23:55:26 UTC",
+   "code": 0,
+   "output": "performance 1 checks; 0 failed\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/browser.py performance"
+  },
+  {
+   "name": "latency.py",
+   "start": "2026-12-13 23:42:24 UTC",
+   "end": "2026-12-13 23:43:20 UTC",
+   "code": 0,
+   "output": "'two_frames_ms': 7.300000190734863}, {'route': 'LABP03', 'lang': 'en', 'width': 1280, 'dom_ms': 2.40000057220459, 'two_frames_ms': 332.1000003814697}]\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/latency.py"
+  },
+  {
+   "name": "qa/performance.py emergency/website after",
+   "start": "2026-12-13 23:43:20 UTC",
+   "end": "2026-12-13 23:46:28 UTC",
+   "code": 0,
+   "output": "'requests': 15, 'video': 0}\r\nMC16 {'lcp': 832, 'cls': 0.0008399528960861644, 'dom': 915.1999998092651, 'transfer': 199187, 'requests': 15, 'video': 0}\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/performance.py emergency/website after"
+  },
+  {
+   "name": "qa/atlas7.py revision/website",
+   "start": "2026-12-13 23:45:09 UTC",
+   "end": "2026-12-13 23:47:57 UTC",
+   "code": 0,
+   "output": "en 5\r\nen 6\r\n[('id', 'before', 720.0, 239441.0), ('id', 'after', 668.0, 233363.0), ('en', 'before', 882.0, 237157.0), ('en', 'after', 732.0, 231073.0)]\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/atlas7.py revision/website"
+  },
+  {
+   "name": "qa/source_release.py raw",
+   "start": "2026-12-13 23:33:39 UTC",
+   "end": "2026-12-13 23:36:26 UTC",
+   "code": 0,
+   "output": "span ledger. Related concepts map to skills, not permission to redistribute text or media. No human translation certification or provider execution.'}\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/source_release.py raw"
+  },
+  {
+   "name": "qa/nonreg7.py Final/Release/HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_FINAL_REVISI.zip",
+   "start": "2026-12-13 23:28:30 UTC",
+   "end": "2026-12-13 23:29:24 UTC",
+   "code": 0,
+   "output": "js', 'data/pro/projects.json']\r\nReview navigation exceptions 0 []\r\n1772 56 1770 27450 fa30417d4153f482fa63db3e1ee80915efd4e21e0cf0d205a607b5526009ac78\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/nonreg7.py Final/Release/HASIL_JAGO_PROMPT_PROFESSIONAL_ACADEMY_FINAL_REVISI.zip"
+  },
+  {
+   "name": "qa/operational7.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe 'C:\\Program Files\\ShareX\\ffmpeg.exe'",
+   "start": "2026-12-13 23:29:24 UTC",
+   "end": "2026-12-13 23:32:09 UTC",
+   "code": 0,
+   "output": "20\r\n40\r\n60\r\n80\r\nDecoded 93 silent 88 206 180 404 11\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/operational7.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe 'C:\\Program Files\\ShareX\\ffmpeg.exe'"
+  },
+  {
+   "name": "evidence/release7/gen/security/storage_check.py emergency/website --output emergency/evidence/release7/gen/security/after.json",
+   "start": "2026-12-13 23:32:36 UTC",
+   "end": "2026-12-13 23:33:25 UTC",
+   "code": 0,
+   "output": "60 observations []\r\n",
+   "cmd": "python -B -X utf8 emergency/evidence/release7/gen/security/storage_check.py emergency/website --output emergency/evidence/release7/gen/security/after.json"
+  },
+  {
+   "name": "evidence/release7/gen/security/public_surface.py emergency/website --output emergency/evidence/release7/gen/security/static-final.json",
+   "start": "2026-12-13 23:27:04 UTC",
+   "end": "2026-12-13 23:28:30 UTC",
+   "code": 0,
+   "output": "ates/brainstorming-en.md\", \"templates/brainstorming-id.md\", \"templates/prd-en.md\", \"templates/prd-id.md\"], \"findings\": 0, \"by_rule\": {}, \"sample\": []}\r\n",
+   "cmd": "python -B -X utf8 emergency/evidence/release7/gen/security/public_surface.py emergency/website --output emergency/evidence/release7/gen/security/static-final.json"
+  },
+  {
+   "cmd": "$Env:PLAYWRIGHT_BROWSERS_PATH=\"$PWD\\engines\"; python -B -X utf8 emergency/evidence/release7/gen/security/storage_check.py emergency/website --engine webkit --output emergency/evidence/release7/gen/security/after-webkit.json",
+   "start": "2026-12-13 23:25:45 UTC",
+   "end": "2026-12-13 23:27:01 UTC",
+   "name": "storage-webkit",
+   "code": 0,
+   "output": "60 observations []\r\n"
+  },
+  {
+   "cmd": "$Env:PLAYWRIGHT_BROWSERS_PATH=\"$PWD\\engines\"; python -B -X utf8 emergency/evidence/release7/gen/security/storage_check.py emergency/website --engine firefox --output emergency/evidence/release7/gen/security/after-firefox.json",
+   "start": "2026-12-13 23:27:01 UTC",
+   "end": "2026-12-13 23:28:10 UTC",
+   "name": "storage-firefox",
+   "code": 0,
+   "output": "60 observations []\r\n"
+  },
+  {
+   "name": "qa/trial.py",
+   "start": "2026-12-13 23:28:22 UTC",
+   "end": "2026-12-13 23:38:21 UTC",
+   "code": 0,
+   "output": "ants\": [[390, \"id\", \"dark\"], [1366, \"en\", \"light\"]], \"errors\": []}}\r\nTrial OK bf5c35128167fcfd9505f2326929aed16a21b967803b8df8824d3ae5f6f91a21 3180 58\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/trial.py"
+  },
+  {
+   "name": "qa/lecture.py raw",
+   "start": "2026-12-13 23:36:53 UTC",
+   "end": "2026-12-13 23:37:04 UTC",
+   "code": 0,
+   "output": "50 2056e85a77b936c811f455540477e27df83e417e0ebbaf12bfb86c56511cd70d\r\n",
+   "cmd": "& \"$HOME\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe\" -B -X utf8 emergency/qa/lecture.py raw"
+  },
+  {
+   "name": "qa/replay7.py",
+   "start": "2026-12-13 23:40:59 UTC",
+   "end": "2026-12-13 23:42:05 UTC",
+   "code": 0,
+   "output": "ror': None}, {'src': 'V01B.mp4', 'rate': 1, 'duration': 5.125, 'width': 720, 'height': 480, 'ended': True, 'frames': 48, 'dropped': 0, 'error': None}]\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/replay7.py"
+  }
+ ],
+ "failed_attempts_before_retest": [
+  {
+   "name": "qa/interactions.py",
+   "start": "2026-12-13 23:25:22 UTC",
+   "end": "2026-12-13 23:27:33 UTC",
+   "code": 1,
+   "output": " log:\r\n  - waiting for locator(\".mc-qa\").nth(9).locator(\"summary\")\r\n    - locator resolved to <summary>…</summary>\r\n  - elementHandle.press(\"Enter\")\r\n\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/interactions.py"
+  },
+  {
+   "name": "field_player.py",
+   "start": "2026-12-13 23:37:56 UTC",
+   "end": "2026-12-13 23:39:26 UTC",
+   "code": 1,
+   "output": "True, 'frames': 121, 'dropped': 0, 'error': False, 'controls': True, 'desc': 'observe-VID020'}, 'requests': ['field/VID020.mp4'], 'full_decode': 121}]\r\n",
+   "cmd": "python -B -X utf8 emergency/tests/field_player.py"
+  },
+  {
+   "name": "qa/atlas7.py revision/website",
+   "start": "2026-12-13 23:40:59 UTC",
+   "end": "2026-12-13 23:42:24 UTC",
+   "code": 1,
+   "output": "a['result'][-1]['indices'])==36\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/atlas7.py revision/website"
+  },
+  {
+   "name": "evidence/release7/gen/security/storage_check.py emergency/website --output emergency/evidence/release7/gen/security/after.json",
+   "start": "2026-12-13 23:25:52 UTC",
+   "end": "2026-12-13 23:27:04 UTC",
+   "code": 1,
+   "output": "rror: Page.goto: Timeout 5200ms exceeded.\r\nCall log:\r\n  - navigating to \"http://127.0.0.1:18531/en/studio/web/vc04/index.html\", waiting until \"load\"\r\n\r\n",
+   "cmd": "python -B -X utf8 emergency/evidence/release7/gen/security/storage_check.py emergency/website --output emergency/evidence/release7/gen/security/after.json"
+  },
+  {
+   "name": "qa/frames7.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe",
+   "start": "2026-12-13 23:43:31 UTC",
+   "end": "2026-12-13 23:48:06 UTC",
+   "code": 1,
+   "output": "in checks)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/frames7.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe"
+},
+  {
+   "name": "qa/frames.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe",
+   "start": "2026-12-13 23:40:51 UTC",
+   "end": "2026-12-13 23:42:31 UTC",
+   "code": 1,
+   "output": " in <module>\r\n    assert not m['dropped']and m['ended']and not m['error']\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError\r\n",
+   "cmd": "python -B -X utf8 emergency/qa/frames.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe"
+  }
+ ],
+ "observed": "Output excerpts are tails of process logs. Commands for the review data and ad hoc checks are located in the source documentation."
+}

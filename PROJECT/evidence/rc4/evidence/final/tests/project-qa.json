@@ -1,0 +1,2152 @@
+[
+ {
+  "key": "VC01",
+  "goal": {
+   "id": "Klik silabus harus menampilkan tiga topik dan memindahkan fokus. Escape menutup menu.",
+   "en": "Syllabus must reveal three topics and move focus. Escape closes the menu."
+  },
+  "routes": {
+   "id": "studio/web/vc01/index.html",
+   "en": "en/studio/web/vc01/index.html"
+  },
+  "archive": "website/downloads/VC01.zip",
+  "screenshots": [
+   "evidence/final/browser/VC01-en-dark.jpg",
+   "evidence/final/browser/VC01-en-light.jpg",
+   "evidence/final/browser/VC01-id-dark.jpg",
+   "evidence/final/browser/VC01-id-light.jpg"
+  ],
+  "isolated": {
+   "draft": false,
+   "revision": true,
+   "sha256": "c3bab26cdff94aa539e213d5da9bebe618231d64d77b93487fd963f90a162b9d",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 01",
+  "demos": [
+   {
+    "key": "VC01",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC01",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC01",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC01",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC01",
+    "lang": "id",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC01",
+    "lang": "en",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC01",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "3f4c6e1a059991e7ea86d40dedb44be1ff1ce2fbeb6f9c3c7dc0fe4e0058682d"
+   },
+   {
+    "key": "VC01",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "3f4c6e1a059991e7ea86d40dedb44be1ff1ce2fbeb6f9c3c7dc0fe4e0058682d"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "8c653a297c764f2af0130a757b1370be6dcb76465f81349ef1915421b60ef168",
+   "EXECUTE.md": "22d637ace65a1ac5f08863fd5c2ed9eb2c2898d07be7c1068943929e14b4c3ac",
+   "PRD.md": "b56fb9f357c960dddc569a46a0c7f1636cdff72b7f5a2ea7aac8962d71a6f340",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "a0241692aa7ab64275888a4e116dc68056abc893886a70823fdbcc5455e33284",
+   "before-en.html": "4226ac6fcd2746ceaeb52e62b9d7e3403982a713138aa43f7028902407fa728a",
+   "before-index.html": "f80df1524b474e3e85341b13c9ce7aeab439fa818a11cad6925e970ff0af085d",
+   "brainstorming.md": "d6596ff7b6e699a8173aab6895f270ffe36482a9b35819dbfa31fc62a0b17dc4",
+   "demo.js": "65170a367c1e887e27d0cbeffc092a8970694cd7921297eb276becf9d4714dbb",
+   "en.html": "746e3cc30fe4cdb2ea6cd75b3c6a6f820744f1d67247958bd75aad1089ad3767",
+   "index.html": "ba70063460fcb4290a7164a61160242538077d75ae821e03594bc002509f447e",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "b6306fd22f76c291a63320d451ffed9423332a9c936dee7b109a844d898b0a74"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC02",
+  "goal": {
+   "id": "Acak empat soal, satu poin per jawaban benar. Ulangi harus menghapus skor.",
+   "en": "Shuffle four questions, award one point per right answer. Restart clears score."
+  },
+  "routes": {
+   "id": "studio/web/vc02/index.html",
+   "en": "en/studio/web/vc02/index.html"
+  },
+  "archive": "website/downloads/VC02.zip",
+  "screenshots": [
+   "evidence/final/browser/VC02-en-dark.jpg",
+   "evidence/final/browser/VC02-en-light.jpg",
+   "evidence/final/browser/VC02-id-dark.jpg",
+   "evidence/final/browser/VC02-id-light.jpg"
+  ],
+  "isolated": {
+   "draft": false,
+   "revision": true,
+   "sha256": "3865789381955cf72633f1222018c21095c35601866dd08992f267f79d2a08f0",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 02",
+  "demos": [
+   {
+    "key": "VC02",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC02",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC02",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC02",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC02",
+    "lang": "id",
+    "width": 320,
+    "enabled": 3,
+    "tabbed": 3,
+    "focus_css": 3,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC02",
+    "lang": "en",
+    "width": 320,
+    "enabled": 3,
+    "tabbed": 3,
+    "focus_css": 3,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC02",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "d92f0e123ebcfeb7418b6a56696c0f6a5de0708b78f9698a00978fa0fca366f8"
+   },
+   {
+    "key": "VC02",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "d92f0e123ebcfeb7418b6a56696c0f6a5de0708b78f9698a00978fa0fca366f8"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "573ab8de5a22c48549bb33aec962caecd27aaf1c58f94c892368a5e002945f9c",
+   "EXECUTE.md": "24aef4fc38a2142382e8111d4c5f62177ee1c3a5680f296138022e4373547d5a",
+   "PRD.md": "5d04c552cc858d7b044d73f86fef3cd4afc52e6854eebd575fb31eaf9b7e3d74",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "ea45007852e818207b80580c20adc4040ca01fdb3ff97309e8b5f092034bd223",
+   "before-en.html": "8899867b31a921ce1a057882f2ab655bf4729b50ce8bd5c4d2ddb81b44b57885",
+   "before-index.html": "18e1d74a9eded822cc0f07e95a2c09cf8114f2b2799bd91b5fdd746f9077e659",
+   "brainstorming.md": "6f26afe0a8bd6902e908780f38596d830657e27c2ba1ddfbb7e1aed31d12703c",
+   "demo.js": "5cc65b842d18ed685b5247c2173d04297f950c8d42b5030ab8c0c6a9c0844b72",
+   "en.html": "2be77e3ae63328ec15e4afe6a5c6ae15aff55be37b7a5758a3a4f7e29341c3a6",
+   "index.html": "2e258f536797edc1fd2c909ecb51c7a271f9f7885929c981f51fceb45e55d7ff",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "f03b742ad36c54ae282d6ed61c4c954c5eba61bbd5779ef48dbff4953aba17ee"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC03",
+  "goal": {
+   "id": "Balik untuk melihat arti. Simpan indeks kartu saat lanjut. Muat ulang pada kartu kedua.",
+   "en": "Flip for definition. Persist index on Next. Reload on the second card."
+  },
+  "routes": {
+   "id": "studio/web/vc03/index.html",
+   "en": "en/studio/web/vc03/index.html"
+  },
+  "archive": "website/downloads/VC03.zip",
+  "screenshots": [
+   "evidence/final/browser/VC03-en-dark.jpg",
+   "evidence/final/browser/VC03-en-light.jpg",
+   "evidence/final/browser/VC03-id-dark.jpg",
+   "evidence/final/browser/VC03-id-light.jpg"
+  ],
+  "isolated": {
+   "draft": false,
+   "revision": true,
+   "sha256": "76e4e0d0e4a194b2196dda554d44272fff9518fd1f0531e880862d581a1d609e",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 03",
+  "demos": [
+   {
+    "key": "VC03",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC03",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC03",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC03",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC03",
+    "lang": "id",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC03",
+    "lang": "en",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC03",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "aa95f755963756a1a6dfe127836c5dddb7f84da7550acf3175735f1f6c5c905c"
+   },
+   {
+    "key": "VC03",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "aa95f755963756a1a6dfe127836c5dddb7f84da7550acf3175735f1f6c5c905c"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "60affdbca4d09ceca0e31d56fe28a288f9878a550cc6584130d21ba7d248bd3a",
+   "EXECUTE.md": "e6b1e2e756174699386c44c7496cfb0a41fd7626271a03ead0901027ce44eea4",
+   "PRD.md": "551cd371c30ccb429c9e41e480139894c834c1a622e95f99fdc7af4217f613fc",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "67e80290fd37931a316bda4e882dbb0a9c63d9fd99520c0630b40474b8ce9f11",
+   "before-en.html": "b23a8cc98a84353a5e6fe112c9b21e75eea664d6ce02e07c5d163ee3b0b8972c",
+   "before-index.html": "c55744c570259239de6198250d7ffde1d4240af1b32cd90f992ae8146e75b132",
+   "brainstorming.md": "20d52a3fc2254a0c77f03f765a77097b5a2bec354a930190a702d808ae296c02",
+   "demo.js": "da2cc0ffd9c37347c9d3cb4937fd1ccf1f5dbec40fee908ce7ee2e1c226eb61b",
+   "en.html": "2103386f02e452f85a6d8326c872b06c71a85967a94e68e9fb7a5b19a121da9e",
+   "index.html": "391987cd69c600d56cb0b19db3983677486414809e35e9c63cb73a74f1c2f2c8",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "050520b9b29789fa2b88302cd680ebd567aec579f1c55ca61b1885511595ac53"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC04",
+  "goal": {
+   "id": "Tolak tugas kosong. Ubah tenggat tanpa menambah baris. Simpan dan sediakan hapus.",
+   "en": "Reject blank tasks. Edit due dates in place. Persist and support deletion."
+  },
+  "routes": {
+   "id": "studio/web/vc04/index.html",
+   "en": "en/studio/web/vc04/index.html"
+  },
+  "archive": "website/downloads/VC04.zip",
+  "screenshots": [
+   "evidence/final/browser/VC04-en-dark.jpg",
+   "evidence/final/browser/VC04-en-light.jpg",
+   "evidence/final/browser/VC04-id-dark.jpg",
+   "evidence/final/browser/VC04-id-light.jpg"
+  ],
+  "isolated": {
+   "draft": false,
+   "revision": true,
+   "sha256": "a602948e3c402e3627d8ca22477f1172f04a008d56c97c7715bdfb22809870f3",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 04",
+  "demos": [
+   {
+    "key": "VC04",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC04",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC04",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC04",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC04",
+    "lang": "id",
+    "width": 320,
+    "enabled": 3,
+    "tabbed": 3,
+    "focus_css": 3,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC04",
+    "lang": "en",
+    "width": 320,
+    "enabled": 3,
+    "tabbed": 3,
+    "focus_css": 3,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC04",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "d138d83460d1619eb5d21a0a8a0853bae3a7f3458f78f5114e6e704cec2dfef2"
+   },
+   {
+    "key": "VC04",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "d138d83460d1619eb5d21a0a8a0853bae3a7f3458f78f5114e6e704cec2dfef2"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "074d5daa40ce09cd8e5487b43279000e66ef0ff6c950fd1ff0c628be2531234f",
+   "EXECUTE.md": "b18a4d533f7980c561429393cc66a3182b34abcc7f3f42bfede08f814adfffe9",
+   "PRD.md": "b891c60c52ff98fab71c7d649446249093c961f110feedbc062cd33202df4d2b",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "f8b775f088eddbc897383a8ddeac14e397db51846d06c4112a342687a58eb09d",
+   "before-en.html": "1a5fc89aa5200c5669010070ac81d879b73689b7f78293907cd5a3321a20b5cb",
+   "before-index.html": "7ab5ae1c5f6c5a52111be8dfdb46844370f99cdd9a4ba6dfb1cb6fbfe9bb07a3",
+   "brainstorming.md": "4a1b81d1f0dc6007d3f2d3b0cbf408f4764782669059490bbcf9ab01f7d6011b",
+   "demo.js": "e2a740fc37a6bf686ffdcfef9ed7dbcc1b2925e9a7362b8e64fe046f212ef56f",
+   "en.html": "727867c03ed694cd38a7c3285791a94da2d52d48dcd8a88b35f8c8029c722cb0",
+   "index.html": "0b0b80f82366b66f78128ccad940e6ae7059eac74485ed6c9629c552fa37d92a",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "4c1be585b91c358be011f9a57daae537f4ea58969a94b9d72a4e1ac12f78fe16"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC05",
+  "goal": {
+   "id": "Filter bidang. Tautkan proyek ke detail melalui hash. Uji tautan langsung dan kembali.",
+   "en": "Filter by discipline. Link to detail via hash. Check deep link and return."
+  },
+  "routes": {
+   "id": "studio/web/vc05/index.html",
+   "en": "en/studio/web/vc05/index.html"
+  },
+  "archive": "website/downloads/VC05.zip",
+  "screenshots": [
+   "evidence/final/browser/VC05-en-dark.jpg",
+   "evidence/final/browser/VC05-en-light.jpg",
+   "evidence/final/browser/VC05-id-dark.jpg",
+   "evidence/final/browser/VC05-id-light.jpg"
+  ],
+  "isolated": {
+   "draft": false,
+   "revision": true,
+   "sha256": "2ed6cb0fa7aecaaef67a000b8f4946c8b3f1cd16224bd8a3c74fe7038bc80baf",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 05",
+  "demos": [
+   {
+    "key": "VC05",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC05",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC05",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC05",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC05",
+    "lang": "id",
+    "width": 320,
+    "enabled": 4,
+    "tabbed": 4,
+    "focus_css": 4,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC05",
+    "lang": "en",
+    "width": 320,
+    "enabled": 4,
+    "tabbed": 4,
+    "focus_css": 4,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC05",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "20306ac99b364218c4b0262f793f41d82602b22ed5de44ddb843f3c4e1d29f86"
+   },
+   {
+    "key": "VC05",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "20306ac99b364218c4b0262f793f41d82602b22ed5de44ddb843f3c4e1d29f86"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "b05b3839dbcc2d877464da01a6ac905400272edbf8284bfaffe4349c5937e92d",
+   "EXECUTE.md": "bc5066cf5f0676a0a6dc1f084b57f6a13ce0484f9ab3fc3f1d13ccdc1a98bfc6",
+   "PRD.md": "91d838e58dc7617886f35db5d7bbe0cdffb2c996aabb9f947a7f51180defd7d7",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "3c3651bd18cefa4c59ec37a0da102d7ab39a039c4b025b61679b13af1cb97586",
+   "before-en.html": "54217d768a267c4611de6eacd901bb2989e652551bb892a018c45f0ed814b4cc",
+   "before-index.html": "c60b2110b82277fd6a645b1315cf8934c97fa31bdf6acd47251bb593c98fa4b0",
+   "brainstorming.md": "5ad74ae0005d03677956b429b705de62a2b292eb36519301936293c4758f841d",
+   "demo.js": "8127abaed8e06070153d8dae7260f85f3718be67095a05a13d3141dbfb19902c",
+   "en.html": "ee1c3fd0c1a34b4677802e94092fdaa1fecb3b1fbe230aa7836fc38f70cf2bee",
+   "index.html": "09ce71adc9aef3346300670e996dbbb7cf01575ed8bbc42afd6f2f3f12c35ad6",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "ca2467c5ca3249b097e1d419e8bb41a8b045a8178517d107341c17357c4e8ff8"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC06",
+  "goal": {
+   "id": "Gabungkan kata kunci dan jenis, urutkan numerik termurah dahulu. Tangani hasil kosong.",
+   "en": "Intersect keywords and type, sort by numeric price ascending. Handle empty results."
+  },
+  "routes": {
+   "id": "studio/web/vc06/index.html",
+   "en": "en/studio/web/vc06/index.html"
+  },
+  "archive": "website/downloads/VC06.zip",
+  "screenshots": [
+   "evidence/final/browser/VC06-en-dark.jpg",
+   "evidence/final/browser/VC06-en-light.jpg",
+   "evidence/final/browser/VC06-id-dark.jpg",
+   "evidence/final/browser/VC06-id-light.jpg"
+  ],
+  "isolated": {
+   "draft": false,
+   "revision": true,
+   "sha256": "70c3fa124301db542df55f0aa5682738872371491590adcd31ef140c83b391e6",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 06",
+  "demos": [
+   {
+    "key": "VC06",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC06",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC06",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC06",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC06",
+    "lang": "id",
+    "width": 320,
+    "enabled": 3,
+    "tabbed": 3,
+    "focus_css": 3,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC06",
+    "lang": "en",
+    "width": 320,
+    "enabled": 3,
+    "tabbed": 3,
+    "focus_css": 3,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC06",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "bf5528b90e103c1af314dd8e91ce127323caf9eace5a2a6ada747d209f646722"
+   },
+   {
+    "key": "VC06",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "bf5528b90e103c1af314dd8e91ce127323caf9eace5a2a6ada747d209f646722"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "9cebc852210a2c9e0bb3b9ba1eb5a343b48f7405f860d117dfa5c2c7f3e6ea54",
+   "EXECUTE.md": "feef502cec1b1c98dab7f1caa97f268f1fdebd6b3353760dd0d71c82c80ca99e",
+   "PRD.md": "8883fa340eed0e59b60d16e422460137dbe72dc3cc08cd29dd5a9f35c4fe10ec",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "9205a80e916b605c3bf2f3f30ad5889d7b27e6cc1008d9918d2eb627902749f7",
+   "before-en.html": "91adb79fb0e0444f0b1f12f65a5f11d1efc3dc01267fd014e683389391c8d003",
+   "before-index.html": "6156ac91287d41a335ee6fa06922d15ffe71ab18c58825c9f6ea7e143b9da272",
+   "brainstorming.md": "0da1a08534259ab01c5fc9505d4462383355c6a85b004d7423d90c05ce2cefc4",
+   "demo.js": "6ba7f9ba20308723ab17568fd22bbc752ee29cf9b45f51fcef666ccecef07978",
+   "en.html": "e45b05b987614e18d3a08ee4168b8308bf00be02ed8e174bf96fed01e0b3fec6",
+   "index.html": "eae26d06b4b6d05d102653e28472e71dca81d6451965370689799dfc7567341a",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "3c359c36440d821b18e68a32551a4e6397777fafe28ec673a580d379202b0113"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC07",
+  "goal": {
+   "id": "Kalikan harga satuan dengan jumlah sebelum menjumlahkan. Nol menghapus baris. Tanpa pembayaran.",
+   "en": "Multiply unit price by quantity before summing. Zero removes row. No payments."
+  },
+  "routes": {
+   "id": "studio/web/vc07/index.html",
+   "en": "en/studio/web/vc07/index.html"
+  },
+  "archive": "website/downloads/VC07.zip",
+  "screenshots": [
+   "evidence/final/browser/VC07-en-dark.jpg",
+   "evidence/final/browser/VC07-en-light.jpg",
+   "evidence/final/browser/VC07-id-dark.jpg",
+   "evidence/final/browser/VC07-id-light.jpg"
+  ],
+  "isolated": {
+   "draft": false,
+   "revision": true,
+   "sha256": "22d9057363d3adb8408d196b92d776f0fe138326e9a669e5dfd2bdff5f40508f",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 07",
+  "demos": [
+   {
+    "key": "VC07",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC07",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC07",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC07",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC07",
+    "lang": "id",
+    "width": 320,
+    "enabled": 8,
+    "tabbed": 8,
+    "focus_css": 8,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC07",
+    "lang": "en",
+    "width": 320,
+    "enabled": 8,
+    "tabbed": 8,
+    "focus_css": 8,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC07",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "35448ef85073f8fbc1c688f5be28e9ac80e154d1281a1e7891cef5b7adc00cdf"
+   },
+   {
+    "key": "VC07",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "35448ef85073f8fbc1c688f5be28e9ac80e154d1281a1e7891cef5b7adc00cdf"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "99ee78e623bd89717158d3840d7a0cced05f41c3f1c8713839cba5bd2316f9d3",
+   "EXECUTE.md": "3f4597b1e3aa7d52f17c1049c992bf24e5ba118b49d23b6e2d272674b72e5ad7",
+   "PRD.md": "fa5b162c6dcd8f5f7b395d5bd1d751279f2ec94ab05dc4d835c0352effd36937",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "891f04f4c5aee3a2cecbf38e95fd7b5a436df9383de13c77c4e2e6799a5c647e",
+   "before-en.html": "5d552ac9fee500f2d2eb346a3bb75c1b61adc11ee33bf2532290782e51ff9b73",
+   "before-index.html": "8a64e7596977d1943754b9d18d1cbe5b302976bf7af79cddf6aeae4d0e5b163b",
+   "brainstorming.md": "00fd6f7ea1d562e70817e68f0702d82ef103c0c1a47695bbd78bd4b7c1e47f63",
+   "demo.js": "fa1b5245fac2bd0b74bbc602f30d2909140214411a9b1c4e406cb1124aaec52f",
+   "en.html": "91beda08c519cd027d82e3b49db1d99b4e70cb7916b0e584cb7f1b0652cfe99c",
+   "index.html": "2ef65b1ea8a84c0f054fcea3ebd3c1c933b0ade00cc4b5bf81aa71317458ce9a",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "67045fe9ccea6504d6e65b3375018630093018cc06266a57bc65814c3395803a"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC08",
+  "goal": {
+   "id": "Terima koma atau titik hingga dua desimal. Jumlahkan dalam satuan terkecil. Tolak nilai negatif.",
+   "en": "Accept comma or dot up to two places. Sum in minor units. Reject negative values."
+  },
+  "routes": {
+   "id": "studio/web/vc08/index.html",
+   "en": "en/studio/web/vc08/index.html"
+  },
+  "archive": "website/downloads/VC08.zip",
+  "screenshots": [
+   "evidence/final/browser/VC08-en-dark.jpg",
+   "evidence/final/browser/VC08-en-light.jpg",
+   "evidence/final/browser/VC08-id-dark.jpg",
+   "evidence/final/browser/VC08-id-light.jpg"
+  ],
+  "isolated": {
+   "draft": false,
+   "revision": true,
+   "sha256": "b909d2d8c78684236edbfff0489202b2b79198068a4baa6a8507a49674aaac41",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 08",
+  "demos": [
+   {
+    "key": "VC08",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC08",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC08",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC08",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC08",
+    "lang": "id",
+    "width": 320,
+    "enabled": 3,
+    "tabbed": 3,
+    "focus_css": 3,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC08",
+    "lang": "en",
+    "width": 320,
+    "enabled": 3,
+    "tabbed": 3,
+    "focus_css": 3,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC08",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "d045d96ae99b0b594502a2c5130f9cfdc1950ba437cd092d6afce0bfe803b10f"
+   },
+   {
+    "key": "VC08",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "d045d96ae99b0b594502a2c5130f9cfdc1950ba437cd092d6afce0bfe803b10f"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "96e9bdf498f8674b4a4ca70509d01b2e449bc2b2a5c8975d5180e0affd75d4fc",
+   "EXECUTE.md": "45270c9c29821b01b09b8f4019a6e2e9ea434fb81dbcd6ea26ee7e83fbe915b1",
+   "PRD.md": "932783999721326cd83453a3cd8f0e4eedce46d0a2249dfb23670287004f7006",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "3104ef2e3d4df3a93defac1f416216e1d7155fe23a459c813902a8b816bcee30",
+   "before-en.html": "725103c30e03e68f99f290bc76c45c009c693e4c3be2ce4a3638a32c0f0af2ad",
+   "before-index.html": "b22f78a8647399d489fd6d884a5890fb099c1e2c8cdd7c54de841098bbfc4ce5",
+   "brainstorming.md": "4126e4e1495e1e7a145a9a1d7bdc02c2f1ce144c1d01089073b9d363031f5ed7",
+   "demo.js": "52d2e512279a27f5d90e57a348bdaab0aba82bc8c68db1285cc80ef3fd28ef55",
+   "en.html": "b0df8e7824017777e29c5faa1ca2d954bfe6f909f9be0df39e5beb2cd99ddea6",
+   "index.html": "51bd6acd43bf65eef4343d5fd1be14d428c3923e0cb29a59452140295c32f7ed",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "a41bbc42cbb215ed936f01fbcb202b41c2a6f88abed5a09b826181aeb823415b"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC09",
+  "goal": {
+   "id": "Gunakan baris hasil filter yang sama untuk batang, tabel dan total. Pekan 01 harus 50 unit.",
+   "en": "Use the same filtered rows for bars, table and total. Week 01 must show 50 units."
+  },
+  "routes": {
+   "id": "studio/web/vc09/index.html",
+   "en": "en/studio/web/vc09/index.html"
+  },
+  "archive": "website/downloads/VC09.zip",
+  "screenshots": [
+   "evidence/final/browser/VC09-en-dark.jpg",
+   "evidence/final/browser/VC09-en-light.jpg",
+   "evidence/final/browser/VC09-id-dark.jpg",
+   "evidence/final/browser/VC09-id-light.jpg"
+  ],
+  "isolated": {
+   "draft": false,
+   "revision": true,
+   "sha256": "b521525e80ae1f201e7164b02dda5a7ba6881918818be91f286c866b69a7f4c1",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 09",
+  "demos": [
+   {
+    "key": "VC09",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC09",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC09",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC09",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC09",
+    "lang": "id",
+    "width": 320,
+    "enabled": 1,
+    "tabbed": 1,
+    "focus_css": 1,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC09",
+    "lang": "en",
+    "width": 320,
+    "enabled": 1,
+    "tabbed": 1,
+    "focus_css": 1,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC09",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "dab62ecbee428beb300dec0d4bb7fc535dbd302f1d14039786f2e79ac0bd3ab8"
+   },
+   {
+    "key": "VC09",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "dab62ecbee428beb300dec0d4bb7fc535dbd302f1d14039786f2e79ac0bd3ab8"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "85494c63a001647eac2e3394d2b64e9a4e97973d7e044f842a46cc991ef257bf",
+   "EXECUTE.md": "8143a2b1d86077b75b8009f15557062a0d1525e7176a2ea30cb39979e59d3c7e",
+   "PRD.md": "0897834e363dd1b45f5a538c4b8fc9fdcd7cc464a492417e3a0a1a2b3cfd005c",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "30a10d2177a307b58c66c89736f406add459a6dc3e3f373f4afd721246525c95",
+   "before-en.html": "a86787a2c032dd4e643394a3b7d6888701d397ca2b293972a27c03c0a48c12c0",
+   "before-index.html": "f66add32be693580b359db3373255a36aee85e8aec91080dcaca6f509dc27629",
+   "brainstorming.md": "884ccc39079ca21c6e45effafcd4ae5f1893b28bb5e2f3375d6aecbfd70e756d",
+   "demo.js": "63140e58c54832fe5f982819cd130e5e1b595bfbc4d64b70d6b6211ecf997d42",
+   "en.html": "021390568c5f117a5c4fc141a861cc6700ff457781f6ca9847c106ce5ab6eae1",
+   "index.html": "4bf9d5ec7bb1e9b78b25f87a35ba2e3969d1431f012ca478b2ea68af77548198",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "a48a076baf46e55d3988bc792a34e091f9ffd5cce94393ccb43472151002b759"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC10",
+  "goal": {
+   "id": "Tampilkan judul dan teks tebal dengan simpul DOM aman. Biarkan HTML sebagai teks. Unduh sumber.",
+   "en": "Render headings and bold with safe DOM nodes. Leave HTML inert. Download source."
+  },
+  "routes": {
+   "id": "studio/web/vc10/index.html",
+   "en": "en/studio/web/vc10/index.html"
+  },
+  "archive": "website/downloads/VC10.zip",
+  "screenshots": [
+   "evidence/final/browser/VC10-en-dark.jpg",
+   "evidence/final/browser/VC10-en-light.jpg",
+   "evidence/final/browser/VC10-id-dark.jpg",
+   "evidence/final/browser/VC10-id-light.jpg"
+  ],
+  "isolated": {
+   "draft": false,
+   "revision": true,
+   "sha256": "1ee5e8b8718dc44ce23e78186ca8aa0a1cd848b7c6e9a73128213e9a8671ecd0",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 10",
+  "demos": [
+   {
+    "key": "VC10",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC10",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC10",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC10",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC10",
+    "lang": "id",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC10",
+    "lang": "en",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC10",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "490be600ab5239d1da468a9131c2902091fcc4ab2d1baf399193a502eb1a11e2"
+   },
+   {
+    "key": "VC10",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "490be600ab5239d1da468a9131c2902091fcc4ab2d1baf399193a502eb1a11e2"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "18a8b75cadbcb4987709ba1fe919f09b62f68ff576b526d4e686771f9ecfbacd",
+   "EXECUTE.md": "d3acd5aca1dd431ee4dd2094a3643a85fc59864521eabc1f7f5987aea3e8ef4c",
+   "PRD.md": "07198712124e854c61e2b7441d18e7a5b866620c713a7142ffaf3b4ec2eea66b",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "d0db82785bbaa1d78019e6b8bd0dac6935826e0ec55674206f51cf056d83fadb",
+   "before-en.html": "1075d29c01feaf5a109b6a233c0950d27596a947209a35d0490e0b4c91054e05",
+   "before-index.html": "552afb5caaf69a33746faf9959c71997cddd36516111cd9768106efe48e668cd",
+   "brainstorming.md": "8e05d4611182b761fbd58415a1343a4db0d54055bcdca53ef5d6d296ccbc50ba",
+   "demo.js": "599e09b8998fca93bc540fef99ea13e76d3d360f1e3fd6c5b4098d05da5fa012",
+   "en.html": "aeb978171cc8759f61f157d68e93b71782e5a332eb16f128f00a3182d3c3cd63",
+   "index.html": "b2c1ad2e1b82114cf6b1ed6677229a6d4edb5e951f31fb17c63cf2fddf3844e4",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "7677db1250c049f7faf4f5a96e58e0f7541754983aad2119b16a9ef077f00ff9"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC11",
+  "goal": {
+   "id": "Pisahkan subjek dan elemen tetap. Tolak isian identik. Salin dan ekspor beserta rasio.",
+   "en": "Separate subject and invariant. Reject identical entries. Copy and export with ratio."
+  },
+  "routes": {
+   "id": "studio/web/vc11/index.html",
+   "en": "en/studio/web/vc11/index.html"
+  },
+  "archive": "website/downloads/VC11.zip",
+  "screenshots": [
+   "evidence/final/browser/VC11-en-dark.jpg",
+   "evidence/final/browser/VC11-en-light.jpg",
+   "evidence/final/browser/VC11-id-dark.jpg",
+   "evidence/final/browser/VC11-id-light.jpg"
+  ],
+  "isolated": {
+   "revision": true,
+   "sha256": "148cf9307ca65d9dce0adefc9f0423c7aea3f4c44246b5fca9895e89cce2b1b9",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 11",
+  "demos": [
+   {
+    "key": "VC11",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC11",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC11",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC11",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC11",
+    "lang": "id",
+    "width": 320,
+    "enabled": 5,
+    "tabbed": 5,
+    "focus_css": 5,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC11",
+    "lang": "en",
+    "width": 320,
+    "enabled": 5,
+    "tabbed": 5,
+    "focus_css": 5,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC11",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "321825eb375077d33b9eb7663288cae1633faef9c92b81945f7afb2ec5d8c67f"
+   },
+   {
+    "key": "VC11",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "321825eb375077d33b9eb7663288cae1633faef9c92b81945f7afb2ec5d8c67f"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "11f3c693d890f2c06876468fe4f006c22513604b9770f23ba81b9af54876138f",
+   "EXECUTE.md": "369a24f09a107acecb4321c6ddc601c8fae4be90593f370eb6bb888a966720e9",
+   "PRD.md": "4c5dc4c02c93f9a6b5bcd9b782a5231b229ff878a506e9855b7a23e8b49fb909",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "8362194ffb11a8327651e90d3c24e92076af3638bc790d2e01f838a5d7755092",
+   "brainstorming.md": "73b1bb2e51edc377636ccb996d7ac99cdc1c35c9f85635059817e5e7d77d51e3",
+   "demo.js": "5536b74bb48406ba1ab8f2d64eab0992893e9221ddd783ee11ec729a14b01fcb",
+   "en.html": "3cfdc3484211428f002c34883859000c41b851a5f6b5ab3ae92c036e65d811bf",
+   "index.html": "a2152d3f8d4f28abaccc3754b330c5d60a6c6effdfdaca6d2f702e8711abda1e",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "4aa8f585e1d5f3c2c63888aa17af8b3b78846e326811990ec8e98982d34d41b6"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC12",
+  "goal": {
+   "id": "Pindah posisi bidikan tanpa mengubah durasi total. Batasi satu sampai 60 detik bulat per bidikan.",
+   "en": "Reorder shots without changing total runtime. Require one to 60 whole seconds per shot."
+  },
+  "routes": {
+   "id": "studio/web/vc12/index.html",
+   "en": "en/studio/web/vc12/index.html"
+  },
+  "archive": "website/downloads/VC12.zip",
+  "screenshots": [
+   "evidence/final/browser/VC12-en-dark.jpg",
+   "evidence/final/browser/VC12-en-light.jpg",
+   "evidence/final/browser/VC12-id-dark.jpg",
+   "evidence/final/browser/VC12-id-light.jpg"
+  ],
+  "isolated": {
+   "revision": true,
+   "sha256": "e29a159b73d1f27c5dc2481fddc6c9cc052984968816872c095918c3e7103a94",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 12",
+  "demos": [
+   {
+    "key": "VC12",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC12",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC12",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC12",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC12",
+    "lang": "id",
+    "width": 320,
+    "enabled": 7,
+    "tabbed": 7,
+    "focus_css": 7,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC12",
+    "lang": "en",
+    "width": 320,
+    "enabled": 7,
+    "tabbed": 7,
+    "focus_css": 7,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC12",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "c8e2e3becaabafbef88f9e66e4999d1139e67340b61ad31f0bf66201cf08796d"
+   },
+   {
+    "key": "VC12",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "c8e2e3becaabafbef88f9e66e4999d1139e67340b61ad31f0bf66201cf08796d"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "90f61b8d676191391213fb4bd1e07d5c3cbd68e939660875a4ca4a88bf3712ca",
+   "EXECUTE.md": "cc6ac019c67d9715556785e118574c204da5f5562817e177d42762b392984cfd",
+   "PRD.md": "d6bbcf7207c638d744f9a6647e38eae576a275488a26fd8a38ca74f2cc895027",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "57f4bffd45ded3a60ae32181e0f0a62b74aa1fd67cd4c052b8f9e57042d07f36",
+   "brainstorming.md": "8ea41155229ee92f19a50212d31c8103aa95fe0723edfc4e9c6aa5ba4c412d58",
+   "demo.js": "5c0ba96d2ca2bc2b2c3de39c02b8d8765b5dbaf87b46a94fd61e37592825a5c7",
+   "en.html": "acdb8f08c27e88e0c372e04e3d0dfe4205127e16014aef0a0e081e0b59565e56",
+   "index.html": "4f9174bf57175f7e1205cb4a92b86fb7a6ac8e88a30071af6f155a3ad074f63d",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "81ab9ec7d6e3bb6a4a67633f6453014e98c6888c3f23ded57b0bbca4a4bf1c1c"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC13",
+  "goal": {
+   "id": "Cegah label ganda dan kembalikan fokus ke isian wajib pertama yang kosong.",
+   "en": "Prevent duplicate labels and focus the first missing required field."
+  },
+  "routes": {
+   "id": "studio/web/vc13/index.html",
+   "en": "en/studio/web/vc13/index.html"
+  },
+  "archive": "website/downloads/VC13.zip",
+  "screenshots": [
+   "evidence/final/browser/VC13-en-dark.jpg",
+   "evidence/final/browser/VC13-en-light.jpg",
+   "evidence/final/browser/VC13-id-dark.jpg",
+   "evidence/final/browser/VC13-id-light.jpg"
+  ],
+  "isolated": {
+   "revision": true,
+   "sha256": "2a33054ae45887728d98c85cb8b6a92f1db42367278c105f3f7ab23f380c1cc1",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 13",
+  "demos": [
+   {
+    "key": "VC13",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC13",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC13",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC13",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC13",
+    "lang": "id",
+    "width": 320,
+    "enabled": 4,
+    "tabbed": 4,
+    "focus_css": 4,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC13",
+    "lang": "en",
+    "width": 320,
+    "enabled": 4,
+    "tabbed": 4,
+    "focus_css": 4,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC13",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "467b5c68e2bec77149f6ac168739986543528337598ec8341e0ce85caabba6ba"
+   },
+   {
+    "key": "VC13",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "467b5c68e2bec77149f6ac168739986543528337598ec8341e0ce85caabba6ba"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "b86cd871e2f627cf0757c4ecc27e13369ac085d2f553bc51e2bdc3d13bfafd00",
+   "EXECUTE.md": "3343d5e7a263cff1d95341f5da3e9e60e79fc2ca8bfbb666488c86e5ac988ff8",
+   "PRD.md": "c978ccedd5e21ddfd31cfa30b99a7838f0dfae3a1c97f1c99f47b3a9e39b4692",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "3d5211e9bb63a34faf36aab51d49802e3ef3c2e440444fd0a8887b90f3023ccf",
+   "brainstorming.md": "980e178e5d563f68ce44abe6d88119019cbb9bf9957aa4399328f1105c921e16",
+   "demo.js": "a41bece099c3c834d8cd9d8e4b015a311714a3a1edd4968a1b48591786036093",
+   "en.html": "465933a10af352e5f64935b3917e94fada42e7b143ada3f73d1ce8bb6a93f17c",
+   "index.html": "f7f0fdb588e61c230743d763cd84fddbea61aa70ddcf9103a5fed9449f224457",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "bcc8b63a020aca00cfe1204eac45487844a820b2e347c4513ebec4828b673306"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC14",
+  "goal": {
+   "id": "Tandai pukul 09.00 sebagai terisi. Cegah pemilihan ganda dan jangan kirim pemesanan apa pun.",
+   "en": "Reserve 09:00. Prevent double selection. Never submit an actual booking."
+  },
+  "routes": {
+   "id": "studio/web/vc14/index.html",
+   "en": "en/studio/web/vc14/index.html"
+  },
+  "archive": "website/downloads/VC14.zip",
+  "screenshots": [
+   "evidence/final/browser/VC14-en-dark.jpg",
+   "evidence/final/browser/VC14-en-light.jpg",
+   "evidence/final/browser/VC14-id-dark.jpg",
+   "evidence/final/browser/VC14-id-light.jpg"
+  ],
+  "isolated": {
+   "revision": true,
+   "sha256": "af231890e8b6f2add71d25b76e403c66b4660d154aafa65183da020b7affb47d",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 14",
+  "demos": [
+   {
+    "key": "VC14",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC14",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC14",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC14",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC14",
+    "lang": "id",
+    "width": 320,
+    "enabled": 4,
+    "tabbed": 4,
+    "focus_css": 4,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC14",
+    "lang": "en",
+    "width": 320,
+    "enabled": 4,
+    "tabbed": 4,
+    "focus_css": 4,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC14",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "f41925737af0e0970a0d81df5368b7aec031db9f128c2eb0839c2fad3d760610"
+   },
+   {
+    "key": "VC14",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "f41925737af0e0970a0d81df5368b7aec031db9f128c2eb0839c2fad3d760610"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "9737e30aea28193335910fa6b24c89bb2c7dd45344bb3551bac36db615f56470",
+   "EXECUTE.md": "955b836eee601f0a76aad4400f27a5df3b1fa1f6fd57880bd0a0e5851781a9ad",
+   "PRD.md": "a1366c4dc44308a9828361e77e0608c0aa9d7d7979c5e4dc980d59393e6a41f4",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "862880fd1f0a5ee375ef34876ad2cee2f391ffc4d8a24d67e7f546267376415c",
+   "brainstorming.md": "fbcaab05f0a2630928f59f2f8e567475f3db0f45659f6fa9eaa4a48329cc7c9b",
+   "demo.js": "27585864c20ab947c835e047202b6eedfd754464211a9513c551ec682605b748",
+   "en.html": "9c36639360d559cad5316fb0076ed2df71e8f09ec349f283c954630f2abea49e",
+   "index.html": "add06bfa0095420f2de42330d547c36be67a235cf34f3d154e04b85646dc3c47",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "6f5bcca0e0245254c909c634986addd0f6698ad36b0303a986f807d66a537656"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC15",
+  "goal": {
+   "id": "Pindah satu tahap lewat tombol keyboard. Pertahankan fokus, simpan posisi dan dukung urungkan.",
+   "en": "Move one stage by keyboard. Retain focus, persist positions and provide undo."
+  },
+  "routes": {
+   "id": "studio/web/vc15/index.html",
+   "en": "en/studio/web/vc15/index.html"
+  },
+  "archive": "website/downloads/VC15.zip",
+  "screenshots": [
+   "evidence/final/browser/VC15-en-dark.jpg",
+   "evidence/final/browser/VC15-en-light.jpg",
+   "evidence/final/browser/VC15-id-dark.jpg",
+   "evidence/final/browser/VC15-id-light.jpg"
+  ],
+  "isolated": {
+   "revision": true,
+   "sha256": "5256ae2d97b72847c6b980159e75a52632398f854c9e6af82a6af9c374640415",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 15",
+  "demos": [
+   {
+    "key": "VC15",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC15",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC15",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC15",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC15",
+    "lang": "id",
+    "width": 320,
+    "enabled": 4,
+    "tabbed": 4,
+    "focus_css": 4,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC15",
+    "lang": "en",
+    "width": 320,
+    "enabled": 4,
+    "tabbed": 4,
+    "focus_css": 4,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC15",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "4ddc48629007e02770460e55443e24da20c882e22da4bd6714e6e34053c9e7b5"
+   },
+   {
+    "key": "VC15",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "4ddc48629007e02770460e55443e24da20c882e22da4bd6714e6e34053c9e7b5"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "348e0b754c33e45f28eca5b380acc312774950d3bce24b536db727cc32ccf567",
+   "EXECUTE.md": "78494f66191a68062e30b01570cab844671549e603a034fa024480680d545b3c",
+   "PRD.md": "bd517175afaff2abb4afd93efd6d7a13714abcc91c1fa3359316754890dd01ce",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "3682e15884b924f73db3eeb2e1bd786a59a6513b7e0d2f315e0f2b136748922e",
+   "brainstorming.md": "60ee06ba539595d2c1c3d696cc52446bb4a2b4865f7007ae8dea987217aff4b9",
+   "demo.js": "a8e0e0545526de9f0a0b4d3a31c388affdc45f2b53a6274c31405c6d4585bb0d",
+   "en.html": "2d36d737798cad70d1a716dc8117ebbddfa3944302567872b96595e700c4af30",
+   "index.html": "c82abe0ed41fd305ff9a02ac4d133de0e0636555629d2eb845ad365058231d23",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "4c2bed6549f00d2e0a966380544d8faa794938a3f9d551f32c6e10d5466d337e"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC16",
+  "goal": {
+   "id": "Dahulukan judul sama persis di atas tag. Terapkan filter kategori sebelum pemeringkatan.",
+   "en": "Rank exact titles ahead of tags. Filter by category before ranking."
+  },
+  "routes": {
+   "id": "studio/web/vc16/index.html",
+   "en": "en/studio/web/vc16/index.html"
+  },
+  "archive": "website/downloads/VC16.zip",
+  "screenshots": [
+   "evidence/final/browser/VC16-en-dark.jpg",
+   "evidence/final/browser/VC16-en-light.jpg",
+   "evidence/final/browser/VC16-id-dark.jpg",
+   "evidence/final/browser/VC16-id-light.jpg"
+  ],
+  "isolated": {
+   "revision": true,
+   "sha256": "5b5a5e5c690b3db79ef81546acca43e801441b38cf272a86af5177f74e5d51ac",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 16",
+  "demos": [
+   {
+    "key": "VC16",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC16",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC16",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC16",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC16",
+    "lang": "id",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC16",
+    "lang": "en",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC16",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "1719803a51d083451bc0657dfccd5a549ed5c38270f283af0fd0a005ee9d31ea"
+   },
+   {
+    "key": "VC16",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "1719803a51d083451bc0657dfccd5a549ed5c38270f283af0fd0a005ee9d31ea"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "ff4c2c9077c3aaf1ccc39ba6d3299f71b9aa4d47d0ef139fbb70a5b7ebf60525",
+   "EXECUTE.md": "68ef034115a5dff0d2337912eb8d3687d675d413a702ccd57d77933b765a5c2e",
+   "PRD.md": "d75087b8143b309b06e3c4b46f7629f291b2d2829245dc015c69bdf3941822fd",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "4be4ef06e265145c97c6d0158aa66020785d2ee59f7056b5bd11495c95312407",
+   "brainstorming.md": "051a899030f299d39b9a1bd9e47c78c52fed3f29a848b92ebb620f9ef414f4b7",
+   "demo.js": "5c8130397c78eb3e550e2109fdf7c57debabe6195718b6870fc186110fc734f2",
+   "en.html": "250b53eae4572fbec7b2a300fb1f52a62633e646555db2d7071ecb666c39866f",
+   "index.html": "a5c218317e820e6b987ae7e2370198ca5f3d0a69b42820963588343ec67c76df",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "81e67e8a846149c02a9a015857e9e056666ec6306af65d9a8d14c590f9689cc5"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC17",
+  "goal": {
+   "id": "Simpan halaman 0–80, tampilkan persentase dan tetap bekerja saat penyimpanan diblokir.",
+   "en": "Persist pages 0–80, show percentage and keep working when storage is blocked."
+  },
+  "routes": {
+   "id": "studio/web/vc17/index.html",
+   "en": "en/studio/web/vc17/index.html"
+  },
+  "archive": "website/downloads/VC17.zip",
+  "screenshots": [
+   "evidence/final/browser/VC17-en-dark.jpg",
+   "evidence/final/browser/VC17-en-light.jpg",
+   "evidence/final/browser/VC17-id-dark.jpg",
+   "evidence/final/browser/VC17-id-light.jpg"
+  ],
+  "isolated": {
+   "revision": true,
+   "sha256": "850d0338bba880c858ec8465af2b220a23ae39aa1884569b094cf724bf5dc6a3",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 17",
+  "demos": [
+   {
+    "key": "VC17",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC17",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC17",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC17",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC17",
+    "lang": "id",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC17",
+    "lang": "en",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC17",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "2e8c1c443177d17414f752a4e6f2ee2cce8c1a103135e4688796bc0e3cd901cd"
+   },
+   {
+    "key": "VC17",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "2e8c1c443177d17414f752a4e6f2ee2cce8c1a103135e4688796bc0e3cd901cd"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "4b2748cdd530deb78f0b4d31f334891e6da3694b6f1c172162a93fa0ad0f24b2",
+   "EXECUTE.md": "7c80483814160f6b803d5db900164f6b58731f681b4d1cbb6531d9111c7ddbb1",
+   "PRD.md": "4832606b12afea8a478907942b7486b24389506103cb7cb0b24a883eacebe2b5",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "e6ae51882c06c5911b93d7ae78e70ba0852bc6f68e7496695f116f7efa89789c",
+   "brainstorming.md": "244c2cb3c6f282282b4b528fe7e2cd2d9aa483c627965267428aa27929c89802",
+   "demo.js": "4577a8c56c8ca34a794e6f11dcc5ca06bffde94debb6619e1920033053f276c7",
+   "en.html": "35022898e55a58697f7d541473270a7661f6e96090606a6590e9ba03a94564ab",
+   "index.html": "baa4dab6eb9dcf0d69d070995a4e5681aa958eeeaef1fcae861d48e88a5d8067",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "e390bad7901134f4bf494d955c82fe8473f381c2e3b4d4fb17d45ebc79fed8aa"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC18",
+  "goal": {
+   "id": "Wajibkan penerima, keputusan dan penanggung jawab. Pratinjau dan ekspor teks literal.",
+   "en": "Require recipient, decision and owner. Preview and export literal text."
+  },
+  "routes": {
+   "id": "studio/web/vc18/index.html",
+   "en": "en/studio/web/vc18/index.html"
+  },
+  "archive": "website/downloads/VC18.zip",
+  "screenshots": [
+   "evidence/final/browser/VC18-en-dark.jpg",
+   "evidence/final/browser/VC18-en-light.jpg",
+   "evidence/final/browser/VC18-id-dark.jpg",
+   "evidence/final/browser/VC18-id-light.jpg"
+  ],
+  "isolated": {
+   "revision": true,
+   "sha256": "2891acec81268b18fb344fc6008e57edd7109742a53497b9bd78de5fd756011e",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 18",
+  "demos": [
+   {
+    "key": "VC18",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC18",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC18",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC18",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC18",
+    "lang": "id",
+    "width": 320,
+    "enabled": 4,
+    "tabbed": 4,
+    "focus_css": 4,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC18",
+    "lang": "en",
+    "width": 320,
+    "enabled": 4,
+    "tabbed": 4,
+    "focus_css": 4,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC18",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "ee4d3603d4561855af84119505035cb82c9ffce2cfa45dc499abaa7881da5f0a"
+   },
+   {
+    "key": "VC18",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "ee4d3603d4561855af84119505035cb82c9ffce2cfa45dc499abaa7881da5f0a"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "cbcb57ba3271234fa72266aad6a68a5ab691d0f3c9175d09b54f45fdd42235b7",
+   "EXECUTE.md": "d46e77b89346e96e09eb512c3c18f4ba99e52af55b2a7816a81ec087713fd1fc",
+   "PRD.md": "01fe0cee947dff5c5f9a502523fe017373541becfa978ceb766b8a87bbd44d6e",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "dc129a14c2924178ed52761fa34caf3018fa725e2675d485c8bf83f248548f1f",
+   "brainstorming.md": "986055c31dca68c5117885fca6235ca214ee762db67acfb45bd431d9f26718ae",
+   "demo.js": "84865a303940ade56e00d067dd1d58575e2689489e96f45dc5d0e4269c6ed753",
+   "en.html": "4febf051afb190171762d9fe52542fa48c70264e86bdfd9de254e24936f87570",
+   "index.html": "a910f1898bfb4021114ef2066c48992106ae43445b440b539496be1736d39c35",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "b910c72ee05453cd0a9c37f7395b950104028dfe25ba6a180b98876f13f7fbff"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC19",
+  "goal": {
+   "id": "Kelola fokus dialog dan Escape. Ganti kontras tanpa memaksa transisi jika gerak dikurangi.",
+   "en": "Manage dialog focus and Escape. Switch contrast and respect reduced motion."
+  },
+  "routes": {
+   "id": "studio/web/vc19/index.html",
+   "en": "en/studio/web/vc19/index.html"
+  },
+  "archive": "website/downloads/VC19.zip",
+  "screenshots": [
+   "evidence/final/browser/VC19-en-dark.jpg",
+   "evidence/final/browser/VC19-en-light.jpg",
+   "evidence/final/browser/VC19-id-dark.jpg",
+   "evidence/final/browser/VC19-id-light.jpg"
+  ],
+  "isolated": {
+   "revision": true,
+   "sha256": "612162f8735534b26ebd08cd6b60e95c141c58bef206ef1366df76f78234bb16",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 19",
+  "demos": [
+   {
+    "key": "VC19",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC19",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC19",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC19",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC19",
+    "lang": "id",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC19",
+    "lang": "en",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC19",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "02f94c142e55da907d52907a94cb5a4ecbd304dae153b3aa43bfd82c477e41cd"
+   },
+   {
+    "key": "VC19",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "02f94c142e55da907d52907a94cb5a4ecbd304dae153b3aa43bfd82c477e41cd"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "ec686436d94dcc82b5b6ab00d5c452e9c0a9d45b1bee80c4301449f3ce1a4163",
+   "EXECUTE.md": "45fe467ba7649e632d1386c0f1ee1ff086ae92244aede15c43a7fc8f389dee65",
+   "PRD.md": "d07671d7974d4effb2970b0b6e26833c3e713e934cfda0a263b9adcf8d4cea18",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "58691e1ddcfa2cad7e33e0ddb8aed1777d73267fb9139ccd7e7d4a9d773d8a6b",
+   "brainstorming.md": "739d0940566d4aab227db73ccd717fa94e3d741f20411f6c632af5f79bb5e6c1",
+   "demo.js": "dcca4ec2182e075ecb3e7bfcaec11131cf9a9f6a4474c8a09ca6270f975f86f2",
+   "en.html": "c742b1d7f63c6a28a0165cc0f440a821b61eb596d6751ea6ad523b07d31f94ee",
+   "index.html": "be61b2288d731ebc4dfd2452d2f8c0a296d7cc8b3ff1dd4676532bb6e7c9b568",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "e797ab500323eaf7d35c260ab5927b87eb9ed6107c14fd358c159c1dc6b31514"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ },
+ {
+  "key": "VC20",
+  "goal": {
+   "id": "Impor larik JSON berisi ID unik. Tahan keputusan bila satu uji gagal, duplikat atau belum berjalan.",
+   "en": "Import a JSON array with unique IDs. Hold for any failure, duplicate or unrun test."
+  },
+  "routes": {
+   "id": "studio/web/vc20/index.html",
+   "en": "en/studio/web/vc20/index.html"
+  },
+  "archive": "website/downloads/VC20.zip",
+  "screenshots": [
+   "evidence/final/browser/VC20-en-dark.jpg",
+   "evidence/final/browser/VC20-en-light.jpg",
+   "evidence/final/browser/VC20-id-dark.jpg",
+   "evidence/final/browser/VC20-id-light.jpg"
+  ],
+  "isolated": {
+   "revision": true,
+   "sha256": "fcfbe3fa097f94ec20ff7c549b1fbdedb6e4d9d32f89a74a48cc6185db0081b7",
+   "passed": true
+  },
+  "acceptance": "src/project_test.py probe branch 20",
+  "demos": [
+   {
+    "key": "VC20",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC20",
+    "lang": "id",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC20",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   },
+   {
+    "key": "VC20",
+    "lang": "en",
+    "theme": "dark",
+    "passed": true,
+    "observed": "revised UI and boundary probe passed"
+   }
+  ],
+  "focus": [
+   {
+    "key": "VC20",
+    "lang": "id",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   },
+   {
+    "key": "VC20",
+    "lang": "en",
+    "width": 320,
+    "enabled": 2,
+    "tabbed": 2,
+    "focus_css": 2,
+    "overflow": 0,
+    "passed": true
+   }
+  ],
+  "copy_and_download": [
+   {
+    "key": "VC20",
+    "lang": "id",
+    "theme": "light",
+    "passed": true,
+    "observed": "1b5baefc97ca5db170aec35d49932907b6b1c5679e88d74f23ae1f6a1a154153"
+   },
+   {
+    "key": "VC20",
+    "lang": "en",
+    "theme": "light",
+    "passed": true,
+    "observed": "1b5baefc97ca5db170aec35d49932907b6b1c5679e88d74f23ae1f6a1a154153"
+   }
+  ],
+  "files": {
+   "CHANGELOG.md": "b87465cfabc905495a59abe6f5a3dca67d603b6c3f8b980e7aeab279e0154cf0",
+   "EXECUTE.md": "4765b2186caae2117a7258770c725e5efe8cb82223c0d7d7ddc4783388bb08ba",
+   "PRD.md": "89b18b1010f262fbf0e00de0073f6f2a42e3f88f0d5fc6e699aa196b17d348f6",
+   "QA.md": "2e3513d1235291df619b26cee361e952c9c7f2a43166c7422420f59fde7aa115",
+   "README.md": "3e8d2d7a5f4ef5fe61276a97ad2abae4ff346eb7d894c0816b1ee8cdd2b951e8",
+   "brainstorming.md": "ace3d18601646d006e2cd307ae41fecc073ce5b3e83efeacca40273eb82f69ca",
+   "demo.js": "ffe2ed3b18e6a3d624becefda53278cc7eb85559c32161c1a06a2f68918c1310",
+   "en.html": "46ef5546fc1bbcc77df6edda329148ce4dc092d44fad98bc457da851014871ba",
+   "index.html": "e1a2f7d111f02d05d47bb845b9e895dfb5eb297dd46cd2efe75497260c20a4ca",
+   "style.css": "d38edabfe9791e129f367d15aa4270732213eda58ec17967c627ba625444759a",
+   "test.py": "a61279c3b85c2eed5e198523ba7acea90e2a257a9258bc160ab3ae75df246e61"
+  },
+  "review": "Codex mobile ID dark screenshot and test review. No live services or independent user testing."
+ }
+]

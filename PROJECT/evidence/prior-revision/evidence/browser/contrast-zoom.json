@@ -1,0 +1,136 @@
+{
+  "checks": [
+    {
+      "gate": "A11Y03",
+      "case": "id-light image-overlay text, worst-case white photograph behind caption background",
+      "pass": true,
+      "detail": {
+        "measured_css": [
+          [
+            "rgb(255, 255, 255)",
+            "rgb(32, 28, 29)"
+          ]
+        ],
+        "minimum_contrast_ratios": [
+          16.864
+        ]
+      }
+    },
+    {
+      "gate": "A11Y03",
+      "case": "id-dark image-overlay text, worst-case white photograph behind caption background",
+      "pass": true,
+      "detail": {
+        "measured_css": [
+          [
+            "rgb(255, 255, 255)",
+            "rgb(32, 28, 29)"
+          ]
+        ],
+        "minimum_contrast_ratios": [
+          16.864
+        ]
+      }
+    },
+    {
+      "gate": "A11Y03",
+      "case": "en-light image-overlay text, worst-case white photograph behind caption background",
+      "pass": true,
+      "detail": {
+        "measured_css": [
+          [
+            "rgb(255, 255, 255)",
+            "rgb(32, 28, 29)"
+          ]
+        ],
+        "minimum_contrast_ratios": [
+          16.864
+        ]
+      }
+    },
+    {
+      "gate": "A11Y03",
+      "case": "en-dark image-overlay text, worst-case white photograph behind caption background",
+      "pass": true,
+      "detail": {
+        "measured_css": [
+          [
+            "rgb(255, 255, 255)",
+            "rgb(32, 28, 29)"
+          ]
+        ],
+        "minimum_contrast_ratios": [
+          16.864
+        ]
+      }
+    },
+    {
+      "gate": "A11Y04",
+      "case": "Firefox native device-pixel preference 200% with default browser window: usable layout",
+      "pass": true,
+      "detail": {
+        "baseline": {
+          "width": 1366,
+          "scroll": 1366,
+          "scale": 1,
+          "font": "17px"
+        },
+        "measurement": {
+          "width": 683,
+          "scroll": 683,
+          "scale": 2,
+          "font": "16.5833px"
+        }
+      }
+    },
+    {
+      "gate": "A11Y04",
+      "case": "Firefox native device-pixel preference 400% with default browser window: usable layout",
+      "pass": true,
+      "detail": {
+        "baseline": {
+          "width": 1366,
+          "scroll": 1366,
+          "scale": 1,
+          "font": "17px"
+        },
+        "measurement": {
+          "width": 500,
+          "scroll": 500,
+          "scale": 4,
+          "font": "16.2667px"
+        }
+      }
+    },
+    {
+      "gate": "A11Y04",
+      "case": "Firefox enlarged default text at mobile width",
+      "pass": true,
+      "detail": {
+        "root": "32px",
+        "scroll": 390,
+        "viewport": 390
+      }
+    }
+  ],
+  "native_scale": {
+    "1": {
+      "width": 1366,
+      "scroll": 1366,
+      "scale": 1,
+      "font": "17px"
+    },
+    "2": {
+      "width": 683,
+      "scroll": 683,
+      "scale": 2,
+      "font": "16.5833px"
+    },
+    "4": {
+      "width": 500,
+      "scroll": 500,
+      "scale": 4,
+      "font": "16.2667px"
+    }
+  }
+}

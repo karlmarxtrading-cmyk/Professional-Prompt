@@ -1,0 +1,1978 @@
+{
+ "home 390 cold": {
+  "BASELINE": {
+   "n": 18,
+   "action": "language to load",
+   "lcp": 388.0,
+   "lcp_range": [
+    312,
+    1556
+   ],
+   "cls": 0.00809,
+   "cls_range": [
+    0.00419,
+    0.012
+   ],
+   "ms": 110.0,
+   "ms_range": [
+    92,
+    249
+   ],
+   "transfer": 240682.0,
+   "transfer_range": [
+    240682,
+    240682
+   ],
+   "payload": 234982.0,
+   "payload_range": [
+    234982,
+    234982
+   ],
+   "requests": 19.0,
+   "requests_range": [
+    19,
+    19
+   ]
+  },
+  "CANDIDATE": {
+   "n": 18,
+   "action": "language to load",
+   "lcp": 396.0,
+   "lcp_range": [
+    304,
+    508
+   ],
+   "cls": 0.00419,
+   "cls_range": [
+    0.00419,
+    0.012
+   ],
+   "ms": 118.0,
+   "ms_range": [
+    95,
+    186
+   ],
+   "transfer": 241136.0,
+   "transfer_range": [
+    241136,
+    241136
+   ],
+   "payload": 235436.0,
+   "payload_range": [
+    235436,
+    235436
+   ],
+   "requests": 19.0,
+   "requests_range": [
+    19,
+    19
+   ]
+  }
+ },
+ "home 390 warm": {
+  "BASELINE": {
+   "n": 18,
+   "action": "language to load",
+   "lcp": 110.0,
+   "lcp_range": [
+    100,
+    456
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 111.5,
+   "ms_range": [
+    90,
+    169
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 234982.0,
+   "payload_range": [
+    234982,
+    234982
+   ],
+   "requests": 19.0,
+   "requests_range": [
+    19,
+    19
+   ]
+  },
+  "CANDIDATE": {
+   "n": 18,
+   "action": "language to load",
+   "lcp": 110.0,
+   "lcp_range": [
+    88,
+    564
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 114.5,
+   "ms_range": [
+    90,
+    231
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 235436.0,
+   "payload_range": [
+    235436,
+    235436
+   ],
+   "requests": 19.0,
+   "requests_range": [
+    19,
+    19
+   ]
+  }
+ },
+ "MC 390 cold": {
+  "BASELINE": {
+   "n": 4,
+   "action": "language to load",
+   "lcp": 394.0,
+   "lcp_range": [
+    384,
+    412
+   ],
+   "cls": 0.0057,
+   "cls_range": [
+    0.0057,
+    0.0057
+   ],
+   "ms": 136.0,
+   "ms_range": [
+    112,
+    138
+   ],
+   "transfer": 198997.0,
+   "transfer_range": [
+    198997,
+    198997
+   ],
+   "payload": 194197.0,
+   "payload_range": [
+    194197,
+    194197
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  },
+  "CANDIDATE": {
+   "n": 4,
+   "action": "language to load",
+   "lcp": 382.0,
+   "lcp_range": [
+    356,
+    416
+   ],
+   "cls": 0.00526,
+   "cls_range": [
+    0.00448,
+    0.00526
+   ],
+   "ms": 137.0,
+   "ms_range": [
+    133,
+    150
+   ],
+   "transfer": 199399.0,
+   "transfer_range": [
+    199399,
+    199399
+   ],
+   "payload": 194599.0,
+   "payload_range": [
+    194599,
+    194599
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  }
+ },
+ "MC 390 warm": {
+  "BASELINE": {
+   "n": 4,
+   "action": "language to load",
+   "lcp": 84.0,
+   "lcp_range": [
+    84,
+    92
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 125.0,
+   "ms_range": [
+    104,
+    133
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 194197.0,
+   "payload_range": [
+    194197,
+    194197
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  },
+  "CANDIDATE": {
+   "n": 4,
+   "action": "language to load",
+   "lcp": 86.0,
+   "lcp_range": [
+    76,
+    96
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 128.0,
+   "ms_range": [
+    113,
+    198
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 194599.0,
+   "payload_range": [
+    194599,
+    194599
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  }
+ },
+ "MC10 390 cold": {
+  "BASELINE": {
+   "n": 18,
+   "action": "summary to second rAF",
+   "lcp": 332.0,
+   "lcp_range": [
+    304,
+    656
+   ],
+   "cls": 0.00626,
+   "cls_range": [
+    0.00626,
+    0.00626
+   ],
+   "ms": 16.05,
+   "ms_range": [
+    8.8,
+    19.3
+   ],
+   "transfer": 242497.0,
+   "transfer_range": [
+    242497,
+    242497
+   ],
+   "payload": 237697.0,
+   "payload_range": [
+    237697,
+    237697
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  },
+  "CANDIDATE": {
+   "n": 18,
+   "action": "summary to second rAF",
+   "lcp": 368.0,
+   "lcp_range": [
+    300,
+    908
+   ],
+   "cls": 0.00626,
+   "cls_range": [
+    0.00626,
+    0.00626
+   ],
+   "ms": 16.6,
+   "ms_range": [
+    10.3,
+    19.4
+   ],
+   "transfer": 242959.0,
+   "transfer_range": [
+    242959,
+    242959
+   ],
+   "payload": 238159.0,
+   "payload_range": [
+    238159,
+    238159
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  }
+ },
+ "MC10 390 warm": {
+  "BASELINE": {
+   "n": 18,
+   "action": "summary to second rAF",
+   "lcp": 176.0,
+   "lcp_range": [
+    72,
+    204
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 9.6,
+   "ms_range": [
+    6.7,
+    15.7
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 237697.0,
+   "payload_range": [
+    237697,
+    237697
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  },
+  "CANDIDATE": {
+   "n": 18,
+   "action": "summary to second rAF",
+   "lcp": 204.0,
+   "lcp_range": [
+    84,
+    540
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 9.15,
+   "ms_range": [
+    7.9,
+    19.3
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 238159.0,
+   "payload_range": [
+    238159,
+    238159
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  }
+ },
+ "image 390 cold": {
+  "BASELINE": {
+   "n": 9,
+   "action": "summary to second rAF",
+   "lcp": 464,
+   "lcp_range": [
+    360,
+    548
+   ],
+   "cls": 0.00029,
+   "cls_range": [
+    0.00029,
+    0.00029
+   ],
+   "ms": 29.8,
+   "ms_range": [
+    27.5,
+    35
+   ],
+   "transfer": 560551,
+   "transfer_range": [
+    560551,
+    560551
+   ],
+   "payload": 554551,
+   "payload_range": [
+    554551,
+    554551
+   ],
+   "requests": 20,
+   "requests_range": [
+    20,
+    20
+   ]
+  },
+  "CANDIDATE": {
+   "n": 9,
+   "action": "summary to second rAF",
+   "lcp": 420,
+   "lcp_range": [
+    380,
+    596
+   ],
+   "cls": 0.00029,
+   "cls_range": [
+    0.00029,
+    0.00029
+   ],
+   "ms": 27.4,
+   "ms_range": [
+    25.1,
+    34.7
+   ],
+   "transfer": 560893,
+   "transfer_range": [
+    560893,
+    560893
+   ],
+   "payload": 554893,
+   "payload_range": [
+    554893,
+    554893
+   ],
+   "requests": 20,
+   "requests_range": [
+    20,
+    20
+   ]
+  }
+ },
+ "image 390 warm": {
+  "BASELINE": {
+   "n": 9,
+   "action": "summary to second rAF",
+   "lcp": 124,
+   "lcp_range": [
+    96,
+    300
+   ],
+   "cls": 0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 14.5,
+   "ms_range": [
+    12.3,
+    17.3
+   ],
+   "transfer": 0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 554551,
+   "payload_range": [
+    554551,
+    955493
+   ],
+   "requests": 20,
+   "requests_range": [
+    20,
+    27
+   ]
+  },
+  "CANDIDATE": {
+   "n": 9,
+   "action": "summary to second rAF",
+   "lcp": 120,
+   "lcp_range": [
+    100,
+    128
+   ],
+   "cls": 0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 14.8,
+   "ms_range": [
+    11.7,
+    19.7
+   ],
+   "transfer": 0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 554893,
+   "payload_range": [
+    554893,
+    955835
+   ],
+   "requests": 20,
+   "requests_range": [
+    20,
+    27
+   ]
+  }
+ },
+ "find 390 cold": {
+  "BASELINE": {
+   "n": 4,
+   "action": "search G33",
+   "lcp": 274.0,
+   "lcp_range": [
+    256,
+    284
+   ],
+   "cls": 0.00016,
+   "cls_range": [
+    0.00016,
+    0.00016
+   ],
+   "ms": 128.05,
+   "ms_range": [
+    126.5,
+    128.7
+   ],
+   "transfer": 934719.0,
+   "transfer_range": [
+    934719,
+    934719
+   ],
+   "payload": 928719.0,
+   "payload_range": [
+    928719,
+    928719
+   ],
+   "requests": 20.0,
+   "requests_range": [
+    20,
+    20
+   ]
+  },
+  "CANDIDATE": {
+   "n": 4,
+   "action": "search G33",
+   "lcp": 280.0,
+   "lcp_range": [
+    268,
+    288
+   ],
+   "cls": 0.00016,
+   "cls_range": [
+    0.00016,
+    0.00016
+   ],
+   "ms": 125.9,
+   "ms_range": [
+    125.1,
+    127.4
+   ],
+   "transfer": 962168.0,
+   "transfer_range": [
+    962168,
+    962168
+   ],
+   "payload": 956168.0,
+   "payload_range": [
+    956168,
+    956168
+   ],
+   "requests": 20.0,
+   "requests_range": [
+    20,
+    20
+   ]
+  }
+ },
+ "find 390 warm": {
+  "BASELINE": {
+   "n": 4,
+   "action": "search G33",
+   "lcp": 90.0,
+   "lcp_range": [
+    76,
+    108
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 126.95,
+   "ms_range": [
+    125.8,
+    128
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 928719.0,
+   "payload_range": [
+    928719,
+    928719
+   ],
+   "requests": 20.0,
+   "requests_range": [
+    20,
+    20
+   ]
+  },
+  "CANDIDATE": {
+   "n": 4,
+   "action": "search G33",
+   "lcp": 76.0,
+   "lcp_range": [
+    72,
+    92
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 126.3,
+   "ms_range": [
+    124.4,
+    126.7
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 956168.0,
+   "payload_range": [
+    956168,
+    956168
+   ],
+   "requests": 20.0,
+   "requests_range": [
+    20,
+    20
+   ]
+  }
+ },
+ "SX 390 cold": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "language to load",
+   "lcp": 378.0,
+   "lcp_range": [
+    352,
+    472
+   ],
+   "cls": 0.01998,
+   "cls_range": [
+    0.01571,
+    0.03028
+   ],
+   "ms": 155.5,
+   "ms_range": [
+    124,
+    215
+   ],
+   "transfer": 207500.0,
+   "transfer_range": [
+    207500,
+    207500
+   ],
+   "payload": 202700.0,
+   "payload_range": [
+    202700,
+    202700
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  }
+ },
+ "SX 390 warm": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "language to load",
+   "lcp": 106.0,
+   "lcp_range": [
+    96,
+    116
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 143.5,
+   "ms_range": [
+    115,
+    329
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 202700.0,
+   "payload_range": [
+    202700,
+    202700
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  }
+ },
+ "SX-M01 390 cold": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "summary to second rAF",
+   "lcp": 578.0,
+   "lcp_range": [
+    488,
+    900
+   ],
+   "cls": 0.00087,
+   "cls_range": [
+    0.00087,
+    0.00087
+   ],
+   "ms": 12.2,
+   "ms_range": [
+    8.3,
+    19.8
+   ],
+   "transfer": 186391.0,
+   "transfer_range": [
+    186391,
+    186391
+   ],
+   "payload": 181891.0,
+   "payload_range": [
+    181891,
+    181891
+   ],
+   "requests": 15.0,
+   "requests_range": [
+    15,
+    15
+   ]
+  }
+ },
+ "SX-M01 390 warm": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "summary to second rAF",
+   "lcp": 94.0,
+   "lcp_range": [
+    88,
+    128
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 11.75,
+   "ms_range": [
+    6,
+    15.5
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 181891.0,
+   "payload_range": [
+    181891,
+    181891
+   ],
+   "requests": 15.0,
+   "requests_range": [
+    15,
+    15
+   ]
+  }
+ },
+ "SX-G 390 cold": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "summary to second rAF",
+   "lcp": 458.0,
+   "lcp_range": [
+    372,
+    492
+   ],
+   "cls": 0.0009,
+   "cls_range": [
+    0.00087,
+    0.00093
+   ],
+   "ms": 10.05,
+   "ms_range": [
+    9.1,
+    11
+   ],
+   "transfer": 196819.0,
+   "transfer_range": [
+    196819,
+    196819
+   ],
+   "payload": 192319.0,
+   "payload_range": [
+    192319,
+    192319
+   ],
+   "requests": 15.0,
+   "requests_range": [
+    15,
+    15
+   ]
+  }
+ },
+ "SX-G 390 warm": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "summary to second rAF",
+   "lcp": 128.0,
+   "lcp_range": [
+    112,
+    132
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 11.45,
+   "ms_range": [
+    9.8,
+    15.9
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 192319.0,
+   "payload_range": [
+    192319,
+    192319
+   ],
+   "requests": 15.0,
+   "requests_range": [
+    15,
+    15
+   ]
+  }
+ },
+ "SX-systems 390 cold": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "summary to second rAF",
+   "lcp": 480.0,
+   "lcp_range": [
+    396,
+    868
+   ],
+   "cls": 0.00224,
+   "cls_range": [
+    0.00148,
+    0.00299
+   ],
+   "ms": 12.05,
+   "ms_range": [
+    8.9,
+    14.2
+   ],
+   "transfer": 213043.0,
+   "transfer_range": [
+    213043,
+    213043
+   ],
+   "payload": 208543.0,
+   "payload_range": [
+    208543,
+    208543
+   ],
+   "requests": 15.0,
+   "requests_range": [
+    15,
+    15
+   ]
+  }
+ },
+ "SX-systems 390 warm": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "summary to second rAF",
+   "lcp": 124.0,
+   "lcp_range": [
+    108,
+    156
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 9.9,
+   "ms_range": [
+    9.2,
+    11.3
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 208543.0,
+   "payload_range": [
+    208543,
+    208543
+   ],
+   "requests": 15.0,
+   "requests_range": [
+    15,
+    15
+   ]
+  }
+ },
+ "home 1440 cold": {
+  "BASELINE": {
+   "n": 9,
+   "action": "language to load",
+   "lcp": 444,
+   "lcp_range": [
+    372,
+    508
+   ],
+   "cls": 0.0011,
+   "cls_range": [
+    0.0009,
+    0.00127
+   ],
+   "ms": 201,
+   "ms_range": [
+    182,
+    252
+   ],
+   "transfer": 258753,
+   "transfer_range": [
+    258753,
+    258753
+   ],
+   "payload": 252753,
+   "payload_range": [
+    252753,
+    252753
+   ],
+   "requests": 20,
+   "requests_range": [
+    20,
+    20
+   ]
+  },
+  "CANDIDATE": {
+   "n": 9,
+   "action": "language to load",
+   "lcp": 412,
+   "lcp_range": [
+    352,
+    564
+   ],
+   "cls": 0.00097,
+   "cls_range": [
+    0.0009,
+    0.00128
+   ],
+   "ms": 194,
+   "ms_range": [
+    168,
+    228
+   ],
+   "transfer": 259211,
+   "transfer_range": [
+    259211,
+    259211
+   ],
+   "payload": 253211,
+   "payload_range": [
+    253211,
+    253211
+   ],
+   "requests": 20,
+   "requests_range": [
+    20,
+    20
+   ]
+  }
+ },
+ "home 1440 warm": {
+  "BASELINE": {
+   "n": 9,
+   "action": "language to load",
+   "lcp": 120,
+   "lcp_range": [
+    108,
+    164
+   ],
+   "cls": 0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 165,
+   "ms_range": [
+    152,
+    262
+   ],
+   "transfer": 0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 252753,
+   "payload_range": [
+    252753,
+    252753
+   ],
+   "requests": 20,
+   "requests_range": [
+    20,
+    20
+   ]
+  },
+  "CANDIDATE": {
+   "n": 9,
+   "action": "language to load",
+   "lcp": 112,
+   "lcp_range": [
+    92,
+    124
+   ],
+   "cls": 0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 156,
+   "ms_range": [
+    148,
+    176
+   ],
+   "transfer": 0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 253211,
+   "payload_range": [
+    253211,
+    253211
+   ],
+   "requests": 20,
+   "requests_range": [
+    20,
+    20
+   ]
+  }
+ },
+ "MC 1440 cold": {
+  "BASELINE": {
+   "n": 4,
+   "action": "language to load",
+   "lcp": 354.0,
+   "lcp_range": [
+    344,
+    368
+   ],
+   "cls": 0.0187,
+   "cls_range": [
+    0.0187,
+    0.0187
+   ],
+   "ms": 173.5,
+   "ms_range": [
+    148,
+    184
+   ],
+   "transfer": 198147.0,
+   "transfer_range": [
+    198147,
+    198147
+   ],
+   "payload": 193347.0,
+   "payload_range": [
+    193347,
+    193347
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  },
+  "CANDIDATE": {
+   "n": 4,
+   "action": "language to load",
+   "lcp": 364.0,
+   "lcp_range": [
+    344,
+    372
+   ],
+   "cls": 0.0187,
+   "cls_range": [
+    0.0187,
+    0.0187
+   ],
+   "ms": 165.5,
+   "ms_range": [
+    161,
+    189
+   ],
+   "transfer": 198556.0,
+   "transfer_range": [
+    198556,
+    198556
+   ],
+   "payload": 193756.0,
+   "payload_range": [
+    193756,
+    193756
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  }
+ },
+ "MC 1440 warm": {
+  "BASELINE": {
+   "n": 4,
+   "action": "language to load",
+   "lcp": 88.0,
+   "lcp_range": [
+    76,
+    96
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 152.0,
+   "ms_range": [
+    145,
+    155
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 193347.0,
+   "payload_range": [
+    193347,
+    193347
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  },
+  "CANDIDATE": {
+   "n": 4,
+   "action": "language to load",
+   "lcp": 92.0,
+   "lcp_range": [
+    80,
+    92
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 146.5,
+   "ms_range": [
+    145,
+    157
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 193756.0,
+   "payload_range": [
+    193756,
+    193756
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  }
+ },
+ "MC10 1440 cold": {
+  "BASELINE": {
+   "n": 9,
+   "action": "summary to second rAF",
+   "lcp": 396,
+   "lcp_range": [
+    324,
+    520
+   ],
+   "cls": 0.00542,
+   "cls_range": [
+    0.00542,
+    0.00542
+   ],
+   "ms": 10.6,
+   "ms_range": [
+    9.6,
+    14.9
+   ],
+   "transfer": 239580,
+   "transfer_range": [
+    239580,
+    239580
+   ],
+   "payload": 234780,
+   "payload_range": [
+    234780,
+    234780
+   ],
+   "requests": 16,
+   "requests_range": [
+    16,
+    16
+   ]
+  },
+  "CANDIDATE": {
+   "n": 9,
+   "action": "summary to second rAF",
+   "lcp": 364,
+   "lcp_range": [
+    340,
+    508
+   ],
+   "cls": 0.00542,
+   "cls_range": [
+    0.00542,
+    0.00542
+   ],
+   "ms": 10.4,
+   "ms_range": [
+    9,
+    13.3
+   ],
+   "transfer": 240046,
+   "transfer_range": [
+    240046,
+    240046
+   ],
+   "payload": 235246,
+   "payload_range": [
+    235246,
+    235246
+   ],
+   "requests": 16,
+   "requests_range": [
+    16,
+    16
+   ]
+  }
+ },
+ "MC10 1440 warm": {
+  "BASELINE": {
+   "n": 9,
+   "action": "summary to second rAF",
+   "lcp": 180,
+   "lcp_range": [
+    80,
+    244
+   ],
+   "cls": 0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 11,
+   "ms_range": [
+    8.7,
+    14.8
+   ],
+   "transfer": 0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 234780,
+   "payload_range": [
+    234780,
+    234780
+   ],
+   "requests": 16,
+   "requests_range": [
+    16,
+    16
+   ]
+  },
+  "CANDIDATE": {
+   "n": 9,
+   "action": "summary to second rAF",
+   "lcp": 184,
+   "lcp_range": [
+    80,
+    216
+   ],
+   "cls": 0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 9.4,
+   "ms_range": [
+    8.1,
+    12
+   ],
+   "transfer": 0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 235246,
+   "payload_range": [
+    235246,
+    235246
+   ],
+   "requests": 16,
+   "requests_range": [
+    16,
+    16
+   ]
+  }
+ },
+ "image 1440 cold": {
+  "BASELINE": {
+   "n": 9,
+   "action": "summary to second rAF",
+   "lcp": 464,
+   "lcp_range": [
+    440,
+    1392
+   ],
+   "cls": 0.00103,
+   "cls_range": [
+    0.00073,
+    0.00103
+   ],
+   "ms": 27.3,
+   "ms_range": [
+    22.3,
+    34.9
+   ],
+   "transfer": 753580,
+   "transfer_range": [
+    753580,
+    753580
+   ],
+   "payload": 746380,
+   "payload_range": [
+    746380,
+    746380
+   ],
+   "requests": 24,
+   "requests_range": [
+    24,
+    24
+   ]
+  },
+  "CANDIDATE": {
+   "n": 9,
+   "action": "summary to second rAF",
+   "lcp": 492,
+   "lcp_range": [
+    364,
+    612
+   ],
+   "cls": 0.00073,
+   "cls_range": [
+    0.0006,
+    0.00103
+   ],
+   "ms": 31.9,
+   "ms_range": [
+    20.9,
+    43.7
+   ],
+   "transfer": 753922,
+   "transfer_range": [
+    753922,
+    753922
+   ],
+   "payload": 746722,
+   "payload_range": [
+    746722,
+    746722
+   ],
+   "requests": 24,
+   "requests_range": [
+    24,
+    24
+   ]
+  }
+ },
+ "image 1440 warm": {
+  "BASELINE": {
+   "n": 9,
+   "action": "summary to second rAF",
+   "lcp": 124,
+   "lcp_range": [
+    104,
+    284
+   ],
+   "cls": 0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 18.2,
+   "ms_range": [
+    13.3,
+    35.1
+   ],
+   "transfer": 0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 746380,
+   "payload_range": [
+    746380,
+    746380
+   ],
+   "requests": 24,
+   "requests_range": [
+    24,
+    24
+   ]
+  },
+  "CANDIDATE": {
+   "n": 9,
+   "action": "summary to second rAF",
+   "lcp": 116,
+   "lcp_range": [
+    100,
+    172
+   ],
+   "cls": 0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 18.9,
+   "ms_range": [
+    14,
+    25.3
+   ],
+   "transfer": 0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 746722,
+   "payload_range": [
+    746722,
+    875406
+   ],
+   "requests": 24,
+   "requests_range": [
+    24,
+    26
+   ]
+  }
+ },
+ "find 1440 cold": {
+  "BASELINE": {
+   "n": 4,
+   "action": "search G33",
+   "lcp": 330.0,
+   "lcp_range": [
+    324,
+    348
+   ],
+   "cls": 0.00088,
+   "cls_range": [
+    0.00079,
+    0.00119
+   ],
+   "ms": 127.2,
+   "ms_range": [
+    125,
+    129.1
+   ],
+   "transfer": 935531.0,
+   "transfer_range": [
+    935531,
+    935531
+   ],
+   "payload": 929531.0,
+   "payload_range": [
+    929531,
+    929531
+   ],
+   "requests": 20.0,
+   "requests_range": [
+    20,
+    20
+   ]
+  },
+  "CANDIDATE": {
+   "n": 4,
+   "action": "search G33",
+   "lcp": 302.0,
+   "lcp_range": [
+    300,
+    308
+   ],
+   "cls": 0.00119,
+   "cls_range": [
+    0.00104,
+    0.00135
+   ],
+   "ms": 126.3,
+   "ms_range": [
+    125.5,
+    127.9
+   ],
+   "transfer": 963410.0,
+   "transfer_range": [
+    963410,
+    963410
+   ],
+   "payload": 957410.0,
+   "payload_range": [
+    957410,
+    957410
+   ],
+   "requests": 20.0,
+   "requests_range": [
+    20,
+    20
+   ]
+  }
+ },
+ "find 1440 warm": {
+  "BASELINE": {
+   "n": 4,
+   "action": "search G33",
+   "lcp": 86.0,
+   "lcp_range": [
+    72,
+    92
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 124.8,
+   "ms_range": [
+    120.5,
+    127.9
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 929531.0,
+   "payload_range": [
+    929531,
+    929531
+   ],
+   "requests": 20.0,
+   "requests_range": [
+    20,
+    20
+   ]
+  },
+  "CANDIDATE": {
+   "n": 4,
+   "action": "search G33",
+   "lcp": 76.0,
+   "lcp_range": [
+    64,
+    80
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 126.0,
+   "ms_range": [
+    115,
+    127.2
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 957410.0,
+   "payload_range": [
+    957410,
+    957410
+   ],
+   "requests": 20.0,
+   "requests_range": [
+    20,
+    20
+   ]
+  }
+ },
+ "SX 1440 cold": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "language to load",
+   "lcp": 444.0,
+   "lcp_range": [
+    364,
+    500
+   ],
+   "cls": 0.00717,
+   "cls_range": [
+    0.00715,
+    0.00932
+   ],
+   "ms": 191.0,
+   "ms_range": [
+    168,
+    240
+   ],
+   "transfer": 207345.0,
+   "transfer_range": [
+    207345,
+    207345
+   ],
+   "payload": 202545.0,
+   "payload_range": [
+    202545,
+    202545
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  }
+ },
+ "SX 1440 warm": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "language to load",
+   "lcp": 106.0,
+   "lcp_range": [
+    88,
+    144
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 188.0,
+   "ms_range": [
+    174,
+    222
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 202545.0,
+   "payload_range": [
+    202545,
+    202545
+   ],
+   "requests": 16.0,
+   "requests_range": [
+    16,
+    16
+   ]
+  }
+ },
+ "SX-M01 1440 cold": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "summary to second rAF",
+   "lcp": 456.0,
+   "lcp_range": [
+    380,
+    488
+   ],
+   "cls": 0.01411,
+   "cls_range": [
+    0.01295,
+    0.01441
+   ],
+   "ms": 9.95,
+   "ms_range": [
+    8.2,
+    17
+   ],
+   "transfer": 185649.0,
+   "transfer_range": [
+    185649,
+    185649
+   ],
+   "payload": 181149.0,
+   "payload_range": [
+    181149,
+    181149
+   ],
+   "requests": 15.0,
+   "requests_range": [
+    15,
+    15
+   ]
+  }
+ },
+ "SX-M01 1440 warm": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "summary to second rAF",
+   "lcp": 84.0,
+   "lcp_range": [
+    76,
+    96
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 9.75,
+   "ms_range": [
+    5.3,
+    11.8
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 181149.0,
+   "payload_range": [
+    181149,
+    181149
+   ],
+   "requests": 15.0,
+   "requests_range": [
+    15,
+    15
+   ]
+  }
+ },
+ "SX-G 1440 cold": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "summary to second rAF",
+   "lcp": 472.0,
+   "lcp_range": [
+    396,
+    536
+   ],
+   "cls": 0.00078,
+   "cls_range": [
+    0.00065,
+    0.00089
+   ],
+   "ms": 9.55,
+   "ms_range": [
+    9.1,
+    9.9
+   ],
+   "transfer": 197111.0,
+   "transfer_range": [
+    197111,
+    197111
+   ],
+   "payload": 192611.0,
+   "payload_range": [
+    192611,
+    192611
+   ],
+   "requests": 15.0,
+   "requests_range": [
+    15,
+    15
+   ]
+  }
+ },
+ "SX-G 1440 warm": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "summary to second rAF",
+   "lcp": 116.0,
+   "lcp_range": [
+    116,
+    124
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 9.7,
+   "ms_range": [
+    9.1,
+    11.5
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 192611.0,
+   "payload_range": [
+    192611,
+    192611
+   ],
+   "requests": 15.0,
+   "requests_range": [
+    15,
+    15
+   ]
+  }
+ },
+ "SX-systems 1440 cold": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "summary to second rAF",
+   "lcp": 478.0,
+   "lcp_range": [
+    372,
+    512
+   ],
+   "cls": 0.01532,
+   "cls_range": [
+    0.01429,
+    0.01633
+   ],
+   "ms": 10.65,
+   "ms_range": [
+    9.4,
+    13.6
+   ],
+   "transfer": 211120.0,
+   "transfer_range": [
+    211120,
+    211120
+   ],
+   "payload": 206620.0,
+   "payload_range": [
+    206620,
+    206620
+   ],
+   "requests": 15.0,
+   "requests_range": [
+    15,
+    15
+   ]
+  }
+ },
+ "SX-systems 1440 warm": {
+  "CANDIDATE": {
+   "n": 4,
+   "action": "summary to second rAF",
+   "lcp": 120.0,
+   "lcp_range": [
+    116,
+    140
+   ],
+   "cls": 0.0,
+   "cls_range": [
+    0,
+    0
+   ],
+   "ms": 10.15,
+   "ms_range": [
+    9.6,
+    10.4
+   ],
+   "transfer": 0.0,
+   "transfer_range": [
+    0,
+    0
+   ],
+   "payload": 206620.0,
+   "payload_range": [
+    206620,
+    206620
+   ],
+   "requests": 15.0,
+   "requests_range": [
+    15,
+    15
+   ]
+  }
+ }
+}

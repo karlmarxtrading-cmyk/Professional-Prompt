@@ -1,0 +1,28 @@
+--- RC4/demo.js
++++ VC04/demo.js
+@@ -19,13 +19,21 @@
+ 
+  case 'VC04':{
+   const name=field(t('Target belajar','Study goal')),due=field(t('Tenggat','Due'),'','date')
+-  let items=get([],x=>Array.isArray(x)&&x.every(v=>Array.isArray(v)&&v.length===2&&v.every(s=>typeof s==='string'))),index=-1
++  const dateCheck=document.createElement('input');dateCheck.type='date'
++  function validTask(row){
++   if(!Array.isArray(row)||row.length!==2)return false
++   const [label,date]=row
++   if(typeof label!=='string'||!label.trim()||label.length>name.maxLength||typeof date!=='string'||!date)return false
++   dateCheck.value=date
++   return dateCheck.value===date&&dateCheck.validity.valid
++  }
++  let items=get([],x=>Array.isArray(x)&&x.every(validTask)),index=-1
+   button(t('Simpan tugas','Save task'),()=>{if(!name.value.trim()||!due.value||!due.validity.valid)return say(invalid)
+-   items[index<0?items.length:index]=[name.value.trim(),due.value];name.value=due.value='';index=-1;render()})
++   items[index<0?items.length:index]=[name.value.trim(),due.value];name.value=due.value='';index=-1;render(true)})
+   const box=div()
+-  function render(){if(!old)save(items);box.replaceChildren();say(t('Tugas ','Tasks ')+items.length);items.forEach(([n,d],j)=>{
++  function render(changed=false){if(changed&&!old)save(items);box.replaceChildren();say(t('Tugas ','Tasks ')+items.length);items.forEach(([n,d],j)=>{
+    let row=line(n,d,box);if(!old)button(t('Ubah','Edit'),()=>{name.value=n;due.value=d;index=j;name.focus()},row)
+-   button(t('Hapus','Delete'),()=>{items.splice(j,1);index=-1;render()},row)
++   button(t('Hapus','Delete'),()=>{items.splice(j,1);index=-1;render(true)},row)
+   })}render();break}
+  }
+ }

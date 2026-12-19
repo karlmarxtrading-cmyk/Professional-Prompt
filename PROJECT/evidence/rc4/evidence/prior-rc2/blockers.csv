@@ -1,0 +1,228 @@
+id,group,reason,required
+MED03,product,1/1 checks. Every deployable image and font is covered by an approved or original-work ledger entry. Verified local provenance. Public rights approval outstanding.,All media in public build rights cleared or excluded
+PUB01,publication,"Owner domain, host and deployment approval absent.",Verified host/domain and deployment authorized
+PUB02,publication,"Public rights, brand and indexing decision absent.",Rights/brand/caption approval and indexing decision
+PUB03,publication,"Public HTTPS, 404 and Range checks cannot run without an authorized deployment.","Production MIME, HTTPS, 404 and Range where applicable"
+NEW-SRC02,product,"5,560 file records and 97,140 structural units. 536 exact file aliases. Semantic coverage unresolved beyond selected mappings.","5,560 source members dispositioned with reason; no unreviewed/unmapped eligible concepts"
+NEW-SRC04,product,"134 English topic decisions and 36 interactive atlas exercises. 264 exact file aliases. Located counterparts for all 965 other files including 115 Arabic paths and 12 course announcements. 11,757 distinct forms rehashed. 144 narrow label, import and markup dispositions. 11,613 unresolved.",DAIR 134 EN pages + all localized unique content reviewed
+NEW-PED03,product,"13 of 50 commissioned controlled pairs verified, including 3 pilot and 10 code cases. CMP18 has real results but two changed instructions. The 74 supplemental archive pairs do not replace specific missing experiments.",50 before/after cases with real distinct artifacts and controlled comparisons
+NEW-MED01,product,"76 of 200 individual briefs match locally, including 5 pilots. The expanded shelf of 246 generated study images cannot satisfy the other 124 assignments. No public release.",200+ distinct rights-cleared published actual generated image outputs
+NEW-MED02,product,4 of 50 individual briefs match locally. 74 actual silent videos play. No suitable outputs for 46 commissioned briefs. Dataset does not provide per-video generation time. No public release.,50+ distinct rights-cleared published actual generated video outputs
+NEW-MED04,product,"809 asset rows reviewed for local learning. Public brand, consent and licensing signoff missing.","All published media rights and attribution verified, voice/music/likeness checked"
+NEW-I18N01,product,"865 pairs with hreflang. 99 prior corrections plus 20 English exercise blocks and 25 further classroom corrections, metadata revisions and a format correction to P098. Human semantic review pending.","All new ID/EN content, localized strings, switch same ID, hreflang"
+NEW-A11Y01,technical,"136 axe samples, 18 gallery samples, 34 workshop states and 24 open comparison panels with no reported violations. Measured 34 initially obscured targets and 20 SVG text positions. Zoom, contrast and keyboard exercised. 18 Chromium accessibility tree states. No manual screen reader test.",Keyboard/focus/contrast/zoom/reflow/reduced motion + axe 0 serious/critical
+NEW-PUB01,publication,"Owner domain, host and deployment approval absent.",Owner authorized domain/host/deployment
+NEW-PUB02,publication,"Public rights, brand and indexing decision absent.",Owner approves brand publication/indexing
+NEW-PUB03,publication,"Public HTTPS, 404 and Range checks cannot run without an authorized deployment.",Public HTTPS/MIME/404/video Range smoke tests after authorized deploy
+IMG004,PA26,None of the inspected product cutouts retained an isolated complete object on clean white.,white background cutout / see closure/open-orders.csv and original plan.
+IMG005,PA26,"No eligible match across subject, format, legibility and documented controls.",comparison lineup / see closure/open-orders.csv and original plan.
+IMG006,PA26,The selected robot lacked an open box.,unboxing still / see closure/open-orders.csv and original plan.
+IMG007,PA26,"No eligible match across subject, format, legibility and documented controls.",size context / see closure/open-orders.csv and original plan.
+IMG008,PA26,Packaging text and branding were not sufficiently reliable.,food packaging label / see closure/open-orders.csv and original plan.
+IMG009,PA26,"No eligible match across subject, format, legibility and documented controls.",seasonal campaign / see closure/open-orders.csv and original plan.
+IMG010,PA26,"No eligible match across subject, format, legibility and documented controls.",product color variant / see closure/open-orders.csv and original plan.
+IMG012,PA25,"No eligible match across subject, format, legibility and documented controls.",logo application on stationery / see closure/open-orders.csv and original plan.
+IMG013,PA25,A coloured contact sheet did not establish a brand palette system.,brand color system poster / see closure/open-orders.csv and original plan.
+IMG017,PA25,"No eligible match across subject, format, legibility and documented controls.",social avatar lockup / see closure/open-orders.csv and original plan.
+IMG020,PA25,"No eligible match across subject, format, legibility and documented controls.",brand presentation cover / see closure/open-orders.csv and original plan.
+IMG021,PA25,"No eligible match across subject, format, legibility and documented controls.",news editorial illustration / see closure/open-orders.csv and original plan.
+IMG027,PA25,"No eligible match across subject, format, legibility and documented controls.",editorial portrait of fictional person / see closure/open-orders.csv and original plan.
+IMG028,PA25,"No eligible match across subject, format, legibility and documented controls.",longform timeline / see closure/open-orders.csv and original plan.
+IMG030,PA25,"No eligible match across subject, format, legibility and documented controls.",cover typography hierarchy / see closure/open-orders.csv and original plan.
+IMG031,PA29,No matching accurate teaching sequence and reviewed result.,fraction diagram / see closure/open-orders.csv and original plan.
+IMG032,PA29,Decorative geometry without a verifiable construction sequence.,geometry construction / see closure/open-orders.csv and original plan.
+IMG033,PA29,No matching accurate teaching sequence and reviewed result.,cell diagram / see closure/open-orders.csv and original plan.
+IMG034,PA29,No matching accurate teaching sequence and reviewed result.,solar system scale disclaimer / see closure/open-orders.csv and original plan.
+IMG035,PA29,No matching accurate teaching sequence and reviewed result.,historical timeline illustration / see closure/open-orders.csv and original plan.
+IMG036,PA29,No matching accurate teaching sequence and reviewed result.,language flashcard / see closure/open-orders.csv and original plan.
+IMG037,PA29,The page teaches shape recognition but the ladder and frame are cropped. Require a complete printable outline.,classroom activity sheet / see closure/open-orders.csv and original plan.
+IMG038,PA29,No matching accurate teaching sequence and reviewed result.,physics force diagram / see closure/open-orders.csv and original plan.
+IMG039,PA29,No matching accurate teaching sequence and reviewed result.,algorithm flowchart / see closure/open-orders.csv and original plan.
+IMG040,PA29,No matching accurate teaching sequence and reviewed result.,accessible concept map / see closure/open-orders.csv and original plan.
+IMG041,PA27,Design direction is clear but no controlled view of a previous room was supplied to verify a redesign.,living room redesign / see closure/open-orders.csv and original plan.
+IMG045,PA27,"No eligible match across subject, format, legibility and documented controls.",office daylight / see closure/open-orders.csv and original plan.
+IMG047,PA27,"No eligible match across subject, format, legibility and documented controls.",bedroom palette edit / see closure/open-orders.csv and original plan.
+IMG050,PA27,"No eligible match across subject, format, legibility and documented controls.",accessible circulation concept / see closure/open-orders.csv and original plan.
+IMG056,PA27,Lantern visible but insufficient evidence of illumination on the path.,garden lighting / see closure/open-orders.csv and original plan.
+IMG059,PA27,"No eligible match across subject, format, legibility and documented controls.",section concept illustration / see closure/open-orders.csv and original plan.
+IMG061,PA28,"No eligible match across subject, format, legibility and documented controls.",fictional character front / see closure/open-orders.csv and original plan.
+IMG062,PA28,"No eligible match across subject, format, legibility and documented controls.",profile sheet / see closure/open-orders.csv and original plan.
+IMG063,PA28,"No eligible match across subject, format, legibility and documented controls.",three-quarter view / see closure/open-orders.csv and original plan.
+IMG064,PA28,"No eligible match across subject, format, legibility and documented controls.",emotion sheet / see closure/open-orders.csv and original plan.
+IMG065,PA28,"No eligible match across subject, format, legibility and documented controls.",costume variation / see closure/open-orders.csv and original plan.
+IMG066,PA28,"No eligible match across subject, format, legibility and documented controls.",pose sheet / see closure/open-orders.csv and original plan.
+IMG070,PA28,"No eligible match across subject, format, legibility and documented controls.",expression preservation edit / see closure/open-orders.csv and original plan.
+IMG072,PA28,"No eligible match across subject, format, legibility and documented controls.",storybook scene / see closure/open-orders.csv and original plan.
+IMG078,PA28,A neon game scene is visible. Distinct cel shading is ambiguous and the requested robot is not identifiable.,cel-shaded scene / see closure/open-orders.csv and original plan.
+IMG079,PA28,Vector-like edges only. A raster panda does not demonstrate an editable vector character.,vector character / see closure/open-orders.csv and original plan.
+IMG080,PA28,"Sequential layout yes, sustained character and action continuity insufficient.",sequential panel / see closure/open-orders.csv and original plan.
+IMG081,PA24,"No sufficiently matched subject, framing and safe likeness record for this portrait.",fictional studio portrait / see closure/open-orders.csv and original plan.
+IMG082,PA24,"No sufficiently matched subject, framing and safe likeness record for this portrait.",environmental portrait / see closure/open-orders.csv and original plan.
+IMG083,PA24,"No sufficiently matched subject, framing and safe likeness record for this portrait.",low-key portrait / see closure/open-orders.csv and original plan.
+IMG084,PA24,"No sufficiently matched subject, framing and safe likeness record for this portrait.",high-key portrait / see closure/open-orders.csv and original plan.
+IMG085,PA24,"No sufficiently matched subject, framing and safe likeness record for this portrait.",profile lighting / see closure/open-orders.csv and original plan.
+IMG086,PA24,"No sufficiently matched subject, framing and safe likeness record for this portrait.",headshot composition / see closure/open-orders.csv and original plan.
+IMG087,PA24,Bird silhouette clear. Not a portrait with a verified fictional human subject for the portrait series.,silhouette / see closure/open-orders.csv and original plan.
+IMG088,PA24,"No sufficiently matched subject, framing and safe likeness record for this portrait.",editorial pose / see closure/open-orders.csv and original plan.
+IMG089,PA24,"No sufficiently matched subject, framing and safe likeness record for this portrait.",costume portrait / see closure/open-orders.csv and original plan.
+IMG090,PA24,"No sufficiently matched subject, framing and safe likeness record for this portrait.",identity-preserving retouch with synthetic reference / see closure/open-orders.csv and original plan.
+IMG091,PA23,Watermark and inadequate use evidence.,menu hero / see closure/open-orders.csv and original plan.
+IMG094,PA23,"No eligible match across subject, format, legibility and documented controls.",recipe step / see closure/open-orders.csv and original plan.
+IMG095,PA23,"No eligible match across subject, format, legibility and documented controls.",bakery window / see closure/open-orders.csv and original plan.
+IMG096,PA23,"No eligible match across subject, format, legibility and documented controls.",restaurant table / see closure/open-orders.csv and original plan.
+IMG098,PA23,The synthetic label is visibly garbled.,food label composition / see closure/open-orders.csv and original plan.
+IMG102,PA26,"No eligible match across subject, format, legibility and documented controls.",fictional model lookbook / see closure/open-orders.csv and original plan.
+IMG106,PA26,"No eligible match across subject, format, legibility and documented controls.",outfit colorway / see closure/open-orders.csv and original plan.
+IMG107,PA26,"No eligible match across subject, format, legibility and documented controls.",catalog grid / see closure/open-orders.csv and original plan.
+IMG108,PA26,"No eligible match across subject, format, legibility and documented controls.",streetwear editorial / see closure/open-orders.csv and original plan.
+IMG110,PA26,"No eligible match across subject, format, legibility and documented controls.",garment construction diagram / see closure/open-orders.csv and original plan.
+IMG111,PA25,No matched platform layout and legible content for the intended placement.,Instagram carousel cover / see closure/open-orders.csv and original plan.
+IMG112,PA25,No matched platform layout and legible content for the intended placement.,vertical story ad / see closure/open-orders.csv and original plan.
+IMG113,PA25,No matched platform layout and legible content for the intended placement.,thumbnail typography / see closure/open-orders.csv and original plan.
+IMG114,PA25,No matched platform layout and legible content for the intended placement.,event announcement / see closure/open-orders.csv and original plan.
+IMG115,PA25,No matched platform layout and legible content for the intended placement.,quote card original / see closure/open-orders.csv and original plan.
+IMG116,PA25,No matched platform layout and legible content for the intended placement.,professional profile banner / see closure/open-orders.csv and original plan.
+IMG117,PA25,No matched platform layout and legible content for the intended placement.,community campaign / see closure/open-orders.csv and original plan.
+IMG118,PA25,No matched platform layout and legible content for the intended placement.,recruitment creative / see closure/open-orders.csv and original plan.
+IMG119,PA25,No matched platform layout and legible content for the intended placement.,app launch visual / see closure/open-orders.csv and original plan.
+IMG120,PA25,The refrigerator render lacked a feature-card layout.,product feature card / see closure/open-orders.csv and original plan.
+IMG122,PA24,"No eligible match across subject, format, legibility and documented controls.",telephoto compression study / see closure/open-orders.csv and original plan.
+IMG124,PA24,Near and middle waves visible. Haze makes sustained sharp focus across the whole scene uncertain.,deep focus / see closure/open-orders.csv and original plan.
+IMG126,PA24,"No eligible match across subject, format, legibility and documented controls.",rim light / see closure/open-orders.csv and original plan.
+IMG130,PA24,High camera angle present but the cup overlaps the face and the second handle-like form undermines product geometry.,top down / see closure/open-orders.csv and original plan.
+IMG131,PA28,Missing a licensed source and a corresponding constrained edit of that same source.,remove background / see closure/open-orders.csv and original plan.
+IMG132,PA28,Missing a licensed source and a corresponding constrained edit of that same source.,replace background / see closure/open-orders.csv and original plan.
+IMG135,PA28,Missing a licensed source and a corresponding constrained edit of that same source.,remove object / see closure/open-orders.csv and original plan.
+IMG136,PA28,Missing a licensed source and a corresponding constrained edit of that same source.,repair synthetic damage / see closure/open-orders.csv and original plan.
+IMG137,PA28,Missing a licensed source and a corresponding constrained edit of that same source.,expand canvas / see closure/open-orders.csv and original plan.
+IMG138,PA28,Missing a licensed source and a corresponding constrained edit of that same source.,crop reframe / see closure/open-orders.csv and original plan.
+IMG139,PA28,Missing a licensed source and a corresponding constrained edit of that same source.,swap material only / see closure/open-orders.csv and original plan.
+IMG140,PA28,Missing a licensed source and a corresponding constrained edit of that same source.,change season preserving geometry / see closure/open-orders.csv and original plan.
+IMG141,PA29,"No tied data, faithful labels and verified chart output as one set.",bar chart from supplied data / see closure/open-orders.csv and original plan.
+IMG142,PA29,"No tied data, faithful labels and verified chart output as one set.",line chart from supplied data / see closure/open-orders.csv and original plan.
+IMG143,PA29,"No tied data, faithful labels and verified chart output as one set.",process infographic / see closure/open-orders.csv and original plan.
+IMG144,PA29,A landscape with no readable annotation.,annotated map fictional / see closure/open-orders.csv and original plan.
+IMG145,PA29,"No tied data, faithful labels and verified chart output as one set.",comparison matrix / see closure/open-orders.csv and original plan.
+IMG146,PA29,"No tied data, faithful labels and verified chart output as one set.",dashboard illustration / see closure/open-orders.csv and original plan.
+IMG147,PA29,"No tied data, faithful labels and verified chart output as one set.",pie chart with known data / see closure/open-orders.csv and original plan.
+IMG148,PA29,"No tied data, faithful labels and verified chart output as one set.",timeline / see closure/open-orders.csv and original plan.
+IMG149,PA29,"No tied data, faithful labels and verified chart output as one set.",hierarchy diagram / see closure/open-orders.csv and original plan.
+IMG150,PA29,"No tied data, faithful labels and verified chart output as one set.",network illustration / see closure/open-orders.csv and original plan.
+IMG151,PA25,"No relevant narrative, action and accurate process representation in the licensed pool.",proposal cover / see closure/open-orders.csv and original plan.
+IMG152,PA25,"No relevant narrative, action and accurate process representation in the licensed pool.",report illustration / see closure/open-orders.csv and original plan.
+IMG153,PA25,"No relevant narrative, action and accurate process representation in the licensed pool.",business workflow / see closure/open-orders.csv and original plan.
+IMG154,PA25,"No relevant narrative, action and accurate process representation in the licensed pool.",training visual / see closure/open-orders.csv and original plan.
+IMG155,PA25,"No relevant narrative, action and accurate process representation in the licensed pool.",customer journey / see closure/open-orders.csv and original plan.
+IMG156,PA25,"No relevant narrative, action and accurate process representation in the licensed pool.",sales one-pager concept / see closure/open-orders.csv and original plan.
+IMG157,PA25,"No relevant narrative, action and accurate process representation in the licensed pool.",recruitment poster / see closure/open-orders.csv and original plan.
+IMG158,PA25,"No relevant narrative, action and accurate process representation in the licensed pool.",conference signage / see closure/open-orders.csv and original plan.
+IMG159,PA25,"No relevant narrative, action and accurate process representation in the licensed pool.",internal announcement / see closure/open-orders.csv and original plan.
+IMG160,PA25,"No relevant narrative, action and accurate process representation in the licensed pool.",service blueprint / see closure/open-orders.csv and original plan.
+IMG171,PA23,The metal cube did not show convincing brush direction.,brushed metal / see closure/open-orders.csv and original plan.
+IMG172,PA23,Green transmission and highlights. A glass frog could also denote a living species. Clear glass material cannot be confirmed.,clear glass / see closure/open-orders.csv and original plan.
+IMG173,PA23,"No eligible match across subject, format, legibility and documented controls.",matte ceramic / see closure/open-orders.csv and original plan.
+IMG174,PA23,"No eligible match across subject, format, legibility and documented controls.",woven linen / see closure/open-orders.csv and original plan.
+IMG175,PA23,"No eligible match across subject, format, legibility and documented controls.",translucent paper / see closure/open-orders.csv and original plan.
+IMG176,PA23,Irregular stone joints visible. Relief alone does not confirm a rough surface.,rough stone / see closure/open-orders.csv and original plan.
+IMG179,PA23,"No eligible match across subject, format, legibility and documented controls.",glossy enamel / see closure/open-orders.csv and original plan.
+IMG184,PA30,Close-up with nose in frame. Does not isolate an extreme detail.,extreme close-up / see closure/open-orders.csv and original plan.
+IMG185,PA30,"No eligible match across subject, format, legibility and documented controls.",over-the-shoulder / see closure/open-orders.csv and original plan.
+IMG186,PA30,"No eligible match across subject, format, legibility and documented controls.",point-of-view / see closure/open-orders.csv and original plan.
+IMG191,PA28,A single result cannot establish transfer from multiple preserved inputs.,pose reference transfer / see closure/open-orders.csv and original plan.
+IMG192,PA28,A single result cannot establish transfer from multiple preserved inputs.,palette transfer / see closure/open-orders.csv and original plan.
+IMG193,PA28,A single result cannot establish transfer from multiple preserved inputs.,multi-object arrangement / see closure/open-orders.csv and original plan.
+IMG194,PA28,A single result cannot establish transfer from multiple preserved inputs.,character in new setting / see closure/open-orders.csv and original plan.
+IMG195,PA28,A single result cannot establish transfer from multiple preserved inputs.,same object different viewpoint / see closure/open-orders.csv and original plan.
+IMG196,PA28,A single result cannot establish transfer from multiple preserved inputs.,style-neutral layout transfer / see closure/open-orders.csv and original plan.
+IMG197,PA28,A single result cannot establish transfer from multiple preserved inputs.,merge synthetic sketches / see closure/open-orders.csv and original plan.
+IMG198,PA28,A single result cannot establish transfer from multiple preserved inputs.,consistent product series / see closure/open-orders.csv and original plan.
+IMG199,PA28,A single result cannot establish transfer from multiple preserved inputs.,lighting reference transfer / see closure/open-orders.csv and original plan.
+IMG200,PA28,A single result cannot establish transfer from multiple preserved inputs.,layout and typography reference / see closure/open-orders.csv and original plan.
+VID001,PA34,"No eligible match across subject, format, legibility and documented controls.",product reveal / see closure/open-orders.csv and original plan.
+VID002,PA34,"No eligible match across subject, format, legibility and documented controls.",tabletop spin / see closure/open-orders.csv and original plan.
+VID003,PA34,"No eligible match across subject, format, legibility and documented controls.",macro detail / see closure/open-orders.csv and original plan.
+VID004,PA34,Guitar in use. Cropping removes the lifestyle setting and there is no product-ad context.,lifestyle use / see closure/open-orders.csv and original plan.
+VID005,PA34,"No eligible match across subject, format, legibility and documented controls.",packaging unboxing / see closure/open-orders.csv and original plan.
+VID006,PA31,No unambiguous matching camera path in the reviewed sequence.,dolly in / see closure/open-orders.csv and original plan.
+VID007,PA31,No unambiguous matching camera path in the reviewed sequence.,dolly out / see closure/open-orders.csv and original plan.
+VID008,PA31,No unambiguous matching camera path in the reviewed sequence.,pan with fixed subject / see closure/open-orders.csv and original plan.
+VID009,PA31,No unambiguous matching camera path in the reviewed sequence.,tilt reveal / see closure/open-orders.csv and original plan.
+VID011,PA33,"No eligible match across subject, format, legibility and documented controls.",fictional character enters / see closure/open-orders.csv and original plan.
+VID013,PA33,"No eligible match across subject, format, legibility and documented controls.",dialogue two-shot without impersonation / see closure/open-orders.csv and original plan.
+VID014,PA33,"No eligible match across subject, format, legibility and documented controls.",object handoff / see closure/open-orders.csv and original plan.
+VID015,PA33,"No eligible match across subject, format, legibility and documented controls.",exit continuity / see closure/open-orders.csv and original plan.
+VID016,PA32,Missing a preserved matching initial frame and recorded conditioning chain.,animate product still / see closure/open-orders.csv and original plan.
+VID017,PA32,Missing a preserved matching initial frame and recorded conditioning chain.,animate landscape still / see closure/open-orders.csv and original plan.
+VID018,PA32,Missing a preserved matching initial frame and recorded conditioning chain.,animate character pose / see closure/open-orders.csv and original plan.
+VID019,PA32,Missing a preserved matching initial frame and recorded conditioning chain.,animate interior light / see closure/open-orders.csv and original plan.
+VID020,PA32,Missing a preserved matching initial frame and recorded conditioning chain.,animate illustration / see closure/open-orders.csv and original plan.
+VID021,PA32,"No eligible match across subject, format, legibility and documented controls.",city scene fictional / see closure/open-orders.csv and original plan.
+VID022,PA32,"No eligible match across subject, format, legibility and documented controls.",nature motion / see closure/open-orders.csv and original plan.
+VID023,PA32,"No eligible match across subject, format, legibility and documented controls.",abstract material motion / see closure/open-orders.csv and original plan.
+VID024,PA32,"No eligible match across subject, format, legibility and documented controls.",food preparation stylized / see closure/open-orders.csv and original plan.
+VID025,PA32,"No eligible match across subject, format, legibility and documented controls.",game environment motion / see closure/open-orders.csv and original plan.
+VID026,PA34,No matching accurate teaching sequence and reviewed result.,geometry visualization / see closure/open-orders.csv and original plan.
+VID027,PA34,No matching accurate teaching sequence and reviewed result.,science phenomenon visualization / see closure/open-orders.csv and original plan.
+VID028,PA34,No matching accurate teaching sequence and reviewed result.,language micro-lesson / see closure/open-orders.csv and original plan.
+VID029,PA34,No matching accurate teaching sequence and reviewed result.,diagram animation / see closure/open-orders.csv and original plan.
+VID030,PA34,No matching accurate teaching sequence and reviewed result.,step-by-step demonstration / see closure/open-orders.csv and original plan.
+VID031,PA34,"No relevant narrative, action and accurate process representation in the licensed pool.",service explainer / see closure/open-orders.csv and original plan.
+VID032,PA34,"No relevant narrative, action and accurate process representation in the licensed pool.",event opener / see closure/open-orders.csv and original plan.
+VID033,PA34,"No relevant narrative, action and accurate process representation in the licensed pool.",brand motion intro / see closure/open-orders.csv and original plan.
+VID034,PA34,"No relevant narrative, action and accurate process representation in the licensed pool.",workflow explainer / see closure/open-orders.csv and original plan.
+VID035,PA34,"No relevant narrative, action and accurate process representation in the licensed pool.",product feature motion / see closure/open-orders.csv and original plan.
+VID036,PA33,The available shots do not demonstrate this specific continuity relationship.,same subject two shots / see closure/open-orders.csv and original plan.
+VID037,PA33,The available shots do not demonstrate this specific continuity relationship.,match cut with object / see closure/open-orders.csv and original plan.
+VID040,PA33,The available shots do not demonstrate this specific continuity relationship.,start-end frame preservation / see closure/open-orders.csv and original plan.
+VID041,PA38,Archive clips are silent. No matching generated soundtrack and timed result.,dialogue caption sync / see closure/open-orders.csv and original plan.
+VID042,PA38,Archive clips are silent. No matching generated soundtrack and timed result.,voice-over with ambience / see closure/open-orders.csv and original plan.
+VID043,PA38,Archive clips are silent. No matching generated soundtrack and timed result.,music-led montage / see closure/open-orders.csv and original plan.
+VID044,PA38,Archive clips are silent. No matching generated soundtrack and timed result.,sound effect timing / see closure/open-orders.csv and original plan.
+VID045,PA38,Archive clips are silent. No matching generated soundtrack and timed result.,bilingual subtitle timing / see closure/open-orders.csv and original plan.
+VID046,PA35,No controlled correction and retest for this particular motion defect.,unwanted motion correction / see closure/open-orders.csv and original plan.
+VID047,PA35,No controlled correction and retest for this particular motion defect.,camera direction correction / see closure/open-orders.csv and original plan.
+VID048,PA35,No controlled correction and retest for this particular motion defect.,identity consistency correction / see closure/open-orders.csv and original plan.
+VID049,PA35,No controlled correction and retest for this particular motion defect.,temporal artifact correction / see closure/open-orders.csv and original plan.
+VID050,PA35,No controlled correction and retest for this particular motion defect.,prompt intent correction / see closure/open-orders.csv and original plan.
+CMP04,IMG004,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP05,IMG005,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP06,IMG006,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP07,IMG007,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP08,IMG008,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP09,IMG009,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP10,IMG010,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP11,IMG011,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP12,IMG012,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP13,IMG013,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP14,IMG014,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP15,IMG015,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP16,IMG016,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP17,IMG017,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP18,IMG018,Real pair. The two requested changes are confounded and experimental intent is unavailable. Exclude from controlled quota.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP19,IMG019,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP20,IMG020,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP21,IMG021,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP22,IMG022,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP23,IMG023,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP24,IMG024,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP25,IMG025,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP26,IMG026,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP27,IMG027,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP28,IMG028,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP29,IMG029,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP30,IMG030,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Compare weak underspecified baseline vs revised prompt; hold generator/model, input, seed where supported, aspect and settings constant; actual two distinct outputs; score intent, artifacts, clarity and task-specific criterion"
+CMP31,VID001,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Same duration/model/reference where supported; compare actual before and after clips; score intent, temporal coherence, camera, artifacts; record nondeterminism"
+CMP32,VID002,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Same duration/model/reference where supported; compare actual before and after clips; score intent, temporal coherence, camera, artifacts; record nondeterminism"
+CMP33,VID003,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Same duration/model/reference where supported; compare actual before and after clips; score intent, temporal coherence, camera, artifacts; record nondeterminism"
+CMP34,VID004,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Same duration/model/reference where supported; compare actual before and after clips; score intent, temporal coherence, camera, artifacts; record nondeterminism"
+CMP35,VID005,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Same duration/model/reference where supported; compare actual before and after clips; score intent, temporal coherence, camera, artifacts; record nondeterminism"
+CMP36,VID006,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Same duration/model/reference where supported; compare actual before and after clips; score intent, temporal coherence, camera, artifacts; record nondeterminism"
+CMP37,VID007,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Same duration/model/reference where supported; compare actual before and after clips; score intent, temporal coherence, camera, artifacts; record nondeterminism"
+CMP38,VID008,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Same duration/model/reference where supported; compare actual before and after clips; score intent, temporal coherence, camera, artifacts; record nondeterminism"
+CMP39,VID009,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Same duration/model/reference where supported; compare actual before and after clips; score intent, temporal coherence, camera, artifacts; record nondeterminism"
+CMP40,VID010,No verified controlled pair matched to this brief. A single result is insufficient. See closure/work-orders.csv for individual evidence.,"Same duration/model/reference where supported; compare actual before and after clips; score intent, temporal coherence, camera, artifacts; record nondeterminism"
+PA32-output,media experiment,Both input conditions checked. No matched kettle video renders.,Do not infer a causal difference between video modes from a contract test.
+PA36-script,media production,Licensed excerpt is a listening task. The separate class brief has no recording of the exact requested line.,Record only with permission if commissioning this separate script.
+LABP17,source example,No shots matching the scripted storyboard,Build timeline with duration checks and preview recorded variants; classify movement
+LABP18,source example,Sample player in lab is a screen capture. Actual silent motion pairs in cinema.,"Scrub local clips, flag continuity artifacts with timestamp; compute rubric from input"
+LABP19,source example,Lab uses timing tones. PA36 and PA37 add a licensed reading and controlled mixes.,Play real clips with captions; inspect waveform/level metrics; edit subtitle timing

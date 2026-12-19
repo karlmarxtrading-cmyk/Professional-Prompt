@@ -1,0 +1,13 @@
+{
+  "archive_sha256": "517979e61acb41c33d1f269d161aff7fc3daa462ed72c713f7bdd43946412bac",
+  "crc": "OK",
+  "verified_manifest_rows": 5523,
+  "archive_entries": 5524,
+  "website_sha256": "83f20ad2c6225811501e90265da959d1cef23c64b26901f30bfe98281dd2f5e4",
+  "site_files": 2994,
+  "evidence_hashed": 1362,
+  "gate_totals": {
+    "PASS": 88,
+    "BLOCKED": 12
+  }
+}

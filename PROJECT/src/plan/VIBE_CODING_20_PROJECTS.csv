@@ -1,0 +1,21 @@
+﻿project_id,brief_en,module,minimum_functionality,required_delivery
+VC01,Responsive landing page,PA18,"brand tokens, CTA, mobile menu, keyboard",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC02,MCQ quiz,PA17,"randomized local questions, scoring, reset",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC03,Flashcard app,PA17,"flip, next, progress persistence",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC04,Study planner,PA17,"add/edit/delete tasks, date validation, persistence",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC05,Portfolio site,PA18,"filter projects, detail routes, responsive",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC06,Product catalog,PA18,"search, categories, sort, empty state",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC07,Cart simulator,PA17,"quantity, totals, remove, no payments",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC08,Budget calculator,PA20,"decimal input, totals, invalid input, no advice",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC09,Data dashboard,PA20,"known dataset, filter, table and chart agree",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC10,Markdown editor,PA20,"safe render, XSS tests, export",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC11,Image brief builder,PA16,"field constraints, copy, export",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC12,Storyboard planner,PA16,"shot ordering, durations, export",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC13,Form builder,PA17,"required fields, validation, accessible error messages",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC14,Booking prototype,PA16,"slot selection simulation, conflicts, explicitly no real booking",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC15,Kanban board,PA19,"move cards via keyboard, persistence, undo",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC16,Local search library,PA19,"index, filters, no results, ranking tests",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC17,Offline reading tracker,PA21,"progress and fallback, no remote dependency",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC18,Document template generator,PA19,"preview, export, safe escaping",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC19,Accessible component library,PA18,"focus, dialog, theme, reduced motion",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets
+VC20,Release QA dashboard,PA21,"import fixture test results, recompute GO/HOLD, no fabricated tests",Bilingual demo; source; README; brainstorming.md; PRD.md; agent prompt; diff; automated tests; screenshots; reproducible QA; no live secrets

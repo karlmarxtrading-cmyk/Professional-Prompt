@@ -1,0 +1,21 @@
+SX 320 [] 320 320
+SX-start 320 ['SUMMARY', 470.125, 250, 66.640625, 'solid', '3px', True] 320 320
+SX-examples 320 [] 320 320
+SX-G 320 [] 320 320
+SX 390 [] 390 390
+SX-start 390 ['SUMMARY', 419.75, 320, 66.640625, 'solid', '3px', True] 390 390
+SX-examples 390 [] 390 390
+SX-G 390 [] 390 390
+SX 768 [] 768 768
+SX-start 768 ['SUMMARY', 395.46875, 649.3125, 66.640625, 'solid', '3px', True] 768 768
+SX-examples 768 [] 768 768
+SX-G 768 [] 768 768
+SX 1024 [] 1024 1024
+SX-start 1024 ['SUMMARY', 411.125, 566.359375, 66.640625, 'solid', '3px', True] 1024 1024
+SX-examples 1024 [] 1024 1024
+SX-G 1024 [] 1024 1024
+SX 1440 [] 1440 1440
+SX-start 1440 ['SUMMARY', 421.96875, 693.09375, 71.28125, 'solid', '3px', True] 1440 1440
+SX-examples 1440 [] 1440 1440
+SX-G 1440 [] 1440 1440
+{'kb-320-SX.png': [], 'kb-320-SX-start.png': [], 'kb-320-SX-examples.png': [], 'kb-320-SX-G.png': [], 'kb-1024-SX.png': [], 'kb-1024-SX-start.png': [], 'kb-1024-SX-examples.png': [], 'kb-1024-SX-G.png': []} []

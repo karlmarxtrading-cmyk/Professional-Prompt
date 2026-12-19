@@ -1,0 +1,101 @@
+id,previous,current,changed,evidence
+SRC01,BLOCKED,BLOCKED,False,evidence/static-results.json
+SRC02,PASS,PASS,False,evidence/static-results.json
+SRC03,PASS,PASS,False,evidence/static-results.json
+SRC04,PASS,PASS,False,evidence/static-results.json
+SRC05,BLOCKED,PASS,True,evidence/final/parity/review.md | evidence/final/parity/counts.json | evidence/final/parity/blocks.csv | evidence/final/parity/changes.csv | evidence/source/block-ledger.csv
+SRC06,PASS,PASS,False,evidence/static-results.json
+SRC07,PASS,PASS,False,evidence/final/genmedia-recheck.csv | evidence/source/genmedia-survey.csv | evidence/static-results.json | evidence/final/priority.csv
+SRC08,PASS,PASS,False,evidence/static-results.json
+SRC09,PASS,PASS,False,evidence/static-results.json
+VIS01,PASS,PASS,False,evidence/final/baseline-regression.json | evidence/final/design-review.md
+VIS02,PASS,PASS,False,evidence/final/design | evidence/final/design-review.md
+VIS03,PASS,PASS,False,evidence/browser/layout.json
+VIS04,PASS,PASS,False,evidence/static-results.json
+VIS05,PASS,PASS,False,evidence/browser/layout.json
+VIS06,BLOCKED,BLOCKED,False,evidence/final/design-review.md
+LOC01,PASS,PASS,False,evidence/static-results.json | evidence/browser/interaction.json | evidence/browser/journeys.json
+LOC02,PASS,PASS,False,evidence/static-results.json
+LOC03,BLOCKED,PASS,True,evidence/final/parity/review.md | evidence/final/parity/counts.json | evidence/final/parity/blocks.csv | evidence/final/parity/changes.csv | evidence/source/block-ledger.csv | evidence/final/parity/copies.csv | evidence/final/parity/extended.csv | evidence/browser/copy-integrity.json | evidence/final/english-corrections.csv
+LOC04,BLOCKED,BLOCKED,False,evidence/static-results.json | evidence/final/english-corrections.csv
+LOC05,PASS,PASS,False,evidence/browser/copy-integrity.json | evidence/browser/journeys.json
+LOC06,BLOCKED,PASS,True,evidence/final/parity/review.md | evidence/final/parity/counts.json | evidence/final/parity/blocks.csv | evidence/final/parity/changes.csv | evidence/source/block-ledger.csv | evidence/final/parity/intent.csv | evidence/final/parity/numerals.csv | evidence/final/parity/executable.csv | tests/locked_translation.py | evidence/final/english-corrections.csv
+FUN01,PASS,PASS,False,evidence/browser/engines.json
+FUN02,PASS,PASS,False,evidence/browser/journeys.json
+FUN03,PASS,PASS,False,evidence/browser/journeys.json
+FUN04,PASS,PASS,False,evidence/browser/copy-integrity.json | evidence/browser/journeys.json
+FUN05,PASS,PASS,False,evidence/browser/copy-integrity.json | evidence/browser/journeys.json
+FUN06,PASS,PASS,False,evidence/browser/journeys.json
+FUN07,PASS,PASS,False,evidence/browser/journeys.json
+FUN08,PASS,PASS,False,evidence/browser/engines.json | evidence/browser/journeys.json
+FUN09,PASS,PASS,False,evidence/browser/interaction.json | evidence/browser/journeys.json
+FUN10,PASS,PASS,False,evidence/browser/interaction.json | evidence/browser/journeys.json
+FUN11,PASS,PASS,False,evidence/browser/interaction.json | evidence/browser/journeys.json
+FUN12,PASS,PASS,False,evidence/browser/interaction.json | evidence/browser/journeys.json
+FUN13,PASS,PASS,False,evidence/browser/interaction.json | evidence/browser/journeys.json
+FUN14,PASS,PASS,False,evidence/browser/journeys.json
+FUN15,BLOCKED,PASS,True,evidence/final/parity/controls.json | evidence/final/parity/touch.json | evidence/final/parity/actions.json | evidence/final/parity/interface.md | evidence/final/parity/labels.json | evidence/final/parity/census.json | evidence/browser/journeys.json | evidence/final/browser/journeys.json | evidence/final/browser/extras.json | evidence/final/curated-browser/pages.json | evidence/static-results.json | evidence/final/tests/command-log.json
+A11Y01,PASS,PASS,False,evidence/browser/axe.json
+A11Y02,BLOCKED,PASS,True,evidence/final/parity/keyboard-scope.csv | evidence/final/parity/keyboard.json | evidence/final/parity/keyboard-work.json | evidence/final/parity/interface.md | evidence/final/tests/focus-projects.json
+A11Y03,PASS,PASS,False,evidence/browser/axe.json | evidence/browser/contrast-zoom.json
+A11Y04,PASS,PASS,False,evidence/browser/contrast-zoom.json | evidence/browser/layout.json
+A11Y05,BLOCKED,PASS,True,evidence/final/parity/controls.json | evidence/final/parity/touch.json | evidence/final/parity/actions.json | evidence/final/parity/interface.md | evidence/final/parity/labels.json | evidence/final/parity/census.json | evidence/browser/engines.json
+A11Y06,PASS,PASS,False,evidence/browser/layout.json
+ENG01,PASS,PASS,False,evidence/final/build_identity.json | evidence/final/website-hashes.json
+ENG02,PASS,PASS,False,evidence/static-results.json
+ENG03,PASS,PASS,False,evidence/browser/engines.json | evidence/browser/journeys.json | evidence/browser/layout.json
+ENG04,PASS,PASS,False,evidence/static-results.json | evidence/browser/engines.json | evidence/browser/journeys.json | evidence/browser/layout.json
+ENG05,PASS,PASS,False,evidence/browser/performance.json
+ENG06,PASS,PASS,False,evidence/browser/engines.json
+ENG07,PASS,PASS,False,evidence/browser/engines.json
+ENG08,PASS,PASS,False,evidence/browser/engines.json
+ENG09,PASS,PASS,False,evidence/browser/engines.json
+ENG10,PASS,PASS,False,evidence/static-results.json
+ENG11,PASS,PASS,False,tests/archive.py | evidence/final/build_identity.json | evidence/final/tests/packaging.json
+MED01,PASS,PASS,False,evidence/static-results.json
+MED02,PASS,PASS,False,evidence/static-results.json
+MED03,BLOCKED,BLOCKED,False,evidence/static-results.json
+MED04,PASS,PASS,False,evidence/static-results.json
+PUB01,BLOCKED,BLOCKED,False,evidence/final/deployment/local.json | README_DEPLOY.md
+PUB02,BLOCKED,BLOCKED,False,evidence/final/deployment/local.json | README_DEPLOY.md
+PUB03,BLOCKED,BLOCKED,False,evidence/final/deployment/local.json | README_DEPLOY.md
+NEW-SRC01,PASS,PASS,False,evidence/final/inputs.json | evidence/final/tests/verify.txt | evidence/final/source-member-ledger.csv | evidence/final/tests/INPUT_SHA256.txt | evidence/final/revision.json | evidence/final/acquisition/supplemental-inputs.json | evidence/final/parity/verified-files.csv
+NEW-SRC02,BLOCKED,BLOCKED,False,evidence/final/source-coverage.json | evidence/final/source-member-ledger.csv | evidence/final/semantic-unit-ledger.csv
+NEW-SRC03,PASS,PASS,False,evidence/final/priority-outcomes.csv | evidence/final/genmedia-symbols.csv | evidence/final/priority.csv | evidence/final/genmedia-queue.csv | evidence/final/baseline-regression.json | evidence/final/learners/results.json | evidence/final/browser/labs.json | evidence/final/curated-browser/pages.json | evidence/final/tests/projects.json
+NEW-SRC04,BLOCKED,BLOCKED,False,evidence/final/alignment.json | evidence/final/dair-locales.csv | evidence/final/parity/sources.json | evidence/final/parity/dair.csv | evidence/final/parity/dair-units.csv | evidence/final/parity/review.md
+NEW-SRC05,PASS,PASS,False,evidence/final/notebook-review.json | evidence/final/notebook-review.csv | evidence/final/notebook-evaluations.csv | evidence/final/notebooks.csv
+NEW-SRC06,PASS,PASS,False,evidence/final/skill-review.json | evidence/final/skill-scope.csv | evidence/final/skill-decisions.csv | evidence/final/skill-reference-review.csv | evidence/final/skill-component-holds.csv
+NEW-SRC07,PASS,PASS,False,evidence/final/nano-summary.json | evidence/final/nano-review.csv | evidence/final/nano-decisions.csv | evidence/final/nano-assets.csv | evidence/final/learners/results.json | evidence/final/media-rights.csv
+NEW-BASE01,PASS,PASS,False,evidence/final/baseline-regression.json | evidence/static-results.json | evidence/final/tests/legacy-models.json
+NEW-BASE02,PASS,PASS,False,evidence/final/tests/anchors.json | evidence/final/baseline-regression.json | evidence/static-results.json
+NEW-BASE03,PASS,PASS,False,evidence/final/baseline-regression.json | evidence/static-results.json | evidence/browser/copy-integrity.json
+NEW-DES01,PASS,PASS,False,evidence/final/baseline-regression.json | evidence/final/design-review.md
+NEW-DES02,PASS,PASS,False,evidence/final/design-review.md | evidence/final/design | evidence/browser/layout.json | evidence/final/browser/demos.json | evidence/final/browser/labs.json
+NEW-UX01,PASS,PASS,False,evidence/final/browser/journeys.json | evidence/final/curated-browser/pages.json
+NEW-UX02,PASS,PASS,False,evidence/final/browser/copy.json | evidence/final/browser/journeys.json | evidence/final/curated-browser/pages.json
+NEW-UX03,PASS,PASS,False,evidence/final/browser/journeys.json | evidence/final/browser/extras.json | evidence/browser/journeys.json
+NEW-UX04,PASS,PASS,False,evidence/final/browser/extras.json
+NEW-PED01,FAIL,PASS,True,evidence/final/module-review.csv | evidence/final/teaching/review.md | evidence/final/teaching/results.json | evidence/final/teaching/pilot.json | evidence/final/sound/probe.json | evidence/final/sound/sources.json | evidence/final/response-review.csv | evidence/final/learners/results.json | evidence/final/transcripts | evidence/final/replay | website/data/pro/modules.json
+NEW-PED02,PASS,PASS,False,evidence/final/lab-review.csv | evidence/final/browser/labs.json | evidence/final/learners/results.json
+NEW-PED03,PASS,PASS,False,evidence/final/case-results.json | evidence/final/tests/projects.json | evidence/final/media-manifest.json | evidence/final/acquisition/comparisons.csv | evidence/final/acquisition/work-register.csv | evidence/final/acquisition/independent-check.json | evidence/final/curated-browser/pages.json | evidence/final/production-queue.csv
+NEW-MED01,PASS,PASS,False,evidence/final/media-manifest.json | evidence/final/media-rights.csv | evidence/final/acquisition/originals.csv | evidence/final/acquisition/totals.json | evidence/final/acquisition/independent-check.json | evidence/final/curated-browser/pages.json | evidence/final/acquisition/work-register.csv | evidence/final/production-queue.csv
+NEW-MED02,PASS,PASS,False,evidence/final/media-manifest.json | evidence/final/media-rights.csv | evidence/final/acquisition/video-probe.json | evidence/final/acquisition/proof/multi.md | evidence/final/curated-browser/video.json | evidence/final/curated-browser/replay.json | evidence/final/acquisition/work-register.csv | evidence/final/production-queue.csv
+NEW-MED03,PASS,PASS,False,evidence/final/media-manifest.json | evidence/final/acquisition/work-register.csv | evidence/final/acquisition/totals.json | evidence/final/acquisition/rights.csv
+NEW-MED04,BLOCKED,BLOCKED,False,evidence/final/media-rights.csv | evidence/final/media-manifest.json | evidence/source/rights.csv
+NEW-MED05,PASS,PASS,False,evidence/final/tests/streams | evidence/final/browser/extras.json | evidence/final/performance/requests.json | evidence/final/acquisition/video-probe.json | evidence/final/curated-browser/video.json | evidence/final/curated-browser/pages.json | evidence/final/curated-browser/replay.json
+NEW-CODE01,PASS,PASS,False,evidence/final/tests/project-qa.json | evidence/final/tests/projects.json | evidence/final/browser/demos.json | evidence/final/browser/copy.json
+NEW-CODE02,PASS,PASS,False,evidence/final/tests/project-qa.json | evidence/final/tests/focus-projects.json | evidence/final/baseline-regression.json | evidence/final/project-review/review.md | evidence/final/project-review/results.json | evidence/final/project-review/first-run.json | evidence/final/project-review
+NEW-I18N01,BLOCKED,BLOCKED,False,evidence/final/translation-review.csv | evidence/final/english-corrections.csv | evidence/static-results.json
+NEW-I18N02,PASS,PASS,False,evidence/browser/copy-integrity.json | evidence/final/browser/copy.json
+NEW-A11Y01,BLOCKED,BLOCKED,False,evidence/browser/axe.json | evidence/final/teaching/figure-contrast.json | evidence/final/teaching/results.json | evidence/final/learners/results.json | evidence/final/learners/contrast-followup.json | evidence/browser/contrast-zoom.json | evidence/browser/interaction.json | evidence/final/tests/focus-projects.json
+NEW-A11Y02,BLOCKED,PASS,True,evidence/final/parity/controls.json | evidence/final/parity/touch.json | evidence/final/parity/actions.json | evidence/final/parity/interface.md | evidence/final/parity/labels.json | evidence/final/parity/census.json | evidence/final/parity/media.csv | evidence/final/parity/silent-description.csv | evidence/final/teaching/results.json | evidence/final/sound/probe.json | evidence/final/acquisition/video-probe.json | evidence/final/browser/extras.json
+NEW-PERF01,PASS,PASS,False,evidence/final/performance/home.json | evidence/final/performance/interaction.json
+NEW-PERF02,BLOCKED,BLOCKED,False,evidence/final/performance/requests.json | evidence/final/deployment/local.json | evidence/final/curated-browser/pages.json | evidence/final/curated-browser/video.json
+NEW-SEC01,PASS,PASS,False,evidence/final/baseline-regression.json | evidence/final/browser/extras.json | evidence/static-results.json | evidence/browser/engines.json
+NEW-TECH01,PASS,PASS,False,evidence/final/build_identity.json | evidence/static-results.json | evidence/final/baseline-regression.json
+NEW-TECH02,PASS,PASS,False,evidence/browser/engines.json | evidence/final/browser/extras.json
+NEW-TECH03,PASS,PASS,False,evidence/final/baseline-regression.json | evidence/final/website-hashes.json | evidence/final/deployment/local.json
+NEW-TECH04,PASS,PASS,False,tests/archive.py | evidence/final/build_identity.json | evidence/final/tests/packaging.json
+NEW-PUB01,BLOCKED,BLOCKED,False,evidence/final/deployment/local.json | README_DEPLOY.md
+NEW-PUB02,BLOCKED,BLOCKED,False,evidence/final/deployment/local.json | README_DEPLOY.md
+NEW-PUB03,BLOCKED,BLOCKED,False,evidence/final/deployment/local.json | README_DEPLOY.md

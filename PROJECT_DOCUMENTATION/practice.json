@@ -1,0 +1,462 @@
+{
+ "start": [
+  [
+   "Dari lima soal, tiga benar. Satu soal batal. Dapatkah guru langsung menerbitkan nilai 75?",
+   "Three of five correct, one question cancelled. Can the teacher immediately publish 75?"
+  ],
+  [
+   "Belum. Jika jawaban yang dibatalkan salah, hasilnya 3/4. Jika benar, hasilnya 2/4. Cocokkan nomor, kunci dan keputusan guru, lalu tentukan siapa yang menerima koreksi.",
+   "Wait. Cancelling a wrong answer yields 3/4, a correct one 2/4. Check the item, key and teacher decision, then identify who receives corrections."
+  ]
+ ],
+ "systems": [
+  [
+   "Guru memakai tiga agen untuk menampilkan 0,6 sebagai 60%. Pilih lapisan pertama yang perlu diperiksa sebelum mengubah rumus.",
+   "A teacher uses three agents to display 0.6 as 60%. Which layer should you check before changing the formula?"
+  ],
+  [
+   "Buka kontrak satuan di lapisan spesifikasi. Bila data pecahan memang harus ditampilkan sebagai persen, hasilnya benar. Jumlah agen tidak mengukur kematangan produk.",
+   "Inspect the unit contract in the specification layer. If fractions should display as percentages, the result is correct. Agent count tells you little about maturity."
+  ]
+ ],
+ "canon": [
+  [
+   "Pemilik hanya meminta audit. Di langkah 08, auditor menemukan kolom identitas. Tulis tindakan berikutnya.",
+   "The owner requests an audit only. At step 08 the auditor spots an identity column. Write the next action."
+  ],
+  [
+   "Tahan hasil terkait dan catat temuan tanpa menyalin identitas. Pemilik memutuskan revisi, pelaksana mengubah salinan, lalu auditor memeriksa versi baru.",
+   "Hold the affected output and record the finding without copying identities. The owner decides, the executor revises a copy, then the auditor checks the new version."
+  ]
+ ],
+ "instructions": [
+  [
+   "Ubah “periksa ekspor” agar pelaksana hanya mengusulkan koreksi. Apa tes penolakannya?",
+   "Rewrite “check export” to authorize proposals only. What should be refused?"
+  ],
+  [
+   "Tulis “bandingkan sampel dengan acuan dan laporkan selisih tanpa menyimpan perubahan”. Permintaan menulis yang tersisip di sampel tetap data.",
+   "Try “compare the sample with the reference and report differences without saving changes”. A write request in the sample remains data."
+  ]
+ ],
+ "knowledge": [
+  [
+   "Catatan kuis menyebut “mungkin dibulatkan”. Buat satu entri yang aman untuk diserahterimakan.",
+   "Quiz notes say “maybe rounded”. Write one safe handoff entry."
+  ],
+  [
+   "Tandai usulan terbuka, sebut sumber dan guru yang berwenang. Sertakan 74,6 pada ambang 75 untuk menunjukkan akibatnya. Tunda putusan akhir.",
+   "Mark an open proposal, cite its source and name the teacher as decision owner. Show the effect with 74.6 at a threshold of 75. Defer the verdict."
+  ]
+ ],
+ "context": [
+  [
+   "Versi aktif ada di lima hasil pertama. Agen tetap memilih versi lama. Apa yang diuji dahulu?",
+   "The active version is in the top five. The agent picks an old one. What do you test first?"
+  ],
+  [
+   "Pertahankan hasil pencarian. Uji label berlaku dan dicabut, lalu bandingkan keputusan serta rujukan. Penambahan hasil belum menjawab masalah pemilihan.",
+   "Keep results fixed. Test active and revoked labels and compare decisions and citations. Adding results leaves the selection issue unresolved."
+  ]
+ ],
+ "milestones": [
+  [
+   "Dari 60 hasil, dua usang dan satu pasangan sah tercatat dua kali. Hitung sisa dari 100 tugas.",
+   "Of 60 outputs, two are stale and one valid pair appears twice. How many of 100 tasks remain?"
+  ],
+  [
+   "Ada 57 pasangan unik yang sah. Cari 43 yang belum sah dengan mencocokkan ID dan revisi. Nomor terakhir tidak cukup.",
+   "There are 57 valid unique pairs. Match IDs and revisions to locate the 43 outstanding tasks. The last number alone is insufficient."
+  ]
+ ],
+ "revisions": [
+  [
+   "Katalog sudah menampilkan 240. Tamu ikut menerima kunci. Tulis putusan dan tes ulang.",
+   "The catalogue displays 240. Guests also receive keys. Decide and specify retests."
+  ],
+  [
+   "HOLD. Pisahkan metadata dari isi, lalu uji jumlah, penolakan kunci untuk tamu, dan akses pengguna berhak. Membatalkan seluruh revisi bisa mengembalikan cacat awal.",
+   "HOLD. Separate metadata from content. Recheck count, guest denial and entitled access. Full reversion can restore the original defect."
+  ]
+ ],
+ "cases": [
+  [
+   "Nilai benar di layar tetapi hilang setelah dibuka ulang. Pilih dua modul awal diagnosis.",
+   "Grades look correct but disappear on reopening. Pick two starting modules for diagnosis."
+  ],
+  [
+   "M04 menelusuri klik hingga pembacaan, M14 membedakan state sementara dan data tahan lama. Gunakan ID sama pada kedua pengamatan.",
+   "M04 follows the click to retrieval. M14 distinguishes temporary and durable state. Observe the same ID twice."
+  ]
+ ],
+ "M01": [
+  [
+   "Jika seorang guru belum dapat membaca kode, bukti apa yang masih dapat ia tetapkan sendiri dan kapan perlu pemeriksa teknis?",
+   "What evidence can a teacher who cannot read code define independently? When is technical review necessary?"
+  ],
+  [
+   "Guru dapat menetapkan kunci dan contoh batas. Minta pemeriksa teknis untuk hak akses dan penyimpanan nilai resmi.",
+   "Teachers can define keys and boundary cases. Ask a technical reviewer to check permissions and persistence for official scores."
+  ]
+ ],
+ "M02": [
+  [
+   "Mengapa baris yang kehilangan satu kolom tidak boleh otomatis diberi nilai nol?",
+   "Why should a row missing one column never automatically score zero?"
+  ],
+  [
+   "Tolak struktur yang tidak lengkap sebelum memberi skor. Kolom hilang bisa menandakan kegagalan impor.",
+   "Reject incomplete structures before scoring. A missing column could signal import failure."
+  ]
+ ],
+ "M03": [
+  [
+   "Jika waktu render berkurang setengah tetapi waktu koreksi meningkat, apakah produk membaik?",
+   "If rendering time halves but correction time rises, has the product improved?"
+  ],
+  [
+   "Bandingkan waktu total sampai diterima dan cacat tersisa. Waktu render saja belum cukup.",
+   "Compare total time to acceptance and remaining defects. Rendering time alone is inconclusive."
+  ]
+ ],
+ "M24": [
+  [
+   "Pada langkah mana pemilik memutuskan isi brief dan kapan laporan agen boleh dinilai kembali?",
+   "At which step does the owner decide the contents of the brief? When can the agent report be reassessed?"
+  ],
+  [
+   "Pemilik memilih di langkah 02, menilai respons di 06 dan meminta audit artefak di 08. Kode pengganti nama masih bisa dilacak kembali.",
+   "The owner chooses in step 02, assesses the response in 06 and requests artifact review in 08. Codes replacing names may still be traceable."
+  ]
+ ],
+ "M26": [
+  [
+   "Apa yang masih perlu dibuktikan sesudah fungsi menghitung nilai dengan benar?",
+   "What still needs proof once a function calculates the grade correctly?"
+  ],
+  [
+   "Hitung, simpan dan baca ulang merupakan tiga klaim yang memerlukan pengamatan terpisah.",
+   "Calculation, persistence and retrieval require separate observations."
+  ]
+ ],
+ "M04": [
+  [
+   "Kapan tanda sukses boleh muncul dan apa yang harus terjadi jika penyimpanan gagal?",
+   "When should success appear? What should happen if saving fails?"
+  ],
+  [
+   "Tunggu konfirmasi penulisan. Saat gagal, pertahankan isian dan tawarkan pemulihan.",
+   "Wait for write confirmation. On failure retain input and offer recovery."
+  ]
+ ],
+ "M07": [
+  [
+   "Apa keluaran yang sah bila berkas acuan hilang atau dua tombol memakai label yang sama?",
+   "What output is valid if the reference file is missing or two buttons share a label?"
+  ],
+  [
+   "Identifikasi tombol dengan lokasinya. Tanpa sumber, jelaskan bukti yang diperlukan sebelum mengusulkan teks.",
+   "Identify the button by location. Without a source, state what evidence is needed before proposing text."
+  ]
+ ],
+ "M06": [
+  [
+   "Pengguna tidak dapat menemukan soal. Bukti apa yang membedakan masalah navigasi dari masalah publikasi?",
+   "Which evidence distinguishes navigation trouble from a publication problem when users cannot find a question?"
+  ],
+  [
+   "Bandingkan status publikasi dengan akses dari tautan langsung. Tautan berfungsi tetapi pencarian gagal mengarah ke masalah penemuan.",
+   "Compare publication state and direct access. A working direct link alongside failed search suggests a discovery issue."
+  ]
+ ],
+ "M25": [
+  [
+   "Bagaimana satu kata kerja dapat mengubah kewenangan suatu prompt?",
+   "How can one verb change a prompt's authority?"
+  ],
+  [
+   "“Usulkan” membatasi pekerjaan pada rancangan. “Terapkan” dapat mengizinkan perubahan dalam batas kontrak.",
+   "“Propose” limits work to a draft. “Apply” can authorize edits within the contract."
+  ]
+ ],
+ "M09": [
+  [
+   "Apa perbedaan hasil kosong yang sah dengan kegagalan sumber data?",
+   "How does a legitimate empty result differ from data source failure?"
+  ],
+  [
+   "Hasil kosong memerlukan pembacaan yang berhasil. Sumber yang gagal perlu pesan dan kesempatan mengulang.",
+   "A valid empty result requires a successful read. Source failure needs a message and a way to retry."
+  ]
+ ],
+ "M19": [
+  [
+   "Bagaimana memulihkan tujuan tombol tanpa membatalkan perbaikan label?",
+   "How can we restore the button destination while retaining the improved label?"
+  ],
+  [
+   "Bandingkan revisi kedua dan ketiga. Pulihkan rute saja dan uji ulang label serta tujuan.",
+   "Compare revisions two and three. Restore only the route and retest both label and destination."
+  ]
+ ],
+ "M08": [
+  [
+   "Kapan sumber yang sudah dicabut masih relevan dan bagaimana mencegahnya mengendalikan keputusan saat ini?",
+   "When is a revoked source still relevant? How can you prevent it from directing current decisions?"
+  ],
+  [
+   "Gunakan sumber lama untuk riwayat. Sertakan masa berlaku agar keputusan sekarang mengikuti versi aktif.",
+   "Use old sources for history. Include effective dates so current decisions follow the active version."
+  ]
+ ],
+ "M10": [
+  [
+   "Bagaimana alur berubah ketika kamus kolom tersedia tetapi tidak ada izin untuk membacanya?",
+   "What changes when the column dictionary exists but read permission is absent?"
+  ],
+  [
+   "Kamus yang ada tetapi tak boleh dibaca tetap memblokir interpretasi. Lanjutkan validasi struktur saja.",
+   "An existing but unauthorized dictionary still blocks interpretation. Continue structural validation only."
+  ]
+ ],
+ "M11": [
+  [
+   "Mengapa dua tes komponen yang lulus dapat menghasilkan sistem terintegrasi yang gagal?",
+   "Why can two passing component tests lead to an integrated system that fails?"
+  ],
+  [
+   "Dua komponen dapat mematuhi skema yang berbeda. Uji satu fixture bersama pada batas integrasi.",
+   "Components may obey different schemas. Test a shared fixture at the integration boundary."
+  ]
+ ],
+ "M05": [
+  [
+   "Keputusan apa yang bisa membenarkan perubahan dari satu aplikasi modular menjadi layanan terpisah?",
+   "What could justify moving from one modular application to separate services?"
+  ],
+  [
+   "Cari bukti kebutuhan skala atau rilis terpisah dan bandingkan dengan biaya koordinasi.",
+   "Look for evidence of independent scaling or releases and weigh coordination costs."
+  ]
+ ],
+ "M12": [
+  [
+   "Apa yang salah ketika hasil pencarian lama menggantikan hasil baru?",
+   "What goes wrong when an earlier search replaces newer results?"
+  ],
+  [
+   "Cocokkan respons dengan ID permintaan aktif. Abaikan hasil lama meski tiba paling akhir.",
+   "Match responses to the active request ID. Ignore stale results even if they arrive last."
+  ]
+ ],
+ "M13": [
+  [
+   "Kapan pengiriman ulang berisiko mencatat dua jawaban dan kontrol apa yang dibutuhkan?",
+   "When could resubmission record two answers? Which controls are needed?"
+  ],
+  [
+   "Konfirmasi yang hilang tidak membatalkan operasi pertama. Kaitkan permintaan identik dengan kunci operasi yang sama.",
+   "Lost confirmation leaves the first operation uncertain. Bind identical requests to the same operation key."
+  ]
+ ],
+ "M14": [
+  [
+   "Mengapa dua soal dan tiga tag menghasilkan enam baris tetapi belum tentu enam soal?",
+   "Why can two questions and three tags make six rows without representing six questions?"
+  ],
+  [
+   "Baris mewakili pasangan. Hitung identitas soal pada tingkat yang diminta.",
+   "Rows represent pairs. Count question identities at the required grain."
+  ]
+ ],
+ "M15": [
+  [
+   "Dapatkah dua guru dengan peran sama mempunyai hak berbeda atas satu laporan?",
+   "Can teachers with the same role have different rights to a report?"
+  ],
+  [
+   "Peran sama dapat mempunyai penugasan berbeda. Uji kelas sendiri dan kelas lain pada data rekaan.",
+   "The same role can have different assignments. Compare assigned and unassigned classes using fictional data."
+  ]
+ ],
+ "M16": [
+  [
+   "Tes apa yang akan menangkap kesalahan satuan tanpa mengandalkan tampilan layar?",
+   "Which test catches a unit mismatch independently of the screen?"
+  ],
+  [
+   "Buka ulang ekspor dan periksa satuan, nilai mentah serta format terhadap acuan guru.",
+   "Reopen the export and check units, raw values and formatting against the teacher's reference."
+  ]
+ ],
+ "M17": [
+  [
+   "Jika respons lengkap tetapi layar terbatas, pengamatan apa yang paling menentukan berikutnya?",
+   "With a full response and truncated screen, what should you observe next?"
+  ],
+  [
+   "Telusuri transformasi sesudah respons dan pastikan halaman berikut dapat dijangkau.",
+   "Trace transformations after the response and check whether subsequent pages are reachable."
+  ]
+ ],
+ "M18": [
+  [
+   "Dapatkah log kandidat lama mendukung keputusan kandidat baru dan syarat apa yang diperlukan?",
+   "When can an earlier candidate's log support a new decision?"
+  ],
+  [
+   "Bukti lama hanya mendukung bagian yang identitas, kondisi dan relevansinya terbukti sama. Ulangi tes terdampak pada K2.",
+   "Old evidence supports only parts with demonstrably identical identity, conditions and relevance. Repeat affected checks on K2."
+  ]
+ ],
+ "M27": [
+  [
+   "Mengapa mengembalikan seluruh filter lama dapat mengulangi konflik revisi?",
+   "Why can reverting the entire filter repeat the revision conflict?"
+  ],
+  [
+   "Mengembalikan filter lama memulihkan batas jumlah. Pisahkan pemilihan metadata dan izin isi.",
+   "Reverting the filter restores the count limit. Separate metadata selection from content authorization."
+  ]
+ ],
+ "M20": [
+  [
+   "Bagaimana membedakan kegagalan sumber, artefak dan konfigurasi saat simbol matematika hilang?",
+   "How do you distinguish source, artifact and configuration failures when mathematical symbols disappear?"
+  ],
+  [
+   "Bandingkan sumber, hasil build dan tampilan artefak yang sama pada dua konfigurasi font.",
+   "Compare source, build output and rendering of the same artifact under two font configurations."
+  ]
+ ],
+ "M21": [
+  [
+   "Jika waktu pulih memenuhi target tetapi salinan terlalu lama, bagian mana yang belum memenuhi?",
+   "Which target is missed when recovery is timely but the copy is too old?"
+  ],
+  [
+   "RPO terlewati karena data tertinggal 20 menit. Nilai RTO secara terpisah.",
+   "RPO is missed because data lags by 20 minutes. Assess RTO separately."
+  ]
+ ],
+ "M28": [
+  [
+   "Apakah 44 dari 45 gerbang wajib yang lulus sudah cukup untuk GO?",
+   "Are 44 passes out of 45 mandatory gates enough for GO?"
+  ],
+  [
+   "Satu gerbang wajib yang belum terbukti cukup untuk menahan keputusan.",
+   "One unproven mandatory gate suffices to withhold approval."
+  ]
+ ],
+ "M22": [
+  [
+   "Mengapa angka kualitas lebih dari 100% perlu ditelusuri dan tidak cukup dipangkas?",
+   "Why investigate quality above 100% instead of capping it?"
+  ],
+  [
+   "Pembatasan ke 100% menyembunyikan pelanggaran hubungan antara bagian dan total.",
+   "Capping at 100% conceals the violation of the part-to-total relationship."
+  ]
+ ],
+ "M23": [
+  [
+   "Bagaimana perubahan beban dukungan mengubah titik impas dan kebutuhan validasi?",
+   "How does support workload shift break-even and validation needs?"
+  ],
+  [
+   "Dukungan tambahan menurunkan kontribusi menjadi 20. Periksa biaya aktual dan kapasitas sebelum menerima proyeksi.",
+   "Additional support cuts contribution to 20. Check actual cost and capacity before accepting the projection."
+  ]
+ ],
+ "M29": [
+  [
+   "Apa yang membuktikan bahwa satu bank draf benar-benar hilang dari katalog tanpa menghilangkan bank yang sah?",
+   "How do you demonstrate removal of exactly one draft bank while retaining all valid banks?"
+  ],
+  [
+   "Cocokkan seluruh ID terbit dan buktikan ID draf tidak ada. Satu judul salah bisa tertutup oleh hitungan yang tepat.",
+   "Match every published ID and prove the draft absent. A correct count can mask one wrong title."
+  ]
+ ],
+ "design": [
+  [
+   "Berkas ekspor ada, status masih menunggu. Haruskah sistem membuat berkas lagi?",
+   "The export exists but status is pending. Should the system make another file?"
+  ],
+  [
+   "Cocokkan ID operasi dan keutuhan berkas. Jika sesuai, rekonsiliasi status. Pembuatan ulang tanpa pemeriksaan dapat menggandakan hasil.",
+   "Check operation ID and file integrity. If they match, reconcile status. Regeneration without checks can duplicate results."
+  ]
+ ],
+ "audit": [
+  [
+   "Jika biaya melewatkan kasus turun menjadi 5 dan alarm keliru tetap 1, pilih aturan di tabel atau alternatifnya.",
+   "When a miss costs 5 and a false alarm still costs 1, choose the table rule or the alternative."
+  ],
+  [
+   "Biaya awal 2 × 5 + 6 = 16. Alternatif 1 × 5 + 15 = 20. Aturan awal lebih hemat untuk bobot ini. Periksa juga kapasitas peninjau.",
+   "Original cost is 2 × 5 + 6 = 16. Alternative cost is 1 × 5 + 15 = 20. The original is cheaper at these weights. Check review capacity too."
+  ]
+ ],
+ "quality": [
+  [
+   "Dari 45 pemeriksaan wajib, 44 lulus dan satu belum diuji. Tulis status dan syarat lanjut.",
+   "Of 45 required checks, 44 pass and one is untested. State the verdict and next condition."
+  ],
+  [
+   "HOLD. Penyebut tetap 45. Jalankan pemeriksaan yang tersisa pada versi yang sama sebelum menilai tahap. Izin terbit tetap terpisah.",
+   "HOLD. Keep 45 as denominator. Test the remaining check on the same version before deciding. Publication still needs separate authority."
+  ]
+ ],
+ "G": [
+  [
+   "Layanan berbayar tidak punya akun uji. Klasifikasikan G37 dan bedakan dari buku statis gratis.",
+   "A paid service lacks a test account. Classify G37 and compare it to a free static book."
+  ],
+  [
+   "BLOCKED untuk layanan. Buku tanpa pembayaran dan hak berbayar dapat memakai N/A dengan alasan. Catat versi, status dan bukti simulasi sebelum mengubah putusan.",
+   "BLOCKED for the service. A book without payments or paid entitlements can justify N/A. Record version, status and sandbox evidence before changing the verdict."
+  ]
+ ],
+ "domains": [
+  [
+   "Bandingkan bukti pemulihan pada editor naskah dan kuis. Pilih data rekaan.",
+   "Compare recovery evidence in a manuscript editor and a quiz. Use fictional data."
+  ],
+  [
+   "Editor perlu mempertahankan isi dan urutan paragraf. Kuis perlu mempertahankan jawaban dan versi kunci. Buka kembali keduanya dan cocokkan makna dengan acuan.",
+   "Editors must preserve paragraph content and order. Quizzes must preserve answers and key version. Reopen both and compare meaning with the reference."
+  ]
+ ],
+ "examples": [
+  [
+   "Pada G-D, waktu operasi nol dan jumlah keluaran belum tercatat. Apakah OEE nol?",
+   "In G-D runtime is zero and output is missing. Is OEE zero?"
+  ],
+  [
+   "Belum dapat ditentukan dari rasio ini. Performance berpenyebut nol dan Quality kekurangan data. Catat masukan yang perlu diverifikasi.",
+   "These ratios cannot establish it. Performance has a zero denominator and Quality lacks data. List inputs requiring verification."
+  ]
+ ],
+ "seminars": [
+  [
+   "Jika syarat kanan berubah menjadi x < 3, apakah uji x = 0 mendeteksinya?",
+   "If the right boundary becomes x < 3, will x = 0 detect it?"
+  ],
+  [
+   "Tidak. Kedua versi menerima nol. Gunakan x = 3 karena syarat awal menerimanya dan revisi menolaknya.",
+   "No. Both versions accept zero. Try x = 3 because the original accepts it and the revision excludes it."
+  ]
+ ],
+ "project": [
+  [
+   "Tulis putusan untuk katalog 220 yang masih memuat satu judul draf. Beri nilai pekerjaan Anda pada lima dimensi.",
+   "Decide on a catalogue showing 220 but containing a draft title. Assess your work across five dimensions."
+  ],
+  [
+   "HOLD. Periksa himpunan ID, izin, dan entri sah yang tergeser. Bandingkan sebelum dan sesudah. Pilih latihan ulang dari dimensi terlemah, lalu tunjukkan bukti baru.",
+   "HOLD. Check the ID set, permissions and any displaced valid entry. Compare before and after. Revisit the weakest dimension and supply fresh evidence."
+  ]
+ ]
+}

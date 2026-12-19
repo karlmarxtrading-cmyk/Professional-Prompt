@@ -1,0 +1,209 @@
+[
+ {
+  "target": "PA03",
+  "id": [
+   "Siapa yang menentukan ‘terbaik’?",
+   "Pemilik toko meminta daftar pelanggan terbaik. Alat menyediakan kolom omzet, tanggal bergabung, dan jumlah hasil. Bolehkah agen langsung memilih sepuluh orang dengan omzet tertinggi?",
+   "Tanyakan ukuran keberhasilan, periode, dan jumlah hasil. Omzet tertinggi sepanjang waktu dan pembelian terbanyak bulan ini bisa memilih orang yang berbeda. Tunda permintaan data sampai pemilik menyepakati aturan dan memberi izin akses."
+  ],
+  "en": [
+   "Who defines ‘best’?",
+   "A shop owner asks for the best customers. A tool accepts revenue, join date and result count. Can an agent immediately select the ten highest spenders?",
+   "Ask for the ranking criterion, time period and result count. All-time spending and order count this month can select different people. Wait for the owner to agree on the rule and authorize access before requesting data."
+  ],
+  "refs": [
+   "685651e2658f0f82360283052230ff9c0037f018d84ce6226eaaf60c768c54b7"
+  ]
+ },
+ {
+  "target": "PA05",
+  "id": [
+   "Lolos penguraian, salah tujuan",
+   "Formulir meminta jumlah kursi berupa bilangan bulat dari 1 sampai 6. Model memberi {\"seats\":0}. Apakah aplikasi boleh memesan?",
+   "Teks itu JSON yang sah dan 0 adalah bilangan bulat, tetapi nilainya di luar rentang. Tolak sebelum memanggil alat. Uji 1 dan 6 sebagai batas yang sah, lalu 0 dan 7 sebagai dua kegagalan."
+  ],
+  "en": [
+   "Parsed successfully, wrong value",
+   "A form requires a whole number of seats from 1 to 6. The model returns {\"seats\":0}. Can the app book them?",
+   "The text is valid JSON and 0 is an integer, but it falls outside the allowed range. Reject it before calling the tool. Test 1 and 6 as valid boundaries, then 0 and 7 as failures."
+  ],
+  "refs": [
+   "e7454f198d3b4720dceb6311f86138d2af6e6bd5bc3e4aa1f69e41d929589e44",
+   "909d93d3e2f1f183d2a7f38f26c1f372bc67abbca49946cd51772ec2bb6c043f"
+  ]
+ },
+ {
+  "target": "PA07",
+  "id": [
+   "Dokumen rekaan sebagai petunjuk",
+   "Untuk mencari aturan pengembalian, sistem menyusun contoh kebijakan dengan tenggat 30 hari. Pencarian berikutnya menemukan ketentuan resmi 14 hari. Angka mana yang boleh dikutip?",
+   "Gunakan 14 hari setelah memastikan aturan berlaku untuk produk dan tanggal yang ditanyakan. Contoh rekaan hanya membantu pencarian. Jika dokumen resmi tidak cocok, laporkan tenggat belum diketahui."
+  ],
+  "en": [
+   "A hypothetical document as a search clue",
+   "To find a returns policy, a system drafts an example allowing 30 days. The search then finds official terms allowing 14 days. Which number may you cite?",
+   "Use 14 days after checking that the terms cover the product and date in question. The draft only guides the search. If the official terms do not apply, report the deadline as unknown."
+  ],
+  "refs": [
+   "7f4373e3fa7947a20c140b4506e0568c537ebb7ddb90a331fd49c92a5a068c5e",
+   "df3b640125b10408a903b34765fbc139e94b437b449266797655077b5379d3b2"
+  ]
+ },
+ {
+  "target": "PA09",
+  "id": [
+   "Tiga salinan satu kesalahan",
+   "Tiga panduan mencantumkan ruang A, sedangkan jadwal terbaru menyebut B. Ketiga panduan menyalin pengumuman lama. Apa yang perlu diperiksa sebelum memberi petunjuk arah?",
+   "Telusuri sumber pertama dan waktu berlaku. Tiga salinan hanya menyumbang satu bukti. Pilih B jika jadwal yang berwenang memang menggantikan pengumuman untuk acara itu. Jika statusnya meragukan, minta konfirmasi panitia."
+  ],
+  "en": [
+   "Three copies of one error",
+   "Three guides list room A while the latest schedule says B. All three guides copy an older notice. What should you check before giving directions?",
+   "Trace the original source and effective date. Three copies provide one piece of evidence. Choose B if the authoritative schedule supersedes the notice for that event. If its status is uncertain, ask the organizers."
+  ],
+  "refs": [
+   "56ac0cfbecb3b01b21f172a303cf3fb5344c882c56ce8ab63bd9687195e6a637",
+   "bc06364c0f269eb833e9819a6871028c3453d17fd53a1de00ca868f71b17879c"
+  ]
+ },
+ {
+  "target": "PA10",
+  "id": [
+   "Pengecualian yang ikut terpangkas",
+   "Aslinya tertulis ‘Buka setiap hari kecuali Selasa’. Ringkasannya berbunyi ‘Buka setiap hari’. Buat uji singkat untuk menilai apakah penghematan kata itu layak.",
+   "Tanyakan apakah tempat itu buka pada Selasa dan Rabu. Jawaban sumber berturut-turut tidak dan ya. Ringkasan gagal pada Selasa. Pertahankan pengecualiannya, misalnya ‘Tutup hanya Selasa’."
+  ],
+  "en": [
+   "The exception that disappeared",
+   "The source says ‘Open every day except Tuesday’. The summary says ‘Open daily’. Design a short test to decide whether the shorter wording works.",
+   "Ask whether the place opens on Tuesday and Wednesday. The source answers no and yes respectively. The summary fails on Tuesday. Preserve the exception with wording such as ‘Closed Tuesdays only’."
+  ],
+  "refs": [
+   "ab394d23b8877f7d3ac6e2d0cb2ef60a2f8e2edb61dfd9f6f21eba4b834700fd",
+   "5c69012f86c5e0b1ba3fef80c1e2e313f429efa4b66bfc8e39cc84b803469bb3",
+   "13974162aec7dd891edddfa6c69318e93b0b3a3177390fa9020a572cd6fa13c3"
+  ]
+ },
+ {
+  "target": "PA11",
+  "id": [
+   "Jawaban tiba tidak berurutan",
+   "Agen meminta stok buku dari tiga cabang sekaligus. Balasan C tiba sebelum A, sementara B belum menjawab. Bagaimana menyusun laporan yang aman?",
+   "Cocokkan setiap balasan dengan ID permintaan dan cabang. Tampilkan angka A dan C pada baris masing-masing, lalu tandai B belum terkonfirmasi. Uji ulang dengan urutan terbalik. Angka tiap cabang harus tetap sama."
+  ],
+  "en": [
+   "Replies arrive out of order",
+   "An agent requests book stock from three branches at once. C replies before A, while B has yet to reply. How should the report handle this?",
+   "Match each reply to its request ID and branch. Show the figures for A and C on their own rows and mark B as unconfirmed. Replay in reverse order. The figure for each branch must stay the same."
+  ],
+  "refs": [
+   "4b1c23ced932ab6014f94d2a19ec9c4b9193c8c4f40f865f2c478c2affad5930",
+   "688aad8eb160564e50c81bc8aa73aa5e21e959f36a407a99a46186d539433ffe"
+  ]
+ },
+ {
+  "target": "PA12",
+  "id": [
+   "Izin yang hilang dari percakapan",
+   "Catatan lama menyebut ‘boleh kirim draf pertama’. Setelah percakapan panjang diringkas, agen hanya melihat ‘boleh kirim’. Bolehkah ia mengirim revisi kedua?",
+   "Hentikan pengiriman. Baca kembali catatan persetujuan asli beserta versi dan penerima. Izin untuk draf pertama tidak mencakup revisi kedua. Simpan draf baru dan minta izin yang sesuai."
+  ],
+  "en": [
+   "Permission lost in conversation",
+   "An older note says ‘you may send the first draft’. After a long conversation is condensed, the agent sees only ‘you may send’. May it send the second revision?",
+   "Stop the send. Retrieve the original approval, including version and recipient. Permission for the first draft does not cover the second revision. Save the new draft and request the appropriate approval."
+  ],
+  "refs": [
+   "82b134523526eb0b724885bf19b8d0850406e2655480e98727fefba5a7928c4b",
+   "15a24d73b1e8d41d6151fc14ef4b43a9366ca4bf5907a1c2334031706968b562",
+   "42d3f98760548c3e028c42adefe3257c4b7fef3bd25b9537f6719ef5defee413"
+  ]
+ },
+ {
+  "target": "PA13",
+  "id": [
+   "Dua cara menemukan satu pasal",
+   "Pelanggan menyebut ‘ongkir kembali’, sedangkan panduan memakai ‘biaya pengembalian’ di pasal R-17. Bagaimana menguji pencarian berdasarkan kode dan makna?",
+   "Siapkan dua pertanyaan, satu memakai R-17 dan satu memakai bahasa pelanggan. Periksa apakah tiga hasil teratas masing-masing memuat pasal itu. Baca paragraf sekitarnya untuk menemukan pengecualian. Nilai jawaban akhir secara terpisah."
+  ],
+  "en": [
+   "Two ways to find one clause",
+   "A customer asks about ‘shipping it back’. The manual uses ‘return freight’ in clause R-17. How would you test search by both code and meaning?",
+   "Prepare two queries, one with R-17 and one in the customer’s words. Check whether each set of three top results contains the clause. Read the surrounding paragraph for exceptions. Score the final answer separately."
+  ],
+  "refs": [
+   "c172a8bc457cc99f8558636feb3112bf23fade8ea512aa84ee52b584edb2a9ef",
+   "5ac98d4b6ea7648a52507d2f305d7226c070267fb7b729de813b94bbdc0440b6",
+   "e738a912b437502e8ba10921897bf6814095eace110312c0e1cb04a2ae7b1a39"
+  ]
+ },
+ {
+  "target": "PA15",
+  "id": [
+   "Bisakah bukti di tengah ditemukan?",
+   "Sebuah tanggal terselip di antara 12 catatan yang sama panjang. Bagaimana mengetahui apakah posisi tanggal memengaruhi ketepatan jawaban?",
+   "Buat tiga versi dengan memindahkan catatan kunci ke awal, tengah, dan akhir. Pertahankan teks, pertanyaan, dan pengaturan. Acak urutan uji, ulangi tiap versi, lalu catat ketepatan tanggal serta kutipan pendukung per posisi."
+  ],
+  "en": [
+   "Can evidence in the middle be found?",
+   "A date is buried among 12 notes of equal length. How can you tell whether its position affects answer accuracy?",
+   "Make three versions by moving the key note to the beginning, middle and end. Keep the text, question and settings fixed. Randomize test order, repeat each version and record the accuracy of the date and supporting quotation by position."
+  ],
+  "refs": [
+   "ec7d7c610ee0d47c00214e45d71c74d9edca6007308bc1318bfbc3b99c3928af",
+   "7b3b524b2047e67a56daf7a4297710d9c2037be7d4dd1864f8ac9efefb13ce23"
+  ]
+ },
+ {
+  "target": "PA20",
+  "id": [
+   "Satu spasi yang tak terlihat",
+   "Dua kode inventaris terlihat sama, tetapi satu memiliki spasi di akhir. Model menyatakan keduanya identik. Bagaimana memeriksa dan mencegah kegagalan berulang?",
+   "Bandingkan panjang dan karakter terakhir secara langsung. Tetapkan apakah spasi bermakna menurut aturan inventaris. Tambahkan pasangan dengan dan tanpa spasi ke uji regresi. Perbedaan tokenisasi hanya salah satu dugaan penyebab."
+  ],
+  "en": [
+   "One invisible space",
+   "Two inventory codes look alike, but one ends in a space. The model calls them identical. How do you verify the difference and prevent a repeat?",
+   "Compare the lengths and last characters directly. Use the inventory rules to decide whether spaces matter. Add both versions to the regression tests. Different tokenization is only one possible explanation."
+  ],
+  "refs": [
+   "57c339e4231b1925f1b2c4840d96ac1384f491e336de01b7e9e2ccb0dd446d5c",
+   "c8329f10a053c666169eca92293d50a3020147a91f89c0b399905fb059d99286"
+  ]
+ },
+ {
+  "target": "PA21",
+  "id": [
+   "Data sintetis masih perlu diperiksa",
+   "Sebuah tim hendak membagikan contoh percakapan sintetis. Salah satunya memuat alamat surel yang persis sama dengan catatan pelanggan. Bagaimana memutuskan kelayakan rilis?",
+   "Tahan contoh yang berisiko dan periksa seluruh kumpulan secara privat. Ganti pengenal dengan data uji yang disetujui, lalu periksa kembali isi dan metadata. Catat hasil pemeriksaan tanpa menyalin alamat asli ke laporan."
+  ],
+  "en": [
+   "Synthetic data still needs review",
+   "A team plans to share synthetic conversations. One contains an email address identical to a customer record. How should the team decide whether to release the set?",
+   "Withhold the risky example and inspect the whole set privately. Replace identifiers with approved test data, then recheck the content and metadata. Record the review outcome without copying the original address into the report."
+  ],
+  "refs": [
+   "1ce8b184cfa37432042157235d08a29e05c3490aab6a47fa02ad95019bb4b216",
+   "a4ecc93c748ad31890ab6ad474cddffdf96a4fc19aeaac5dd169f58cf5cb7669"
+  ]
+ },
+ {
+  "target": "PA40",
+  "id": [
+   "Seed sama, mengapa hasil berbeda?",
+   "Dua pengujian memakai seed yang sama, tetapi hasilnya berubah. Catatan versi layanan juga berbeda. Dapatkah tim menyimpulkan bahwa revisi prompt berhasil?",
+   "Belum. Catat versi layanan, masukan lengkap, parameter, dan sidik konfigurasi jika tersedia. Bandingkan kedua prompt dalam kondisi yang sama dengan beberapa pengulangan. Nilai hasil memakai rubrik yang sudah dibekukan."
+  ],
+  "en": [
+   "Same seed, different results",
+   "Two trials use the same seed but yield different results. The recorded service versions also differ. Can the team conclude that the revised prompt worked?",
+   "Not yet. Record service version, full input, parameters and configuration fingerprint when available. Compare both prompts under the same conditions with repeated trials. Score outputs against a fixed rubric."
+  ],
+  "refs": [
+   "eb955a42fca5c958ff356fa1c61411a9448c3ab11651178d232e7dce7464710b",
+   "eb9d30d5daf61feda20c6b6eec3ff7eca2f93a1d69dd092435ac6ed89b986fa8",
+   "18b1dc504eb4cd85da1f5a02e958f654e558039d4a28c77273389b6f1301bda8"
+  ]
+ }
+]

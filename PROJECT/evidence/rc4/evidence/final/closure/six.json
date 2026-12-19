@@ -1,0 +1,80 @@
+{
+ "website_sha256": "13bb434d4f3b1e04c1a0581d9d13410484b282f585b7e71985a134ed3242c77b",
+ "manifest": "5c996eb9e4b6f43c07f32f0fbeb0a23caa58f0c9b0f9923543d38ae7dd18b719",
+ "timestamp": "2026-12-13T18:57:36.031166+00:00",
+ "originals": [
+  {
+   "source": "SKILL",
+   "name": "skills-main.zip",
+   "sha256": "0031f5a994c21902d6b7213f6acc817ae4df09c8bab3615220b1d4d6d278dbaf",
+   "bytes": 4587735,
+   "crc": "OK",
+   "members": 469,
+   "source_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "upstream": "https://github.com/anthropics/skills/commit/c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "method": "Official public GitHub branch archive. Reacquired with identical complete file hash."
+  },
+  {
+   "source": "NANO",
+   "name": "Awesome-Nano-Banana-images-main.zip",
+   "sha256": "78df4656a61d204240eed24e40a96bb5d02d94d3dd15b1fdba8da32ec19c52c7",
+   "bytes": 308570299,
+   "crc": "OK",
+   "members": 267,
+   "source_commit": "2558bf0bb825be150c5d1aeab918cd90004882d3",
+   "upstream": "https://github.com/PicoTrex/Awesome-Nano-Banana-images/commit/2558bf0bb825be150c5d1aeab918cd90004882d3",
+   "method": "Official public GitHub branch archive. Reacquired with identical complete file hash."
+  },
+  {
+   "source": "GEN",
+   "name": "genmedia-creative-studio-main(4).zip",
+   "sha256": "63d35b6bf70eea396d246b070597ad0f619d101e8d5091f2d2d442f53ac48847",
+   "bytes": 155296224,
+   "crc": "OK",
+   "members": 1410,
+   "source_commit": "6c5d8151a43316342ff515605b2083b3a0118851",
+   "upstream": "https://github.com/GoogleCloudPlatform/genmedia-creative-studio/commit/6c5d8151a43316342ff515605b2083b3a0118851",
+   "method": "Restored from signed-off digest of pinned upstream content by restoring GitHub main wrapper. Compressed member data unchanged."
+  },
+  {
+   "source": "ANTH",
+   "name": "prompt-eng-interactive-tutorial-master.zip",
+   "sha256": "529e3a665d00301df91fa436d90857137f1199b752fe9a0525be63cef7dea330",
+   "bytes": 349663,
+   "crc": "OK",
+   "members": 51,
+   "source_commit": "0d277542e927652da25b0014c9b346723af55881",
+   "upstream": "https://github.com/anthropics/prompt-eng-interactive-tutorial/commit/0d277542e927652da25b0014c9b346723af55881",
+   "method": "Official public GitHub branch archive. Reacquired with identical complete file hash."
+  },
+  {
+   "source": "DAIR",
+   "name": "Prompt-Engineering-Guide-main.zip",
+   "sha256": "d045995b1762eadbec23b39b0fd003e2159ab732d4a4137c6768bd28f1c2ca8e",
+   "bytes": 74571845,
+   "crc": "OK",
+   "members": 1559,
+   "source_commit": "57673726396dd94acb23bdb1e67f27c78ee85a8e",
+   "upstream": "https://github.com/dair-ai/Prompt-Engineering-Guide/commit/57673726396dd94acb23bdb1e67f27c78ee85a8e",
+   "method": "Official public GitHub branch archive. Reacquired with identical complete file hash."
+  },
+  {
+   "source": "JAGO",
+   "name": "HASIL_JAGO_PROMPT_AI_EDUCATION.zip",
+   "sha256": "469e8513505c8eab012fd48fa5005b5e64d95b066ba28e04e011fcdf93d1ca09",
+   "bytes": 13932390,
+   "crc": "OK",
+   "members": 1804,
+   "source_commit": "",
+   "upstream": "Owner baseline",
+   "method": "Restored from the complete manifest and 1,804 existing members with the documented ZIP date, mode, ordering and deflate level 7 using standard zlib."
+  }
+ ],
+ "instructions": 38,
+ "gates": [
+  60,
+  40
+ ],
+ "members": 5560,
+ "guidance_scope": "Extracted guidance checked against all entries of its file manifest. Outer guidance ZIP unavailable. Original text is treated as project data. No upstream application or notebook executed."
+}

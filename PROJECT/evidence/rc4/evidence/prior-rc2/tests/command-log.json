@@ -1,0 +1,461 @@
+{
+ "website_sha256": "0fb9fd989b4ee3d187fbe753bd6a71506635e3480e34330a3680e2cb7bb787d8",
+ "media_input_preflight": "check_candidates.py, commission.cjs and commission_rights.py prepare the immutable materials which are decoded, hashed, exercised and checked on this final website by validate.py, orders.py and portfolio_test.py. Timestamps UTC.",
+ "runs": [
+  {
+   "name": "build.py",
+   "start": "2026-12-13 14:15:49 UTC",
+   "end": "2026-12-13 14:15:57 UTC",
+   "code": 0,
+   "output": "1730 HTML pages · 444 legacy prompt records · 34 labs · 40 modules · 20 projects\r\n"
+  },
+  {
+   "name": "audio_course.py",
+   "start": "2026-12-13 14:16:02 UTC",
+   "end": "2026-12-13 14:16:05 UTC",
+   "code": 0,
+   "output": "mix-a.wav {'lufs': -20.4, 'peak_dbTP': -4.0}\r\nmix-b.wav {'lufs': -25.5, 'peak_dbTP': -7.4}\r\nvoice.wav {'lufs': -21.9, 'peak_dbTP': -4.0}\r\n13.999988228159367\r\n"
+  },
+  {
+   "name": "validate",
+   "start": "2026-12-13 14:16:05 UTC",
+   "end": "2026-12-13 14:18:19 UTC",
+   "code": 0,
+   "output": "1730 HTML pages · 444 legacy prompt records · 34 labs · 40 modules · 20 projects 0fb9fd989b4ee3d187fbe753bd6a71506635e3480e34330a3680e2cb7bb787d8 82677933\r\n"
+  },
+  {
+   "name": "probe",
+   "start": "2026-12-13 14:18:19 UTC",
+   "end": "2026-12-13 14:18:31 UTC",
+   "code": 0,
+   "output": "screen-en.mp4 8.120000 ['h264', 'aac'] .0 q=-0.0 Lsize=N/A time=00:00:08.12 bitrate=N/A speed= 8.4x elapsed=0:00:00.96    \r\r\n\r\nscreen-id.mp4 8.360000 ['h264', 'aac'] 53 q=-0.0 Lsize=N/A time=00:00:08.36 bitrate=N/A speed=6.13x elapsed=0:00:01.36    \r\r\n\r\n"
+  },
+  {
+   "name": "static",
+   "start": "2026-12-13 14:18:31 UTC",
+   "end": "2026-12-13 14:19:24 UTC",
+   "code": 0,
+   "output": "HTML 1730 failed []\r\n{}\r\n"
+  },
+  {
+   "name": "model",
+   "start": "2026-12-13 14:19:24 UTC",
+   "end": "2026-12-13 14:19:38 UTC",
+   "code": 0,
+   "output": ""
+  },
+  {
+   "name": "projects.py",
+   "start": "2026-12-13 14:21:32 UTC",
+   "end": "2026-12-13 14:22:53 UTC",
+   "code": 0,
+   "output": "VC01 True\r\nVC02 True\r\nVC03 True\r\nVC04 True\r\nVC05 True\r\nVC06 True\r\nVC07 True\r\nVC08 True\r\nVC09 True\r\nVC10 True\r\nVC11 True\r\nVC12 True\r\nVC13 True\r\nVC14 True\r\nVC15 True\r\nVC16 True\r\nVC17 True\r\nVC18 True\r\nVC19 True\r\nVC20 True\r\n"
+  },
+  {
+   "name": "continuity.py raw/JAGO",
+   "start": "2026-12-13 14:22:53 UTC",
+   "end": "2026-12-13 14:24:16 UTC",
+   "code": 0,
+   "output": "Lost IDs 0 []\r\nid 390 ['assets/media/screen-id.mp4'] 0.237784\r\nid 1280 ['assets/media/screen-id.mp4'] 0.229426\r\nen 390 ['assets/media/screen-en.mp4'] 0.296434\r\nen 1280 ['assets/media/screen-en.mp4'] 0.245648\r\nFocus exceptions [] Network exceptions 0\r\n"
+  },
+  {
+   "name": "browser.py layout",
+   "start": "2026-12-13 14:16:08 UTC",
+   "end": "2026-12-13 14:18:11 UTC",
+   "code": 0,
+   "output": "layout 24 checks; 0 failed\r\n"
+  },
+  {
+   "name": "browser.py axe",
+   "start": "2026-12-13 14:18:11 UTC",
+   "end": "2026-12-13 14:20:29 UTC",
+   "code": 0,
+   "output": "axe 2 checks; 0 failed\r\n"
+  },
+  {
+   "name": "interaction.py",
+   "start": "2026-12-13 14:20:29 UTC",
+   "end": "2026-12-13 14:21:56 UTC",
+   "code": 0,
+   "output": "112 tests. []\r\n"
+  },
+  {
+   "name": "browser.py journeys",
+   "start": "2026-12-13 14:21:56 UTC",
+   "end": "2026-12-13 14:23:40 UTC",
+   "code": 0,
+   "output": "journeys 132 checks; 0 failed\r\n"
+  },
+  {
+   "name": "boards",
+   "start": "2026-12-13 14:23:40 UTC",
+   "end": "2026-12-13 14:23:51 UTC",
+   "code": 0,
+   "output": ""
+  },
+  {
+   "name": "pro.py labs",
+   "start": "2026-12-13 14:23:51 UTC",
+   "end": "2026-12-13 14:26:34 UTC",
+   "code": 0,
+   "output": "labs 80 checks 0 failed 0 errors\r\n"
+  },
+  {
+   "name": "pro.py demos",
+   "start": "2026-12-13 14:26:35 UTC",
+   "end": "2026-12-13 14:28:03 UTC",
+   "code": 0,
+   "output": "demos 80 checks 0 failed 0 errors\r\n"
+  },
+  {
+   "name": "pro.py journeys",
+   "start": "2026-12-13 14:28:03 UTC",
+   "end": "2026-12-13 14:29:10 UTC",
+   "code": 0,
+   "output": "journeys 8 checks 0 failed 0 errors\r\n"
+  },
+  {
+   "name": "pro.py copy",
+   "start": "2026-12-13 14:32:15 UTC",
+   "end": "2026-12-13 14:33:01 UTC",
+   "code": 0,
+   "output": "copy 130 checks 0 failed 0 errors\r\n"
+  },
+  {
+   "name": "copy-integrity.py",
+   "start": "2026-12-13 14:29:11 UTC",
+   "end": "2026-12-13 14:32:15 UTC",
+   "code": 0,
+   "output": "444 []\r\n"
+  },
+  {
+   "name": "browser.py engines",
+   "start": "2026-12-13 14:17:10 UTC",
+   "end": "2026-12-13 14:18:45 UTC",
+   "code": 0,
+   "output": "engines 56 checks; 0 failed\r\n"
+  },
+  {
+   "name": "extras.py",
+   "start": "2026-12-13 14:18:45 UTC",
+   "end": "2026-12-13 14:21:20 UTC",
+   "code": 0,
+   "output": "14 [] []\r\n"
+  },
+  {
+   "name": "contrast-zoom.py",
+   "start": "2026-12-13 14:21:20 UTC",
+   "end": "2026-12-13 14:23:37 UTC",
+   "code": 0,
+   "output": "[]\r\n"
+  },
+  {
+   "name": "browser.py performance",
+   "start": "2026-12-13 14:33:45 UTC",
+   "end": "2026-12-13 14:34:05 UTC",
+   "code": 0,
+   "output": "performance 1 checks; 0 failed\r\n"
+  },
+  {
+   "name": "latency.py",
+   "start": "2026-12-13 14:34:05 UTC",
+   "end": "2026-12-13 14:34:18 UTC",
+   "code": 0,
+   "output": "[{'route': 'VC01', 'lang': 'id', 'width': 390, 'dom_ms': 10.09999942779541, 'two_frames_ms': 35.79999923706055}, {'route': 'LABP03', 'lang': 'id', 'width': 390, 'dom_ms': 4.399999618530273, 'two_frames_ms': 22.300000190734863}, {'route': 'VC01', 'lang': 'id', 'width': 1280, 'dom_ms': 5, 'two_frames_ms': 24.300000190734863}, {'route': 'LABP03', 'lang': 'id', 'width': 1280, 'dom_ms': 5.199999809265137, 'two_frames_ms': 22.199999809265137}, {'route': 'VC01', 'lang': 'en', 'width': 390, 'dom_ms': 4, 'two_frames_ms': 21.90000057220459}, {'route': 'LABP03', 'lang': 'en', 'width': 390, 'dom_ms': 4.899999618530273, 'two_frames_ms': 33.80000019073486}, {'route': 'VC01', 'lang': 'en', 'width': 1280, 'dom_ms': 5.40000057220459, 'two_frames_ms': 26.199999809265137}, {'route': 'LABP03', 'lang': 'en', 'width': 1280, 'dom_ms': 2.3999996185302734, 'two_frames_ms': 24.399999618530273}]\r\n"
+  },
+  {
+   "name": "learners.py",
+   "start": "2026-12-13 14:24:38 UTC",
+   "end": "2026-12-13 14:29:22 UTC",
+   "code": 0,
+   "output": "Responses id light 42\r\nResponses id dark 84\r\nResponses en light 126\r\nResponses en dark 168\r\n"
+  },
+  {
+   "name": "contrast_open.py",
+   "start": "2026-12-13 14:29:22 UTC",
+   "end": "2026-12-13 14:30:19 UTC",
+   "code": 0,
+   "output": "34 10.235 []\r\n"
+  },
+  {
+   "name": "curated_browser.py pilot",
+   "start": "2026-12-13 14:23:37 UTC",
+   "end": "2026-12-13 14:24:28 UTC",
+   "code": 0,
+   "output": "pilot 8 18 4 18 [] []\r\n"
+  },
+  {
+   "name": "curated_browser.py pages",
+   "start": "2026-12-13 14:27:13 UTC",
+   "end": "2026-12-13 14:31:24 UTC",
+   "code": 0,
+   "output": "checked 80\r\nchecked 160\r\nchecked 240\r\nchecked 320\r\nchecked 400\r\nchecked 480\r\npages 484 18 0 16 [] []\r\n"
+  },
+  {
+   "name": "curated_browser.py video",
+   "start": "2026-12-13 14:24:28 UTC",
+   "end": "2026-12-13 14:27:12 UTC",
+   "code": 0,
+   "output": "ended 10\r\nended 20\r\nended 30\r\nended 40\r\nended 50\r\nended 60\r\nended 70\r\nvideo 0 0 74 1 [] []\r\n"
+  },
+  {
+   "name": "curated_browser.py replay",
+   "start": "2026-12-13 14:34:18 UTC",
+   "end": "2026-12-13 14:35:21 UTC",
+   "code": 0,
+   "output": "ended 10\r\nended 20\r\nreplay 0 0 20 0 [] []\r\n"
+  },
+  {
+   "name": "verify_selection.py",
+   "start": "2026-12-13 14:16:28 UTC",
+   "end": "2026-12-13 14:17:10 UTC",
+   "code": 0,
+   "output": "Checked 316 269 74 [{'a': 'D18A', 'b': 'D18B', 'distance': 6}, {'a': 'D34A', 'b': 'D34B', 'distance': 1}, {'a': 'D42A', 'b': 'D42B', 'distance': 5}]\r\n"
+  },
+  {
+   "name": "boundaries.py",
+   "start": "2026-12-13 14:31:24 UTC",
+   "end": "2026-12-13 14:32:20 UTC",
+   "code": 0,
+   "output": "40 []\r\n"
+  },
+  {
+   "name": "genmedia_links.py",
+   "start": "2026-12-13 14:32:13 UTC",
+   "end": "2026-12-13 14:32:17 UTC",
+   "code": 0,
+   "output": "32 61 559\r\n"
+  },
+  {
+   "name": "revision.py",
+   "start": "2026-12-13 14:20:47 UTC",
+   "end": "2026-12-13 14:21:32 UTC",
+   "code": 0,
+   "output": "Inputs 8 prior {'crc': 'OK', 'verified_manifest_rows': 5523, 'archive_entries': 5524, 'website_sha256': '83f20ad2c6225811501e90265da959d1cef23c64b26901f30bfe98281dd2f5e4', 'site_files': 2994, 'evidence_hashed': 1362, 'gate_totals': {'PASS': 88, 'BLOCKED': 12}} changed, added, lost 1732 47 0\r\n"
+  },
+  {
+   "name": "boardVC",
+   "start": "2026-12-13 14:32:20 UTC",
+   "end": "2026-12-13 14:32:29 UTC",
+   "code": 0,
+   "output": "\r\nFontconfig error: No writable cache directories\r\n\tC:/Users/MASTER 137/AppData/Local/fontconfig/cache\r\n\tC:/Users/MASTER 137/.cache/fontconfig\r\n\r\nFontconfig error: No writable cache directories\r\n\tC:/Users/MASTER 137/AppData/Local/fontconfig/cache\r\n\tC:/Users/MASTER 137/.cache/fontconfig\r\n\r\nFontconfig error: No writable cache directories\r\n\tC:/Users/MASTER 137/AppData/Local/fontconfig/cache\r\n\tC:/Users/MASTER 137/.cache/fontconfig\r\n\r\nFontconfig error: No writable cache directories\r\n\tC:/Users/MASTER 137/AppData/Local/fontconfig/cache\r\n\tC:/Users/MASTER 137/.cache/fontconfig\r\n"
+  },
+  {
+   "name": "teaching.py pilot",
+   "start": "2026-12-13 14:16:21 UTC",
+   "end": "2026-12-13 14:18:47 UTC",
+   "code": 0,
+   "output": "id light 17 3\r\nen dark 34 6\r\n"
+  },
+  {
+   "name": "teaching.py",
+   "start": "2026-12-13 14:18:47 UTC",
+   "end": "2026-12-13 14:24:17 UTC",
+   "code": 0,
+   "output": "id light 40 3\r\nid dark 80 6\r\nen light 120 9\r\nen dark 160 12\r\n"
+  },
+  {
+   "name": "teacher_review.py",
+   "start": "2026-12-13 14:24:17 UTC",
+   "end": "2026-12-13 14:24:22 UTC",
+   "code": 0,
+   "output": "40 module reviews\r\n"
+  },
+  {
+   "name": "parity.py",
+   "start": "2026-12-13 14:19:38 UTC",
+   "end": "2026-12-13 14:20:47 UTC",
+   "code": 0,
+   "output": "2088 Counter({('en', 'catalog title'): 282, ('en', 'anchor'): 131, ('id', 'lesson title'): 25, ('en', 'lesson title'): 25, ('en', 'copy'): 1})\r\n444 variables 0 []\r\nintent 0 []\r\n{'table': 94, 'tr': 727, 'th': 284, 'td': 1816, 'math': 3} 712\r\n"
+  },
+  {
+   "name": "control_review.py",
+   "start": "2026-12-13 14:16:14 UTC",
+   "end": "2026-12-13 14:17:11 UTC",
+   "code": 0,
+   "output": "{'targets': 15422, 'risks': 32, 'names': 0, 'absent': 0, 'unlabeled': 0, 'tables': 40, 'noHeader': 0, 'live': 860, 'positiveTabs': 0, 'motion': 0, 'overflow': 0, 'pages': 282} []\r\n[('a.', 32)]\r\n"
+  },
+  {
+   "name": "touch_review.py",
+   "start": "2026-12-13 14:17:11 UTC",
+   "end": "2026-12-13 14:17:42 UTC",
+   "code": 0,
+   "output": "32 32 {'key': 'VC01', 'lang': 'id', 'name': 'Privasi dan lisensi', 'inside': True, 'neighbors': [], 'tag': 'DIV', 'width': 104.8125, 'height': 21.046875, 'href': '../../../tentang/index.html#privacy', 'ok': True} {'key': 'library', 'lang': 'en', 'name': 'Map what AI can do for a given goal', 'inside': True, 'neighbors': [], 'tag': 'H3', 'width': 290.671875, 'height': 23, 'href': '../../en/prompts/p003/index.html', 'ok': True}\r\n"
+  },
+  {
+   "name": "source_delta.py raw",
+   "start": "2026-12-13 14:20:32 UTC",
+   "end": "2026-12-13 14:21:20 UTC",
+   "code": 0,
+   "output": "5560 Counter({'locale suffix': 838, 'canonical': 134, 'Arabic route root': 115, 'historic course announcement': 12}) Counter({'line': 8546, 'heading': 1498, 'example': 1454, 'markup': 255, 'open fence': 4})\r\n"
+  },
+  {
+   "name": "content_review.py",
+   "start": "2026-12-13 14:22:15 UTC",
+   "end": "2026-12-13 14:23:42 UTC",
+   "code": 0,
+   "output": "1730 {'links': 54726, 'buttons': 11216, 'images': 4960, 'audio': 6, 'video': 166, 'svg': 1746, 'tables': 338, 'live': 3608} Counter({'check decorative': 634, 'check transcript or silent source': 154})\r\nCounter({'external links outside local reachability test': 1518, 'card thumbnail carries adjacent linked text': 632, 'tables with named headers': 338, 'silent plus editorial description': 148, 'two caption tracks on screen recording': 18, 'timecoded transcript plus two VTT links': 6, 'dialog gets source alt when opened': 2}) 0 []\r\n"
+  },
+  {
+   "name": "actions.py",
+   "start": "2026-12-13 14:24:18 UTC",
+   "end": "2026-12-13 14:29:11 UTC",
+   "code": 0,
+   "output": "30\r\n60\r\n90\r\n120\r\n150\r\n"
+  },
+  {
+   "name": "keyboard_trace.py",
+   "start": "2026-12-13 14:17:42 UTC",
+   "end": "2026-12-13 14:23:15 UTC",
+   "code": 0,
+   "output": "40\r\n80\r\n120\r\n160\r\n200\r\n240\r\n280\r\n282 [15636, 15636] [] []\r\n"
+  },
+  {
+   "name": "figure_contrast.py",
+   "start": "2026-12-13 14:24:22 UTC",
+   "end": "2026-12-13 14:24:38 UTC",
+   "code": 0,
+   "output": "20 11.007\r\n"
+  },
+  {
+   "name": "keyboard_work.py",
+   "start": "2026-12-13 14:23:43 UTC",
+   "end": "2026-12-13 14:24:18 UTC",
+   "code": 0,
+   "output": "12 []\r\n"
+  },
+  {
+   "name": "keyboard_scope.py",
+   "start": "2026-12-13 14:23:15 UTC",
+   "end": "2026-12-13 14:23:43 UTC",
+   "code": 0,
+   "output": "signature coverage 63 63 missing []\r\n"
+  },
+  {
+   "name": "lineage_inputs.py",
+   "start": "2026-12-13 14:16:36 UTC",
+   "end": "2026-12-13 14:17:05 UTC",
+   "code": 0,
+   "output": "JAGO_PROMPT_PREMIUM_BILINGUAL_RELEASE.zip True af3016a60c51794990c1779cfdf8c02f78f80fe0fa241d1a8134d1e467f99082\r\nLES AI -1(2).html True 281cee49962467aed4f7c378b8c005f6a6cf1bde3fa57652fb3e3c0e265fcfc8\r\nPERPUS PROMPT(1).html True c8e84fd3ccc6df66db76aa77ea93677162ce83929e81655533a4e05c03e5c386\r\ngenmedia-creative-studio-main(2).zip True 63d35b6bf70eea396d246b070597ad0f619d101e8d5091f2d2d442f53ac48847\r\n"
+  },
+  {
+   "name": "package_limits.py",
+   "start": "2026-12-13 14:32:29 UTC",
+   "end": "2026-12-13 14:33:16 UTC",
+   "code": 0,
+   "output": "3041 82677933 archive/V08A.mp4 858260 76 18\r\n"
+  },
+  {
+   "name": "decisions.py",
+   "start": "2026-12-13 14:30:19 UTC",
+   "end": "2026-12-13 14:31:24 UTC",
+   "code": 0,
+   "output": "decisions 72 states 4 snapshots 12 AX 8\r\n"
+  },
+  {
+   "name": "locale_scan.py",
+   "start": "2026-12-13 14:18:33 UTC",
+   "end": "2026-12-13 14:20:02 UTC",
+   "code": 0,
+   "output": "labels 15057 flags 371 shared 217\r\n"
+  },
+  {
+   "name": "locale_extra.py",
+   "start": "2026-12-13 14:20:02 UTC",
+   "end": "2026-12-13 14:20:32 UTC",
+   "code": 0,
+   "output": "fields 618 updated fragments 25 review entries 588 unclassified 0 runtime 219 literals 0\r\n[] []\r\n"
+  },
+  {
+   "name": "source_semantics.py raw",
+   "start": "2026-12-13 14:21:20 UTC",
+   "end": "2026-12-13 14:22:15 UTC",
+   "code": 0,
+   "output": "{'website_sha256': '0fb9fd989b4ee3d187fbe753bd6a71506635e3480e34330a3680e2cb7bb787d8', 'time': '2026-12-13T14:21:25.802874+00:00', 'english_topics': 134, 'practice': 36, 'locale_records': 965, 'aliases': 264, 'exact_english': 82, 'localized_unit_queue': 11757, 'localized_types': {'line': 8546, 'heading': 1498, 'example': 1454, 'markup': 255, 'open fence': 4}, 'members': 5560, 'file_aliases': 536, 'structural_units': {'SKILL': 9126, 'NANO': 2611, 'GEN': 36147, 'ANTH': 1246, 'DAIR': 18471, 'JAGO': 29539}, 'distinct_spans_per_corpus': 58367, 'unmapped_or_unreviewed': 'Not closed by hash equality or topic assignment. Read the queues and inherited ledger.'}\r\n"
+  },
+  {
+   "name": "rights_scope.py",
+   "start": "2026-12-13 14:24:16 UTC",
+   "end": "2026-12-13 14:24:26 UTC",
+   "code": 0,
+   "output": "{'website_sha256': '0fb9fd989b4ee3d187fbe753bd6a71506635e3480e34330a3680e2cb7bb787d8', 'time': '2026-12-13T14:24:19.128564+00:00', 'items': 809, 'unique_hashes': 807, 'resolved_local_evidence': 809, 'unresolved': [], 'public_authorized': 0, 'by_role': {'brand': 4, 'font': 5, 'illustrative_new': 3, 'screenshot': 80, 'thumbnail': 16, 'generated_output': 8, 'caption': 8, 'screen_recording': 2, 'poster': 76, 'listening_mix': 2, 'narration_excerpt': 1, 'full': 242, 'card': 242, 'generated_video': 74, 'brief_output': 46}, 'scope': 'Local study. An attribution record cannot grant permission for publicity, voice, brand or indexing. No item was published.'}\r\n"
+  },
+  {
+   "name": "accessible_review.py",
+   "start": "2026-12-13 14:31:24 UTC",
+   "end": "2026-12-13 14:31:57 UTC",
+   "code": 0,
+   "output": "AX states 18 print 14 [] []\r\n"
+  },
+  {
+   "name": "commission_rights.py",
+   "start": "2026-12-13 13:55:56 UTC",
+   "end": "2026-12-13 13:55:57 UTC",
+   "code": 0,
+   "output": "46 source and derivative chains verified\r\n"
+  },
+  {
+   "name": "check_candidates.py",
+   "start": "2026-12-13 13:52:16 UTC",
+   "end": "2026-12-13 13:52:24 UTC",
+   "code": 0,
+   "output": "{'utc': '2026-12-13T13:52:20.007128+00:00', 'parquet': 'eecd341187bc91c07f5994ad0660d40228ea025616fd57a509bef8323677c68f', 'dataset_card': 'd4e51a582f661d61647fbd74c7974b8dc1b59a47fed20aa5a9597100875dd38e', 'rows': 2000000, 'added': 46, 'old_image_assignments': 37, 'old_video_assignments': 5, 'matches': 47, 'CMP18': {'first': 'S017', 'second': 'IMG018', 'author_hash_equal': True, 'seconds': 180, 'controls': {'seed': 865280127, 'step': 40, 'cfg': 7.0, 'sampler': 8, 'width': 512, 'height': 512}, 'limit': 'Checkpoint, uploader intent and server internals absent. No causal attribution to a single edit.'}}\r\n"
+  },
+  {
+   "name": "commission.cjs",
+   "start": "2026-12-13 13:52:42 UTC",
+   "end": "2026-12-13 13:52:51 UTC",
+   "code": 0,
+   "output": "\r\nFontconfig error: No writable cache directories\r\n\tC:/Users/MASTER 137/AppData/Local/fontconfig/cache\r\n\tC:/Users/MASTER 137/.cache/fontconfig\r\n\r\nFontconfig error: No writable cache directories\r\n\tC:/Users/MASTER 137/AppData/Local/fontconfig/cache\r\n\tC:/Users/MASTER 137/.cache/fontconfig\r\n\r\nFontconfig error: No writable cache directories\r\n\tC:/Users/MASTER 137/AppData/Local/fontconfig/cache\r\n\tC:/Users/MASTER 137/.cache/fontconfig\r\n\r\nFontconfig error: No writable cache directories\r\n\tC:/Users/MASTER 137/AppData/Local/fontconfig/cache\r\n\tC:/Users/MASTER 137/.cache/fontconfig\r\n46 verified full size conversions, minimum PSNR 27.28\n"
+  },
+  {
+   "name": "rebuild_education.py",
+   "start": "2026-12-13 14:17:05 UTC",
+   "end": "2026-12-13 14:17:19 UTC",
+   "code": 0,
+   "output": "1.3.2 1804 13932390 469e8513505c8eab012fd48fa5005b5e64d95b066ba28e04e011fcdf93d1ca09\r\n"
+  },
+  {
+   "name": "six.py brief recovered-inputs raw",
+   "start": "2026-12-13 14:17:19 UTC",
+   "end": "2026-12-13 14:18:33 UTC",
+   "code": 0,
+   "output": "guidance 38 archives 6 members 5560 gates 60 40\r\n"
+  },
+  {
+   "name": "study-sheets.cjs",
+   "start": "2026-12-13 14:23:42 UTC",
+   "end": "2026-12-13 14:24:14 UTC",
+   "code": 0,
+   "output": "\r\nFontconfig error: No writable cache directories\r\n\tC:/Users/MASTER 137/AppData/Local/fontconfig/cache\r\n\tC:/Users/MASTER 137/.cache/fontconfig\r\n\r\nFontconfig error: No writable cache directories\r\n\tC:/Users/MASTER 137/AppData/Local/fontconfig/cache\r\n\tC:/Users/MASTER 137/.cache/fontconfig\r\n\r\nFontconfig error: No writable cache directories\r\n\tC:/Users/MASTER 137/AppData/Local/fontconfig/cache\r\n\tC:/Users/MASTER 137/.cache/fontconfig\r\n\r\nFontconfig error: No writable cache directories\r\n\tC:/Users/MASTER 137/AppData/Local/fontconfig/cache\r\n\tC:/Users/MASTER 137/.cache/fontconfig\r\n247\n"
+  },
+  {
+   "name": "portfolio_test.py",
+   "start": "2026-12-13 14:24:35 UTC",
+   "end": "2026-12-13 14:27:55 UTC",
+   "code": 0,
+   "output": "id IMG011\r\nid IMG056\r\nid IMG105\r\nid IMG181\r\nid VID004\r\nen IMG011\r\nen IMG056\r\nen IMG105\r\nen IMG181\r\nen VID004\r\n0fb9fd989b4ee3d187fbe753bd6a71506635e3480e34330a3680e2cb7bb787d8 176 10 10 editor checks passed\r\n"
+  },
+  {
+   "name": "semantic_pass.py raw",
+   "start": "2026-12-13 14:18:47 UTC",
+   "end": "2026-12-13 14:20:11 UTC",
+   "code": 0,
+   "output": "{'website_sha256': '0fb9fd989b4ee3d187fbe753bd6a71506635e3480e34330a3680e2cb7bb787d8', 'utc': '2026-12-13T14:18:50.080230+00:00', 'members': 5560, 'units': 97140, 'distinct_span_hashes_by_corpus': 58367, 'member_review': Counter({'OPEN': 3170, 'ROUTE_RETAINED': 1040, 'IDENTICAL_FILE': 532, 'PRESERVED_BYTES': 444, 'MEDIA_HELD': 252, 'BUILD_METADATA': 59, 'TOPIC_ONLY': 52, 'RIGHTS_CONTEXT': 8, 'EMPTY': 3}), 'localized': Counter({'OPEN': 11613, 'MODULE_IMPORT': 73, 'MAPPED_LABEL': 67, 'LAYOUT_ONLY': 4}), 'priority_numeric_or_acronym': 3913, 'limit': 'Only exact byte identity, simple layout syntax and listed localized labels close narrow findings. Candidate links and numeric cues do not certify semantic equivalence.'}\r\n"
+  },
+  {
+   "name": "orders.py",
+   "start": "2026-12-13 14:24:26 UTC",
+   "end": "2026-12-13 14:24:35 UTC",
+   "code": 0,
+   "output": "{'IMG': {'MATCH_LOCAL': 76, 'OPEN': 112, 'PARTIAL': 12}, 'VID': {'OPEN': 45, 'PARTIAL': 1, 'MATCH_LOCAL': 4}, 'CMP': {'MATCH_LOCAL': 13, 'OPEN': 36, 'PARTIAL': 1}}\r\n"
+  },
+  {
+   "name": "pages_probe.py",
+   "start": "2026-12-13 14:30:15 UTC",
+   "end": "2026-12-13 14:32:27 UTC",
+   "code": 0,
+   "output": "1730 76660 Counter({'image/webp': 713, 'video/mp4': 76, 'text/vtt': 8, 'font/woff2': 5, 'image/png': 4, 'audio/wav': 3}) ['0fb9fd989b4ee3d187fbe753bd6a71506635e3480e34330a3680e2cb7bb787d8', '83f20ad2c6225811501e90265da959d1cef23c64b26901f30bfe98281dd2f5e4', '0fb9fd989b4ee3d187fbe753bd6a71506635e3480e34330a3680e2cb7bb787d8']\r\n"
+  }
+ ]
+}

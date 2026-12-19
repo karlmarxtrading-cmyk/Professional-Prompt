@@ -1,0 +1,32 @@
+{
+ "at": "2026-12-17T02:43:46+07:00",
+ "checks": [
+  [
+   "id",
+   404,
+   "Halaman tidak ditemukan"
+  ],
+  [
+   "id",
+   "theme + alternate locale persisted on reload"
+  ],
+  [
+   "id",
+   "global zero results, alternate locale and reset"
+  ],
+  [
+   "en",
+   404,
+   "Page not found"
+  ],
+  [
+   "en",
+   "theme + alternate locale persisted on reload"
+  ],
+  [
+   "en",
+   "global zero results, alternate locale and reset"
+  ]
+ ],
+ "errors": []
+}

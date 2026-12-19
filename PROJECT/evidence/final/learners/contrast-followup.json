@@ -1,0 +1,753 @@
+{
+ "when": "2026-12-14T07:15:02.757166+00:00",
+ "log": [
+  {
+   "key": "PA05",
+   "lang": "id",
+   "theme": "light",
+   "selector": "p:nth-child(7)",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Angka dalam tanda kutip sah sebagai teks JSON tetapi melanggar kontrak hitung. Uji juga nol dan kunci tambahan.",
+    "fg": "rgb(58, 53, 51)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 466.03125,
+    "bottom": 525.34375,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 11.576,
+   "passed": true
+  },
+  {
+   "key": "PA16",
+   "lang": "id",
+   "theme": "light",
+   "selector": ".jp-reader > p:nth-child(8)",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Konflik harus bisa direproduksi. Prototipe satu perangkat tidak menjamin sinkronisasi antarpengguna.",
+    "fg": "rgb(58, 53, 51)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 481.609375,
+    "bottom": 511.265625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 11.576,
+   "passed": true
+  },
+  {
+   "key": "PA23",
+   "lang": "id",
+   "theme": "light",
+   "selector": ".deck.actions:nth-child(10) > .text-link:nth-child(1)",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Uji gambar A/B",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 475.671875,
+    "bottom": 515.671875,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "PA23",
+   "lang": "id",
+   "theme": "light",
+   "selector": ".deck.actions:nth-child(10) > .text-link:nth-child(2)",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Bola kaca dan cahaya",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 475.671875,
+    "bottom": 515.671875,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "id",
+   "theme": "light",
+   "selector": ".deck.actions:nth-child(10) > .text-link:nth-child(1)",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Uji gambar A/B",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 475.703125,
+    "bottom": 515.703125,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "id",
+   "theme": "light",
+   "selector": ".deck.actions:nth-child(10) > .text-link:nth-child(2)",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Cat kuning menjadi putih",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 475.703125,
+    "bottom": 515.703125,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "LABP04",
+   "lang": "id",
+   "theme": "light",
+   "selector": "a[href=\"../../academy/pa06/index.html\"]",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Zero-shot dan few-shot",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 476.0625,
+    "bottom": 516.0625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "LABP04",
+   "lang": "id",
+   "theme": "light",
+   "selector": ".text-link[href=\"../index.html\"]",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Lab profesional",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 476.0625,
+    "bottom": 516.0625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "LABP10",
+   "lang": "id",
+   "theme": "light",
+   "selector": "a[href=\"../../academy/pa10/index.html\"]",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Metaprompt dan revisi terarah",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 476.0625,
+    "bottom": 516.0625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "LABP10",
+   "lang": "id",
+   "theme": "light",
+   "selector": "a[href=\"../../academy/pa15/index.html\"]",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Audit prompt dan eksperimen terkontrol",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 476.0625,
+    "bottom": 516.0625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "LABP10",
+   "lang": "id",
+   "theme": "light",
+   "selector": ".text-link[href=\"../index.html\"]",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Lab profesional",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 476.0625,
+    "bottom": 516.0625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "PA05",
+   "lang": "id",
+   "theme": "dark",
+   "selector": "#experiment > h2",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Jawaban model dari arsip",
+    "fg": "rgb(249, 244, 239)",
+    "bg": "rgb(32, 28, 29)",
+    "top": 479.390625,
+    "bottom": 504.75,
+    "headerBottom": 69,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 15.43,
+   "passed": true
+  },
+  {
+   "key": "PA16",
+   "lang": "id",
+   "theme": "dark",
+   "selector": "#experiment > h2",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Jawaban model dari arsip",
+    "fg": "rgb(249, 244, 239)",
+    "bg": "rgb(32, 28, 29)",
+    "top": 479.734375,
+    "bottom": 505.09375,
+    "headerBottom": 69,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 15.43,
+   "passed": true
+  },
+  {
+   "key": "PA23",
+   "lang": "id",
+   "theme": "dark",
+   "selector": "#experiment > h2",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Jawaban model dari arsip",
+    "fg": "rgb(249, 244, 239)",
+    "bg": "rgb(32, 28, 29)",
+    "top": 479.34375,
+    "bottom": 504.703125,
+    "headerBottom": 69,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 15.43,
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "id",
+   "theme": "dark",
+   "selector": "#experiment > h2",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Jawaban model dari arsip",
+    "fg": "rgb(249, 244, 239)",
+    "bg": "rgb(32, 28, 29)",
+    "top": 479.640625,
+    "bottom": 505,
+    "headerBottom": 69,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 15.43,
+   "passed": true
+  },
+  {
+   "key": "LABP04",
+   "lang": "id",
+   "theme": "dark",
+   "selector": "#experiment > h2",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Jawaban model dari arsip",
+    "fg": "rgb(249, 244, 239)",
+    "bg": "rgb(32, 28, 29)",
+    "top": 479.09375,
+    "bottom": 504.453125,
+    "headerBottom": 69,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 15.43,
+   "passed": true
+  },
+  {
+   "key": "LABP10",
+   "lang": "id",
+   "theme": "dark",
+   "selector": "#experiment > h2",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Jawaban model dari arsip",
+    "fg": "rgb(249, 244, 239)",
+    "bg": "rgb(32, 28, 29)",
+    "top": 479.796875,
+    "bottom": 505.15625,
+    "headerBottom": 69,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 15.43,
+   "passed": true
+  },
+  {
+   "key": "PA05",
+   "lang": "en",
+   "theme": "light",
+   "selector": "p:nth-child(7)",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "A quoted number parses as text but breaks the counting contract. Test zero and extra keys too.",
+    "fg": "rgb(58, 53, 51)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 481.03125,
+    "bottom": 510.6875,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 11.576,
+   "passed": true
+  },
+  {
+   "key": "PA16",
+   "lang": "en",
+   "theme": "light",
+   "selector": ".jp-reader > p:nth-child(8)",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Conflicts must be reproducible. A single-device prototype cannot ensure multi-user sync.",
+    "fg": "rgb(58, 53, 51)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 480.96875,
+    "bottom": 510.625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 11.576,
+   "passed": true
+  },
+  {
+   "key": "PA23",
+   "lang": "en",
+   "theme": "light",
+   "selector": ".deck.actions:nth-child(10) > .text-link:nth-child(1)",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Image trials",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 476.015625,
+    "bottom": 516.015625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "PA23",
+   "lang": "en",
+   "theme": "light",
+   "selector": ".deck.actions:nth-child(10) > .text-link:nth-child(2)",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Glass spheres and light",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 476.015625,
+    "bottom": 516.015625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "en",
+   "theme": "light",
+   "selector": ".deck.actions:nth-child(10) > .text-link:nth-child(1)",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Image trials",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 475.703125,
+    "bottom": 515.703125,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "en",
+   "theme": "light",
+   "selector": ".deck.actions:nth-child(10) > .text-link:nth-child(2)",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Yellow to white paint",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 475.703125,
+    "bottom": 515.703125,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "LABP04",
+   "lang": "en",
+   "theme": "light",
+   "selector": "a[href=\"../../academy/pa06/index.html\"]",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Zero-shot and few-shot",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 476.40625,
+    "bottom": 516.40625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "LABP04",
+   "lang": "en",
+   "theme": "light",
+   "selector": ".text-link[href=\"../index.html\"]",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Professional Labs",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 476.40625,
+    "bottom": 516.40625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "LABP10",
+   "lang": "en",
+   "theme": "light",
+   "selector": "a[href=\"../../academy/pa10/index.html\"]",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Metaprompts and targeted revision",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 476.0625,
+    "bottom": 516.0625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "LABP10",
+   "lang": "en",
+   "theme": "light",
+   "selector": "a[href=\"../../academy/pa15/index.html\"]",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Prompt auditing and controlled experiments",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 476.0625,
+    "bottom": 516.0625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "LABP10",
+   "lang": "en",
+   "theme": "light",
+   "selector": ".text-link[href=\"../index.html\"]",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Professional Labs",
+    "fg": "rgb(110, 35, 58)",
+    "bg": "rgb(251, 250, 246)",
+    "top": 476.0625,
+    "bottom": 516.0625,
+    "headerBottom": 77,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 10.235,
+   "passed": true
+  },
+  {
+   "key": "PA05",
+   "lang": "en",
+   "theme": "dark",
+   "selector": "#experiment > h2",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Archived model replies",
+    "fg": "rgb(249, 244, 239)",
+    "bg": "rgb(32, 28, 29)",
+    "top": 478.984375,
+    "bottom": 504.34375,
+    "headerBottom": 69,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 15.43,
+   "passed": true
+  },
+  {
+   "key": "PA16",
+   "lang": "en",
+   "theme": "dark",
+   "selector": "#experiment > h2",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Archived model replies",
+    "fg": "rgb(249, 244, 239)",
+    "bg": "rgb(32, 28, 29)",
+    "top": 479.09375,
+    "bottom": 504.453125,
+    "headerBottom": 69,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 15.43,
+   "passed": true
+  },
+  {
+   "key": "PA23",
+   "lang": "en",
+   "theme": "dark",
+   "selector": "#experiment > h2",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Archived model replies",
+    "fg": "rgb(249, 244, 239)",
+    "bg": "rgb(32, 28, 29)",
+    "top": 479.484375,
+    "bottom": 504.84375,
+    "headerBottom": 69,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 15.43,
+   "passed": true
+  },
+  {
+   "key": "PA28",
+   "lang": "en",
+   "theme": "dark",
+   "selector": "#experiment > h2",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Archived model replies",
+    "fg": "rgb(249, 244, 239)",
+    "bg": "rgb(32, 28, 29)",
+    "top": 479.265625,
+    "bottom": 504.625,
+    "headerBottom": 69,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 15.43,
+   "passed": true
+  },
+  {
+   "key": "LABP04",
+   "lang": "en",
+   "theme": "dark",
+   "selector": "#experiment > h2",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Archived model replies",
+    "fg": "rgb(249, 244, 239)",
+    "bg": "rgb(32, 28, 29)",
+    "top": 479.71875,
+    "bottom": 505.078125,
+    "headerBottom": 69,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 15.43,
+   "passed": true
+  },
+  {
+   "key": "LABP10",
+   "lang": "en",
+   "theme": "dark",
+   "selector": "#experiment > h2",
+   "reason": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+   "reading_position": {
+    "text": "Archived model replies",
+    "fg": "rgb(249, 244, 239)",
+    "bg": "rgb(32, 28, 29)",
+    "top": 479.78125,
+    "bottom": 505.140625,
+    "headerBottom": 69,
+    "axePasses": [
+     "color-contrast"
+    ],
+    "axeIncomplete": [],
+    "axeViolations": []
+   },
+   "contrast": 15.43,
+   "passed": true
+  }
+ ]
+}

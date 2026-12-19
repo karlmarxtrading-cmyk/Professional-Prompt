@@ -1,0 +1,236 @@
+{
+ "results": {
+  "SRC01": [
+   {
+    "check": "Four complete byte streams match the original SHA-256 manifest including reconstructed GitHub branch ZIP",
+    "pass": true,
+    "detail": [
+     {
+      "input": "JAGO_PROMPT_PREMIUM_BILINGUAL_RELEASE.zip",
+      "source_filename": "JAGO_PROMPT_PREMIUM_BILINGUAL_RELEASE.zip",
+      "source_sha256": "af3016a60c51794990c1779cfdf8c02f78f80fe0fa241d1a8134d1e467f99082",
+      "method": "Direct file bytes",
+      "checked_size": 29981052,
+      "expected": "af3016a60c51794990c1779cfdf8c02f78f80fe0fa241d1a8134d1e467f99082",
+      "observed": "af3016a60c51794990c1779cfdf8c02f78f80fe0fa241d1a8134d1e467f99082",
+      "matched": true,
+      "crc": "OK",
+      "members": 244
+     },
+     {
+      "input": "LES AI -1(2).html",
+      "source_filename": "LES AI -1.html",
+      "source_sha256": "281cee49962467aed4f7c378b8c005f6a6cf1bde3fa57652fb3e3c0e265fcfc8",
+      "method": "Direct file bytes",
+      "checked_size": 1709588,
+      "expected": "281cee49962467aed4f7c378b8c005f6a6cf1bde3fa57652fb3e3c0e265fcfc8",
+      "observed": "281cee49962467aed4f7c378b8c005f6a6cf1bde3fa57652fb3e3c0e265fcfc8",
+      "matched": true
+     },
+     {
+      "input": "PERPUS PROMPT(1).html",
+      "source_filename": "PERPUS PROMPT.html",
+      "source_sha256": "c8e84fd3ccc6df66db76aa77ea93677162ce83929e81655533a4e05c03e5c386",
+      "method": "Direct file bytes",
+      "checked_size": 485278,
+      "expected": "c8e84fd3ccc6df66db76aa77ea93677162ce83929e81655533a4e05c03e5c386",
+      "observed": "c8e84fd3ccc6df66db76aa77ea93677162ce83929e81655533a4e05c03e5c386",
+      "matched": true
+     },
+     {
+      "input": "genmedia-creative-studio-main(2).zip",
+      "source_filename": "genmedia-pinned.zip",
+      "source_sha256": "d0cf4a75bb41583217d936d69531356ed2dd0b570b67a39064f869bbd401b41e",
+      "method": "Verified reconstruction from public commit ZIP with branch wrapper restored",
+      "checked_size": 155296224,
+      "expected": "63d35b6bf70eea396d246b070597ad0f619d101e8d5091f2d2d442f53ac48847",
+      "observed": "63d35b6bf70eea396d246b070597ad0f619d101e8d5091f2d2d442f53ac48847",
+      "matched": true,
+      "crc": "OK",
+      "members": 1410
+     }
+    ]
+   }
+  ],
+  "SRC02": [
+   {
+    "check": "P001–P274 and B01–B12 match baseline SHA-256",
+    "pass": true,
+    "detail": null
+   }
+  ],
+  "SRC03": [
+   {
+    "check": "Every chapter and stage is represented",
+    "pass": true,
+    "detail": null
+   }
+  ],
+  "SRC04": [
+   {
+    "check": "Independent ledger carries 69 book code blocks and 286 practical prompt blocks",
+    "pass": true,
+    "detail": null
+   }
+  ],
+  "SRC06": [
+   {
+    "check": "All 127 baseline GenMedia hashes, aliases and input contexts reconcile",
+    "pass": true,
+    "detail": null
+   }
+  ],
+  "SRC07": [
+   {
+    "check": "All archive paths dispositioned including 186 candidates and out-of-candidate signals",
+    "pass": true,
+    "detail": 1410
+   }
+  ],
+  "SRC08": [
+   {
+    "check": "All original strings and UTF-8 files match source hashes; IDs and source-context keys remain distinct",
+    "pass": true,
+    "detail": 444
+   }
+  ],
+  "SRC05": [
+   {
+    "check": "Every source block, including all exercises, tables, mathematical passages and appendices, has a reachable anchor",
+    "pass": true,
+    "detail": {
+     "blocks": 2088,
+     "unmapped": [],
+     "source_structure": {
+      "curriculum": {
+       "source": "LES AI -1(2).html",
+       "blocks": 854,
+       "pre": 69,
+       "tables": 94,
+       "math": 3,
+       "headings": 257
+      },
+      "library": {
+       "source": "PERPUS PROMPT(1).html",
+       "blocks": 1234,
+       "pre": 286,
+       "tables": 0,
+       "math": 0,
+       "headings": 328
+      }
+     }
+    }
+   }
+  ],
+  "SRC09": [
+   {
+    "check": "Errata are tracked separately from original source",
+    "pass": true,
+    "detail": null
+   }
+  ],
+  "LOC01": [
+   {
+    "check": "Every route has an actual locale counterpart",
+    "pass": true,
+    "detail": 865
+   }
+  ],
+  "LOC02": [
+   {
+    "check": "Each source block has a localised structural counterpart in output",
+    "pass": true,
+    "detail": null
+   }
+  ],
+  "LOC03": [
+   {
+    "check": "Published record schema has both display languages and independent source/translation strings",
+    "pass": true,
+    "detail": 444
+   }
+  ],
+  "LOC04": [
+   {
+    "check": "All pages have localised document language, title, description, and alt attributes",
+    "pass": true,
+    "detail": null
+   }
+  ],
+  "LOC06": [
+   {
+    "check": "All genuine variable tokens are retained in both prompt variants",
+    "pass": true,
+    "detail": []
+   }
+  ],
+  "VIS04": [
+   {
+    "check": "Shared header, footer, single H1 and main landmark on every page",
+    "pass": true,
+    "detail": null
+   }
+  ],
+  "ENG02": [
+   {
+    "check": "All internal paths and fragments resolved case-sensitively; IDs unique",
+    "pass": true,
+    "detail": {
+     "checked_unique_pairs": 5380,
+     "broken": [],
+     "duplicate_ids": []
+    }
+   }
+  ],
+  "ENG10": [
+   {
+    "check": "Deploy root has no input archives, notebook, unlicensed video, credentials or server scripts",
+    "pass": true,
+    "detail": []
+   }
+  ],
+  "ENG04": [
+   {
+    "check": "Static pages have no inline scripts/handlers or external runtime URLs; no eval or credential pattern",
+    "pass": true,
+    "detail": null
+   }
+  ],
+  "MED01": [
+   {
+    "check": "Retained input/output source IDs and evidence hashes match independently verified source manifest",
+    "pass": true,
+    "detail": {
+     "documented_output_screenshot": 3,
+     "input_reference": 8,
+     "documented_generated_output": 1
+    }
+   }
+  ],
+  "MED02": [
+   {
+    "check": "Every published record declares a source-based visual state and keeps withheld media off its page",
+    "pass": true,
+    "detail": null
+   }
+  ],
+  "MED03": [
+   {
+    "check": "Every deployable image and font is covered by an approved or original-work ledger entry",
+    "pass": true,
+    "detail": null
+   }
+  ],
+  "MED04": [
+   {
+    "check": "All four affiliate videos and their associated narrated claims are excluded",
+    "pass": true,
+    "detail": null
+   }
+  ]
+ },
+ "errors": {},
+ "html_pages": 1730,
+ "total_bytes": 78391147,
+ "css_js_gzip": 53700
+}

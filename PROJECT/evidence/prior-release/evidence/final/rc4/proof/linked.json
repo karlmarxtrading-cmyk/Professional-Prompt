@@ -1,0 +1,48 @@
+[
+ {
+  "dataset": "WenhaoWang/VidProM",
+  "commit": "0c0900e6a037b058b1903bc1de9bcb6037d9fc24",
+  "licence": "cc-by-nc-4.0",
+  "gated": false,
+  "fields": [
+   "grid_gpu13.json",
+   "grid_vidprom_diffusiondb.json",
+   "grid_vidprom_panda.json"
+  ]
+ },
+ {
+  "dataset": "tianleliphoebe/genai-arena-video-mp4",
+  "commit": "eb0e4f6a004a33afc6fa4d76b7e1bc9ed26f5723",
+  "licence": "undisclosed",
+  "gated": false,
+  "fields": []
+ },
+ {
+  "dataset": "CCCCCC/VPO",
+  "commit": "5b6367a5800964e55765d025b7e99caaf872e920",
+  "licence": "apache-2.0",
+  "gated": false,
+  "fields": [
+   "dpo_data_2b.json",
+   "dpo_data_5b.json",
+   "sft_data.json"
+  ]
+ },
+ {
+  "dataset": "jiyatai/Prompt-A-Video-SFT-data",
+  "commit": "82804d64224d2eb578c1475073358faff9619b61",
+  "licence": "undisclosed",
+  "gated": false,
+  "fields": [
+   "CV_prompt_pairs_glm_webvid.json",
+   "OS_prompt_pairs_gpt4o_webvid.json"
+  ]
+ },
+ {
+  "dataset": "hexuan21/VideoScore2_video_cache",
+  "commit": "c0c4b114def14a3aaaf602ac97f11d40e2e58d61",
+  "licence": "undisclosed",
+  "gated": "auto",
+  "fields": []
+ }
+]

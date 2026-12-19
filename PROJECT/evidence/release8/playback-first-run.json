@@ -1,0 +1,23 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "concurrent_load": true,
+ "attempts": [
+  {
+   "name": "field_player.py",
+   "code": 1,
+   "start": "2026-12-14 07:02:55 UTC",
+   "end": "2026-12-14 07:04:13 UTC",
+   "cmd": "python -B -X utf8 sealed/tests/field_player.py",
+   "first_observation": "field-busy.json"
+  },
+  {
+   "name": "qa/frames7.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe",
+   "code": 1,
+   "start": "2026-12-14 07:05:51 UTC",
+   "end": "2026-12-14 07:08:26 UTC",
+   "cmd": "python -B -X utf8 sealed/qa/frames7.py tools-local/node_modules/@ffprobe-installer/win32-x64/ffprobe.exe",
+   "first_observation": "frames-busy.json"
+  }
+ ],
+ "scope": "These full runs returned nonzero status for dropped frames. Their original measurements are retained under the listed names. The later full runs use the same criteria. Also inspect curated-browser/replay.json and release7/paired-retest.json."
+}

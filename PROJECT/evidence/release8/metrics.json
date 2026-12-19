@@ -1,0 +1,16 @@
+{
+ "website_sha256": "89164589931f063e904125affa85404188d356f2150708d9436497c8790466d9",
+ "verified_utc": "2026-12-14T07:22:46.574649+00:00",
+ "counts": {
+  "PASS": 88,
+  "BLOCKED": 9,
+  "SUPERSEDED BY PRODUCT OWNER DECISION": 3
+ },
+ "retained": 87,
+ "homepage_median_lcp_ms": 2108,
+ "homepage_median_cls": 0,
+ "homepage_max_bytes": 296458,
+ "keyboard_reached": 19178,
+ "keyboard_states": 324,
+ "verified_artifacts": 63
+}

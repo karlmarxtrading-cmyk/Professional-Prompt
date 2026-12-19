@@ -1,0 +1,31 @@
+:root{color-scheme:light dark;--paper:#fff;--bg:#f8f6f1;--ink:#211b23;--wine:#75183f;--edge:#817078}
+@media(prefers-color-scheme:dark){:root{--paper:#292329;--bg:#171319;--ink:#faf7fa;--wine:#ffb4d4;--edge:#b698aa}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+header,main{width:min(92%,75rem);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;border-bottom:1px solid var(--edge);font-weight:750}
+header span,a,h1,summary,#feedback{color:var(--wine)}
+main{padding-bottom:4rem}
+h1{font:700 clamp(2rem,5vw,3rem)/1.05 Georgia,serif;margin:2.25rem 0 1rem}
+h2{font-size:1.2rem}
+.toolbar,.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.toolbar{grid-template-columns:1fr 2fr auto;align-items:end;margin-top:1rem}
+form,.reading{border:1px solid var(--edge);border-radius:12px;background:var(--paper);padding:clamp(.75rem,2vw,1.5rem)}
+form{margin-block:1.5rem}
+.reading{max-height:49vh;overflow:auto;white-space:pre-wrap;line-height:1.55;margin-top:1rem}
+label{display:grid;font-weight:600;margin:.75rem 0;gap:.25rem}
+input,textarea,select,button{font:inherit;font-weight:400;max-width:100%;color:inherit;min-height:46px;padding:.55rem .75rem;border:1px solid var(--edge);border-radius:.5rem;background:var(--paper)}
+label>input:not([type=checkbox]),textarea,select{width:100%}
+button,summary{cursor:pointer;font-weight:650}
+summary,a{display:inline-block;min-height:44px;padding:.55rem 0}
+summary{display:list-item}
+button:hover:not(:disabled),.primary{background:var(--wine);color:var(--paper)}
+button:disabled{cursor:default;opacity:.7}
+.human{display:flex;align-items:center;gap:.6rem}
+input[type=checkbox]{width:1.4rem;flex:none}
+.toolbar label{margin:0}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+#status,#feedback{min-height:1.6em;font-weight:650}
+li{margin-block:.8rem}
+@media(max-width:45rem){.toolbar,.pair{grid-template-columns:minmax(0,1fr)}}
+[hidden]{display:none!important}

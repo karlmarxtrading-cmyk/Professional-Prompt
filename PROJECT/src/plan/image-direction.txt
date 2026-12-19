@@ -1,0 +1,195 @@
+004|Isolate a cobalt ceramic pour-over cone.|Show the entire silhouette on pure white, including the opening in the handle. Crisp edge with no fringe, one soft contact shadow and no other objects.
+005|Line up three enamel travel cups.|Align their bases on one plane. The short ivory cup is left, the medium burgundy cup central and the tall teal cup right. Same lens and rim ellipse.
+006|Show a parcel just opened.|Overhead ivory mailer with a single teal notebook in tissue. The lid lies to the right, with one intact wax seal on the left. Preserve rectangular corners.
+007|Show the size of a linen pencil pouch.|Place one plain wooden pencil flat against the long edge, both parallel on the same plane. Leave both pencil ends visible without numerical size claims.
+008|Create a tea box label.|Flat frontal carton, one large word “PAGI” above a simple leaf silhouette. Keep type clear of the folded edges. No seals, nutrition or performance claims.
+009|Show a rainy-season desk campaign.|Use a dry burgundy thermos behind a rain-streaked window. Leave the pale upper left open for copy. Separate sharp thermos edges from soft droplets.
+010|Describe a colour variant of the same travel mug.|Two matching plain lidded mugs, one teal and one apricot. Hold rim shape, viewing angle, shadow and handle orientation constant.
+011|Propose a paper workshop identity board.|Arrange an ivory stock swatch, teal thread and an original folded-leaf symbol on a 3-column grid. Make the stock sample twice as wide as the thread.
+012|Apply a small hand-drawn leaf emblem to stationery.|Repeat exactly one burgundy emblem on an envelope flap and letterhead. Align both sheets on a dark timber desk. No address or type.
+013|Show a printed identity palette.|Use three clearly separated vertical fields of dark plum, warm ivory and sage. Allocate roughly half the page to ivory. Keep the surface matte with crisp boundaries.
+014|Visualise a sign for a fictional seed library.|Place a single original seed symbol on a small projecting ivory sign perpendicular to a timber facade. Show its bracket and a legible silhouette from the footpath.
+015|Design a three-part soap packaging family.|Align one large refill pack and two smaller paper sleeves. Use a consistent arch shape and vary only the bottom stripe. No brand or certification marks.
+016|Build a repeat pattern for a fictional pottery club.|Use alternating cup and leaf silhouettes on an ivory square. Match the motifs at opposite edges for seamless repetition. No shadows.
+017|Design a community garden avatar.|Centre a single seedling inside a plain circle. Use a thick stem and two broad leaves that remain distinct at 32 pixels. Keep detail away from the crop edge.
+018|Show a bicycle repair class campaign.|Arrange a teal saddle, a plain bell and a wheel on the right half of a clean workbench. Reserve a contiguous light area at left for a two-line announcement.
+019|Show two sides of a craft tutor’s business card.|Place matching horizontal cards parallel on linen. Use one large folded-paper icon on the front and three plain ruling lines on the back. No contact data.
+020|Design the cover of a presentation for a fictional weaving studio.|Let one burgundy thread travel diagonally from the lower left to a loom detail at the right edge. Reserve a plain upper left quadrant for a title.
+021|Illustrate a story on urban shade.|Use a cut-paper canopy spanning a bench and a bare pavement patch under the same sun. Distinguish the two temperatures by palette, without invented measurements.
+022|Compose a magazine cover about tiny gardens.|Frame a miniature greenhouse below the upper quarter. Keep a continuous warm sky for the masthead and two distinct side margins. No generated type.
+023|Compose a mystery book cover.|Show a single bright brass key in the gap between two dark library shelves. Keep the top third quiet for the title. Strong silhouette at thumbnail size.
+024|Create an article spot illustration about time.|Combine one open book and one clock shadow into a compact black ink shape, isolated on ivory. Keep the gutter of the book clear and the shadow readable at small size.
+025|Illustrate an opinion column on competing priorities.|Two paths lead from one wooden desk to a garden and a clock tower. Use equal visual weight for both choices and keep the junction visible.
+026|Open a feature on traditional paper making.|Frame handmade sheets drying across the right page of an editorial spread. Keep the centre gutter empty and show fibres in the closest sheet.
+027|Show an invented adult ceramicist for a profile story.|Create an original fictional adult in a full apron, relaxed beside a wheel. Eye-level environmental portrait. Show natural hands, one clay bowl and clean side light. No resemblance to a public figure.
+028|Draw a visual timeline of a community greenhouse.|Place four chronological images along a left-to-right path. Empty site, frame, glazing, plants. Keep the site orientation and building proportions stable.
+029|Make a newsletter banner on night reading.|Place a lamp and open book low on the right, leaving dark, uncluttered space to the left. Keep the light pool confined to the paper.
+030|Make an editorial cover with a clear reading order.|Set exactly “PAGI” as a large burgundy title above the smaller word “KELAS”. Frame a minimal horizon below. No extra characters or logos.
+031|Use two equal-size circles to demonstrate 1/2 and 2/4. Shade equal areas. The left circle must show two sectors and the right four.
+032|Draw a compass construction of an equilateral triangle. Show a horizontal base, two equal-radius arcs meeting above it and three straight sides. No invented measurements.
+033|Create an introductory plant cell teaching diagram with a cell wall, nucleus and large vacuole. Use unobstructed leader lines. Treat it as a simplified classroom schematic.
+034|Arrange the eight planets in order in a simplified strip. Include the exact note “TIDAK BERSKALA”. Keep Earth third and do not imply relative diameters are accurate.
+035|Illustrate a fictional village archive timeline with exactly three marked years 1920, 1960 and 2000. Place one document icon beneath each. Label the work “FIKSI”.
+036|Make a reading card with the word “MATA” and a large original drawing of an eye. Keep the four letters on one baseline.
+037|Build a printable sorting exercise with six geometric shapes and two blank boxes. Three circles and three triangles. Avoid colours as the only cue.
+038|Draw a stationary block on a flat desk. Add two equal vertical arrows from its centre, weight down and normal up. No horizontal arrows.
+039|Draw a flowchart for choosing a seat. One decision diamond checks remaining seats, followed by exactly two outcomes, available or full. No crossing paths.
+040|Create a high-contrast map of learning goals with a parent node and three labelled child nodes. Differentiate branches by line pattern as well as colour.
+041|Redesign a fictional living room around a linen sofa and two north windows. Keep the west door clear. Position a low table out of the main path.
+042|Show an overhead studio apartment with a sleeping nook along the east wall. Keep a clear route between entry and kitchen. Use one foldout table.
+043|Draw a classroom with four islands of desks and a central aisle. Every row should have an unobstructed path to the board.
+044|Visualise a compact bookshop with a checkout desk by the exit. Set shelves perpendicular to the back wall and retain a central path.
+045|Render an empty fictional office with daylight falling through one east-facing window onto an oak desk. Include an identifiable window shadow for an animation reference.
+046|Stage a material palette for a noodle bar using matte brick, pale oak and green ceramic. Show one sample on the wall and one near the tabletop for each finish.
+047|Show a quiet bedroom with a pale wooden headboard. Restrict the palette to oat linen and sage cushions. Preserve perspective between bed, floor and window.
+048|Show three matching oak cabinet doors under a kitchen worktop. Align hinges and reveal gaps. Keep all handles at one height in a frontal elevation.
+049|Create a hotel lobby with a circular welcome desk, skylight and two lifts at the rear. Leave a continuous visible route between the three.
+050|Plan a library entrance with a step-free circulation loop. Mark seating and turning areas with distinct outlines. Present a design concept without compliance claims.
+051|Show a straight-on elevation of a two-storey reading house. Align three windows on each level and mark the entrance by a single arch.
+052|Arrange a small courtyard around a rain tree. Surround it with a continuous paved ring and one low bench along the north edge.
+053|Show a community hall in an imaginary terraced village. Include a path, adjacent houses and a stream as scale references, without real addresses.
+054|Detail an unbranded timber screen in front of terracotta brick. Show gaps, support battens and how sunlight passes through them.
+055|Show an open-sided pavilion with a folded roof on four posts. Maintain clear pedestrian sight lines in both directions.
+056|Show a dusk garden path with three low fixtures illuminating the paving. Keep tree crowns dim and show separate light pools.
+057|Design a row of three modular study cabins. Preserve a common module width while alternating two roof orientations.
+058|Show a fictional pedestrian street with shade trees and an uninterrupted walkway. Put signs and benches off the clear path.
+059|Make a conceptual section through a two-level workshop. Show the stair connecting both floors below a roof lantern. Differentiate cut surfaces with hatching.
+060|Plan a planted slope with three broad terraces and a visible water channel. Keep the contours separate and route the path around water.
+061|Front view of an original small garden robot. One bent blue antenna, two round green lenses, ivory body, leaf badge on its own left and exactly three joints per arm. Neutral light.
+062|Use IMG061 to show a strict right profile against the same background. Retain one antenna, chassis proportions and the near lens. Account for hidden parts.
+063|Use IMG061 to show a three-quarter view from its left. Keep the leaf badge on the same physical side and preserve lens spacing.
+064|Use the same robot from IMG061 in four expressions. Change eyelid angle and light intensity alone. Keep all four bodies at identical scale.
+065|Give the robot from IMG061 a removable rust scarf. Protect the antenna and badge, and leave the feet in their original positions.
+066|Show the robot from IMG061 in a single neutral stance on an ivory background. Keep the right arm free for a later wave. Show all joints.
+067|Place a small terracotta pot between the hands of the garden robot from IMG061. Ensure both hands touch the pot without clipping.
+068|Stage the garden robot from IMG061 next to a taller original paper crane. Place them at different depths with separate shadows. No overlap at the eyes.
+069|Reduce the robot from IMG061 to simple paper geometry. Keep the asymmetrical antenna, two lenses and leaf badge. Avoid human age cues.
+070|Retain the neutral expression of the garden robot from IMG061 while changing background colour to muted sage. Protect eye highlights and antenna tip.
+071|Paint a flat two-dimensional background for an original night market. Three planes of awnings, a clear centre path and no people or lettering.
+072|Illustrate an original paper-cut garden in warm daylight. Keep a clear top-left to bottom-right path for a single falling leaf to be animated later.
+073|Build a pixel-art pond scene from a small fixed palette. Keep one tile scale, crisp reeds, an open path and a reflection below each stone.
+074|Design a single game inventory icon for a fictional seed pouch. Use a tied neck and broad leaf mark readable at 32 pixels. No recognizable existing game assets.
+075|Lay out an original botanical puzzle interface. One large playing area and three distinct shape controls with clear selected state. Differentiate by outline as well as colour.
+076|Show an isometric paper observatory on an island. Make all parallel walls follow the same axes, and include one continuous stair to the dome.
+077|Create a handcrafted stop-motion-style paper picnic still. Show real fibre texture on a folded cup and a single frame of a bird stepping forward.
+078|Use two-level cel shading for a fictional lantern boat at dusk. Keep a clean outline and coherent shadows along the hull.
+079|Create an original flat-shape courier character with a square satchel and two-tone coat. Keep the silhouette readable in one colour.
+080|Lay out a three-panel sequence of a seed opening into a sprout. Use the same camera angle, soil line and pot shape in every panel.
+081|Studio portrait of an entirely fictional adult gardener in a plain work apron. Natural skin texture, soft side key, neutral grey background. No resemblance to a public figure.
+082|Show the invented adult from IMG081 by a bench in a seed library. Keep the face and apron consistent. Include a tray and a hand resting naturally beside it.
+083|Place the fictional adult from IMG081 against deep charcoal. Use a narrow side light to retain the outline of both eyes and the collar.
+084|Use the same fictional adult from IMG081 against diffuse white. Preserve fabric detail in highlights without washing out the facial contour.
+085|Light a strict profile of the fictional adult from IMG081. Create a single rim along forehead and cheek. Keep the near eye visible.
+086|Frame the fictional adult from IMG081 head and shoulders with generous top margin. Set the eye line in the upper third and keep the backdrop plain.
+087|Make a full-body silhouette of the invented gardener in IMG081 beside one large window. Keep both arms distinct from the torso.
+088|Seat the fictional adult from IMG081 sideways on a plain stool. Turn the face toward the camera and leave space in the direction of gaze.
+089|Give the fictional adult from IMG081 an original indigo theatre coat and plain cap. Preserve facial features and show the collar fastener.
+090|Retouch the synthetic portrait IMG081 only to soften a background crease. Preserve skin texture, face shape, eye position and clothing exactly.
+091|Create a menu photograph of three rice cakes on one dark plate. Use gentle window light and reserve a clean upper margin for editable menu copy.
+092|Show a macro view of tiny bubbles along the rim of a plain glass of tea. Focus on the meniscus while retaining a recognisable curved edge.
+093|Arrange one lime, two ginger slices and three mint leaves in a flat overhead row. Maintain equal scale and avoid overlapping ingredients.
+094|Show one baking step, folding flour into a bowl with a wooden spoon. Use a clear side view of the motion and a clean worktop.
+095|Frame a bakery window from outside at dawn. Put exactly three loaves behind the glass with a soft street reflection and no signage.
+096|Show an unoccupied restaurant table set for two. Match the number of glasses and plates, with one simple flower vase in the centre.
+097|Freeze a ring of water around an upright unbranded bottle. Preserve the silhouette through the clearer areas of splash. Avoid advertising claims.
+098|Compose a plain jar label with the exact title “JAMBU” above one fruit drawing. Keep characters legible on the curved surface without fabricated certification.
+099|Show a warm ginger dessert in a ceramic bowl near a rainy window. Keep steam delicate and separate from the dark window frame.
+100|Arrange four levels of green from pale melon to deep basil. Photograph directly overhead against neutral grey. Keep separate outlines and consistent lighting.
+101|Lay a linen shirt, two rolled socks and one canvas bag flat on warm paper. Use an overhead view and space each piece separately.
+102|Photograph a fictional adult model wearing an original unbranded indigo jacket and beige trousers. Show the entire outfit with a neutral stance and clean studio sweep.
+103|Focus tightly on the cuff of a linen garment. Show the weave, one seam and a plain wood button under raking light.
+104|Style a patterned scarf and one plain bracelet on folded cotton. Let the bracelet overlap a single scarf corner without hiding the pattern.
+105|Hero photograph of one original canvas shoe, side profile, pale rubber sole and exactly five eyelets on the near side. No logos or marks.
+106|Using the clothing in IMG102, change the jacket from indigo to terracotta. Preserve seams, buttons, face, stance, lighting and trousers.
+107|Make a two by two catalog grid of four solid-colour folded shirts. Use the same crop, collar shape, lighting and background across all four.
+108|Show an invented adult wearing a geometric streetwear coat on a fictional pedestrian street. Keep the coat in focus and the environment free of legible brands.
+109|Show the brushed edge and clasp of a simple silver pendant on a dark matte plate. Keep the entire clasp sharp without blown highlights.
+110|Diagram a vest with two front panels and a single back panel. Use solid outlines for cut edges and dashes for seams, with no overlaid measurements.
+111|Square cover for a five-part class carousel. Use the exact title “5 IDE” above one cut-paper notebook. Preserve a wide safe margin for thumbnail crops.
+112|Vertical story composition. Position a small original paper kite above the centre. Reserve the top and bottom fifth for controls and later captions.
+113|Create a wide thumbnail reading exactly “SATU SOAL” on two lines. Use bold dark type on pale ivory with one simple question-card graphic to the right.
+114|Design an invitation for a fictional workshop using the text “KELAS KERTAS” and “SABTU”. Use a folded shape to connect the two text levels. No address.
+115|Typeset the original short line “Uji dulu, baru yakin.” on a plain paper card. Use one accented word and no author attribution.
+116|Compose a wide banner for a fictional adult ceramics instructor. A row of unglazed bowls extends along the right. Keep the lower left free for profile overlap.
+117|Draw a community lending campaign with two hands exchanging a single book. Leave a clear area for an editable local message. No organization marks.
+118|Create a square volunteer recruitment image with three empty gardening gloves and a clear top margin. Use the one word “RELAWAN” with no promises.
+119|Frame an imaginary note-taking app on an unbranded phone. Show three clean note rows with a single selected marker. Avoid fake install counts or store badges.
+120|Present a timer concept as a close view of a broad circular control and one large elapsed-time display reading “02:00”. No performance claims.
+121|Show a quiet library from an eye-level wide-angle view. Keep vertical posts straight and include both front desks and the far shelves.
+122|Study telephoto compression using three progressively distant rows of trees. Use a distant viewpoint with closely layered silhouettes and no exaggerated near object.
+123|Photograph three identical clay cups along a diagonal. Focus only the middle rim and let the other two soften naturally.
+124|Use the arrangement in IMG123. Keep the camera, illumination and spacing fixed. Render all three cups sharp from nearest to farthest rim.
+125|Place a translucent leaf against a lit window. Let veins show through the leaf without losing the serrated outline.
+126|Dark studio portrait of a matte black seed pod. Use a thin cool rim to separate the contour from the dark background. Keep the centre muted.
+127|Use a single broad softbox reflected in a glossy burgundy bowl. The highlight should follow the curved glaze and keep visible tonal gradation.
+128|Use a small hard source above a short wooden block. Cast a dark shadow to the right with a sharp edge and no second shadow.
+129|Take a low camera position at the foot of a fictional brick arch. Keep the arch opening visible against an even sky.
+130|Look straight down at a round plate on a striped cloth. Preserve a circular plate outline and keep the stripe lines parallel.
+131|Remove only the background from IMG001. Keep the opaque kettle with its original handle opening and spout tip. Deliver a genuine alpha channel without visible matte or baked checkerboard.
+132|Use IMG001. Replace only the ivory backdrop with a plain sage wall. Preserve body geometry, silver rivets, wooden grip and contact shadow.
+135|Remove the small cup from IMG002. Fill the area using continuous oak grain and the existing light direction. Protect the kettle and coffee beans.
+136|Use the synthetic source IMG001 with the recorded test scratch as edit input. Repair only the scratch. Compare the untouched reference, overlapping reflections and edges.
+137|Expand IMG002 upward by one quarter of the original height. Continue the wall and foliage, preserving the existing kettle and all original image content.
+138|Recompose IMG001 into a square by extending background where needed. Keep every part of the kettle and the original viewing angle. No object resizing or loss.
+139|Change only the maple handle of IMG001 to smooth dark walnut. Preserve the original outline, rivet positions, burgundy enamel, knob and lighting.
+140|Use the garden composition in IMG052. Convert only the leaves from summer green to autumn ochre. Lock the bench, paving and tree trunk.
+141|Make a two-bar chart, A 12, B 18 learners. Start at zero. Use a common scale, labels directly above bars and visible unit “siswa”. B must be 1.5 times A.
+142|Plot a single series for days 1, 2, 3 and 4 with values 4, 7, 5 and 8. Mark each point with its number. One common vertical scale and no smoothing.
+143|Process illustration with three labelled stages “Baca”, “Uji”, “Revisi” in that order. Two arrows advance to the right. No text inside the arrows.
+144|Fictional grid map with north up. Clinic at A1, garden at C1 and hall at C3. Mark paths on A1–C1–C3 without diagonal shortcuts.
+145|Build a two by two comparison matrix. Rows A and B, columns “Kursi” and “Meja”. Values A = 12 and 3, B = 18 and 4. No merged cells.
+146|Plan a sample learning dashboard with exactly three metrics, 30 registered, 24 attended and 6 absent. Use a single chart supporting that arithmetic and a clear sample marker.
+147|Pie chart of 20 sample votes with categories A 10, B 6 and C 4. Use direct labels 50%, 30%, 20% and distinct textures. Half of the circle must belong to A.
+148|Lay out three events from 09:00 to 10:30 at 09:00, 09:30 and 10:30. Space intervals proportionally so the second gap is twice as long.
+149|Draw one coordinator above two team leads. Give each lead two distinct assistants for a total of seven nodes. No cross-team connections.
+150|Draw a graph with exactly four vertices A, B, C, D and only four edges AB, BC, CD, DA. Leave the centre empty without diagonals.
+151|Proposal cover for an imaginary mobile library. Place the silhouette of a bicycle cart on the lower right with a large ivory region available for a title.
+152|Report opener about unused classroom space. Overhead illustration of a desk group and an empty corner separated by one dotted line. No invented statistics.
+153|Diagram one internal document route from writer to reviewer to archive. Include one clearly separate return path from reviewer to writer for revisions.
+154|Workplace training card showing a checklist next to three labelled samples A, B and C. Make unchecked and checked states distinct without colour.
+155|Depict a bookstore visit in four horizontal frames. Arrival, browse, ask and borrow. Keep the same original visitor and the same blue book throughout.
+156|Concept sheet for fictional stationery. One paper detail, three blank specification rows and a small full product view. Leave pricing and testimonials absent.
+157|Make an original workshop recruitment poster with “FASILITATOR” as the only headline. Show a single open classroom chair with an uncluttered boundary.
+158|High-contrast conference direction sign reading “AULA” with one unmistakable left arrow. Keep a broad safety margin and test at small size.
+159|Internal notice about a fictional team review. Use “TINJAUAN” and “14.00” as the only text. Keep title and time readable at room distance.
+160|Show a two-lane blueprint of lending a book. In the upper lane, request then collect. In the lower lane, staff check stock then prepare. Align handoffs vertically.
+161|Place one small red seed on the centre of a warm paper field. Allow only its short contact shadow, no texture competing for attention.
+162|Arrange an ornate botanical still life of leaves, dried flowers and patterned paper around a single bright orange fruit. Maintain a dominant central focus amid detail.
+163|Set a burgundy cup at the far lower right of an ivory backdrop. Leave the left two thirds open with no decorative interference.
+164|Build bilateral symmetry using two identical ceramic vases on either side of a central arch. Align bases and reflected shapes precisely.
+165|Place the eye of a stylized original paper bird at the upper-right thirds intersection. Direct its gaze toward empty space on the left.
+166|Frame a path through a bamboo garden so its edges converge on a small lantern in the middle distance. Prevent branches from blocking the focal point.
+167|Arrange raw linen, stone and wood at the same distance from an oblique light. Resolve weave, pores and grain independently.
+168|Create a monochrome indigo still life with a bowl, folded paper and one cup. Separate objects by luminance without introducing other hues.
+169|Pair one saturated orange against a blue background of similar brightness. Keep all highlights neutral so hue contrast remains the main variable.
+170|Compose an abstract poster with exactly one circle, two rectangles and three triangles. Preserve distinct silhouettes and one clear band of negative space.
+171|Show a cylindrical brushed steel surface. Use directional horizontal grain and a broad vertical reflection. Prevent a mirror finish.
+172|Show clear glass on a checker-pattern cloth. Correctly refract the cloth lines through the thick base and preserve the thin rim.
+173|Show a matte cream ceramic bowl. Use a diffused light gradient without bright mirrored streaks. Show the lip thickness at eye level.
+174|Fill the frame with plain woven linen. Let raking light separate warp and weft and include one soft fold across the lower quarter.
+175|Place two overlapping translucent sheets against a backlight. The overlap must remain distinguishable, with a soft view of underlying fibres.
+176|Close view of rough grey stone with small pits. Light from the left to reveal shallow relief with no wet highlights.
+177|Study a polished wood edge in warm side light. Preserve grain across the curved corner under a controlled highlight.
+178|Macro of a charcoal rubber grip with four shallow ribs. Use low specular response and clearly distinguish ribs from cast shadows.
+179|Close-up of a glossy enamel rim on a plain burgundy cup. Aim a single white strip light to trace its curve without clipping.
+180|Show five water droplets of different size on one green leaf. Include contact edges and coherent highlight direction from a single window.
+181|Establish an imaginary greenhouse courtyard with a blue water pot on a bench, a small arch and a fern in the foreground. Morning light from frame right.
+182|Use IMG181 for a medium view of the courtyard bench, pot and fern tips. Retain background orientation and keep foliage clear of the pot silhouette.
+183|Use IMG182 for a close shot of the blue pot spout above a planter. Retain light direction and the wet soil texture.
+184|Use IMG183 for an extreme close-up of one droplet at the tip of the same spout. Keep the blue glaze and a single catchlight.
+185|Place the original robot from IMG061 in the greenhouse IMG181. Look past its right shoulder toward the pot on the bench. Maintain the original eyeline.
+186|Use IMG185 for the robot’s viewpoint of the watering pot. Preserve its distance to the bench and keep the background arch on the same side.
+187|Use IMG181 for an insert of a plain plant label reading “MEI” beside the fern. The label should remain clear at small size.
+188|Use IMG061 and IMG181. Frame the gardener robot’s two lenses reacting to the sprout with a slight head tilt. Do not alter the antenna.
+189|Use IMG068 and IMG181. Keep the crane left and the garden robot right of the planter. Both face the sprout, with clear sight lines.
+190|Use IMG181 as the final wide shot. Preserve the arch and morning light. Leave the bench empty except for the pot and a small open leaf.
+191|Use IMG061 as the identity reference and the active pose of IMG068 for stance. Apply pose only, preserving the original body proportions, badge and lenses.
+192|Use IMG013 as a colour source and IMG041 as the composition source. Recolour only soft furnishings while holding the room layout and geometry.
+193|Place the cup from IMG005 and the kettle from IMG001 together in the open table area of IMG002. Use one kettle only. Match their scale and light.
+194|Use the exact character from IMG061 in the environment from IMG043. Keep front-view identifying details and match the classroom perspective.
+195|Combine IMG001 as the kettle identity with the view direction in IMG063. Transfer only the angle. Exclude all robot attributes.
+196|Use the upper blank area and margin system in IMG022 for a layout featuring the product from IMG004. Transfer placement only, without copying colour or texture.
+197|Combine a synthetic classroom layout sketch and a separate synthetic shelf sketch from IMG043 and IMG044. Preserve sight lines and the room entrance. Require approved sketch inputs first.
+198|Use the box geometry in IMG008 and the palette of IMG013 to create a row of three fictional tea boxes. Keep all three folds and the word PAGI consistent.
+199|Use IMG134 for illumination and IMG004 for the subject. Preserve the ceramic cone without any kettle parts. Transfer the hard shadow direction only.
+200|Use the margin layout of IMG020 and the type hierarchy in IMG030. Set the exact words “BACA” and “PAGI” on separate lines. No copied emblems.

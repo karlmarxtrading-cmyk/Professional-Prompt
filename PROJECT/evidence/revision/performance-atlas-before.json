@@ -1,0 +1,91 @@
+{
+ "runs": [
+  {
+   "key": "methods",
+   "lang": "id",
+   "width": 390,
+   "runs": [
+    {
+     "lcp": 248,
+     "cls": 0.021770679090920165,
+     "dom": 245.5,
+     "transfer": 223535,
+     "requests": 14,
+     "video": 0
+    },
+    {
+     "lcp": 300,
+     "cls": 0.014345733759714964,
+     "dom": 311.19999980926514,
+     "transfer": 223535,
+     "requests": 14,
+     "video": 0
+    },
+    {
+     "lcp": 200,
+     "cls": 0.021770679090920165,
+     "dom": 201.30000019073486,
+     "transfer": 223535,
+     "requests": 14,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 248,
+    "cls": 0.021770679090920165,
+    "dom": 245.5,
+    "transfer": 223535,
+    "requests": 14,
+    "video": 0
+   }
+  },
+  {
+   "key": "methods",
+   "lang": "en",
+   "width": 1366,
+   "runs": [
+    {
+     "lcp": 240,
+     "cls": 0.0058247646344764675,
+     "dom": 227.60000038146973,
+     "transfer": 221431,
+     "requests": 14,
+     "video": 0
+    },
+    {
+     "lcp": 312,
+     "cls": 0.0058247646344764675,
+     "dom": 310.69999980926514,
+     "transfer": 221431,
+     "requests": 14,
+     "video": 0
+    },
+    {
+     "lcp": 192,
+     "cls": 0.0008509038648001372,
+     "dom": 179.30000019073486,
+     "transfer": 221431,
+     "requests": 14,
+     "video": 0
+    }
+   ],
+   "median": {
+    "lcp": 240,
+    "cls": 0.0058247646344764675,
+    "dom": 227.60000038146973,
+    "transfer": 221431,
+    "requests": 14,
+    "video": 0
+   }
+  }
+ ],
+ "paths": {
+  "methods.id": "1b7cbcea42d6b51958d81aeca4ac24ee74a134e18a058f60ad1b3b064fa86050",
+  "methods.en": "e53bc1a6343ae73dd50f7287fd6489cb3739481f96ee976c302d48723e250ec8"
+ },
+ "utc": "2026-12-13T21:16:32.056021+00:00",
+ "chromium": "159.0.8154.6",
+ "system": "Windows-10-10.0.19045-SP0",
+ "errors": [],
+ "index": "7395fd430bd59243064632f20c12dbbd1c497c4ab9223f62762ffd4c3b4ef888"
+}
